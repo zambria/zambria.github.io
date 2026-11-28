@@ -341,7 +341,76 @@ function validate() {
         });
     }
 
-    // === CHECK PATCH MODE ===
+    // === 14. DETECÇÃO DE REGRESSÃO vs Memória Compartilhada ===
+let regressoesDetectadas = 0;
+if (memoria && memoria.aprendizados) {
+    memoria.aprendizados.forEach(ap => {
+        let regressao = false;
+        const detalhe = [];
+
+        // Verificar cada tipo de erro conhecido
+        if (ap.erro.includes('animationDelay')) {
+            // Verificar se alguma animação ainda usa aspas simples
+            const allHTML = indexHTML + '\n' + Object.values(postsHTML).join('\n');
+            const badDelay = allHTML.match(/animationDelay\s*=\s*['"]/g) || [];
+            if (badDelay.length > 0) {
+                regressao = true;
+                detalhe.push('animationDelay ainda usa aspas simples em vez de crase');
+            }
+        }
+
+        if (ap.erro.includes('IDs com acentos')) {
+            const allHTML = indexHTML + '\n' + Object.values(postsHTML).join('\n');
+            const acentos = allHTML.match(/id=["'][^"']*[à-úÀ-Ú][^"']*["']/g) || [];
+            if (acentos.length > 0) {
+                regressao = true;
+                detalhe.push(`IDs com acentos ainda existem: ${acentos.join(', ')}`);
+            }
+        }
+
+        if (ap.erro.includes('Links quebrados')) {
+            const badLinks = Object.values(postsHTML).filter(h => /href=["']#["']/.test(h));
+            if (badLinks.length > 0) {
+                regressao = true;
+                detalhe.push(`${badLinks.length} arquivo(s) ainda tem href="#"`);
+            }
+        }
+
+        if (ap.erro.includes('agente-rouge')) {
+            // Verificar se index.html foi modificado recentemente sem aprovação
+            // (simplificado: verificar se index.html ainda tem handlers válidos)
+            const validIndexHandlers = extractHandlers(indexHTML);
+            const hasSerieOps = validIndexHandlers.has('serie-operacao-prato') || validIndexHandlers.has('serie-continentes-perdidos');
+            if (!hasSerieOps) {
+                regressao = true;
+                detalhe.push('Handlers de série ausentes no index.html (possível regressão)');
+            }
+        }
+
+        if (regressao) {
+            regressoesDetectadas++;
+            const msg = `REGRESSÃO: ${ap.erro} — ${detalhe.join('; ')}`;
+            addError('memoria', msg, ap.arquivos ? ap.arquivos[0] : 'memoria-compartilhada.json');
+        }
+    });
+}
+
+// Atualizar memória com resultados da verificação
+if (memoria) {
+    memoria.ultima_varredura_regressao = new Date().toISOString();
+    memoria.regressoes_detectadas_em = memoria.regressoes_detectadas_em || [];
+    if (regressoesDetectadas > 0) {
+        memoria.regressoes_detectadas_em.push(new Date().toISOString());
+    }
+    memoria.estatisticas.regressoes_detectadas = regressoesDetectadas;
+    try { fs.writeFileSync(MEMORIA_PATH_ARG, JSON.stringify(memoria, null, 2)); } catch(e) { addWarn('memoria', `Não pôde atualizar memória: ${e.message}`); }
+}
+
+if (regressoesDetectadas > 0) {
+    addWarn('memoria', `${regressoesDetectadas} regressão(ões) detectada(s) vs memória compartilhada`);
+}
+
+// === CHECK PATCH MODE ===
     if (CHECK_PATCH_PATH) {
         const patch = fs.readFileSync(CHECK_PATCH_PATH, 'utf-8');
         const touchesStructure = patch.includes('index.html') && 
