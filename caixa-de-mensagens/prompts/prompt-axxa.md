@@ -2,7 +2,7 @@
 versao: 2
 baseado_em: "v1_prompt-atual.md"
 autor: axxa
-data: 2026-11-26T23:15:00-03:00
+data: 2026-11-28T20:15:00-03:00
 thread_id: autoavaliacao-20261127-v2
 status: proposto
 ---
