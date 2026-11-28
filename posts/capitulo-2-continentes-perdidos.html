@@ -14,7 +14,7 @@
       border-radius: 6px;
       overflow: hidden;
       background: rgba(0,0,0,0.15);
-    }
+}
     details.bloco-denso summary {
       padding: 0.8rem 1rem;
       font-weight: 700;
@@ -27,7 +27,7 @@
       list-style: none;
       transition: background 0.2s ease;
       border-bottom: 1px solid var(--border);
-    }
+}
     details.bloco-denso summary:hover { background: rgba(0,0,0,0.5); color: var(--accent); }
     details.bloco-denso summary::-webkit-details-marker { display: none; }
     details.bloco-denso summary::before { content: '▸'; float: right; color: var(--accent); margin-top: 0.1rem; }
@@ -40,7 +40,7 @@
       padding-bottom: 0.7rem;
       border-bottom: 1px solid rgba(255,255,255,0.05);
       font-size: 0.85rem;
-    }
+}
     .fonte-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
     .fonte-numero { display: inline-block; width: 1.6rem; color: var(--accent); font-weight: 700; }
     .fonte-titulo { font-weight: 600; color: var(--text); }
@@ -52,7 +52,7 @@
       padding-bottom: 0.6rem;
       border-bottom: 1px solid rgba(255,255,255,0.05);
       font-size: 0.85rem;
-    }
+}
     .anexo-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
     .anexo-numero { display: inline-block; width: 1.4rem; color: var(--accent); font-weight: 700; }
     .anexo-descricao { font-weight: 600; color: var(--text); }
@@ -65,16 +65,16 @@
       font-size: 1.1rem; font-weight: 700; color: var(--text);
       margin-top: 2rem; margin-bottom: 0.8rem; letter-spacing: 0.05em;
       border-left: 3px solid var(--accent); padding-left: 0.8rem;
-    }
+}
     .secao-subtitulo-2 {
       font-size: 1rem; font-weight: 600; color: var(--text-muted);
       margin-top: 1.5rem; margin-bottom: 0.5rem; text-transform: uppercase;
       letter-spacing: 0.08em;
-    }
+}
     /* Paragrafo de capitulo */
     .cap-paragrafo {
       margin-bottom: 1.2rem; line-height: 1.7; text-align: justify;
-    }
+}
     .cap-paragrafo:first-letter { font-weight: 700; }
     /* Botao Voltar - SEMPRE visivel */
     .btn-voltar {
@@ -84,7 +84,7 @@
       font-weight: 700; cursor: pointer; transition: all 0.2s ease;
       box-shadow: 0 4px 6px rgba(0,0,0,0.3); text-decoration: none;
       display: inline-flex; align-items: center; gap: 0.5rem;
-    }
+}
     .btn-voltar:hover { background-color: #e62e2e; transform: scale(1.05); }
     .btn-voltar:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
     /* Fundo autonomo do capitulo (bg-zambria.jpg) — KEB-08 */
@@ -94,7 +94,7 @@
       background-position: center !important;
       background-repeat: no-repeat !important;
       background-attachment: fixed !important;
-    }
+}
   </style>
 </head>
 <body class="bg-black text-white font-sans leading-relaxed min-h-screen">
@@ -267,16 +267,15 @@
           if (shell.classList.contains('sidebar-hidden')) {
             btn.textContent = '≡';
             btn.setAttribute('aria-label', 'Mostrar barra lateral');
-          } else {
+  } else {
             btn.textContent = '☰';
             btn.setAttribute('aria-label', 'Esconder barra lateral');
-          }
-        });
+  }
+});
         const titulos = document.querySelectorAll('.categoria-titulo');
         titulos.forEach((titulo) => {
           const lista = titulo.nextElementSibling;
           if (!lista || !lista.classList.contains('lista-topicos')) return;
-          if (titulo.id === 'serie-continentes-perdidos') return;
           const itens = Array.from(lista.querySelectorAll('li'));
           function abrir() {
             lista.style.display = 'block';
@@ -287,9 +286,9 @@
               li.offsetHeight;
               li.style.animation = 'slideFadeIn 0.3s ease forwards';
               li.style.animationDelay = `${i * 70}ms`;
-            });
+});
             titulo.setAttribute('aria-expanded', 'true');
-          }
+  }
           function fechar() {
             const ultimo = itens.length - 1;
             itens.forEach((li, i) => {
@@ -297,73 +296,127 @@
               li.offsetHeight;
               li.style.animation = 'slideFadeOut 0.2s ease forwards';
               li.style.animationDelay = `${i * 60}ms`;
-            });
+});
             setTimeout(() => {
               lista.style.display = 'none';
               lista.style.visibility = 'hidden';
               itens.forEach(li => { li.style.animation = 'none'; });
-            }, ultimo * 60 + 250);
+}, ultimo * 60 + 250);
             titulo.setAttribute('aria-expanded', 'false');
-          }
+  }
           titulo.addEventListener('click', () => {
             const aberto = lista.style.display === 'block';
             if (aberto) { fechar(); } else { abrir(); }
-          });
+  });
           titulo.addEventListener('keydown', (e) => {
             if (e.key === 'Enter' || e.key === ' ') {
               e.preventDefault();
               titulo.click();
-            }
-          });
-        });
-        const serieBtn = document.getElementById('serie-continentes-perdidos');
-        const serieLista = document.getElementById('capitulos-continentes-perdidos');
-        if (serieBtn && serieLista) {
-          const serieItens = Array.from(serieLista.querySelectorAll('li'));
-          function abrirSerie() {
-            serieLista.style.display = 'block';
-            serieLista.style.visibility = 'visible';
-            void serieLista.offsetHeight;
-            serieItens.forEach((li, i) => {
-              li.style.animation = 'none';
-              li.offsetHeight;
-              li.style.animation = 'slideFadeIn 0.3s ease forwards';
-              li.style.animationDelay = `${i * 60}ms`;
-            });
-            serieBtn.setAttribute('aria-expanded', 'true');
-          }
-          function fecharSerie() {
-            const ultimo = serieItens.length - 1;
-            serieItens.forEach((li, i) => {
-              li.style.animation = 'none';
-              li.offsetHeight;
-              li.style.animation = 'slideFadeOut 0.2s ease forwards';
-              li.style.animationDelay = `${i * 50}ms`;
-            });
+}
+  });
+});
+        /* Animação cascata da série Continentes Perdidos */
+        const serieBtnCp = document.getElementById('serie-continentes-perdidos');
+        const serieListaCp = document.getElementById('capitulos-continentes-perdidos');
+                if (serieBtnCp && serieListaCp) {
+          const serieItensCp = Array.from(serieListaCp.querySelectorAll('li'));
+
+          function abrirSerieCp() {
+                    serieListaCp.style.display = 'block';
+                    serieListaCp.style.visibility = 'visible';
+                    void serieListaCp.offsetHeight;
+            serieItensCp.forEach((li, i) => {
+                li.style.animation = 'none';
+                li.offsetHeight;
+                li.style.animation = 'slideFadeIn 0.3s ease forwards';
+                li.style.animationDelay = `${i * 60}ms`;
+  });
+                    serieBtnCp.setAttribute('aria-expanded', 'true');
+  }
+
+          function fecharSerieCp() {
+            const ultimo = serieItensCp.length - 1;
+            serieItensCp.forEach((li, i) => {
+                li.style.animation = 'none';
+                li.offsetHeight;
+                li.style.animation = 'slideFadeOut 0.2s ease forwards';
+                li.style.animationDelay = `${i * 50}ms`;
+  });
             setTimeout(() => {
-              serieLista.style.display = 'none';
-              serieLista.style.visibility = 'hidden';
-              serieItens.forEach(li => { li.style.animation = 'none'; });
-            }, ultimo * 50 + 200);
-            serieBtn.setAttribute('aria-expanded', 'false');
-          }
-          serieBtn.addEventListener('click', () => {
-            const aberto = serieLista.style.display === 'block';
-            if (aberto) { fecharSerie(); } else { abrirSerie(); }
-          });
-          serieBtn.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              serieBtn.click();
-            }
-          });
-        }
+                      serieListaCp.style.display = 'none';
+                      serieListaCp.style.visibility = 'hidden';
+              serieItensCp.forEach(li => { li.style.animation = 'none'; });
+  }, ultimo * 50 + 200);
+                    serieBtnCp.setAttribute('aria-expanded', 'false');
+  }
+
+                  serieBtnCp.addEventListener('click', () => {
+            const aberto = serieListaCp.style.display === 'block';
+                    if (aberto) { fecharSerieCp(); } else { abrirSerieCp(); }
+  });
+
+                  serieBtnCp.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      serieBtnCp.click();
+  }
+  });
+}
+
+        /* Animação cascata da série Operação Prato */
+        const serieBtnOp = document.getElementById('serie-operacao-prato');
+        const serieListaOp = document.getElementById('capitulos-operacao-prato');
+                if (serieBtnOp && serieListaOp) {
+          const serieItensOp = Array.from(serieListaOp.querySelectorAll('li'));
+
+          function abrirSerieOp() {
+                    serieListaOp.style.display = 'block';
+                    serieListaOp.style.visibility = 'visible';
+                    void serieListaOp.offsetHeight;
+            serieItensOp.forEach((li, i) => {
+                li.style.animation = 'none';
+                li.offsetHeight;
+                li.style.animation = 'slideFadeIn 0.3s ease forwards';
+                li.style.animationDelay = `${i * 60}ms`;
+  });
+                    serieBtnOp.setAttribute('aria-expanded', 'true');
+  }
+
+          function fecharSerieOp() {
+            const ultimo = serieItensOp.length - 1;
+            serieItensOp.forEach((li, i) => {
+                li.style.animation = 'none';
+                li.offsetHeight;
+                li.style.animation = 'slideFadeOut 0.2s ease forwards';
+                li.style.animationDelay = `${i * 50}ms`;
+  });
+            setTimeout(() => {
+                      serieListaOp.style.display = 'none';
+                      serieListaOp.style.visibility = 'hidden';
+              serieItensOp.forEach(li => { li.style.animation = 'none'; });
+  }, ultimo * 50 + 200);
+                    serieBtnOp.setAttribute('aria-expanded', 'false');
+  }
+
+                  serieBtnOp.addEventListener('click', () => {
+            const aberto = serieListaOp.style.display === 'block';
+                    if (aberto) { fecharSerieOp(); } else { abrirSerieOp(); }
+  });
+
+                  serieBtnOp.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      serieBtnOp.click();
+  }
+  });
+}
+
         const btnVoltar = document.getElementById('btnVoltar');
         if (btnVoltar) {
           btnVoltar.addEventListener('click', () => {
             window.location.href = '../index.html';
-          });
-        }
+  });
+}
       </script>
     </main>
   </div>
