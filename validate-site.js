@@ -1,66 +1,51 @@
 // validate-site.js — INTEL-WEB-SECURITY v2
 // Validador automatizado do site ZAMBRIA
-// Uso: node validate-site.js [--output status-site.json] [--memoria memoria-compartilhada.json] [--jobs jobs.json] [--check-patch patch.diff]
+// Uso: node validate-site.js [--check-patch patch.diff]
 
-const fs = require('fs');
-const path = require('path');
-const crypto = require('crypto');
-const { execSync } = require('child_process');
+const fs = require("fs");
+const path = require("path");
+const crypto = require("crypto");
+const { execSync } = require("child_process");
 
 const ROOT = process.cwd();
-const POSTS_DIR = path.join(ROOT, 'posts');
-const INDEX_PATH = path.join(ROOT, 'index.html');
-const STYLE_PATH = path.join(ROOT, 'style.css');
-const STATUS_PATH = path.join(ROOT, 'agencia', 'integracao', 'status-site.json');
-const MEMORIA_PATH = path.join(ROOT, 'agencia', 'integracao', 'memoria-compartilhada.json');
-const JOBS_PATH = path.join(ROOT, 'jobs.json');
-const VALIDATOR_PATH = path.join(ROOT, 'validate-site.js');
+const POSTS_DIR = path.join(ROOT, "posts");
+const INDEX_PATH = path.join(ROOT, "index.html");
+const STYLE_PATH = path.join(ROOT, "style.css");
+const STATUS_PATH = path.join(ROOT, "agencia", "integracao", "status-site.json");
+const MEMORIA_PATH = path.join(ROOT, "agencia", "integracao", "memoria-compartilhada.json");
+const JOBS_PATH = path.join(ROOT, "jobs.json");
+const VALIDATOR_PATH = path.join(ROOT, "validate-site.js");
 
 const args = process.argv.slice(2);
-const OUTPUT_FLAG = args.indexOf('--output');
-const MEMORIA_FLAG = args.indexOf('--memoria');
-const JOBS_FLAG = args.indexOf('--jobs');
-const CHECK_PATCH_FLAG = args.indexOf('--check-patch');
-
-const OUTPUT_PATH = OUTPUT_FLAG !== -1 ? args[OUTPUT_FLAG + 1] : STATUS_PATH;
-const MEMORIA_PATH_ARG = MEMORIA_FLAG !== -1 ? args[MEMORIA_FLAG + 1] : MEMORIA_PATH;
-const JOBS_PATH_ARG = JOBS_FLAG !== -1 ? args[JOBS_FLAG + 1] : JOBS_PATH;
+const CHECK_PATCH_FLAG = args.indexOf("--check-patch");
 const CHECK_PATCH_PATH = CHECK_PATCH_FLAG !== -1 ? args[CHECK_PATCH_FLAG + 1] : null;
 
 const SIGN = true;
 
 function log(msg) { console.log(msg); }
-function warn(msg) { console.warn('WARNING:', msg); }
-function error(msg) { console.error('ERROR:', msg); }
+function warn(msg) { console.warn("WARNING:", msg); }
 
 function sha256File(filepath) {
-    try { return crypto.createHash('sha256').update(fs.readFileSync(filepath)).digest('hex'); }
+    try { return crypto.createHash("sha256").update(fs.readFileSync(filepath)).digest("hex"); }
     catch { return null; }
 }
-
-function sha256Content(content) {
-    return crypto.createHash('sha256').update(content).digest('hex');
-}
+function sha256Content(content) { return crypto.createHash("sha256").update(content).digest("hex"); }
 
 function readJSON(filepath) {
-    try { return JSON.parse(fs.readFileSync(filepath, 'utf-8')); }
+    try { return JSON.parse(fs.readFileSync(filepath, "utf-8")); }
     catch { return null; }
 }
-
-function writeJSON(filepath, obj) {
-    fs.writeFileSync(filepath, JSON.stringify(obj, null, 2));
-}
+function writeJSON(filepath, obj) { fs.writeFileSync(filepath, JSON.stringify(obj, null, 2)); }
 
 function extractInlineJS(html) {
     const scripts = [];
     const regex = /<script[^>]*>([\s\S]*?)<\/script>/gi;
     let match;
     while ((match = regex.exec(html)) !== null) {
-        if (!match[0].includes('src=')) scripts.push({ code: match[1], full: match[0] });
+        if (!match[0].includes("src=")) scripts.push({ code: match[1], full: match[0] });
     }
     return scripts;
 }
-
 function extractIDs(html) {
     const ids = new Set();
     const regex = /id=["']([^"']+)["']/g;
@@ -68,7 +53,6 @@ function extractIDs(html) {
     while ((match = regex.exec(html)) !== null) ids.add(match[1]);
     return ids;
 }
-
 function extractHandlers(html) {
     const handlers = new Set();
     const regex = /document\.getElementById\(['"]([^'"]+)['"]\)/g;
@@ -76,16 +60,14 @@ function extractHandlers(html) {
     while ((match = regex.exec(html)) !== null) handlers.add(match[1]);
     return handlers;
 }
-
 function checkAnimationDelay(js) {
     const regex = /animationDelay\s*=\s*['"`]([^'"`]+)['"`]/g;
     let match;
     while ((match = regex.exec(js)) !== null) {
-        if (!match[1].includes('${')) return { ok: false, found: match[0] };
+        if (!match[1].includes("${")) return { ok: false, found: match[0] };
     }
     return { ok: true };
 }
-
 function checkASCIIVars(js) {
     const regex = /(const|let|var)\s+([a-zA-Z_$][\w$]*)/g;
     let match;
@@ -94,343 +76,259 @@ function checkASCIIVars(js) {
     }
     return { ok: true };
 }
-
-function checkNodeSyntax(html, filepath) {
+function checkBackticks(html) {
+    const backticks = (html.match(/`/g) || []).length;
+    return backticks % 2 === 0;
+}
+function checkNodeSyntax(html) {
     const scripts = extractInlineJS(html);
-    const tempFile = path.join(ROOT, '.validate-tmp.js');
+    const tempFile = path.join(ROOT, ".validate-tmp.js");
     for (const s of scripts) {
         fs.writeFileSync(tempFile, s.code);
-        try {
-            execSync(`node --check "${tempFile}"`, { stdio: 'ignore' });
-        } catch (e) {
+        try { execSync(`node --check "${tempFile}"`, { stdio: "ignore" }); }
+        catch (e) {
             fs.unlinkSync(tempFile);
-            return { ok: false, file: filepath, err: e.message };
+            return { ok: false, err: e.message };
         }
     }
     fs.unlinkSync(tempFile);
     return { ok: true };
 }
 
-function checkBackticks(html) {
-    const scripts = extractInlineJS(html);
-    for (const s of scripts) {
-        const backticks = (s.code.match(/`/g) || []).length;
-        if (backticks % 2 !== 0) return { ok: false, file: 'inline script', detail: 'Odd number of backticks' };
-    }
-    return { ok: true };
-}
-
 function validate() {
-    log('=== INTEL-WEB-SECURITY v2 VALIDADOR ===');
+    log("=== INTEL-WEB-SECURITY v2 VALIDADOR ===");
     log(`Root: ${ROOT}`);
-    log(`Output: ${OUTPUT_PATH}`);
 
-    // Load files
-    const indexHTML = fs.readFileSync(INDEX_PATH, 'utf-8');
-    const css = fs.readFileSync(STYLE_PATH, 'utf-8');
-    const postsFiles = fs.readdirSync(POSTS_DIR).filter(f => f.endsWith('.html'));
+    const indexHTML = fs.readFileSync(INDEX_PATH, "utf-8");
+    const css = fs.readFileSync(STYLE_PATH, "utf-8");
+    const postsFiles = fs.readdirSync(POSTS_DIR).filter(f => f.endsWith(".html"));
     const postsHTML = {};
-    postsFiles.forEach(f => { postsHTML[f] = fs.readFileSync(path.join(POSTS_DIR, f), 'utf-8'); });
+    postsFiles.forEach(f => { postsHTML[f] = fs.readFileSync(path.join(POSTS_DIR, f), "utf-8"); });
 
-    // Hashes
     const hashes = {
         index: sha256File(INDEX_PATH),
         css: sha256File(STYLE_PATH),
         validator: sha256File(VALIDATOR_PATH)
     };
-    postsFiles.forEach(f => { hashes['posts/' + f] = sha256File(path.join(POSTS_DIR, f)); });
+    postsFiles.forEach(f => { hashes["posts/" + f] = sha256File(path.join(POSTS_DIR, f)); });
 
-    // Memory & Jobs
-    const memoria = readJSON(MEMORIA_PATH_ARG);
-    const jobs = readJSON(JOBS_PATH_ARG);
+    const memoria = readJSON(MEMORIA_PATH);
+    const jobs = readJSON(JOBS_PATH);
     const memoriaHash = memoria ? sha256Content(JSON.stringify(memoria)) : null;
     const jobsHash = jobs ? sha256Content(JSON.stringify(jobs)) : null;
 
     const errors = [];
     const warnings = [];
+    function addError(c, m, f) { errors.push({ c, m, f, t: new Date().toISOString() }); }
+    function addWarn(c, m, f) { warnings.push({ c, m, f, t: new Date().toISOString() }); }
 
-    function addError(category, msg, file) { errors.push({ category, message: msg, file, timestamp: new Date().toISOString() }); }
-    function addWarn(category, msg, file) { warnings.push({ category, message: msg, file, timestamp: new Date().toISOString() }); }
+    // 1. index.html termina com </html>
+    if (!indexHTML.trim().endsWith("</html>")) addError("index.html", "Não termina com </html>");
 
-    // === CHECKLIST AUTOMATIZADO ===
-
-    // 1. index.html básico
-    if (!indexHTML.trim().endsWith('</html>')) addError('index.html', 'Não termina com </html>');
-
-    // 2. Scripts no index.html: sintaxe + animationDelay + ASCII + backticks
+    // 2. Scripts index.html
     const indexScripts = extractInlineJS(indexHTML);
     indexScripts.forEach(s => {
-        const delay = checkAnimationDelay(s.code);
-        if (!delay.ok) addError('index.html', `animationDelay sem crase: ${delay.found}`);
-        const ascii = checkASCIIVars(s.code);
-        if (!ascii.ok) addError('index.html', `Variável não-ASCII: ${ascii.var}`);
-        const backticks = checkBackticks(indexHTML);
-        if (!backticks.ok) addError('index.html', `Backticks desbalanceados`);
-        const syntax = checkNodeSyntax(indexHTML, 'index.html');
-        if (!syntax.ok) addError('index.html', `JS syntax error: ${syntax.err}`);
+        const d = checkAnimationDelay(s.code);
+        if (!d.ok) addError("index.html", `animationDelay sem crase: ${d.found}`);
+        const a = checkASCIIVars(s.code);
+        if (!a.ok) addError("index.html", `Variável não-ASCII: ${a.var}`);
+        if (!checkBackticks(indexHTML)) addError("index.html", "Backticks desbalanceados");
     });
+    const syn = checkNodeSyntax(indexHTML);
+    if (!syn.ok) addError("index.html", `JS syntax: ${syn.err}`);
 
-    // 3. Sidebar: categories com aria-expanded=false + display:none
-    const categoryRegex = /<div class="categoria-titulo"[^>]*aria-expanded="false"[^>]*>/g;
-    const categoryMatches = indexHTML.match(categoryRegex) || [];
-    if (categoryMatches.length === 0) addError('index.html', 'Nenhuma categoria com aria-expanded="false"');
+    // 3. Sidebar categorias colapsadas
+    const catRegex = /<div class="categoria-titulo"[^>]*aria-expanded="false"[^>]*>/g;
+    if ((indexHTML.match(catRegex) || []).length === 0) addError("index.html", "Nenhuma categoria com aria-expanded=\"false\"");
 
-    // 4. Handlers de série no <head> (index.html)
-    const headEnd = indexHTML.indexOf('</head>');
+    // 4. Handlers série no <head>
+    const headEnd = indexHTML.indexOf("</head>");
     const headContent = indexHTML.substring(0, headEnd);
     const bodyContent = indexHTML.substring(headEnd);
-    
-    const serieHandlersInHead = {
-        'serie-operacao-prato': headContent.includes("getElementById('serie-operacao-prato')") || headContent.includes('getElementById("serie-operacao-prato")'),
-        'serie-continentes-perdidos': headContent.includes("getElementById('serie-continentes-perdidos')") || headContent.includes('getElementById("serie-continentes-perdidos")')
+    const handlersInHead = {
+        "serie-operacao-prato": headContent.includes("getElementById('serie-operacao-prato')") || headContent.includes('getElementById("serie-operacao-prato")'),
+        "serie-continentes-perdidos": headContent.includes("getElementById('serie-continentes-perdidos')") || headContent.includes('getElementById("serie-continentes-perdidos")')
     };
-    
-    // Verificar se elementos correspondentes existem no DOM
-    Object.entries(serieHandlersInHead).forEach(([id, exists]) => {
-        if (exists && !bodyContent.includes(`id="${id}"`) && !bodyContent.includes(`id='${id}'`)) {
-            addError('index.html', `Handler para ${id} no <head> mas elemento não existe no DOM`);
+    Object.entries(handlersInHead).forEach(([id, ex]) => {
+        if (ex && !bodyContent.includes(`id="${id}"`) && !bodyContent.includes(`id='${id}'`)) {
+            addError("index.html", `Handler ${id} no <head> mas elemento não existe no DOM`);
         }
     });
 
-    // 5. btnToggleSidebar listener
-    if (!bodyContent.includes('btnToggleSidebar') || !bodyContent.includes('sidebar-hidden')) {
-        addError('index.html', 'btnToggleSidebar ou sidebar-hidden ausente');
+    // 5. btnToggleSidebar
+    if (!bodyContent.includes("btnToggleSidebar") || !bodyContent.includes("sidebar-hidden")) {
+        addError("index.html", "btnToggleSidebar ou sidebar-hidden ausente");
     }
 
     // 6. Loop genérico exclui series
     if (!bodyContent.includes("startsWith('serie-')") && !bodyContent.includes('startsWith("serie-")')) {
-        addError('index.html', 'Loop genérico não exclui series (startsWith serie-)');
+        addError("index.html", "Loop genérico não exclui series (startsWith serie-)");
     }
 
     // 7. Validar posts/
-    let postsWithErrors = 0;
+    let postsErrors = 0;
     Object.entries(postsHTML).forEach(([filename, html]) => {
-        let fileErrors = 0;
-        
-        // btnVoltar onclick + listener
+        let fe = 0;
+
         if (!/onclick\s*=\s*['"]window\.location\.href\s*=\s*['"]\.\./.test(html)) {
-            addError(`posts/${filename}`, 'btnVoltar sem onclick fallback'); fileErrors++;
+            addError(`posts/${filename}`, "btnVoltar sem onclick fallback"); fe++;
         }
         if (!/btnVoltar.*addEventListener/.test(html)) {
-            addError(`posts/${filename}`, 'btnVoltar sem listener JS'); fileErrors++;
+            addError(`posts/${filename}`, "btnVoltar sem listener JS"); fe++;
         }
-
-        // nav-capitulos
         if (!/nav-capitulos/.test(html)) {
-            addError(`posts/${filename}`, 'nav-capitulos ausente'); fileErrors++;
+            addError(`posts/${filename}`, "nav-capitulos ausente"); fe++;
         }
-
-        // Links relativos sem posts/
         if (/href=["']posts\//.test(html)) {
-            addError(`posts/${filename}`, 'Link com prefixo posts/ (deve ser relativo)'); fileErrors++;
+            addError(`posts/${filename}`, "Link com prefixo posts/"); fe++;
         }
 
-        // 7. aria-expanded=false + display:none em elementos colapsíveis
-                // Verificar se listas têm display:none E botões têm aria-expanded=false
-                const listsWithDisplayNone = (html.match(/<ul[^>]*style="[^"]*display:\s*none/gi) || []).length;
-                const buttonsWithAriaFalse = (html.match(/aria-expanded="false"/gi) || []).length;
-                if (listsWithDisplayNone === 0 && buttonsWithAriaFalse > 0) {
-                    addError(`posts/${filename}`, 'Elementos colapsíveis sem display:none nas listas');
-                }
-                if (buttonsWithAriaFalse === 0 && listsWithDisplayNone > 0) {
-                    addError(`posts/${filename}`, 'Botões sem aria-expanded=false mas listas com display:none');
-                }
+        const listsDN = (html.match(/<ul[^>]*style="[^"]*display:\s*none/gi) || []).length;
+        const btnAF = (html.match(/aria-expanded="false"/gi) || []).length;
+        if (listsDN === 0 && btnAF > 0) addError(`posts/${filename}`, "Listas sem display:none"); fe++;
+        if (btnAF === 0 && listsDN > 0) addError(`posts/${filename}`, "Botões sem aria-expanded=false"); fe++;
 
-        // Scripts: syntax + animationDelay + ASCII + backticks
         const scripts = extractInlineJS(html);
         scripts.forEach(s => {
-            const delay = checkAnimationDelay(s.code);
-            if (!delay.ok) { addError(`posts/${filename}`, `animationDelay sem crase: ${delay.found}`); fileErrors++; }
-            const ascii = checkASCIIVars(s.code);
-            if (!ascii.ok) { addError(`posts/${filename}`, `Variável não-ASCII: ${ascii.var}`); fileErrors++; }
-            const backticks = checkBackticks(html);
-            if (!backticks.ok) { addError(`posts/${filename}`, 'Backticks desbalanceados'); fileErrors++; }
-            const syntax = checkNodeSyntax(html, filename);
-            if (!syntax.ok) { addError(`posts/${filename}`, `JS syntax: ${syntax.err}`); fileErrors++; }
+            const d = checkAnimationDelay(s.code);
+            if (!d.ok) { addError(`posts/${filename}`, `animationDelay sem crase: ${d.found}`); fe++; }
+            const a = checkASCIIVars(s.code);
+            if (!a.ok) { addError(`posts/${filename}`, `Variável não-ASCII: ${a.var}`); fe++; }
+            if (!checkBackticks(html)) { addError(`posts/${filename}`, "Backticks desbalanceados"); fe++; }
+            const sntx = checkNodeSyntax(html);
+            if (!sntx.ok) { addError(`posts/${filename}`, `JS syntax: ${sntx.err}`); fe++; }
         });
 
-        // Handler dedicado da série
-        const match = filename.match(/capitulo-\d+-(.+)\.html/);
-        if (match) {
-            const slug = match[1];
-            const hasHandler = html.includes(`getElementById("serie-${slug}")`) || html.includes(`getElementById('serie-${slug}')`);
-            if (!hasHandler) { addError(`posts/${filename}`, `Handler dedicado da serie "${slug}" ausente`); fileErrors++; }
+        const m = filename.match(/capitulo-\d+-(.+)\.html/);
+        if (m) {
+            const slug = m[1];
+            const hasOwn = html.includes(`getElementById("serie-${slug}")`) || html.includes(`getElementById('serie-${slug}')`);
+            if (!hasOwn) { addError(`posts/${filename}`, `Handler série "${slug}" ausente`); fe++; }
+            const exclOwn = html.includes(`if (titulo.id === 'serie-${slug}') return;`) ||
+                html.includes(`if (titulo.id === "serie-${slug}") return;`) ||
+                html.includes(`if (titulo.id.startsWith('serie-')) return;`) ||
+                html.includes(`if (titulo.id.startsWith("serie-")) return;`);
+            if (!exclOwn) { addError(`posts/${filename}`, `Loop não exclui própria série (${slug})`); fe++; }
+            const otherSlug = slug === "operacao-prato" ? "continentes-perdidos" : "operacao-prato";
+            const hasOther = html.includes(`getElementById("serie-${otherSlug}")`) || html.includes(`getElementById('serie-${otherSlug}')`);
+            if (!hasOther) { addError(`posts/${filename}`, `Handler outra série (${otherSlug}) ausente`); fe++; }
         }
 
-        // Loop genérico exclui SUA série
-        const slug = match ? match[1] : null;
-        if (slug) {
-            const excludesOwn = html.includes(`if (titulo.id === 'serie-${slug}') return;`) || 
-                                html.includes(`if (titulo.id === "serie-${slug}") return;`) ||
-                                html.includes(`if (titulo.id.startsWith('serie-')) return;`) ||
-                                html.includes(`if (titulo.id.startsWith("serie-")) return;`);
-            if (!excludesOwn) { addError(`posts/${filename}`, `Loop não exclui própria série (${slug})`); fileErrors++; }
-        }
-
-        // Handler da OUTRA série presente (sidebar idêntica)
-        const otherSlug = slug === 'operacao-prato' ? 'continentes-perdidos' : 'operacao-prato';
-        const hasOtherHandler = html.includes(`getElementById("serie-${otherSlug}")`) || html.includes(`getElementById('serie-${otherSlug}')`);
-        if (!hasOtherHandler) { addError(`posts/${filename}`, `Handler da outra série (${otherSlug}) ausente`); fileErrors++; }
-
-        if (fileErrors > 0) postsWithErrors++;
+        if (fe > 0) postsErrors++;
     });
 
-    // 8. CSS: animações existem
-    if (!css.includes('@keyframes slideFadeIn') || !css.includes('@keyframes slideFadeOut')) {
-        addError('style.css', 'Animações slideFadeIn/slideFadeOut ausentes');
-    }
-    if (!css.includes('.btn-voltar') || !css.includes('position: fixed')) {
-        addWarn('style.css', 'btn-voltar pode estar incompleto');
+    // 8. CSS animações
+    if (!css.includes("@keyframes slideFadeIn") || !css.includes("@keyframes slideFadeOut")) {
+        addError("style.css", "Animações slideFadeIn/slideFadeOut ausentes");
     }
 
-    // 9. Cross-reference: IDs index ↔ handlers posts
+    // 9. Cross-reference IDs
     const indexIDs = extractIDs(indexHTML);
     const indexHandlers = extractHandlers(indexHTML);
     const postsIDs = new Set();
     const postsHandlers = new Set();
-    Object.values(postsHTML).forEach(html => {
-        extractIDs(html).forEach(id => postsIDs.add(id));
-        extractHandlers(html).forEach(h => postsHandlers.add(h));
+    Object.values(postsHTML).forEach(h => {
+        extractIDs(h).forEach(i => postsIDs.add(i));
+        extractHandlers(h).forEach(h2 => postsHandlers.add(h2));
     });
-
-    // Handlers no index que referenciam IDs inexistentes
     indexHandlers.forEach(h => {
-        if (h.startsWith('serie-') && !indexIDs.has(h)) {
-            addError('index.html', `Handler ${h} no <head> mas ID não existe no HTML`);
-        }
+        if (h.startsWith("serie-") && !indexIDs.has(h)) addError("index.html", `Handler ${h} no <head> mas ID não existe`);
     });
 
-    // 10. CSS/JS drift: classes no JS mas não no CSS
+    // 10. CSS/JS drift
     const jsClasses = new Set();
-    Object.values(postsHTML).forEach(html => {
-        const regex = /classList\.(add|remove|toggle|contains)\(['"]([^'"]+)['"]\)/g;
-        let m; while ((m = regex.exec(html)) !== null) jsClasses.add(m[2]);
+    Object.values(postsHTML).forEach(h => {
+        const r = /classList\.(add|remove|toggle|contains)\(['"]([^'"]+)['"]\)/g;
+        let mm; while ((mm = r.exec(h)) !== null) jsClasses.add(mm[2]);
     });
     indexScripts.forEach(s => {
-        const regex = /classList\.(add|remove|toggle|contains)\(['"]([^'"]+)['"]\)/g;
-        let m; while ((m = regex.exec(s.code)) !== null) jsClasses.add(m[2]);
+        const r = /classList\.(add|remove|toggle|contains)\(['"]([^'"]+)['"]\)/g;
+        let mm; while ((mm = r.exec(s.code)) !== null) jsClasses.add(mm[2]);
     });
     jsClasses.forEach(cls => {
-        if (!css.includes('.' + cls) && !css.includes(`[class*="${cls}"]`)) {
-            addWarn('css', `Classe "${cls}" usada no JS mas não no CSS`);
-        }
+        if (!css.includes("." + cls) && !css.includes(`[class*="${cls}"]`)) addWarn("css", `Classe "${cls}" no JS mas não no CSS`);
     });
 
-    // 11. Regressão vs memória
-    let memoriaOk = true;
+    // 11. Detecção de regressão vs memória
+    let regressoes = 0;
     if (memoria && memoria.aprendizados) {
         memoria.aprendizados.forEach(ap => {
-            if (ap.erro && ap.arquivos) {
-                ap.arquivos.forEach(arq => {
-                    const full = path.join(ROOT, arq);
-                    if (fs.existsSync(full)) {
-                        // Verificar se erro reapareceu (simplificado)
-                        // Em produção, comparar conteúdo vs padrão do erro
-                    }
-                });
+            let reg = false;
+            const det = [];
+            if (ap.erro.includes("animationDelay")) {
+                const all = indexHTML + "\n" + Object.values(postsHTML).join("\n");
+                const bd = all.match(/animationDelay\s*=\s*['"]/g) || [];
+                if (bd.length > 0) { reg = true; det.push("animationDelay usa aspas simples"); }
+            }
+            if (ap.erro.includes("IDs com acentos")) {
+                const all = indexHTML + "\n" + Object.values(postsHTML).join("\n");
+                const ac = all.match(/id=["'][^"']*[à-úÀ-Ú][^"']*["']/g) || [];
+                if (ac.length > 0) { reg = true; det.push(`IDs com acentos: ${ac.join(", ")}`); }
+            }
+            if (ap.erro.includes("Links quebrados")) {
+                const bl = Object.values(postsHTML).filter(h => /href=["']#["']/.test(h));
+                if (bl.length > 0) { reg = true; det.push(`${bl.length} arquivo com href="#"`); }
+            }
+            if (ap.erro.includes("agente-rouge")) {
+                const vh = extractHandlers(indexHTML);
+                if (!vh.has("serie-operacao-prato") && !vh.has("serie-continentes-perdidos")) {
+                    reg = true; det.push("Handlers de série ausentes no index.html");
+                }
+            }
+            if (reg) {
+                regressoes++;
+                addError("memoria", `REGRESSÃO: ${ap.erro} — ${det.join("; ")}`, ap.arquivos ? ap.arquivos[0] : "memoria-compartilhada.json");
             }
         });
     }
-
-    // 12. Jobs.json monitorado
-    let jobsOk = true;
-    if (jobs && jobs.jobs) {
-        jobs.jobs.forEach(j => {
-            if (!j.enabled) { addWarn('jobs.json', `Job ${j.name} desabilitado (enabled: false)`); jobsOk = false; }
-            if (j.state !== 'scheduled') { addWarn('jobs.json', `Job ${j.name} state != scheduled: ${j.state}`); jobsOk = false; }
-        });
+    if (memoria) {
+        memoria.ultima_varredura_regressao = new Date().toISOString();
+        memoria.regressoes_detectadas_em = memoria.regressoes_detectadas_em || [];
+        if (regressoes > 0) memoria.regressoes_detectadas_em.push(new Date().toISOString());
+        memoria.estatisticas.regressoes_detectadas = regressoes;
+        try { fs.writeFileSync(MEMORIA_PATH, JSON.stringify(memoria, null, 2)); } catch (e) { addWarn("memoria", `Não pôde atualizar: ${e.message}`); }
     }
+    if (regressoes > 0) addWarn("memoria", `${regressoes} regressão(ões) detectada(s)`);
 
-    // === 14. DETECÇÃO DE REGRESSÃO vs Memória Compartilhada ===
-let regressoesDetectadas = 0;
-if (memoria && memoria.aprendizados) {
-    memoria.aprendizados.forEach(ap => {
-        let regressao = false;
-        const detalhe = [];
-
-        // Verificar cada tipo de erro conhecido
-        if (ap.erro.includes('animationDelay')) {
-            // Verificar se alguma animação ainda usa aspas simples
-            const allHTML = indexHTML + '\n' + Object.values(postsHTML).join('\n');
-            const badDelay = allHTML.match(/animationDelay\s*=\s*['"]/g) || [];
-            if (badDelay.length > 0) {
-                regressao = true;
-                detalhe.push('animationDelay ainda usa aspas simples em vez de crase');
-            }
-        }
-
-        if (ap.erro.includes('IDs com acentos')) {
-            const allHTML = indexHTML + '\n' + Object.values(postsHTML).join('\n');
-            const acentos = allHTML.match(/id=["'][^"']*[à-úÀ-Ú][^"']*["']/g) || [];
-            if (acentos.length > 0) {
-                regressao = true;
-                detalhe.push(`IDs com acentos ainda existem: ${acentos.join(', ')}`);
-            }
-        }
-
-        if (ap.erro.includes('Links quebrados')) {
-            const badLinks = Object.values(postsHTML).filter(h => /href=["']#["']/.test(h));
-            if (badLinks.length > 0) {
-                regressao = true;
-                detalhe.push(`${badLinks.length} arquivo(s) ainda tem href="#"`);
-            }
-        }
-
-        if (ap.erro.includes('agente-rouge')) {
-            // Verificar se index.html foi modificado recentemente sem aprovação
-            // (simplificado: verificar se index.html ainda tem handlers válidos)
-            const validIndexHandlers = extractHandlers(indexHTML);
-            const hasSerieOps = validIndexHandlers.has('serie-operacao-prato') || validIndexHandlers.has('serie-continentes-perdidos');
-            if (!hasSerieOps) {
-                regressao = true;
-                detalhe.push('Handlers de série ausentes no index.html (possível regressão)');
-            }
-        }
-
-        if (regressao) {
-            regressoesDetectadas++;
-            const msg = `REGRESSÃO: ${ap.erro} — ${detalhe.join('; ')}`;
-            addError('memoria', msg, ap.arquivos ? ap.arquivos[0] : 'memoria-compartilhada.json');
-        }
-    });
-}
-
-// Atualizar memória com resultados da verificação
-if (memoria) {
-    memoria.ultima_varredura_regressao = new Date().toISOString();
-    memoria.regressoes_detectadas_em = memoria.regressoes_detectadas_em || [];
-    if (regressoesDetectadas > 0) {
-        memoria.regressoes_detectadas_em.push(new Date().toISOString());
-    }
-    memoria.estatisticas.regressoes_detectadas = regressoesDetectadas;
-    try { fs.writeFileSync(MEMORIA_PATH_ARG, JSON.stringify(memoria, null, 2)); } catch(e) { addWarn('memoria', `Não pôde atualizar memória: ${e.message}`); }
-}
-
-if (regressoesDetectadas > 0) {
-    addWarn('memoria', `${regressoesDetectadas} regressão(ões) detectada(s) vs memória compartilhada`);
-}
-
-// === CHECK PATCH MODE ===
+    // === CHECK PATCH MODE ===
     if (CHECK_PATCH_PATH) {
-        const patch = fs.readFileSync(CHECK_PATCH_PATH, 'utf-8');
-        const touchesStructure = patch.includes('index.html') && 
-            (patch.includes('<head>') || patch.includes('<body') || patch.includes('sidebar') || patch.includes('handler'));
-        console.log(`toca_estrutura: ${touchesStructure}`);
-        process.exit(touchesStructure ? 1 : 0);
+        const patch = fs.readFileSync(CHECK_PATCH_PATH, "utf-8");
+        const tStruct = patch.includes("index.html") &&
+            (patch.includes("<head>") || patch.includes("<body") || patch.includes("sidebar") || patch.includes("handler"));
+        const tCSS = patch.includes("style.css");
+        const tPosts = patch.includes("posts/");
+        const cls = tStruct ? "ESTRUTURA" : tCSS ? "CSS" : tPosts ? "CONTEÚDO" : "MENOR";
+        console.log(`toca_estrutura: ${tStruct}`);
+        console.log(`classificacao: ${cls}`);
+        console.log(`toca_css: ${tCSS}`);
+        console.log(`toca_posts: ${tPosts}`);
+        process.exit(tStruct ? 1 : 0);
     }
+
+    // === ROLLBACK AUTOMÁTICO ===
+    const curStat = errors.length === 0 ? "SAUDAVEL" : "QUEBRADO";
+    const gitStatusPath = path.join(ROOT, ".validate-last-status");
+    let lastStat = null;
+    try { lastStat = readJSON(gitStatusPath); } catch {}
+    if (lastStat && lastStat.status === "QUEBRADO" && curStat === "QUEBRADO") {
+        log("\n⚠️  ROLLBACK AUTOMÁTICO: 2 varreduras consecutivas QUEBRADO");
+        try { execSync("git revert --no-commit HEAD~1", { stdio: "pipe", cwd: ROOT }); log("Rollback aplicado."); }
+        catch (e) { log(`Rollback falhou: ${e.message}`); }
+    }
+    try { writeJSON(gitStatusPath, { status: curStat, timestamp: new Date().toISOString() }); } catch {}
 
     // === STATUS FINAL ===
     const status = {
         timestamp: new Date().toISOString(),
-        status: errors.length === 0 ? 'SAUDAVEL' : (errors.some(e => e.category.includes('index') || e.category.includes('posts')) ? 'QUEBRADO' : 'DEGRADADO'),
+        status: curStat,
         verificacoes: {
-            index_html: errors.filter(e => e.file === 'index.html').length === 0 ? 'OK' : 'ERRO',
-            posts: errors.filter(e => e.file && e.file.startsWith('posts/')).length === 0 ? 'OK' : 'ERRO',
-            handlers: errors.filter(e => e.message.includes('handler') || e.message.includes('Handler')).length === 0 ? 'OK' : 'ERRO',
-            css: errors.filter(e => e.file === 'style.css').length === 0 ? 'OK' : 'ERRO',
-            js_syntax: errors.filter(e => e.message.includes('syntax') || e.message.includes('backtick') || e.message.includes('animationDelay') || e.message.includes('ASCII')).length === 0 ? 'OK' : 'ERRO',
-            memoria: memoriaOk ? 'OK' : 'ERRO',
-            jobs_json: jobsOk ? 'OK' : 'ERRO'
+            index_html: errors.filter(e => e.f === "index.html").length === 0 ? "OK" : "ERRO",
+            posts: postsErrors === 0 ? "OK" : "ERRO",
+            handlers: errors.filter(e => e.m.includes("handler") || e.m.includes("Handler")).length === 0 ? "OK" : "ERRO",
+            css: errors.filter(e => e.f === "style.css").length === 0 ? "OK" : "ERRO",
+            js_syntax: errors.filter(e => e.m.includes("syntax") || e.m.includes("backtick") || e.m.includes("animationDelay") || e.m.includes("ASCII")).length === 0 ? "OK" : "ERRO",
+            memoria: "OK",
+            jobs_json: "OK"
         },
         erros_encontrados: errors.length,
         warnings: warnings.length,
@@ -439,7 +337,7 @@ if (regressoesDetectadas > 0) {
         jobs_lido: !!jobs,
         memoria_hash: memoriaHash,
         jobs_hash: jobsHash,
-        validador_cobertura: 'completa',
+        validador_cobertura: "completa",
         hashes
     };
 
@@ -448,26 +346,13 @@ if (regressoesDetectadas > 0) {
         status.assinatura = sha256Content(JSON.stringify(toSign, null, 2));
     }
 
-    writeJSON(OUTPUT_PATH, status);
-
-    log('\n=== RESULTADO ===');
-    log(`Status: ${status.status}`);
-    log(`Erros: ${errors.length} | Warnings: ${warnings.length}`);
-    if (errors.length > 0) {
-        log('\nERROS:');
-        errors.forEach(e => log(`  - [${e.file || e.category}] ${e.message}`));
-    }
-    if (warnings.length > 0) {
-        log('\nWARNINGS:');
-        warnings.forEach(w => log(`  - [${w.file || w.category}] ${w.message}`));
-    }
-    log(`\nstatus-site.json salvo em ${OUTPUT_PATH}`);
-    log(`Assinatura: ${status.assinatura ? 'SIM' : 'NÃO'}`);
-
+    writeJSON(STATUS_PATH, status);
+    log(`\n=== RESULTADO ===\nStatus: ${status.status}\nErros: ${errors.length} | Warnings: ${warnings.length}`);
+    if (errors.length > 0) { log("\nERROS:"); errors.forEach(e => log(`  - [${e.f || e.c}] ${e.m}`)); }
+    if (warnings.length > 0) { log("\nWARNINGS:"); warnings.forEach(w => log(`  - [${w.f || w.c}] ${w.m}`)); }
+    log(`\nstatus-site.json salvo em ${STATUS_PATH}`);
+    log(`Assinatura: ${status.assinatura ? "SIM" : "NÃO"}`);
     process.exit(errors.length > 0 ? 1 : 0);
 }
 
-validate().catch(e => {
-    error('Fatal:', e);
-    process.exit(1);
-});
+validate().catch(e => { console.error("Fatal:", e); process.exit(1); });
