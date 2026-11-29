@@ -201,7 +201,7 @@
 
         <nav class="nav-capitulos">
           <a href="capitulo-5-operacao-prato.html" class="nav-anterior">← Capítulo 5: O Eco Sem Resposta</a>
-          <a href="#" class="nav-proximo" style="opacity: 0.5; pointer-events: none;">Capítulo 7 →</a>
+          <span class="nav-proximo" style="opacity: 0.5;">Capítulo 7 →</span>
         </nav>
 
       </article>
@@ -211,6 +211,14 @@
   </div>
 
   <script>
+    /* Botão Voltar */
+    const btnVoltar = document.getElementById('btnVoltar');
+    if (btnVoltar) {
+      btnVoltar.addEventListener('click', () => {
+        window.location.href = '../index.html';
+      });
+    }
+
     /* Botão toggle sidebar */
     const btn = document.getElementById('btnToggleSidebar');
     const shell = document.querySelector('.site-shell');
