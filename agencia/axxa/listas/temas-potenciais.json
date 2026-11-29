@@ -233,9 +233,12 @@
         "Conexao com Operacao Prato (mesmo comando regional?)"
       ],
       "capitulos_estimados": 5,
-      "status": "pendente",
+      "status": "em_execucao",
       "adicionado_em": "2026-11-24",
-      "observacao": "Foco no acobertamento militar. Serie investigativa, estilo jornalistico. Complementa varginha-1996."
+      "data_pesquisa": "2026-11-29",
+      "pauta_entregue": "20261129_1945_pesquisador_escritor_caso-varginha-militares.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261129_1945_pesquisa_caso-varginha-militares.md",
+      "observacao": "Foco no acobertamento militar. Serie investigativa, estilo jornalistico. Complementa varginha-1996. Pauta entregue ao Escritor em 2026-11-29. Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA."
     },
     {
       "slug": "civilizacao-amazonica-pre-colombiana",
