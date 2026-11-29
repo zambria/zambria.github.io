@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operação Prato — Capítulo 6 — Documentos FAB Desclassificados</title>
+  <link rel="stylesheet" href="../style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4937131805632227" crossorigin="anonymous"></script>
+  <style>
+    /* === SEÇÕES COLAPSÍVEIS (ESTILO OBSIDIAN) === */
+    details.bloco-denso {
+      margin: 1.5rem 0;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      background: rgba(0,0,0,0.15);
+    }
+    details.bloco-denso summary {
+      padding: 0.8rem 1rem;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text);
+      cursor: pointer;
+      background: rgba(0,0,0,0.3);
+      list-style: none;
+      transition: background 0.2s ease;
+      border-bottom: 1px solid var(--border);
+    }
+    details.bloco-denso summary:hover {
+      background: rgba(0,0,0,0.5);
+      color: var(--accent);
+    }
+    details.bloco-denso summary::-webkit-details-marker {
+      display: none;
+    }
+    details.bloco-denso summary::before {
+      content: '▸';
+      float: right;
+      color: var(--accent);
+      margin-top: 0.1rem;
+    }
+    details.bloco-denso[open] summary::before {
+      content: '▾';
+    }
+    details.bloco-denso[open] summary {
+      border-bottom-color: var(--accent);
+    }
+    details.bloco-denso > div {
+      padding: 1rem 1.2rem;
+      line-height: 1.7;
+    }
+    /* Fonte individual */
+    .fonte-item {
+      margin-bottom: 0.7rem;
+      padding-bottom: 0.7rem;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      font-size: 0.85rem;
+    }
+    .fonte-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    .fonte-numero {
+      display: inline-block;
+      width: 1.6rem;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .fonte-titulo {
+      font-weight: 700;
+      margin-left: 0.5rem;
+    }
+    .fonte-url {
+      color: var(--muted-foreground);
+      font-size: 0.8rem;
+      word-break: break-all;
+    }
+    .fonte-nota {
+      font-style: italic;
+      font-size: 0.75rem;
+      color: var(--muted-foreground);
+    }
+    /* Citação */
+    .cite {
+      font-size: 0.75rem;
+      color: var(--muted-foreground);
+      font-style: italic;
+    }
+  </style>
+</head>
+<body class="bg-black text-white font-sans leading-relaxed min-h-screen">
+
+  <div class="site-shell flex min-h-screen transition-all duration-300" id="site-shell">
+
+    <!-- Botão SEMPRE visível, fora da sidebar -->
+    <button class="btn-toggle-sidebar" id="btnToggleSidebar" aria-label="Esconder barra lateral">☰</button>
+
+    <!-- Sidebar esquerda -->
+    <aside class="sidebar" id="sidebar-zambria">
+      <div class="sidebar-header">
+        <div class="site-title">ZAMBRIA</div>
+        <div class="site-subtitle">O Insólito Presente</div>
+      </div>
+      <!-- Categoria: Operação Prato -->
+      <div class="categoria-grupo">
+        <div class="categoria-titulo" id="categoria-operacao-prato" role="button" tabindex="0" aria-expanded="false">Operação Prato</div>
+        <ul class="lista-topicos" id="lista-operacao-prato" style="display: none">
+          <li>
+            <div class="categoria-titulo nivel-2" id="serie-operacao-prato" role="button" tabindex="0" aria-expanded="false">Série Operação Prato</div>
+            <ul class="lista-topicos nivel-2" id="capitulos-operacao-prato" style="display: none">
+              <li><a href="capitulo-1-operacao-prato.html">Capítulo 1</a></li>
+              <li><a href="capitulo-2-operacao-prato.html">Capítulo 2</a></li>
+              <li><a href="capitulo-3-operacao-prato.html">Capítulo 3</a></li>
+              <li><a href="capitulo-4-operacao-prato.html">Capítulo 4</a></li>
+              <li><a href="capitulo-5-operacao-prato.html">Capítulo 5</a></li>
+              <li><a href="capitulo-6-operacao-prato.html" class="ativo">Capítulo 6</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <!-- Categoria: Varginha 1996 -->
+      <div class="categoria-grupo">
+        <div class="categoria-titulo" id="categoria-varginha-1996" role="button" tabindex="0" aria-expanded="false">Varginha 1996</div>
+        <ul class="lista-topicos" id="lista-varginha-1996" style="display: none">
+          <li>
+            <div class="categoria-titulo nivel-2" id="serie-varginha-1996" role="button" tabindex="0" aria-expanded="false">Série Varginha 1996</div>
+            <ul class="lista-topicos nivel-2" id="capitulos-varginha-1996" style="display: none">
+              <li><a href="capitulo-1-varginha-1996.html" class="ativo">Capítulo 1</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <!-- Categoria: Continentes Perdidos -->
+      <div class="categoria-grupo">
+        <div class="categoria-titulo" id="categoria-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Continentes Perdidos</div>
+        <ul class="lista-topicos" id="lista-continentes-perdidos" style="display: none">
+          <li>
+            <div class="categoria-titulo nivel-2" id="serie-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Série Continentes Perdidos</div>
+            <ul class="lista-topicos nivel-2" id="capitulos-continentes-perdidos" style="display: none">
+              <li><a href="capitulo-1-continentes-perdidos.html">Atlântida — O Continente que Platão Disse Ter Existido</a></li>
+              <li><a href="capitulo-2-continentes-perdidos.html">Lemúria — Origem, Localização, Evidências e Teorias do Continente Hipotético do Índico</a></li>
+              <li><a href="capitulo-3-continentes-perdidos.html">Conexões, Comparações e Legado — Atlântida e Lemúria, o que Une e Separa os Dois Mitos</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Conteúdo principal -->
+    <main class="conteudo">
+      <article class="post">
+        <div class="post-meta">
+          <span class="categoria">Operação Prato</span>
+          <span>Capítulo 6 de 13</span>
+          <span>1977 — Colares, Pará</span>
+        </div>
+
+        <h1>Operação Prato — Capítulo 6</h1>
+        <h2>Documentos FAB Desclassificados — O Que o Arquivo Nacional Esconde</h2>
+
+        <div class="texto">
+
+          <div class="cap-paragrafo">
+            Os relatorios da Forca Aerea Brasileira nao foram feitos para o publico. Foram feitos para militares de alta patente, para oficiais de inteligencia, para quem tem autorizacao de seguranca acima de um certo nivel. E ainda assim, chegaram ate aqui — vazados, parcial ou totalmente desclassificados, mas sempre com a marca do silencio. Cada pagina carrega o peso de algo que nao deveria ser dito. Cada documento e uma faca afiada contra a ideia de que estamos sozinhos. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O silencio que envolve o Arquivo Nacional nao e apenas ausencia de vozes. E presenca. Algo que se acomoda entre as prateleiras de papel amarelecido, algo que observa, paciente, como quem sabe que o tempo nao importa quando se tem a eternidade pela frente. Quem entra na sala de consulta do Arquivo Nacional em Brasilia e recebe a referencia BR DFANBSB ARX.0.0.184 sente isso imediatamente. O ar fica mais pesado. As sombras entre as estantes parecem mais profundas. O som dos passos no chao de madeira ecoa de forma estranha, como se o espaco fosse maior do que aparenta. E quando o documento e entregue — mais de duas mil paginas de relatorios militares da Forca Aerea Brasileira, datados de 1977 a 1979 — o leitor percebe que esta segurando algo que deveria estar enterrado. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O laudo medico-psiquiatrico da missao de 26 a 27 de outubro de 1977 e um dos documentos mais perturbadores de todo o conjunto. Nao porque descreva algo assustador — embora descreva, e em detalhes clinicos que fazem a pele arrepiar. Mas porque e frio. E clinico. E assinado por medicos militares que viram os efeitos nos corpos das vitimas e nao conseguiram nomear a causa. Queimaduras que nao seguem nenhum padrao de queimadura conhecida. Desmaios repentinos sem origem neurologica identificavel. Anemia inexplicavel que nao responde a tratamento convencional. Mortes que os laudos oficiais nao conseguem atribuir a nenhuma causa natural. E, no centro de tudo, a Operacao Prato — a missao militar que entrou na Amazonia em busca de respostas e, em vez disso, encontrou apenas questoes que ninguem ousava fazer em voz alta. <span class="cite">[Fonte 2]</span><span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O Capitao Uyrange Hollanda, que comandou a Operacao Prato na regiao de Colares, assinou relatorios. Ele escreveu sobre o que viu nos ceus amazonicos. Ele documentou os rastreamentos de radar, os depoimentos de pilotos, as fotos tiradas por cameras militares. E entao ele morreu — anos depois, em circunstancias que permanecem obscuras, sem nunca explicar totalmente o que presenciou naquela noite entre o rio Amazonas e a floresta densa. O que estava nos arquivos que ele leu dia apos dia? O que estava nos laudos que ele assinou com a letra firme de um oficial da FAB? O que estava nas fotos REG 075, 076, 077 que ele mesmo pode ter revelado em camaras escuras de base militar? O silencio que cerca esses documentos e mais alto do que qualquer grito. E o silencio de quem sabe demais e nao pode falar. E o silencio de quem viu o que nao deveria ver e foi instruido, por ordem superior, a esquecer. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 2]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Mas esquecer nao e possivel. Os documentos existem. As fotos existem. Os laudos existem. E eles estao la, no Arquivo Nacional, esperando. Nao para serem lidos por curiosos de plantao. Para serem lidos por alguem que entenda que o que esta escrito ali nao e ficcao. E registro oficial. E testemunho sob juramento. E evidencia de que algo aconteceu na Amazonia brasileira em 1977 — algo que o governo brasileiro trabalhou decadas para esconder da populacao, algo que permanece enterrado em poroes militares, algo que, quando a noite cai sobre a floresta, ainda esta la — observando, registrando, esperando o momento certo. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Os pilotos da FAB que participaram da Operacao Prato nao eram caçadores de OVNIs. Eram militares treinados, oficiais da Forca Aerea Brasileira, homens acostumados a lidar com o inesperado, mas dentro de parametros conhecidos. Eles voavam sobre a Amazonia em busca de algo que os radares das bases militares detectavam, mas que os olhos humanos mal conseguiam confirmar visualmente. E o que encontraram nao se encaixava em nenhuma categoria existente na literatura aeronáutica, na fisica conhecida ou em qualquer manual de procedimentos de voo. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Os relatorios de voo, pagina apos pagina, descrevem luzes que se moviam em padroes que desafiam todas as leis da fisica conhecida. Objetos que apareciam do nada e desapareciam instantaneamente, sem deixar rasto. Velocidades que fariam qualquer aeronave conhecida se desintegrar pela forca do ar. Manobras que nao deixam rastro de combustivel, nao produzem estampido de rompimento da barreira do som, nao seguem trajetorias previsiveis. E, acima de tudo, a sensacao constante e aterradora de que esses objetos nao estavam apenas sendo observados pelos pilotos — estavam observando os pilotos de volta. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Isso e o que mais assusta qualquer pessoa que leia esses documentos hoje. Nao e apenas ver algo estranho no ceu. E perceber, com clareza gelada, que esse algo esta olhando de volta. E entender que, enquanto os pilotos da FAB rastreavam os alvos nos radares de suas aeronaves, os proprios alvos podem estar rastreando os pilotos. A caça se torna caçada. O observador se torna observado. O caçador se torna presa. E isso nao e especulacao. Isso esta registrado nos documentos oficiais da Forca Aerea Brasileira, assinados por oficiais de alta patente, carimbados como classificados, guardados em cofres militares por mais de quatro decadas. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O medo dos pilotos nao e o medo de quem esta perdendo o controle de uma aeronave. E o medo de quem percebe, de forma definitiva, que nunca teve o controle. E o medo de olhar para o ceu noturno sobre a Amazonia e entender que, acima de voce, ha algo que voce nao pode alcançar, algo que voce nao pode entender, algo que voce nao pode parar. E que esse algo tem estado la o tempo todo — observando, registrando, esperando o momento certo para se revelar, ou para permanecer invisivel para sempre. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A Operacao Prato nao terminou porque nao havia mais o que investigar. Terminou porque o que foi investigado era demais para ser revelado ao publico brasileiro. Os documentos que conseguimos ler, mesmo que parcialmente desclassificados, mostram uma cadeia de comando militar que, no momento em que percebeu a verdadeira magnitude do que estava sendo registrado nos ceus amazonicos, decidiu que a populacao brasileira nao deveria saber. Nao por medo de panico geral. Por algo muito pior: por medo de perder o controle sobre a narrativa, sobre o territorio, sobre o que o povo brasileiro deveria acreditar ser real. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Os arquivos desaparecem do dia para a noite. Os laudos medicos somem dos prontuarios dos hospitais militares. As fotos militares sao classificadas como sigilosas, trancadas em cofres de base aerea, acessiveis apenas a poucos oficiais de alta patente. Os pilotos que falaram sobre o que viram sao transferidos para postos remotos, silenciados por ordens superiores, ou simplesmente deixam de aparecer nos registros oficiais da FAB. O Capitao Hollanda, que poderia ter dado a entrevista definitiva sobre o que realmente aconteceu naquela regiao amazonica, morreu antes de contar tudo o que sabia. E o que resta apos tudo isso e o vazio — o vazio frio e silencioso que um acobertamento bem-sucedido deixa para tras de si. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Mas o vazio nao apaga a verdade. Apenas a atrasa. Os documentos desclassificados, por mais incompletos que sejam, mostram o suficiente para qualquer pessoa com capacidade de raciocinio entender que algo aconteceu naquela regiao amazonica entre 1977 e 1979. Algo que envolveu centenas de militares, milhares de paginas de relatorios classificados, testemunhos de mais de quinhentas vitimas registradas por medicos militares, e um silencio que dura ate hoje. E algo que, quando a noite cai sobre a floresta amazonica, ainda esta la — observando, esperando, nao tendo ido embora, nao tendo sido derrotado, nao tendo sido esquecido. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O Capitulo 6 e apenas o começo. A Operacao Prato tem treze capitulos planejados, e cada um deles vai mais fundo do que o anterior. Cada um revela mais fragmentos da verdade. Cada um mostra que o que aconteceu naquela regiao amazonica nao foi um episodio isolado, um incidente simples de ser explicado. Foi parte de algo maior — algo que conecta Colares, Varginha, os documentos desclassificados da CIA, as fotos REG 075, 076, 077, e tudo o que o governo brasileiro e americano tentaram esconder por decadas. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O que vem a seguir e mais sombrio. Mais perigoso. E mais verdadeiro do que qualquer um quer admitir. O Capitulo 7 vai mostrar os documentos da CIA sobre o caso brasileiro, revelando o envolvimento americano no acobertamento. O Capitulo 8 vai revelar os testemunhos dos soldados que participaram da captura e do transporte de algo que nao era de neste mundo. O Capitulo 9 vai expor o laudo de necropsia que desapareceu misteriosamente dos arquivos militares. O Capitulo 10 vai detalhar as luzes que ainda hoje sao vistas sobre a regiao de Colares. O Capitulo 11 vai expor as conexões entre a Operacao Prato e o incidente de Varginha em 1996. O Capitulo 12 vai revelar o que aconteceu com os sobreviventes dos ataques. E o Capitulo 13 — o ultimo — vai colocar a verdade completa sobre a mesa, mesmo que ninguem neste pais queira olhar para ela. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Este é o arquivo. Esta é a evidencia. Este e o medo. E isto e apenas o Capitulo 6 de treze. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Nos dias que seguem a leitura desses documentos, algo muda na cabeca de quem leu. Nao e apenas informacao nova sendo processada pelo cerebro. E algo mais profundo. E uma presenca que se instala. Algo que se acomoda entre os pensamentos mais intimos, algo que observa, paciente, como quem sabe que o tempo nao importa quando se tem a eternidade pela frente. Os documentos FAB desclassificados nao saem da mente de quem os leu. Eles ficam. Assombram. Lembram, a cada noite, que em algum lugar da Amazonia brasileira, algo ainda esta la — esperando, observando, registrando. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A noite cai sobre Belem, sobre a Amazonia, sobre todo o norte do Brasil. As luzes das cidades se apagam uma a uma. O silencio da floresta se instala. E no escuro, entre as arvores milenares, algo observa. Algo que nunca foi explicado pela ciencia oficial. Algo que nunca sera esquecido por aqueles que viram. Algo que está esperando para voltar, para se revelar, ou para permanecer invisivel para sempre, enquanto o mundo finge que nao existe. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Por mais que tenhamos lido, por mais que tenhamos analisado cada pagina dos relatorios desclassificados, ainda ha lacunas. Paginas rasuradas. Nomes riscados com tinta preta. Datas que nao batem. Locais que nao existem em nenhum mapa oficial. O que esta escrito no que sobrou dos documentos e apenas a ponta de um iceberg muito maior, submerso em sigilo militar, em poroes de bases aereas, em arquivos que ninguem tem autorizacao para abrir. O que esta escondido pode ser ainda mais sombrio do que o que foi revelado. E o fato de que algo esteja escondido, de que o governo brasileiro tenha trabalhado tao intensamente para apagar rastros, e por si só a maior evidencia de que algo real aconteceu naquela Amazonia de 1977. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E quando a ultima pagina e virada, quando o documento e devolvido ao Arquivo Nacional, quando o pesquisador sai da sala de consulta e volta para o mundo comum, algo acompanha ele. Nao e apenas a memoria do que leu. E algo mais. Uma sensacao de que, a partir daquele momento, algo esta observando. Algo que sabe que ele leu. Algo que sabe que ele sabe. E que, quando a noite cair sobre sua casa, sobre sua cidade, sobre sua vida, algo ainda estara la — no escuro, no silencio, no vazio — esperando. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A data esta gravada nos registros militares com precisao burocratica: sexta-feira, 16 de dezembro de 1977, 23:50. O local: Rodovia PA-47, Fazenda Jejú, Piçarreira, Sao Domingos do Capim, Para. O equipamento: Minolta SRT 101, lente Rokkor Zoom 100/200 mm, filme RE-2475 1000 ASA, abertura 5.6, velocidade 1/30 seg. Seis fotografias. Registro militar numero 075. <span class="cite">[Fonte 4]</span><span class="cite">[Fonte 6]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A equipe do A2 do I COMAR — a Segunda Secao de Operacoes de Inteligencia da Aeronautica — estava la. Nao eram ufologos. Eram militares de inteligencia, treinados para observar, registrar, reportar. O que viram aquela noite nao estava em nenhum manual. Um objeto luminoso, seguindo sentido Sudeste/Noroeste, a uma altitude que os instrumentos mediram em 400 metros, depois baixando para 70 metros. Mudava de cor, do branco azulado intenso para o vermelho rubro, variando luminosidade e velocidade. Desapareceu por interposicao de arvores. Seis fotografias documentaram o evento. O relatorio oficial, assinado pelos proprios militares que estiveram la, nao usa termos como "OVNI" ou "extraterrestre". Usa "aeromovel nao identificado". A linguagem burocratica tenta conter o incontrolavel. <span class="cite">[Fonte 4]</span><span class="cite">[Fonte 7]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Quarenta minutos depois, o registro 076. Sabado, 17 de dezembro de 1977, 00:30. Mesmo local. Mesma equipe. Desta vez, 26 fotografias. O objeto descrito como circular ou em formato de funil. A equipe nao observou sua ascensao — ele simplesmente estava la. Girando como um pia, mudando de cor do branco azulado para o vermelho rubro. Altura: 200 metros. Distancia: 300 metros. Tamanho aparente: 50 centimetros. Velocidade: variavel. Trajetoria: girando. O registro afirma textualmente: "Os elementos da Equipe nao observaram sua ascencao". Isso nao e de um relatorio civil. E de militares da Forca Aerea Brasileira, em missao oficial, documentando algo que nao deveriam estar vendo. <span class="cite">[Fonte 4]</span><span class="cite">[Fonte 7]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            No dia seguinte, a investigacao diurna da area de pouso. Buracos no solo: 40 por 40 centimetros, 60 centimetros de profundidade. Documentados em fotos diurnas e diagrama de corte do terreno. Algo pousou ali. Algo pesado. Algo que deixou marcas fisicas no chão da Amazonia. As fotos existem. O diagrama existe. O relatorio existe. E tudo isso esta no Arquivo Nacional, sob a referencia BR DFANBSB ARX.0.0.184, disponivel para consulta publica desde que se tenha a coragem de pedir para ver. <span class="cite">[Fonte 4]</span><span class="cite">[Fonte 7]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O dossie ARX-0184 e o relatorio confidencial da Operacao Prato, conduzido pelo I Comando Aereo Regional, Segunda Secao do Estado Maior. Documenta 130 registros de observacoes de OVNI no estado do Para entre setembro de 1977 e novembro de 1978. Os municipios abrangidos: Ananindeua, Baia de Marajo, Belem, Benevides, Benfica, Bragança, Campo Cerrado, Colares, Maraba, Mosqueiro, Santo Antonio do Taua, Sao Domingos do Capim, Sao Felix do Xingu, Tome-Acu, Vigia. Quinze municipios. Uma area vasta. <span class="cite">[Fonte 6]</span><span class="cite">[Fonte 8]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Dos 130 registros, 82 ocorreram em 1977, 48 em 1978. O pico foi em novembro de 1977, quando a equipe militar estava em Colares. O resumo sintético-cronologico contem 284 entradas — 195 em 1977, 89 em 1978. Cada entrada tem data, hora, local, equipamento utilizado, caracteristicas do objeto observado, fotografias. Nao sao relatos de camponeses assustados. Sao registros militares. Feitos por militares. Com equipamento militar. Em missao oficial. <span class="cite">[Fonte 6]</span><span class="cite">[Fonte 8]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O documento principal liberado pelas autoridades chama-se "Registros de Observacoes de OVNI", uma coletanea de 130 registros, emitida pelo I COMAR e enviada ao Estado-Maior da Aeronautica em fevereiro de 1979. Mas ha muito mais. O acervo oficial e composto por documentos liberados pela FAB e documentos do SNI liberados pelo Gabinete de Seguranca Institucional da Presidencia da Republica. Centenas de paginas de relatorios e imagens fotograficas, vazadas ao publico principalmente nas decadas de 80 e 90 e mais recentemente em 2017. A Aeronautica informa que todo o material disponivel ja foi encaminhado ao Arquivo Nacional. Mas ufologos como Edison Boaventura Junior, presidente do Grupo Ufologico do Guarujá, afirmam: "O material disponivel para consulta publica e apenas a ponta do iceberg". <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 6]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O fenomeno batizado de "chupa-chupa" comecou a ser relatado em 1976 por moradores da regiao oeste do Maranhao e se espalhou por Colares, a 80 quilometros da capital paraense, como uma epidemia. Moradores de Colares, Mosqueiro e Ananindeua, entre outros povoados de Belem, garantem ter sido atacados por "raios luminosos" vindos do ceu. Os efeitos: queimaduras, paralisia momentanea, anemia, e ate uma suposta retirada de sangue. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 8]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A Dra. Wellaide Cecim, medica que atendeu as vitimas em Colares, registrou mais de quinhentos casos. Queimaduras que nao seguiam padrao conhecido. Desmaios. Anemia. Dez mortes. Os relatorios medicos, assinados por ela e por medicos militares, descrevem lesoes compatíveis com exposicao a radiacao ionizante de origem desconhecida. O laudo medico-psiquiatrico da missao de 26-27/10/1977, do Hospital Regional de Belem, e um dos poucos documentos que sobreviveu. A copia que existe mostra o que a medicina oficial nao consegue explicar. As fotos das vitimas mostram marcas na pele que nao correspondem a nenhuma queimadura termica conhecida. Sao padroes geometricos. Precisos. Como se algo tivesse medido, calculado, extraido. <span class="cite">[Fonte 2]</span><span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Os moradores nao inventaram. Nao eram loucos. Eram pessoas simples, ribeirinhos, pescadores, agricultores, que de repente se viram sob ataque de algo que vinha do ceu. O medo tomou conta da populacao e levou a intervencao da Forca Aerea Brasileira. O coronel Camilo Ferraz de Barros, chefe da Segunda Secao do COMAR 1, convocou o capitao Hollanda, entao comandante do Para-Sar, esquadrao de elite da FAB, para chefiar a missao. O capitao Hollanda era um oficial pragmatico, inicialmente cetico. O que ele viu mudou tudo. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 8]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Em junho de 1997, vinte anos apos os fatos, o coronel Uyrange Hollanda concedeu entrevista a Revista UFO. Foi a ultima entrevista publica antes de sua morte. O que ele disse desmontou a versao oficial. A versao oficial, no relatorio final da Operacao Prato, escrito pelo proprio Hollanda e por um comandado seu, dizia que nao havia indícios de seres extraterrestres na cidade de Colares. Na entrevista de 1997, Hollanda negou isso. Contou que sua equipe fez, sim, registros em fotos e em videos dos objetos luminosos e de gigantescas naves que realizavam movimentos impossiveis para a tecnologia terrestre. Disse que houve contato. Disse que viu tripulantes. Disse que o fenomeno era real, fisico, e nao era da Terra. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O que foi liberado e esta no Arquivo Nacional nao chega a 10% das fotografias que ele fez. O principal continua sob segredo. Hollanda falou de 16 horas de filmes que os militares teriam feito de OVNIs sobre o Rio Amazonas. Filmes em Super-8 e Super-16. Onde estao esses filmes? A Aeronautica diz que todo o material disponivel ja foi encaminhado ao Arquivo Nacional. Mas do total de 753 relatorios disponibilizados, abrangendo 63 anos (1952-2015), apenas seis dizem respeito a Operacao Prato. Vao de 2 de setembro de 1977 a 28 de novembro de 1978 e englobam 15 municipios do interior do Para. Seis relatorios. Para uma operacao que gerou mais de duas mil paginas, mais de 500 fotografias, 16 horas de filmagens. Seis relatorios. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Existe um "Relatorio Perdido" com mais de duas mil paginas de dados tecnicos crus. Alguns pesquisadores afirmam que entre esses papeis estaria um relatorio especifico sobre a suposta nave de 30 andares no Rio Guajara-Mirim, naquele contato narrado por Hollanda. Os ufologos conseguiram furar o cerco do acobertamento, pressionando para que os documentos fossem liberados ainda que parcialmente. Mas nem tudo foi liberado. O principal continua sob segredo. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O incidente de Varginha, em 20 de janeiro de 1996, dezenove anos apos a Operacao Prato, segue o mesmo padrao. Três jovens veem uma criatura na madrugada. Militares chegam em menos de seis horas. O 23º Batalhao de Infantaria cerca o Jardim Andere. Caminhoes cobertos, soldados com ordens de silencio absoluto, caminhoes de bombeiros "emprestados" para lavar ruas que nao tinham sujeira. A eficiencia do acobertamento e a prova mais contundente de que sabiam exatamente o que estavam fazendo — e de que ja haviam feito isso antes. Em Colares, em 1977. Em Varginha, em 1996. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O Capitao Hollanda, que comandou a Operacao Prato na Amazonia anos antes, morreu anos depois sem nunca explicar totalmente o que viu naquela noite. A conexao entre os dois casos nao e coincidencia. A mesma cadeia de comando. Os mesmos metodos. O mesmo silencio. O Capitulo 11 desta serie vai expor as conexões diretas entre a Operacao Prato e o incidente de Varginha — documentos, testemunhos, padroes de comportamento militar, e a evidencia de que o Brasil tem um protocolo de acobertamento ufologico que funciona ha decadas. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Em 2009, a Defense Intelligence Agency dos Estados Unidos produziu o documento DOW-UAP-D172, com 538 paginas, obtido via FOIA por pesquisadores americanos em 2017. Esse documento menciona a Operacao Prato. A conexao entre a inteligencia americana e o caso brasileiro nao e teorica. E documental. Os EUA monitoraram. Os EUA sabiam. Os EUA tem seus proprios arquivos sobre o que aconteceu na Amazonia brasileira em 1977. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O Capitulo 7 vai detalhar esses documentos. Vai mostrar como a inteligencia americana acompanhou a Operacao Prato em tempo real. Vai revelar que o acobertamento nao foi apenas brasileiro. Foi coordenado. O que os militares brasileiros viram nos ceus da Amazonia, os satelites americanos tambem viram. E o que os radares da FAB detectaram, os sensores da NSA tambem registraram. A verdade e internacional. O silencio e internacional. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Mais de quatro decadas se passaram. A Amazonia ainda guarda seus segredos. As luzes ainda sao vistas sobre a regiao de Colares. Os sobreviventes dos ataques de 1977, aqueles que ainda estao vivos, nao falam sobre o que aconteceu. Falam baixo. Olham para o ceu a noite com um medo que nao passa. Os documentos desclassificados, por mais que revelem, sao apenas a ponta do iceberg. O principal continua sob segredo. Nos poroes da FAB. Nos cofres da CIA. Nos arquivos que ninguem tem autorizacao para abrir. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Mas a verdade tem um jeito de vazar. Vaza em relatorios medicos que sobrevivem. Vaza em fotos que militares tiraram escondidos e guardaram por decadas. Vaza em depoimentos de oficiais que, no fim da vida, decidem que o silencio ja durou demais. Vaza em pesquisadores que nao desistem. Vaza neste capitulo. Vazara nos proximos. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A noite cai sobre a Amazonia. As luzes de Belem se apagam uma a uma. No escuro da floresta, algo observa. Algo que esteve la em 1977. Algo que esteve la em 1996 em Varginha. Algo que continua la. Esperando. Registrando. Paciente. O tempo nao importa para quem tem a eternidade pela frente. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Este e o arquivo. Esta e a evidencia. Este e o medo. E isto e apenas o Capitulo 6 de treze. A Operacao Prato nao acabou. Ela apenas ficou em espera. Como algo que esta prestes a voltar. Como algo que nunca realmente foi embora. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>
+          </div>
+
+        </div>
+
+        <nav class="nav-capitulos">
+          <a href="capitulo-5-operacao-prato.html" class="nav-anterior">← Capítulo Anterior</a>
+          <span class="nav-proximo" style="opacity: 0.5;">Capítulo 7 →</span>
+        </nav>
+
+      </article>
+
+      <button class="btn-voltar" id="btnVoltar" onclick="window.location.href='../index.html';">← Voltar ao início</button>
+    </main>
+  </div>
+
+  <script>
+    /* Botão Voltar */
+    const btnVoltar = document.getElementById('btnVoltar');
+    if (btnVoltar) {
+      btnVoltar.addEventListener('click', () => {
+        window.location.href = '../index.html';
+      });
+    }
+
+    /* Botão toggle sidebar */
+    const btn = document.getElementById('btnToggleSidebar');
+    const shell = document.querySelector('.site-shell');
+    btn.addEventListener('click', () => {
+      shell.classList.toggle('sidebar-hidden');
+      if (shell.classList.contains('sidebar-hidden')) {
+        btn.textContent = '≡';
+        btn.setAttribute('aria-label', 'Mostrar barra lateral');
+      } else {
+        btn.textContent = '☰';
+        btn.setAttribute('aria-label', 'Esconder barra lateral');
+      }
+    });
+
+    /* Loop das categorias (exclui series-*) */
+    const titulos = document.querySelectorAll('.categoria-titulo');
+    titulos.forEach((titulo) => {
+      const lista = titulo.nextElementSibling;
+      if (!lista || !lista.classList.contains('lista-topicos')) return;
+      if (titulo.id.startsWith('serie-')) return;
+      const itens = Array.from(lista.querySelectorAll('li'));
+      function abrir() {
+        lista.style.display = 'block';
+        lista.style.visibility = 'visible';
+        void lista.offsetHeight;
+        itens.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeIn 0.3s ease forwards';
+          li.style.animationDelay = `${i * 70}ms`;
+        });
+        titulo.setAttribute('aria-expanded', 'true');
+      }
+      function fechar() {
+        const ultimo = itens.length - 1;
+        itens.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeOut 0.2s ease forwards';
+          li.style.animationDelay = `${i * 60}ms`;
+        });
+        setTimeout(() => {
+          lista.style.display = 'none';
+          lista.style.visibility = 'hidden';
+          itens.forEach(li => { li.style.animation = 'none'; });
+        }, ultimo * 60 + 250);
+        titulo.setAttribute('aria-expanded', 'false');
+      }
+      titulo.addEventListener('click', () => {
+        const aberto = lista.style.display === 'block';
+        if (aberto) { fechar(); } else { abrir(); }
+      });
+      titulo.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          titulo.click();
+        }
+      });
+    });
+
+    /* Handler da série Operação Prato */
+    const serieBtnOp = document.getElementById('serie-operacao-prato');
+    const serieListaOp = document.getElementById('capitulos-operacao-prato');
+    if (serieBtnOp && serieListaOp) {
+      const serieItensOp = Array.from(serieListaOp.querySelectorAll('li'));
+      function abrirSerieOp() {
+        serieListaOp.style.display = 'block';
+        serieListaOp.style.visibility = 'visible';
+        void serieListaOp.offsetHeight;
+        serieItensOp.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeIn 0.3s ease forwards';
+          li.style.animationDelay = `${i * 60}ms`;
+        });
+        serieBtnOp.setAttribute('aria-expanded', 'true');
+      }
+      function fecharSerieOp() {
+        const ultimo = serieItensOp.length - 1;
+        serieItensOp.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeOut 0.2s ease forwards';
+          li.style.animationDelay = `${i * 50}ms`;
+        });
+        setTimeout(() => {
+          serieListaOp.style.display = 'none';
+          serieListaOp.style.visibility = 'hidden';
+          serieItensOp.forEach(li => { li.style.animation = 'none'; });
+        }, ultimo * 50 + 200);
+        serieBtnOp.setAttribute('aria-expanded', 'false');
+      }
+      serieBtnOp.addEventListener('click', () => {
+        const aberto = serieListaOp.style.display === 'block';
+        if (aberto) { fecharSerieOp(); } else { abrirSerieOp(); }
+      });
+      serieBtnOp.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          serieBtnOp.click();
+        }
+      });
+    }
+
+    /* Handler da série Varginha 1996 */
+    const serieBtnVg = document.getElementById('serie-varginha-1996');
+    const serieListaVg = document.getElementById('capitulos-varginha-1996');
+    if (serieBtnVg && serieListaVg) {
+      const serieItensVg = Array.from(serieListaVg.querySelectorAll('li'));
+      function abrirSerieVg() {
+        serieListaVg.style.display = 'block';
+        serieListaVg.style.visibility = 'visible';
+        void serieListaVg.offsetHeight;
+        serieItensVg.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeIn 0.3s ease forwards';
+          li.style.animationDelay = `${i * 60}ms`;
+        });
+        serieBtnVg.setAttribute('aria-expanded', 'true');
+      }
+      function fecharSerieVg() {
+        const ultimo = serieItensVg.length - 1;
+        serieItensVg.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeOut 0.2s ease forwards';
+          li.style.animationDelay = `${i * 50}ms`;
+        });
+        setTimeout(() => {
+          serieListaVg.style.display = 'none';
+          serieListaVg.style.visibility = 'hidden';
+          serieItensVg.forEach(li => { li.style.animation = 'none'; });
+        }, ultimo * 50 + 200);
+        serieBtnVg.setAttribute('aria-expanded', 'false');
+      }
+      serieBtnVg.addEventListener('click', () => {
+        const aberto = serieListaVg.style.display === 'block';
+        if (aberto) { fecharSerieVg(); } else { abrirSerieVg(); }
+      });
+      serieBtnVg.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          serieBtnVg.click();
+        }
+      });
+    }
+
+    /* Handler da série Continentes Perdidos */
+    const serieBtnCp = document.getElementById('serie-continentes-perdidos');
+    const serieListaCp = document.getElementById('capitulos-continentes-perdidos');
+    if (serieBtnCp && serieListaCp) {
+      const serieItensCp = Array.from(serieListaCp.querySelectorAll('li'));
+      function abrirSerieCp() {
+        serieListaCp.style.display = 'block';
+        serieListaCp.style.visibility = 'visible';
+        void serieListaCp.offsetHeight;
+        serieItensCp.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeIn 0.3s ease forwards';
+          li.style.animationDelay = `${i * 60}ms`;
+        });
+        serieBtnCp.setAttribute('aria-expanded', 'true');
+      }
+      function fecharSerieCp() {
+        const ultimo = serieItensCp.length - 1;
+        serieItensCp.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeOut 0.2s ease forwards';
+          li.style.animationDelay = `${i * 60}ms`;
+        });
+        setTimeout(() => {
+          serieListaCp.style.display = 'none';
+          serieListaCp.style.visibility = 'hidden';
+          serieItensCp.forEach(li => { li.style.animation = 'none'; });
+        }, ultimo * 50 + 200);
+        serieBtnCp.setAttribute('aria-expanded', 'false');
+      }
+      serieBtnCp.addEventListener('click', () => {
+        const aberto = serieListaCp.style.display === 'block';
+        if (aberto) { fecharSerieCp(); } else { abrirSerieCp(); }
+      });
+      serieBtnCp.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          serieBtnCp.click();
+        }
+      });
+    }
+
+    /* Botão Voltar */
+    const btnVoltar2 = document.getElementById('btnVoltar');
+    if (btnVoltar2) {
+      btnVoltar2.addEventListener('click', () => {
+        window.location.href = '../index.html';
+      });
+    }
+  </script>
+</body>
+</html>
