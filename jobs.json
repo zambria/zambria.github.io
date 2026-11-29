@@ -20,7 +20,7 @@
       "name": "ESCRITOR-HISTORIAS",
       "enabled": true,
       "state": "scheduled",
-      "schedule": "*/15 * * * *",
+      "schedule": "*/10 * * * *",
       "prompt": "caixa-de-mensagens/prompts/prompt-escritor.md",
       "description": "Criador de histórias de tom sombrio para ZAMBRIA"
     }
