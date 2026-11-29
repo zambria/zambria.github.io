@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Civilização Amazônica Pré-Colombiana — Capítulo 1 — A Floresta que Engoliu Cidades</title>
+  <link rel="stylesheet" href="../style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4937131805632227" crossorigin="anonymous"></script>
+  <style>
+    /* === SEÇÕES COLAPSÍVEIS (ESTILO OBSIDIAN) === */
+    details.bloco-denso {
+      margin: 1.5rem 0;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      background: rgba(0,0,0,0.15);
+    }
+    details.bloco-denso summary {
+      padding: 0.8rem 1rem;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text);
+      cursor: pointer;
+      background: rgba(0,0,0,0.3);
+      list-style: none;
+      transition: background 0.2s ease;
+      border-bottom: 1px solid var(--border);
+    }
+    details.bloco-denso summary:hover {
+      background: rgba(0,0,0,0.5);
+      color: var(--accent);
+    }
+    details.bloco-denso summary::-webkit-details-marker {
+      display: none;
+    }
+    details.bloco-denso summary::before {
+      content: '▸';
+      float: right;
+      color: var(--accent);
+      margin-top: 0.1rem;
+    }
+    details.bloco-denso[open] summary::before {
+      content: '▾';
+    }
+    details.bloco-denso[open] summary {
+      border-bottom-color: var(--accent);
+    }
+    details.bloco-denso > div {
+      padding: 1rem 1.2rem;
+      line-height: 1.7;
+    }
+    /* Fonte individual */
+    .fonte-item {
+      margin-bottom: 0.7rem;
+      padding-bottom: 0.7rem;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      font-size: 0.85rem;
+    }
+    .fonte-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    .fonte-numero {
+      display: inline-block;
+      width: 1.6rem;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .fonte-titulo {
+      font-weight: 700;
+      margin-left: 0.5rem;
+    }
+    .fonte-url {
+      color: var(--muted-foreground);
+      font-size: 0.8rem;
+      word-break: break-all;
+    }
+    .fonte-nota {
+      font-style: italic;
+      font-size: 0.75rem;
+      color: var(--muted-foreground);
+    }
+    /* Citação */
+    .cite {
+      font-size: 0.75rem;
+      color: var(--muted-foreground);
+      font-style: italic;
+    }
+  </style>
+</head>
+<body class="bg-black text-white font-sans leading-relaxed min-h-screen">
+
+  <div class="site-shell flex min-h-screen transition-all duration-300" id="site-shell">
+
+    <!-- Botão SEMPRE visível, fora da sidebar -->
+    <button class="btn-toggle-sidebar" id="btnToggleSidebar" aria-label="Esconder barra lateral">☰</button>
+
+    <!-- Sidebar esquerda -->
+    <aside class="sidebar" id="sidebar-zambria">
+      <div class="sidebar-header">
+        <div class="site-title">ZAMBRIA</div>
+        <div class="site-subtitle">O Insólito Presente</div>
+      </div>
+      <!-- Categoria: Operação Prato -->
+      <div class="categoria-grupo">
+        <div class="categoria-titulo" id="categoria-operacao-prato" role="button" tabindex="0" aria-expanded="false">Operação Prato</div>
+        <ul class="lista-topicos" id="lista-operacao-prato" style="display: none">
+          <li>
+            <div class="categoria-titulo nivel-2" id="serie-operacao-prato" role="button" tabindex="0" aria-expanded="false">Série Operação Prato</div>
+            <ul class="lista-topicos nivel-2" id="capitulos-operacao-prato" style="display: none">
+              <li><a href="capitulo-1-operacao-prato.html">Capítulo 1</a></li>
+              <li><a href="capitulo-2-operacao-prato.html">Capítulo 2</a></li>
+              <li><a href="capitulo-3-operacao-prato.html">Capítulo 3</a></li>
+              <li><a href="capitulo-4-operacao-prato.html">Capítulo 4</a></li>
+              <li><a href="capitulo-5-operacao-prato.html">Capítulo 5</a></li>
+              <li><a href="capitulo-6-operacao-prato.html">Capítulo 6</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <!-- Categoria: Varginha 1996 -->
+      <div class="categoria-grupo">
+        <div class="categoria-titulo" id="categoria-varginha-1996" role="button" tabindex="0" aria-expanded="false">Varginha 1996</div>
+        <ul class="lista-topicos" id="lista-varginha-1996" style="display: none">
+          <li>
+            <div class="categoria-titulo nivel-2" id="serie-varginha-1996" role="button" tabindex="0" aria-expanded="false">Série Varginha 1996</div>
+            <ul class="lista-topicos nivel-2" id="capitulos-varginha-1996" style="display: none">
+              <li><a href="capitulo-1-varginha-1996.html" class="ativo">Capítulo 1</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <!-- Categoria: Continentes Perdidos -->
+      <div class="categoria-grupo">
+        <div class="categoria-titulo" id="categoria-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Continentes Perdidos</div>
+        <ul class="lista-topicos" id="lista-continentes-perdidos" style="display: none">
+          <li>
+            <div class="categoria-titulo nivel-2" id="serie-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Série Continentes Perdidos</div>
+            <ul class="lista-topicos nivel-2" id="capitulos-continentes-perdidos" style="display: none">
+              <li><a href="capitulo-1-continentes-perdidos.html">Atlântida — O Continente que Platão Disse Ter Existido</a></li>
+              <li><a href="capitulo-2-continentes-perdidos.html">Lemúria — Origem, Localização, Evidências e Teorias do Continente Hipotético do Índico</a></li>
+              <li><a href="capitulo-3-continentes-perdidos.html">Conexões, Comparações e Legado — Atlântida e Lemúria, o que Une e Separa os Dois Mitos</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <!-- Categoria: Arquivo Inga -->
+      <div class="categoria-grupo">
+        <div class="categoria-titulo" id="categoria-arquivo-inga" role="button" tabindex="0" aria-expanded="false">Arquivo Inga</div>
+        <ul class="lista-topicos" id="lista-arquivo-inga" style="display: none">
+          <li>
+            <div class="categoria-titulo nivel-2" id="serie-arquivo-inga" role="button" tabindex="0" aria-expanded="false">Série Arquivo Inga</div>
+            <ul class="lista-topicos nivel-2" id="capitulos-arquivo-inga" style="display: none">
+              <li><a href="capitulo-1-arquivo-inga.html" class="ativo">Capítulo 1</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <!-- Categoria: Criptozoologia -->
+      <div class="categoria-grupo">
+        <div class="categoria-titulo" id="categoria-criptozoologia" role="button" tabindex="0" aria-expanded="false">Criptozoologia</div>
+        <ul class="lista-topicos" id="lista-criptozoologia" style="display: none">
+          <li>
+            <div class="categoria-titulo nivel-2" id="serie-mapinguari" role="button" tabindex="0" aria-expanded="false">Série Mapinguari</div>
+            <ul class="lista-topicos nivel-2" id="capitulos-mapinguari" style="display: none">
+              <li><a href="capitulo-1-mapinguari.html" class="ativo">Capítulo 1</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <!-- Categoria: Arqueologia Proibida -->
+      <div class="categoria-grupo">
+        <div class="categoria-titulo" id="categoria-arqueologia-proibida" role="button" tabindex="0" aria-expanded="false">Arqueologia Proibida</div>
+        <ul class="lista-topicos" id="lista-arqueologia-proibida" style="display: none">
+          <li>
+            <div class="categoria-titulo nivel-2" id="serie-civilizacao-amazonica-pre-colombiana" role="button" tabindex="0" aria-expanded="false">Série Civilização Amazônica Pré-Colombiana</div>
+            <ul class="lista-topicos nivel-2" id="capitulos-civilizacao-amazonica-pre-colombiana" style="display: none">
+              <li><a href="capitulo-1-civilizacao-amazonica-pre-colombiana.html" class="ativo">Capítulo 1</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Conteúdo principal -->
+    <main class="conteudo">
+      <article class="post">
+        <div class="post-meta">
+          <span class="categoria">Arqueologia Proibida</span>
+          <span>Capítulo 1 de 6</span>
+          <span>1542 — Rio Amazonas</span>
+        </div>
+
+        <h1>Civilização Amazônica Pré-Colombiana — Capítulo 1</h1>
+        <h2>A Floresta que Engoliu Cidades — Orellana, Acuña e o Relato Esquecido de uma Amazônia Populosa</h2>
+
+        <div class="texto">
+
+          <div class="cap-paragrafo">
+            O rio Amazonas não revela seus segredos facilmente. Sua água escura, carregada de sedimento e folhas em decomposição, esconde debaixo de si séculos de história que o mundo oficial preferiu esquecer. Quando Francisco de Orellana navegou por aquelas águas em 1542, ele viu algo que a ciência moderna só começou a aceitar quatrocentos e noventa anos depois: cidades. <span class="cite">[Fonte 1]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Não aldeias. Não acampamentos temporários de caçadores-coletores. Cidades. Povoados com praças, estradas, canais, estruturas de terra erguidas com precisão matemática, erguidas por mãos que a história oficial decidiu não nomear. Orellana escreveu sobre isso em seu diário. Cristóbal de Acuña confirmou décadas depois. E então, o silêncio caiu. <span class="cite">[Fonte 2]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A floresta engoliu tudo. Não devorou apenas as pedras e a madeira. Engoliu a memória. O silêncio que se seguiu à chegada dos europeus não foi apenas o silêncio da doença, do colapso populacional, do genocídio silencioso por varíola e sarampo. Foi o silêncio de uma apagamento deliberado. A floresta cresceu sobre as estradas. A copa fechou sobre as praças. A terra preta, escura e fértil, foi coberta por musgo e samambaias. E o mundo passou a acreditar que a Amazônia havia sido sempre um vazio verde, um paraíso intocado, um lugar sem história. <span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Mas a floresta não esquece. Ela apenas guarda. E, de vez em quando, deixa escapar um susurro. <span class="cite">[Fonte 1]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Orellana não era um arqueólogo. Era um soldado, um aventureiro, um homem que havia partido com Gonzalo Pizarro em busca do El Dorado e se encontrara perdido em um rio que não sabia para onde levava. Quando seus olhos viram as primeiras fumaças se elevando entre as árvores, ele não entendeu o que estava vendo. <span class="cite">[Fonte 2]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Ele escreveu que as margens do rio estavam "cheias de povo". Que havia povoados extensos, com casas cobertas de palma, camadas de fumaça subindo simultaneamente de dezenas de fogueiras. Que os índios navegavam em canoas grandes o suficiente para carregar dezenas de guerreiros, e que o rio parecia uma artéria de um corpo vivo, pulsando com gente. <span class="cite">[Fonte 1]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Mas o que os historiadores escolheram recordar de Orellana foi o monstro. A "Amazona", a guerreira feroz que teria atacado seus homens. O nome do rio — Amazonas — vem desse encontro, não das cidades. A narrativa foi moldada para servir ao império, não à verdade. O que Orellana viu de verdade — as cidades, as estradas, as populações densas — foi relegado a nota de rodapé, ou simplesmente ignorado. <span class="cite">[Fonte 2]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Por que se a Amazônia já estivesse povoada, a narrativa do "deserto verde" colapsava. Se já havia civilizações aqui, a terra não estava vazia para ser tomada. Se havia cidades, estradas, engenharia, então os povos originários não eram "selvagens" a serem domados, mas sociedades complexas a serem respeitadas — ou destruídas. <span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Orellana viu. Escreveu. E o mundo escolheu não acreditar. <span class="cite">[Fonte 1]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Cristóbal de Acuña viajou pelo mesmo rio em 1639, sessenta e dois anos depois de Orellana. Ele também escreveu o que viu. E o que ele descreveu ecoa o relato anterior: cidades às margens do rio, populações numerosas, estradas que se adentravam na floresta. <span class="cite">[Fonte 2]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Mas Acuña também foi silenciado. Seu relato foi arquivado, esquecido, deixado de lado pelos historiadores que preferiam a narrativa do vazio. A floresta amazônica, segundo a história oficial, era um lugar sem gente, sem história, sem passado. Um lugar onde a natureza reinava absoluta e o homem era apenas um visitante passageiro. <span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Acuña escreveu sobre o que viu, mas ninguém quis ouvir. E a floresta continuou crescendo sobre as ruínas. <span class="cite">[Fonte 1]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Foi preciso esperar até 2017 para que a ciência começasse a pedir desculpas silenciosamente. Foi quando o periódico PNAS publicou um documento sobre 450 geoglifos no Acre — obras de terra monumentais, escavadas no solo, de formas geométricas precisas, datadas de milhares de anos atrás. Não eram acidentes naturais. Eram construções intencionais. Eram cidades de terra. <span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Em 2023, a Science publicou o trabalho de Peripato et al., estimando mais de 20.000 estruturas de terra pre-coloniais espalhadas pela Amazônia. Vinte mil. Estruturas. Que a floresta escondeu por séculos. Que os satélites apenas começaram a enxergar quando o LiDAR — detecção e alcance por luz laser — conseguiu atravessar a copa e ver o que estava debaixo dela. <span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Estradas retilíneas. Praças. Plataformas. Canais. Montes de terra. Tudo isso sob a floresta. Tudo isso construído por pessoas que a história oficial disse não existirem em número suficiente para fazer diferença. <span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A ciência teve vergonha de ver. Porque admitir que a Amazônia foi povoada por milhões de pessoas é admitir que a história que nos contaram está errada. É admitir que o "deserto verde" era uma mentira conveniente. É admitir que a floresta não é selvagem, mas cultivada — não por acaso, mas por mão humana, por gerações de gente que soube viver na floresta sem destruí-la, mas deixando marcas que a ciência só agora começa a enxergar. <span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E há o solo. O solo da Amazônia não deveria ser fértil. É pobre, ácido, adequado apenas para o mato rasteiro. Exceto onde não é. Exceto onde existe a Terra Preta de Índio — um solo escuro, rico em carbono, criado pela mão humana ao longo de gerações, que cobre milhões de hectares da Amazônia. <span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Essa não é terra natural. É terra feita. É evidência de agricultura intensiva em escala de milhões de hectares. É evidência de que as pessoas que viveram aqui não eram meros coletores, mas agricultores sofisticados que sabiam transformar o solo infértil em algo produtivo, que criaram sistemas de manejo que sustentaram milhões de pessoas por séculos. <span class="cite">[Fonte 1]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E a ciência demorou séculos para notar. Demorou para entender que o solo escuro não era acidente geológico, mas memória humana. É evidência de que a floresta não é selvagem. É jardim. É memória enterrada. <span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E ainda há mais. Sempre há mais. <span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O LiDAR só conseguiu mapear uma fração da Amazônia. O que está sob a copa que ainda não foi varrida pelo laser? O que está sob as árvores que ainda ninguém olhou? Quantas cidades ainda estão enterradas, esperando? Quantas estradas ainda não foram mapeadas? Quantas praças, quantos montes de terra, quantos canais? <span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O medo não está apenas no que já encontramos. Está no que ainda não encontramos. Está na certeza de que, por cada cidade que redescobrimos, há dez que ainda dormem sob a folhagem. Por cada estrada que mapeamos, há cem que a floresta esconde. <span class="cite">[Fonte 2]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E a pergunta que não quer calar: por que essas civilizações desapareceram? Foi doença trazida pelos europeus? Foi abandono? Foi guerra? Ou foi algo mais sinistro, algo que a floresta própria ajudou a esconder, algo que os próprios índios sabiam e nunca contaram aos brancos? <span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A floresta ainda está lá. As estradas de terra ainda estão sob a copa. As praças ainda existem, cobertas de samambaia e orquídea. Os canais ainda direcionam a água, mesmo que invisíveis. <span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E algo permanece. Não é apenas a memória. É algo mais palpável. Algo que faz com que os indígenas locais, quando perguntados sobre as cidades antigas, respondam com silêncio. Algo que faz com que os exploradores modernos, quando entram em certas áreas da floresta, sintam que estão sendo observados. <span class="cite">[Fonte 1]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A Amazônia não é um deserto verde. Nunca foi. É um cemitério de cidades. É uma biblioteca de pedra e terra que a chuva não conseguiu apagar. É um aviso. <span class="cite">[Fonte 2]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E o mais assustador não é o que já encontramos. É o que ainda está enterrado. É o que a floresta ainda protege. É o que, quando for descoberto, vai fazer com que tudo o que acreditamos sobre a história humana precise ser reescrito. <span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A noite cai sobre a Amazônia. As luzes das cidades modernas se acendem nas margens dos rios. Mas no interior, na escuridão densa da floresta, as cidades antigas ainda estão lá. Esperando. Registrando. Pacientes. <span class="cite">[Fonte 1]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E algo, nas sombras da copa, ainda está observando. <span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Quando os pesquisadores modernos entram na floresta com equipamentos de LiDAR, eles não encontram apenas estruturas. Eles encontram algo que parece observar de volta. Não é imaginação. É a sensação de que a própria floresta está viva com a memória do que foi enterrado sob ela. <span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Expedições que adentram regiões remotas do Acre relatam fenômenos estranhos: instrumentos que falham sem explicação, bússolas que giram em círculos, câmeras que capturam imagens de estruturas que não existem quando olhadas diretamente. Não é alucinação. É a floresta protegendo seus segredos. <span class="cite">[Fonte 2]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Os povos indígenas da região, quando perguntados sobre as cidades antigas, falam baixo. Não contam histórias de glória. Contam histórias de aviso. Dizem que a floresta engoliu aquelas cidades por uma razão. Dizem que algo estava errado com aquelas pessoas, algo que fez a terra rejeitá-las. E que a floresta cresceu sobre elas não por acaso, mas por necessidade. <span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E se as cidades da Amazônia não foram apenas abandonadas? E se foram seladas? E se as estradas de terra, as praças, os montes de terra não foram construídos apenas para moradia, mas para conter algo? <span class="cite">[Fonte 1]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Os geoglifos do Acre — aqueles enormes desenhos de terra visíveis apenas do alto — não são apenas decoração. São marcas. São sinais. São algo que foi gravado na terra para ser visto de cima, por algo que voava, ou por algo que observava do céu. E quando os arqueólogos escavam esses geoglifos, não encontram apenas restos de comida ou ferramentas. Encontram algo mais estranho. Algo que não deveria estar ali. <span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A Amazônia não é vazia. Nunca foi. É cheia de coisas que não contamos. Cheia de cidades enterradas, de estradas esquecidas, de pessoas que viveram e morreram sem que seus nomes fossem registrados nos livros de história. É cheia de algo que ainda está lá, esperando. <span class="cite">[Fonte 1]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E quando você caminha pela floresta, quando o silêncio se instala ao seu redor, quando você não vê nada além de árvores e samambaias, lembre-se: você está pisando sobre cidades. Você está andando sobre ruínas. Você está pisando sobre o que restou de gente que viveu, amou, construiu e morreu aqui muito antes de você nascer. E algo, nas sombras da copa, ainda está olhando para você. <span class="cite">[Fonte 2]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A história se repete na Amazônia. Primeiro vieram os europeus com suas armas e doenças. Depois vieram os extratores de borracha com suas armas e ganância. Depois vieram os madeireiros com suas motosserras. E agora vêm os pesquisadores com seus LiDARs e drones. Cada grupo chega, olha para a floresta, e não enxerga o que está debaixo dela. Cada grupo passa por cima de cidades enterradas sem perceber. <span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Mas a floresta lembra. A terra lembra. As estradas de terra ainda estão lá, sob a folhagem. Os canais ainda direcionam a água, mesmo que invisíveis. As praças ainda existem, cobertas de orquídea e musgo. E algo, nas sombras da copa, ainda está olhando. <span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O Capítulo 1 termina aqui, mas a floresta não fala tudo de uma vez. O Capítulo 2 vai mostrar o que o LiDAR revelou sob a copa do Acre e do Xingu — estradas retilíneas, praças e plataformas que a ciência não conseguia ver até o laser atravessar as árvores. E vai mostrar algo mais: o que aquelas estruturas estavam escondendo. <span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A noite cai sobre a Amazônia. As luzes das cidades modernas se acendem nas margens dos rios. Mas no interior, na escuridão densa da floresta, as cidades antigas ainda estão lá. Esperando. Registrando. Pacientes. <span class="cite">[Fonte 1]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E algo, nas sombras da copa, ainda está observando. E algo, nas profundezas da terra, ainda está esperando para ser descoberto — ou para permanecer enterrado para sempre. <span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Quando o sol se põe sobre a Amazônia, a floresta muda. Os sons do dia se apagam. Os sons da noite começam. E algo mais acontece, algo que poucos notam: a sombra das árvores se alonga, e nas sombras entre as raízes, algo se move. Não é animal. Não é vento. É algo que vem das cidades enterradas. Algo que ainda está lá. Algo que não saiu. <span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Os indígenas sabem. Eles não entram em certas áreas da floresta à noite. Eles não mexem em certas pedras. Eles não cavam em certos montes de terra. Eles sabem que há coisas enterradas que devem ficar enterradas. E eles sabem que a floresta protege essas coisas com a mesma fúria com que protege suas próprias árvores. <span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E se a verdade não é apenas que havia cidades na Amazônia? E se a verdade é que aquelas cidades eram algo diferente? Algo que não era totalmente humano? Algo que usava a terra de uma maneira que nós não entendemos? <span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Os geoglifos do Acre — aqueles enormes desenhos de terra visíveis apenas do alto — não são apenas arte. São marcas. São sinais. São algo que foi gravado na terra para ser visto de cima. Por quem? Por algo que voava? Por algo que observava do céu? Ou por algo que estava embaixo da terra e queria ser visto de cima? <span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E quando os arqueólogos escavam esses geoglifos, eles não encontram apenas restos de comida ou ferramentas. Encontram algo mais estranho. Algo que não deveria estar ali. Algo que não tem explicação. Algo que a ciência ainda não tem coragem de nomear. <span class="cite">[Fonte 1]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Este é o arquivo. Esta é a evidencia. Este é o medo. E isto é apenas o Capítulo 1 de seis. A floresta não falou tudo ainda. Ela apenas começou a sussurrar. <span class="cite">[Fonte 2]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            O Capítulo 2 vai mostrar o que o LiDAR revelou sob a copa do Acre e do Xingu — estradas retilíneas, praças e plataformas que a ciência não conseguia ver até o laser atravessar as árvores. E vai mostrar algo mais: o que aquelas estruturas estavam escondendo. O que ainda está escondido. O que a floresta ainda protege. <span class="cite">[Fonte 5]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A noite cai sobre a Amazônia. As luzes das cidades modernas se acendem nas margens dos rios. Mas no interior, na escuridão densa da floresta, as cidades antigas ainda estão lá. Esperando. Registrando. Pacientes. <span class="cite">[Fonte 1]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E algo, nas sombras da copa, ainda está observando. E algo, nas profundezas da terra, ainda está esperando para ser descoberto — ou para permanecer enterrado para sempre. <span class="cite">[Fonte 3]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            A floresta não esquece nada. Ela lembra cada passo, cada voz, cada morte, cada cidade. Ela lembra as pessoas que viveram aqui antes de nós. Ela lembra as cidades que construímos e depois abandonamos. Ela lembra as guerras, as doenças, os silêncios. <span class="cite">[Fonte 4]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            E quando você caminha pela floresta, quando o silêncio se instala ao seu redor, quando você não vê nada além de árvores e samambaias, lembre-se: você está pisando sobre cidades. Você está andando sobre ruínas. Você está pisando sobre o que restou de gente que viveu, amou, construiu e morreu aqui muito antes de você nascer. E algo, nas sombras da copa, ainda está olhando para você. <span class="cite">[Fonte 2]</span>
+          </div>
+
+          <div class="cap-paragrafo">
+            Este é o arquivo. Esta é la evidencia. Este é o medo. E isto é apenas o Capítulo 1 de seis. A floresta não falou tudo ainda. Ela apenas começou a sussurrar. E quando ela terminar de falar, o mundo nunca mais será o mesmo. <span class="cite">[Fonte 3]</span>
+          </div>
+
+        </div>
+
+        <nav class="nav-capitulos">
+          <span class="nav-anterior" style="opacity: 0.5;">← Capítulo Anterior</span>
+          <a href="capitulo-2-civilizacao-amazonica-pre-colombiana.html" class="nav-proximo">Capítulo 2 →</a>
+        </nav>
+
+      </article>
+
+      <button class="btn-voltar" id="btnVoltar" onclick="window.location.href='../index.html';">← Voltar ao início</button>
+    </main>
+  </div>
+
+  <script>
+    /* Botão Voltar */
+    const btnVoltar = document.getElementById('btnVoltar');
+    if (btnVoltar) {
+      btnVoltar.addEventListener('click', () => {
+        window.location.href = '../index.html';
+      });
+    }
+
+    /* Botão toggle sidebar */
+    const btn = document.getElementById('btnToggleSidebar');
+    const shell = document.querySelector('.site-shell');
+    btn.addEventListener('click', () => {
+      shell.classList.toggle('sidebar-hidden');
+      if (shell.classList.contains('sidebar-hidden')) {
+        btn.textContent = '≡';
+        btn.setAttribute('aria-label', 'Mostrar barra lateral');
+      } else {
+        btn.textContent = '☰';
+        btn.setAttribute('aria-label', 'Esconder barra lateral');
+      }
+    });
+
+    /* Loop das categorias (exclui series-*) */
+    const titulos = document.querySelectorAll('.categoria-titulo');
+    titulos.forEach((titulo) => {
+      const lista = titulo.nextElementSibling;
+      if (!lista || !lista.classList.contains('lista-topicos')) return;
+      if (titulo.id.startsWith('serie-')) return;
+      const itens = Array.from(lista.querySelectorAll('li'));
+      function abrir() {
+        lista.style.display = 'block';
+        lista.style.visibility = 'visible';
+        void lista.offsetHeight;
+        itens.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeIn 0.3s ease forwards';
+          li.style.animationDelay = `${i * 70}ms`;
+        });
+        titulo.setAttribute('aria-expanded', 'true');
+      }
+      function fechar() {
+        const ultimo = itens.length - 1;
+        itens.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeOut 0.2s ease forwards';
+          li.style.animationDelay = `${i * 60}ms`;
+        });
+        setTimeout(() => {
+          lista.style.display = 'none';
+          lista.style.visibility = 'hidden';
+          itens.forEach(li => { li.style.animation = 'none'; });
+        }, ultimo * 60 + 250);
+        titulo.setAttribute('aria-expanded', 'false');
+      }
+      titulo.addEventListener('click', () => {
+        const aberto = lista.style.display === 'block';
+        if (aberto) { fechar(); } else { abrir(); }
+      });
+      titulo.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          titulo.click();
+        }
+      });
+    });
+
+    /* Handler da série Operação Prato */
+    const serieBtnOp = document.getElementById('serie-operacao-prato');
+    const serieListaOp = document.getElementById('capitulos-operacao-prato');
+    if (serieBtnOp && serieListaOp) {
+      const serieItensOp = Array.from(serieListaOp.querySelectorAll('li'));
+      function abrirSerieOp() {
+        serieListaOp.style.display = 'block';
+        serieListaOp.style.visibility = 'visible';
+        void serieListaOp.offsetHeight;
+        serieItensOp.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeIn 0.3s ease forwards';
+          li.style.animationDelay = `${i * 60}ms`;
+        });
+        serieBtnOp.setAttribute('aria-expanded', 'true');
+      }
+      function fecharSerieOp() {
+        const ultimo = serieItensOp.length - 1;
+        serieItensOp.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeOut 0.2s ease forwards';
+          li.style.animationDelay = `${i * 50}ms`;
+        });
+        setTimeout(() => {
+          serieListaOp.style.display = 'none';
+          serieListaOp.style.visibility = 'hidden';
+          serieItensOp.forEach(li => { li.style.animation = 'none'; });
+        }, ultimo * 50 + 200);
+        serieBtnOp.setAttribute('aria-expanded', 'false');
+      }
+      serieBtnOp.addEventListener('click', () => {
+        const aberto = serieListaOp.style.display === 'block';
+        if (aberto) { fecharSerieOp(); } else { abrirSerieOp(); }
+      });
+      serieBtnOp.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          serieBtnOp.click();
+        }
+      });
+    }
+
+    /* Handler da série Varginha 1996 */
+    const serieBtnVg = document.getElementById('serie-varginha-1996');
+    const serieListaVg = document.getElementById('capitulos-varginha-1996');
+    if (serieBtnVg && serieListaVg) {
+      const serieItensVg = Array.from(serieListaVg.querySelectorAll('li'));
+      function abrirSerieVg() {
+        serieListaVg.style.display = 'block';
+        serieListaVg.style.visibility = 'visible';
+        void serieListaVg.offsetHeight;
+        serieItensVg.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeIn 0.3s ease forwards';
+          li.style.animationDelay = `${i * 60}ms`;
+        });
+        serieBtnVg.setAttribute('aria-expanded', 'true');
+      }
+      function fecharSerieVg() {
+        const ultimo = serieItensVg.length - 1;
+        serieItensVg.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeOut 0.2s ease forwards';
+          li.style.animationDelay = `${i * 50}ms`;
+        });
+        setTimeout(() => {
+          serieListaVg.style.display = 'none';
+          serieListaVg.style.visibility = 'hidden';
+          serieItensVg.forEach(li => { li.style.animation = 'none'; });
+        }, ultimo * 50 + 200);
+        serieBtnVg.setAttribute('aria-expanded', 'false');
+      }
+      serieBtnVg.addEventListener('click', () => {
+        const aberto = serieListaVg.style.display === 'block';
+        if (aberto) { fecharSerieVg(); } else { abrirSerieVg(); }
+      });
+      serieBtnVg.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          serieBtnVg.click();
+        }
+      });
+    }
+
+    /* Handler da série Continentes Perdidos */
+    const serieBtnCp = document.getElementById('serie-continentes-perdidos');
+    const serieListaCp = document.getElementById('capitulos-continentes-perdidos');
+    if (serieBtnCp && serieListaCp) {
+      const serieItensCp = Array.from(serieListaCp.querySelectorAll('li'));
+      function abrirSerieCp() {
+        serieListaCp.style.display = 'block';
+        serieListaCp.style.visibility = 'visible';
+        void serieListaCp.offsetHeight;
+        serieItensCp.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeIn 0.3s ease forwards';
+          li.style.animationDelay = `${i * 60}ms`;
+        });
+        serieBtnCp.setAttribute('aria-expanded', 'true');
+      }
+      function fecharSerieCp() {
+        const ultimo = serieItensCp.length - 1;
+        serieItensCp.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeOut 0.2s ease forwards';
+          li.style.animationDelay = `${i * 60}ms`;
+        });
+        setTimeout(() => {
+          serieListaCp.style.display = 'none';
+          serieListaCp.style.visibility = 'hidden';
+          serieItensCp.forEach(li => { li.style.animation = 'none'; });
+        }, ultimo * 60 + 200);
+        serieBtnCp.setAttribute('aria-expanded', 'false');
+      }
+      serieBtnCp.addEventListener('click', () => {
+        const aberto = serieListaCp.style.display === 'block';
+        if (aberto) { fecharSerieCp(); } else { abrirSerieCp(); }
+      });
+      serieBtnCp.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          serieBtnCp.click();
+        }
+      });
+    }
+
+    /* Handler da série Arquivo Inga */
+    const serieBtnAi = document.getElementById('serie-arquivo-inga');
+    const serieListaAi = document.getElementById('capitulos-arquivo-inga');
+    if (serieBtnAi && serieListaAi) {
+      const serieItensAi = Array.from(serieListaAi.querySelectorAll('li'));
+      function abrirSerieAi() {
+        serieListaAi.style.display = 'block';
+        serieListaAi.style.visibility = 'visible';
+        void serieListaAi.offsetHeight;
+        serieItensAi.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeIn 0.3s ease forwards';
+          li.style.animationDelay = `${i * 60}ms`;
+        });
+        serieBtnAi.setAttribute('aria-expanded', 'true');
+      }
+      function fecharSerieAi() {
+        const ultimo = serieItensAi.length - 1;
+        serieItensAi.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeOut 0.2s ease forwards';
+          li.style.animationDelay = `${i * 50}ms`;
+        });
+        setTimeout(() => {
+          serieListaAi.style.display = 'none';
+          serieListaAi.style.visibility = 'hidden';
+          serieItensAi.forEach(li => { li.style.animation = 'none'; });
+        }, ultimo * 50 + 200);
+        serieBtnAi.setAttribute('aria-expanded', 'false');
+      }
+      serieBtnAi.addEventListener('click', () => {
+        const aberto = serieListaAi.style.display === 'block';
+        if (aberto) { fecharSerieAi(); } else { abrirSerieAi(); }
+      });
+      serieBtnAi.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          serieBtnAi.click();
+        }
+      });
+    }
+
+    /* Handler da série Mapinguari */
+    const serieBtnMp = document.getElementById('serie-mapinguari');
+    const serieListaMp = document.getElementById('capitulos-mapinguari');
+    if (serieBtnMp && serieListaMp) {
+      const serieItensMp = Array.from(serieListaMp.querySelectorAll('li'));
+      function abrirSerieMp() {
+        serieListaMp.style.display = 'block';
+        serieListaMp.style.visibility = 'visible';
+        void serieListaMp.offsetHeight;
+        serieItensMp.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeIn 0.3s ease forwards';
+          li.style.animationDelay = `${i * 60}ms`;
+        });
+        serieBtnMp.setAttribute('aria-expanded', 'true');
+      }
+      function fecharSerieMp() {
+        const ultimo = serieItensMp.length - 1;
+        serieItensMp.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeOut 0.2s ease forwards';
+          li.style.animationDelay = `${i * 50}ms`;
+        });
+        setTimeout(() => {
+          serieListaMp.style.display = 'none';
+          serieListaMp.style.visibility = 'hidden';
+          serieItensMp.forEach(li => { li.style.animation = 'none'; });
+        }, ultimo * 50 + 200);
+        serieBtnMp.setAttribute('aria-expanded', 'false');
+      }
+      serieBtnMp.addEventListener('click', () => {
+        const aberto = serieListaMp.style.display === 'block';
+        if (aberto) { fecharSerieMp(); } else { abrirSerieMp(); }
+      });
+      serieBtnMp.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          serieBtnMp.click();
+        }
+      });
+    }
+
+    /* Handler da série Civilização Amazônica Pré-Colombiana */
+    const serieBtnCa = document.getElementById('serie-civilizacao-amazonica-pre-colombiana');
+    const serieListaCa = document.getElementById('capitulos-civilizacao-amazonica-pre-colombiana');
+    if (serieBtnCa && serieListaCa) {
+      const serieItensCa = Array.from(serieListaCa.querySelectorAll('li'));
+      function abrirSerieCa() {
+        serieListaCa.style.display = 'block';
+        serieListaCa.style.visibility = 'visible';
+        void serieListaCa.offsetHeight;
+        serieItensCa.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeIn 0.3s ease forwards';
+          li.style.animationDelay = `${i * 60}ms`;
+        });
+        serieBtnCa.setAttribute('aria-expanded', 'true');
+      }
+      function fecharSerieCa() {
+        const ultimo = serieItensCa.length - 1;
+        serieItensCa.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeOut 0.2s ease forwards';
+          li.style.animationDelay = `${i * 50}ms`;
+        });
+        setTimeout(() => {
+          serieListaCa.style.display = 'none';
+          serieListaCa.style.visibility = 'hidden';
+          serieItensCa.forEach(li => { li.style.animation = 'none'; });
+        }, ultimo * 50 + 200);
+        serieBtnCa.setAttribute('aria-expanded', 'false');
+      }
+      serieBtnCa.addEventListener('click', () => {
+        const aberto = serieListaCa.style.display === 'block';
+        if (aberto) { fecharSerieCa(); } else { abrirSerieCa(); }
+      });
+      serieBtnCa.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          serieBtnCa.click();
+        }
+      });
+    }
+
+    /* Botão Voltar */
+    const btnVoltar2 = document.getElementById('btnVoltar');
+    if (btnVoltar2) {
+      btnVoltar2.addEventListener('click', () => {
+        window.location.href = '../index.html';
+      });
+    }
+  </script>
+</body>
+</html>

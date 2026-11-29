@@ -70,6 +70,18 @@
     </li>
   </ul>
 </div>
+<!-- Categoria: Arqueologia Proibida -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-arqueologia-proibida" role="button" tabindex="0" aria-expanded="false">Arqueologia Proibida</div>
+  <ul class="lista-topicos" id="lista-arqueologia-proibida" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-civilizacao-amazonica-pre-colombiana" role="button" tabindex="0" aria-expanded="false">Série Civilização Amazônica Pré-Colombiana</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-civilizacao-amazonica-pre-colombiana" style="display: none">
+        <li><a href="posts/capitulo-1-civilizacao-amazonica-pre-colombiana.html" class="ativo">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
 </aside>
 <main class="conteudo"><section class="hero"><h1>ZAMBRIA</h1><p class="hero-sub">O Insólito Presente - Estudos sobre fenômenos que ficam na fronteira entre o conhecido e o inexplicável.</p></section></main>
 </div>
@@ -142,6 +154,17 @@
     function fecharSerieArquivoInga() { const ultimo = serieItensArquivoInga.length - 1; serieItensArquivoInga.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieListaArquivoInga.style.display = 'none'; serieListaArquivoInga.style.visibility = 'hidden'; serieItensArquivoInga.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnArquivoInga.setAttribute('aria-expanded', 'false'); }
     serieBtnArquivoInga.addEventListener('click', () => { const aberto = serieListaArquivoInga.style.display === 'block'; if (aberto) { fecharSerieArquivoInga(); } else { abrirSerieArquivoInga(); } });
     serieBtnArquivoInga.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnArquivoInga.click(); } });
+  }
+
+  /* Handler da série Civilização Amazônica Pré-Colombiana */
+  const serieBtnCivilizacaoAmazonica = document.getElementById('serie-civilizacao-amazonica-pre-colombiana');
+  const serieListaCivilizacaoAmazonica = document.getElementById('capitulos-civilizacao-amazonica-pre-colombiana');
+  if (serieBtnCivilizacaoAmazonica && serieListaCivilizacaoAmazonica) {
+    const serieItensCivilizacaoAmazonica = Array.from(serieListaCivilizacaoAmazonica.querySelectorAll('li'));
+    function abrirSerieCivilizacaoAmazonica() { serieListaCivilizacaoAmazonica.style.display = 'block'; serieListaCivilizacaoAmazonica.style.visibility = 'visible'; void serieListaCivilizacaoAmazonica.offsetHeight; serieItensCivilizacaoAmazonica.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnCivilizacaoAmazonica.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieCivilizacaoAmazonica() { const ultimo = serieItensCivilizacaoAmazonica.length - 1; serieItensCivilizacaoAmazonica.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieListaCivilizacaoAmazonica.style.display = 'none'; serieListaCivilizacaoAmazonica.style.visibility = 'hidden'; serieItensCivilizacaoAmazonica.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnCivilizacaoAmazonica.setAttribute('aria-expanded', 'false'); }
+    serieBtnCivilizacaoAmazonica.addEventListener('click', () => { const aberto = serieListaCivilizacaoAmazonica.style.display === 'block'; if (aberto) { fecharSerieCivilizacaoAmazonica(); } else { abrirSerieCivilizacaoAmazonica(); } });
+    serieBtnCivilizacaoAmazonica.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnCivilizacaoAmazonica.click(); } });
   }
 
   /* === TOGGLE SIDEBAR + CATEGORIAS (primeiro nível) === */
