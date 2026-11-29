@@ -367,6 +367,27 @@
       "pauta_entregue": "20261129_2045_pesquisador_escritor_passo-dyatlov.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261129_2045_pesquisa_passo-dyatlov.md",
       "observacao": "Nove excursionistas mortos na noite de 1-2/02/1959 no Kholat Syakhl ('Montanha da Morte'), Urais do Norte. Tenda rasgada por dentro, ferimentos incompativeis com hipotermia, vestigios de radiacao, inquerito russo reaberto em 2019 e encerrado em 2020 com veredito de avalanche, contestado por especialistas e parentes. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Pauta entregue ao Escritor em 2026-11-29. Nao repetir pesquisa."
+    },
+    {
+      "slug": "colonia-hospitalar-pedro-ii",
+      "titulo": "Colonia Hospitalar Pedro II - Barbacena, MG (Holocausto Brasileiro)",
+      "categoria": "Sobrenatural Documentado",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Daniela Arbex, 'Holocausto Brasileiro - Vida, gerocidio e 60 mil mortes no maior hospicio do Brasil', Geracao Editorial, 2013, ISBN 978-85-8130-157-0",
+        "MPF - inquisito civil publico e desculpas publicas da UFMG pelo uso de cadaveres do Hospital Colonia (abril de 2026)",
+        "O Tempo - MPF abre inquisito sobre compra de cadaveres pela FCMMG, 15/05/2026",
+        "Super.abril - 'Um campo de concentracao no interior de Minas'",
+        "Revista Psic. Rev. Sao Paulo (PUC-SP), v.22 n.2, 2013",
+        "Assembleia Legislativa de SP - lancamento do livro na Comissao Estadual da Verdade, 09/08/2013"
+      ],
+      "capitulos_estimados": 5,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-29",
+      "data_pesquisa": "2026-11-29",
+      "pauta_entregue": "20261129_2115_pesquisador_escritor_colonia-hospitalar-pedro-ii.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / SOBRENATURAL / 20261129_2115_pesquisa_colonia-hospitalar-pedro-ii.md",
+      "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_2115_pesquisador_escritor_colonia-hospitalar-pedro-ii.md). Relatorio bruto em SUGESTOES DE TEMA / SOBRENATURAL. Seis fontes reais confirmadas (Arbex 2013, MPF inquisito 2026, O Tempo 15/05/2026, Super.abril, PUC-SP 2013, AL-SP Comissao da Verdade). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal, Local Proibido. Caso de horror institucional documentado: 60.000 mortes entre 1930-1980, cadaveres vendidos a faculdades, sem responsabilizacao. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -381,6 +402,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-11-29T20:45:00-02:00",
+  "ultima_atualizacao": "2026-11-29T21:15:00-02:00",
   "versao": 1
 }

@@ -224,10 +224,25 @@
           "capitulos_planejados": 5,
           "capitulos_entregues": 0,
           "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_2100_pesquisador_escritor_percy-fawcett-cidade-z.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261129_2100_pesquisa_percy-fawcett-cidade-z.md. Cinco fontes reais (BBC News Brasil, Correio Braziliense, Gazeta Digital, Portal Amazonia, Segredos do Mundo/R7). Partida de Cuiaba 20/04/1925; ultima carta do Dead Horse Camp 29/05/1925; corpos nunca encontrados; Cidade Z nunca localizada. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Nao repetir pesquisa."
+        },
+        {
+          "slug": "colonia-hospitalar-pedro-ii",
+          "titulo": "Colonia Hospitalar Pedro II - Barbacena, MG (Holocausto Brasileiro)",
+          "categoria": "Sobrenatural Documentado",
+          "capitulos_publicados": 0,
+          "ultimo_capitulo": null,
+          "data_ultima_publicacao": null,
+          "status": "aguardando_escritor",
+          "data_pesquisa": "2026-11-29",
+          "pauta_entregue": "20261129_2115_pesquisador_escritor_colonia-hospitalar-pedro-ii.md",
+          "escritor_responsavel": "escritor",
+          "capitulos_planejados": 5,
+          "capitulos_entregues": 0,
+          "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_2115_pesquisador_escritor_colonia-hospitalar-pedro-ii.md). Relatorio bruto em SUGESTOES DE TEMA / SOBRENATURAL / 20261129_2115_pesquisa_colonia-hospitalar-pedro-ii.md. Seis fontes reais confirmadas (Arbex 2013, MPF inquisito 2026, O Tempo 15/05/2026, Super.abril, PUC-SP 2013, AL-SP Comissao da Verdade). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal, Local Proibido. Horror institucional documentado: 60.000 mortes entre 1930-1980, cadaveres vendidos a faculdades de medicina, sem responsabilizacao penal. Aguardando escrita. Nao repetir pesquisa."
         }
         ],
         "series_concluidas_ou_abandonadas": [],
       "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-11-29T21:00:00-02:00",
+  "ultima_atualizacao": "2026-11-29T21:15:00-02:00",
   "versao": 1
 }

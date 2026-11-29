@@ -387,12 +387,31 @@
         "Segredos do Mundo/R7 - Serra do Roncador, mensagem final para Nina"
       ],
       "observacao": "Serie nova em arqueologia-proibida. Pauta entregue ao Escritor em 2026-11-29 (20261129_2100_pesquisador_escritor_percy-fawcett-cidade-z.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA. Aguardando escrita do capitulo 1. Conexao Eco Temporal com civilizacao-amazonica-pre-colombiana (cidade perdida na Amazonia), tema distinto: desaparecimento do explorador."
+    },
+    {
+      "slug": "colonia-hospitalar-pedro-ii",
+      "titulo": "Colonia Hospitalar Pedro II - Holocausto Brasileiro",
+      "categoria": "Sobrenatural Documentado",
+      "capitulos_planejados": 5,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "Daniela Arbex - Holocausto Brasileiro, Geracao Editorial, 2013, ISBN 978-85-8130-157-0",
+        "MPF - inquisito civil publico e desculpas publicas da UFMG (abril de 2026)",
+        "O Tempo - MPF abre inquisito sobre compra de cadaveres pela FCMMG, 15/05/2026",
+        "Revista Psic. Rev. Sao Paulo (PUC-SP), v.22 n.2, 2013",
+        "Super.abril - Um campo de concentracao no interior de Minas"
+      ],
+      "observacao": "Serie nova em sobrenatural. Pauta entregue ao Escritor em 2026-11-29 (20261129_2115_pesquisador_escritor_colonia-hospitalar-pedro-ii.md). Relatorio bruto em SUGESTOES DE TEMA / SOBRENATURAL / 20261129_2115_pesquisa_colonia-hospitalar-pedro-ii.md. Seis fontes reais confirmadas. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal, Local Proibido. Aguardando escrita do capitulo 1."
     }
     ],
-  "series_planejadas_proximas": [
+    "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-11-29T20:45:00-02:00",
+  "ultima_atualizacao": "2026-11-29T21:15:00-02:00",
   "versao": 1
 }
