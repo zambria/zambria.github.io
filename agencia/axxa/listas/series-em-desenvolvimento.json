@@ -317,12 +317,32 @@
           "Camara dos Deputados - RIC 4470/2009"
         ],
         "observacao": "Serie nova em ufologia brasileira. Pauta entregue ao Escritor em 2026-11-29. Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Aguardando escrita do capitulo 1."
-      }
+      },
+    {
+      "slug": "pascagoula-1973",
+      "titulo": "Caso Pascagoula - Abducao de 1973",
+      "categoria": "Ufologia Internacional",
+      "capitulos_planejados": 5,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "Xerife do Condado de Jackson MS - depoimento gravado 11/10/1973 (Diamond, Ryder)",
+        "Gravacao escondida da sala de interrogatorio (transcrito por NICAP, Beyond Earth 1974)",
+        "Livro de Charles Hickson - UFO Contact at Pascagoula (1983)",
+        "Livro de Calvin Parker - Pascagoula: The Closest Encounter, My Story (2018)",
+        "Marcador historico da cidade de Pascagoula - 22/06/2019",
+        "David Marler / National UFO Historical Records Center - fitas originais APRO (2024)"
+      ],
+      "observacao": "Serie nova em ufologia internacional. Pauta entregue ao Escritor em 2026-11-29 (20261129_2000_pesquisador_escritor_pascagoula-1973.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. 6+ fontes reais confirmadas. Aguardando escrita do capitulo 1."
+    }
     ],
-      "series_planejadas_proximas": [
+  "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-11-29T19:00:00-02:00",
+  "ultima_atualizacao": "2026-11-29T20:00:00-02:00",
   "versao": 1
 }

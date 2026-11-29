@@ -164,10 +164,25 @@
         "capitulos_planejados": 5,
         "capitulos_entregues": 0,
         "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_1945_pesquisador_escritor_caso-varginha-militares.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261129_1945_pesquisa_caso-varginha-militares.md. Seis fontes reais (Prefeitura de Varginha, G1, Revista UFO x2, Wikipedia, Camara dos Deputados RIC 4470/2009). Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal. Foco no acobertamento militar da captura de 20/01/1996. Nao repetir pesquisa."
-      }
-    ],
-      "series_concluidas_ou_abandonadas": [],
+        },
+        {
+        "slug": "pascagoula-1973",
+        "titulo": "Caso Pascagoula - Abducao de 11 de Outubro de 1973",
+        "categoria": "Ufologia Internacional",
+        "capitulos_publicados": 0,
+        "ultimo_capitulo": null,
+        "data_ultima_publicacao": null,
+        "status": "aguardando_escritor",
+        "data_pesquisa": "2026-11-29",
+        "pauta_entregue": "20261129_2000_pesquisador_escritor_pascagoula-1973.md",
+        "escritor_responsavel": "escritor",
+        "capitulos_planejados": 5,
+        "capitulos_entregues": 0,
+        "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_2000_pesquisador_escritor_pascagoula-1973.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261129_2000_pesquisa_pascagoula-1973.md. Fontes: Xerife do Condado de Jackson MS (Fred Diamond, Capt. Glenn Ryder), gravacao escondida de 11/10/1973 (transcrito por NICAP), depoimentos de Hickson e Parker, obito de Hickson 09/09/2011, livro de Parker 2018, marcador historico 22/06/2019, obito de Parker 08/2023, fitas originais APRO localizadas por David Marler (2024). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Nao repetir pesquisa."
+        }
+        ],
+        "series_concluidas_ou_abandonadas": [],
       "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-11-29T19:30:00-02:00",
+  "ultima_atualizacao": "2026-11-29T20:00:00-02:00",
   "versao": 1
 }
