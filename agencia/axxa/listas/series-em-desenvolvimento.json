@@ -368,6 +368,25 @@
       "proximo_capitulo_previsto": null,
       "status": "ativa",
       "data_inicio": "2026-11-29"
+    },
+    {
+      "slug": "percy-fawcett-cidade-z",
+      "titulo": "Percy Fawcett e a Cidade Perdida de Z",
+      "categoria": "Arqueologia Proibida",
+      "capitulos_planejados": 5,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "BBC News Brasil - desaparecimento Fawcett 1925, ultima carta 29/05/1925",
+        "Correio Braziliense - partida de Cuiaba 20/04/1925, 101 anos de mistério",
+        "Gazeta Digital - Documento 512, desembarque em Cuiaba 04/03/1925",
+        "Portal Amazonia - expedições 1920-1925, Posto Bacairi, terras dos Kuikuros e Kalapalos",
+        "Segredos do Mundo/R7 - Serra do Roncador, mensagem final para Nina"
+      ],
+      "observacao": "Serie nova em arqueologia-proibida. Pauta entregue ao Escritor em 2026-11-29 (20261129_2100_pesquisador_escritor_percy-fawcett-cidade-z.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA. Aguardando escrita do capitulo 1. Conexao Eco Temporal com civilizacao-amazonica-pre-colombiana (cidade perdida na Amazonia), tema distinto: desaparecimento do explorador."
     }
     ],
   "series_planejadas_proximas": [
