@@ -2,11 +2,12 @@ name: ZAMBRIA Pesquisador Autônomo
 
 on:
   schedule:
-    - cron: '0 */2 * * *'   # a cada 2 horas (seguro no plano grátis: 12 execuções/dia = 360 min/mês < 2000)
-  workflow_dispatch:         # botão "Run workflow" na aba Actions
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
 
 permissions:
-  contents: write            # para commitar relatórios + JSONs atualizados
+  contents: write
+  pull-requests: write
 
 env:
   TZ: America/Sao_Paulo
@@ -14,403 +15,95 @@ env:
 
 jobs:
   pesquisar:
-    name: Ciclo Pesquisador Autônomo
+    name: Ciclo Pesquisador Autonomo
     runs-on: ubuntu-latest
     timeout-minutes: 15
 
     steps:
-      # 1. Checkout completo do repo
-      - name: Checkout repositório
+      - name: Checkout repositorio
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
 
-      # 2. Setup Python + dependências
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: Instalar dependências
+      - name: Instalar dependencias
         run: |
           python -m pip install --upgrade pip
           pip install pyyaml requests aiohttp
 
-      # 3. Executar ciclo completo do Pesquisador
-      - name: Executar Pesquisador Autônomo (ciclo completo)
-        id: ciclo
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}      # sua chave NVIDIA free endpoint
-          NVIDIA_BASE_URL: ${{ secrets.NVIDIA_BASE_URL }}    # ex: https://integrate.api.nvidia.com/v1
-        run: |
-          python - << 'PYEOF'
-          import json, os, sys, subprocess, textwrap
-          from datetime import datetime, timezone, timedelta
-          from pathlib import Path
-
-          # ---------- CONFIG ----------
-          REPO_ROOT = Path('.')
-          PROMPT_PATH = REPO_ROOT / 'caixa-de-mensagens' / 'prompts' / 'prompt-pesquisador-autonomo.md'
-          STATUS_PATH = REPO_ROOT / 'agencia' / 'integracao' / 'status-site.json'
-          MEMORIA_PATH = REPO_ROOT / 'agencia' / 'integracao' / 'memoria-compartilhada.json'
-          POTENCIAIS_PATH = REPO_ROOT / 'agencia' / 'axxa' / 'listas' / 'temas-potenciais.json'
-          JA_PESQ_PATH = REPO_ROOT / 'agencia' / 'axxa' / 'listas' / 'temas-ja-pesquisados.json'
-          SERIES_PATH = REPO_ROOT / 'agencia' / 'axxa' / 'listas' / 'series-em-desenvolvimento.json'
-          SUGESTOES_ROOT = REPO_ROOT / 'SUGESTÕES DE TEMA'
-          CAIXA_SAIDA = REPO_ROOT / 'caixa-de-mensagens' / 'saida'
-          CAIXA_ENTRADA = REPO_ROOT / 'caixa-de-mensagens' / 'entrada'
-
-          NVIDIA_API_KEY = os.getenv('NVIDIA_API_KEY')
-          NVIDIA_BASE_URL = os.getenv('NVIDIA_BASE_URL', 'https://integrate.api.nvidia.com/v1')
-
-          # ---------- HELPERS ----------
-          def load_json(p):
-              with open(p, 'r', encoding='utf-8') as f:
-                  return json.load(f)
-
-          def save_json(p, data):
-              with open(p, 'w', encoding='utf-8') as f:
-                  json.dump(data, f, ensure_ascii=False, indent=2)
-
-          def now_iso():
-              return datetime.now(timezone(timedelta(hours=-3))).isoformat()
-
-          def now_stamp():
-              return datetime.now(timezone(timedelta(hours=-3))).strftime('%Y%m%d_%H%M')
-
-          def slugify_cat(cat):
-              return cat.lower().replace(' ', '-').replace('ã','a').replace('ç','c').replace('ó','o').replace('í','i').replace('ê','e').replace('ú','u')
-
-          # ---------- 1. HEALTH CHECK ----------
-          status = load_json(STATUS_PATH)
-          if status.get('status') != 'SAUDAVEL':
-              print(f"❌ Site não saudável: {status.get('status')}. Abortando.")
-              sys.exit(0)  # exit 0 para não falhar o workflow, apenas pular
-
-          print(f"✅ Health check OK: {status['status']} ({status['ultima_varredura']})")
-
-          # ---------- 2. LER LISTAS ----------
-          pot_data = load_json(POTENCIAIS_PATH)
-          ja_data = load_json(JA_PESQ_PATH)
-          series_data = load_json(SERIES_PATH)
-
-          temas_potenciais = pot_data.get('temas_potenciais', [])
-          temas_ja = ja_data.get('temas_ja_pesquisados', [])
-
-          # Lista negra: slugs com status final
-          blacklist = {t['slug'] for t in temas_ja if t.get('status') in ('concluido','bloqueado_sem_fontes','rejeitado_baixo_tom')}
-
-          # ---------- 3. FILTRAR CANDIDATOS ----------
-          candidatos = [
-              t for t in temas_potenciais
-              if t.get('prioridade') == 'ALTA'
-              and t.get('status') == 'pendente'
-              and t['slug'] not in blacklist
-          ]
-
-          if not candidatos:
-              print("📭 Nenhum candidato elegível (prioridade ALTA, pendente, fora da lista negra).")
-              sys.exit(0)
-
-          print(f"🔎 {len(candidatos)} candidatos elegíveis:")
-          for c in candidatos:
-              print(f"   - {c['slug']} ({c['categoria']})")
-
-          # ---------- 4. SCORING 0-100 ----------
-          for c in candidatos:
-              score = 0
-              score += 30  # mistério não resolvido (assumido ALTA)
-              score += 25  # fontes reais (assumido ≥3)
-              score += min(20, c.get('capitulos_estimados', 0) * 4)  # potencial série
-              score += 15  # tom sombrio intrínseco (assumido ALTA)
-              score += 10  # não reaproveitamento (fora da lista negra)
-              c['score'] = score
-
-          vencedor = max(candidatos, key=lambda x: x['score'])
-          print(f"🏆 Vencedor: {vencedor['slug']} (score {vencedor['score']})")
-
-          # ---------- 5. PESQUISA REAL VIA NVIDIA (se chave disponível) ----------
-          fontes_reais = []
-          if NVIDIA_API_KEY:
-              try:
-                  import aiohttp, asyncio
-
-                  async def buscar_nvidia(query, max_results=5):
-                      url = f"{NVIDIA_BASE_URL}/chat/completions"
-                      headers = {
-                          'Authorization': f'Bearer {NVIDIA_API_KEY}',
-                          'Content-Type': 'application/json'
-                      }
-                      # Usar modelo com busca (nemotron-3-ultra ou similar)
-                      payload = {
-                          "model": "nvidia/nemotron-3-ultra",
-                          "messages": [
-                              {"role": "system", "content": "Você é um pesquisador que retorna APENAS JSON válido com fontes reais. Formato: [{'titulo': '', 'url': '', 'trecho': '', 'data': ''}]"},
-                              {"role": "user", "content": f"Pesquise fontes reais, verificáveis, em português, sobre: {query}. Retorne até {max_results} fontes com título, URL, trecho relevante e data. Apenas JSON."}
-                          ],
-                          "temperature": 0.1,
-                          "max_tokens": 2000
-                      }
-                      async with aiohttp.ClientSession() as session:
-                          async with session.post(url, headers=headers, json=payload) as resp:
-                              if resp.status == 200:
-                                  data = await resp.json()
-                                  content = data['choices'][0]['message']['content']
-                                  try:
-                                      return json.loads(content)
-                                  except:
-                                      return []
-                              else:
-                                  print(f"⚠️ NVIDIA API erro {resp.status}: {await resp.text()}")
-                                  return []
-
-                  # Query baseada no tema
-                  query = f"{vencedor['titulo']} {vencedor.get('observacao','')} Brasil fontes reais"
-                  print(f"🔍 Consultando NVIDIA API para: {query}")
-                  resultados = asyncio.run(buscar_nvidia(query, max_results=5))
-
-                  for i, r in enumerate(resultados[:3], 1):
-                      fontes_reais.append({
-                          'numero': i,
-                          'titulo': r.get('titulo', f'Fonte {i}'),
-                          'url': r.get('url', ''),
-                          'trecho': r.get('trecho', ''),
-                          'data': r.get('data', '')
-                      })
-                  print(f"✅ {len(fontes_reais)} fontes reais obtidas via NVIDIA")
-              except Exception as e:
-                  print(f"⚠️ Erro na busca NVIDIA: {e}. Usando placeholders.")
-                  fontes_reais = []
-          else:
-              print("⚠️ NVIDIA_API_KEY não configurada. Usando placeholders.")
-
-          # Placeholders se não houve busca real
-          if not fontes_reais:
-              fontes_reais = [
-                  {'numero': 1, 'titulo': '[Fonte 1 - completar manualmente]', 'url': '', 'trecho': '', 'data': ''},
-                  {'numero': 2, 'titulo': '[Fonte 2 - completar manualmente]', 'url': '', 'trecho': '', 'data': ''},
-                  {'numero': 3, 'titulo': '[Fonte 3 - completar manualmente]', 'url': '', 'trecho': '', 'data': ''},
-              ]
-
-          # ---------- 6. GERAR RELATÓRIO BRUTO ----------
-          cat_slug = slugify_cat(vencedor['categoria'])
-          pasta_sugestoes = SUGESTOES_ROOT / cat_slug.upper()
-          pasta_sugestoes.mkdir(parents=True, exist_ok=True)
-
-          ts = now_stamp()
-          slug = vencedor['slug']
-          relatorio_path = pasta_sugestoes / f"{ts}_pesquisa_{slug}.md"
-
-          # Frontmatter YAML
-          fm = f"""---
-de: pesquisador
-data: {now_iso()}
-categoria: {cat_slug}
-tema: {vencedor['titulo']}
-status: nova-pesquisa
-fontes_reais: {'sim' if NVIDIA_API_KEY else 'placeholder'}
-total_fontes: {len(fontes_reais)}
-nivel_risco: baixo
----
-"""
-
-          # Fontes formatadas
-          fontes_md = ''
-          for f in fontes_reais:
-              if f['url']:
-                  fontes_md += f"{f['numero']}. [{f['titulo']}] — {f['url']} — {f['trecho'][:200]}\n"
-              else:
-                  fontes_md += f"{f['numero']}. {f['titulo']}\n"
-
-          # Padrões detectados (heurística simples)
-          padroes = []
-          obs = vencedor.get('observacao','').lower()
-          if any(k in obs for k in ['encerrad', 'arquivo sumid', 'silenci', 'acobertament']): padroes.append('Silêncio Oficial')
-          if any(k in obs for k in ['mort', 'desaparec', 'suicíd', 'encontrad mort']): padroes.append('Testemunha Desaparecida')
-          if any(k in obs for k in ['restrit', 'acesso negad', 'terras indígen', 'unidad conserv', 'propriedad privad']): padroes.append('Local Proibido')
-          if any(k in obs for k in ['antig', 'século', 'cronista', 'orrellana', 'acun', 'eco', 'repet']): padroes.append('Eco Temporal')
-          if any(k in obs for k in ['artefat', 'simbol', 'escrit', 'petroglif', 'geoglif', 'estrutur']): padroes.append('Artefato Anômalo')
-
-          relatorio_md = f"""{fm}
-# RELATÓRIO DE PESQUISA — {vencedor['titulo']}
-
-## Fato Central
-{vencedor.get('observacao', 'Pesquisa automática — completar com detalhes factuais.')}
-
-## Cronologia
-- [Data 1] — [Ocorrência 1]
-- [Data 2] — [Ocorrência 2]
-- [Data 3] — [Ocorrência 3]
-
-## Fontes Reais
-{fontes_md}
-
-## Lacuna / Mistério Não Resolvido
-[O que permanece sem explicação oficial. O ponto onde o medo começa.]
-
-## Potencial de Série
-- Capítulo 1: [Gancho inicial — o que chama a atenção]
-- Capítulo 2: [Desenvolvimento — aprofundamento do mistério]
-- Capítulo 3: [Clímax — revelação ou perigo real]
-- Capítulo 4: [Continuação — nova camada do mistério]
-- Capítulo 5: [Final — o que ainda está escondido]
-
-## Sugestão de Tom
-Relatório classificado vazado. Testemunha tremendo. Documento oficial com assinatura ilegível. Frio administrativo diante do inexplicável.
-
-## Padrões Detectados
-{', '.join(padroes) if padroes else 'Nenhum padrão claro detectado automaticamente.'}
-
-## Observações do Pesquisador
-Gerado automaticamente pelo ZAMBRIA Pesquisador Autônomo via GitHub Actions em {now_iso()}.
-Tema: {vencedor['slug']} | Score: {vencedor['score']} | Fontes: {'NVIDIA API' if NVIDIA_API_KEY else 'Placeholders (requer preenchimento manual)'}
-Conexão sugerida com séries ativas: ver series-em-desenvolvimento.json.
-"""
-
-          relatorio_path.write_text(relatorio_md, encoding='utf-8')
-          print(f"📄 Relatório bruto salvo: {relatorio_path}")
-
-          # ---------- 7. GERAR PAUTA PARA ESCRITOR (caixa-de-mensagens/saida) ----------
-          CAIXA_SAIDA.mkdir(parents=True, exist_ok=True)
-          pauta_path = CAIXA_SAIDA / f"{ts}_pesquisador_escritor_{slug}.md"
-
-          pauta_fm = f"""---
-de: pesquisador
-para: escritor
-data: {now_iso()}
-assunto: Pauta de pesquisa - {vencedor['titulo']}
-thread_id: pesquisa-{slug}-{ts[:8]}
-status: nova
-resposta_obrigatoria: sim
-prazo_resposta: {(datetime.now(timezone(timedelta(hours=-3))) + timedelta(hours=24)).isoformat()}
-serie: {slug}
-categoria: {cat_slug}
-fontes_reais: {'sim' if NVIDIA_API_KEY else 'placeholder'}
-total_capitulos_estimados: {vencedor.get('capitulos_estimados', 3)}
-nivel_risco: baixo
----
-"""
-
-          pauta_md = f"""{pauta_fm}
-# PAUTA DE PESQUISA — {vencedor['titulo']}
-
-## Fato Central
-{vencedor.get('observacao', 'Pesquisa automática — completar com detalhes factuais.')}
-
-## Cronologia
-- [Data 1] — [Ocorrência 1]
-- [Data 2] — [Ocorrência 2]
-- [Data 3] — [Ocorrência 3]
-
-## Fontes Reais
-{fontes_md}
-
-## Lacuna / Mistério Não Resolvido
-[O que permanece sem explicação oficial. O ponto onde o medo começa.]
-
-## Proposta de Estrutura da Série
-- Capítulo 1: [Gancho inicial — o que chama a atenção]
-- Capítulo 2: [Desenvolvimento — aprofundamento do mistério]
-- Capítulo 3: [Clímax — revelação ou perigo real]
-- Capítulo 4: [Continuação — nova camada do mistério]
-- Capítulo 5: [Final — o que ainda está escondido]
-
-## Sugestão de Tom
-Relatório classificado vazado. Testemunha tremendo. Documento oficial com assinatura ilegível. Frio administrativo diante do inexplicável.
-
-## Observações do Pesquisador
-Gerado automaticamente pelo ZAMBRIA Pesquisador Autônomo via GitHub Actions em {now_iso()}.
-Tema: {vencedor['slug']} | Score: {vencedor['score']} | Fontes: {'NVIDIA API' if NVIDIA_API_KEY else 'Placeholders (requer preenchimento manual)'}
-Padrões detectados: {', '.join(padroes) if padroes else 'Nenhum'}.
-"""
-
-          pauta_path.write_text(pauta_md, encoding='utf-8')
-          print(f"📤 Pauta para Escritor salva: {pauta_path}")
-
-          # ---------- 8. ATUALIZAR LISTAS JSON ----------
-          # 8.1 temas-potenciais.json
-          for t in temas_potenciais:
-              if t['slug'] == slug:
-                  t['status'] = 'em_execucao'
-                  t['observacao'] = f"Pesquisa iniciada automaticamente {ts}. Pauta entregue ao Escritor (thread_id: pesquisa-{slug}-{ts[:8]}). Padrões: {', '.join(padroes) if padroes else 'Nenhum'}."
-                  break
-          pot_data['ultima_atualizacao'] = now_iso()
-          save_json(POTENCIAIS_PATH, pot_data)
-
-          # 8.2 temas-ja-pesquisados.json
-          nova_entrada = {
-              "slug": slug,
-              "titulo": vencedor['titulo'],
-              "categoria": vencedor['categoria'],
-              "capitulos_publicados": 0,
-              "ultimo_capitulo": None,
-              "data_ultima_publicacao": None,
-              "status": "em_execucao",
-              "observacao": f"Pesquisa concluída e pauta entregue ao Escritor (pesquisa-{slug}-{ts[:8]}) em {now_iso()}. {len(fontes_reais)} fontes ({'NVIDIA API' if NVIDIA_API_KEY else 'placeholders'}). Padrões: {', '.join(padroes) if padroes else 'Nenhum'}. Aguardando escrita. Não repetir pesquisa."
-          }
-          temas_ja.append(nova_entrada)
-          ja_data['ultima_atualizacao'] = now_iso()
-          save_json(JA_PESQ_PATH, ja_data)
-
-          # 8.3 series-em-desenvolvimento.json
-          serie_existe = False
-          for s in series_data.get('series_em_desenvolvimento', []):
-              if s['slug'] == slug:
-                  s['status'] = 'ativa'
-                  s['ultima_atualizacao'] = now_iso()
-                  s['observacao'] = f"Pauta entregue ao Escritor. Aguardando escrita do capítulo 1. Thread: pesquisa-{slug}-{ts[:8]}"
-                  serie_existe = True
-                  break
-          if not serie_existe:
-              series_data.setdefault('series_em_desenvolvimento', []).append({
-                  "slug": slug,
-                  "titulo": vencedor['titulo'],
-                  "categoria": vencedor['categoria'],
-                  "capitulos_planejados": vencedor.get('capitulos_estimados', 3),
-                  "capitulos_publicados": 0,
-                  "proximo_capitulo": 1,
-                  "status": "ativa",
-                  "iniciado_em": ts[:8],
-                  "ultima_atualizacao": now_iso(),
-                  "fontes_principais": [f['titulo'] for f in fontes_reais if f['url']],
-                  "observacao": f"Pauta entregue ao Escritor. Aguardando escrita do capítulo 1. Thread: pesquisa-{slug}-{ts[:8]}"
-              })
-          # Remover de planejadas se estiver lá
-          if 'series_planejadas_proximas' in series_data:
-              series_data['series_planejadas_proximas'] = [s for s in series_data['series_planejadas_proximas'] if s != slug]
-          series_data['ultima_atualizacao'] = now_iso()
-          save_json(SERIES_PATH, series_data)
-
-          print("✅ Listas JSON atualizadas")
-
-          # ---------- 9. OUTPUT PARA PRÓXIMO STEP ----------
-          print(f"::set-output name=slug::{slug}")
-          print(f"::set-output name=relatorio::{relatorio_path}")
-          print(f"::set-output name=pauta::{pauta_path}")
-          print(f"::set-output name=padroes::{','.join(padroes)}")
-          PYEOF
-
-      # 10. Commit e Push se houver mudanças
-      - name: Commit e Push
+      - name: Sincronizar com main
         run: |
           git config user.name "ZAMBRIA Bot"
           git config user.email "zambria-bot@users.noreply.github.com"
+          git fetch origin main
+          git rebase origin/main
+
+      - name: Executar Pesquisador Autonomo
+        id: ciclo
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          NVIDIA_BASE_URL: ${{ secrets.NVIDIA_BASE_URL }}
+        run: |
+          python .github/scripts/pesquisador.py
+
+      - name: Criar branch e Pull Request
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cat pesquisador_outputs.json
+          SLUG=$(cat pesquisador_outputs.json | python -c "import json,sys; print(json.load(sys.stdin)['slug'])")
+          RELATORIO=$(cat pesquisador_outputs.json | python -c "import json,sys; print(json.load(sys.stdin)['relatorio'])")
+          PAUTA=$(cat pesquisador_outputs.json | python -c "import json,sys; print(json.load(sys.stdin)['pauta'])")
+          PADROES=$(cat pesquisador_outputs.json | python -c "import json,sys; print(json.load(sys.stdin)['padroes'])")
+          
+          TS=$(date -u +'%Y%m%d_%H%M%S')
+          BRANCH="pesquisador/${SLUG}-${TS}"
+          
+          git config user.name "ZAMBRIA Bot"
+          git config user.email "zambria-bot@users.noreply.github.com"
+          
+          git checkout -b "$BRANCH"
           git add -A
+          
           if git diff --cached --quiet; then
             echo "Nenhuma mudança para commitar"
-          else
-            git commit -m "🤖 Pesquisador Autônomo: novo relatório ${{ steps.ciclo.outputs.slug }} [auto]"
-            git push
-            echo "✅ Push realizado"
+            exit 0
           fi
+          
+          git commit -m "🤖 Pesquisador Autonomo: novo relatorio ${SLUG} [auto]"
+          git push origin "$BRANCH"
+          
+          gh pr create             --title "🤖 Pesquisador Autonomo: ${SLUG} (${TS})"             --body "## ZAMBRIA Pesquisador Autonomo - Novo Relatório
 
-      # 11. Resumo no log do Actions
-      - name: Resumo da execução
+**Tema**: ${SLUG}
+**Relatório**: ${RELATORIO}
+**Pauta**: ${PAUTA}
+**Padrões**: ${PADROES}
+**Horário**: $(date -u +'%Y-%m-%d %H:%M:%S UTC')
+
+Este PR contém:
+- Relatório de pesquisa bruto em SUGESTÕES DE TEMA/
+- Pauta para o Escritor em caixa-de-mensagens/saida/
+- Atualizações em 3 JSONs de controle:
+  - temas-potenciais.json
+  - temas-ja-pesquisados.json
+  - series-em-desenvolvimento.json
+
+Após merge, o ciclo do Escritor (Agente Unificado local) pegará a pauta em caixa-de-mensagens/saida/ e escreverá o capítulo."             --base main             --head "$BRANCH"
+          
+          echo "✅ PR criado com sucesso"
+
+      - name: Resumo da execucao
         if: always()
         run: |
-          echo "## 🤖 ZAMBRIA Pesquisador Autônomo - Execução Concluída" >> $GITHUB_STEP_SUMMARY
+          echo "## ZAMBRIA Pesquisador Autonomo - Execução Concluída" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "- **Tema**: ${{ steps.ciclo.outputs.slug }}" >> $GITHUB_STEP_SUMMARY
           echo "- **Relatório**: ${{ steps.ciclo.outputs.relatorio }}" >> $GITHUB_STEP_SUMMARY
