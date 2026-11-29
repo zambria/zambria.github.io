@@ -114,6 +114,39 @@
 <ul class="lista-topicos nivel-2" id="capitulos-projeto-blue-book-eua" style="display: none">
 <li><a href="posts/capitulo-1-projeto-blue-book-eua.html" class="ativo">Capítulo 1</a></li>
 </ul></li></ul></div>
+<!-- Categoria: O Arquiteto do Medo -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-arquiteto-do-medo" role="button" tabindex="0" aria-expanded="false">O Arquiteto do Medo</div>
+  <ul class="lista-topicos" id="lista-arquiteto-do-medo" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-algoritmo-da-memoria" role="button" tabindex="0" aria-expanded="false">Série O Algoritmo da Memória</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-algoritmo-da-memoria" style="display: none">
+        <li><a href="posts/capitulo-1-o-algoritmo-da-memoria.html">Capítulo 1</a></li>
+        <li><a href="posts/capitulo-2-o-algoritmo-da-memoria.html">Capítulo 2</a></li>
+        <li><a href="posts/capitulo-3-o-algoritmo-da-memoria.html">Capítulo 3</a></li>
+        <li><a href="posts/capitulo-4-o-algoritmo-da-memoria.html">Capítulo 4</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-ultima-estacao" role="button" tabindex="0" aria-expanded="false">Série A Última Estação</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-ultima-estacao" style="display: none">
+        <li><a href="posts/capitulo-1-a-ultima-estacao.html">Capítulo 1</a></li>
+        <li><a href="posts/capitulo-2-a-ultima-estacao.html">Capítulo 2</a></li>
+        <li><a href="posts/capitulo-3-a-ultima-estacao.html">Capítulo 3</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-homem-que-sonhava-numeros" role="button" tabindex="0" aria-expanded="false">Série O Homem que Sonhava Números</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-homem-que-sonhava-numeros" style="display: none">
+        <li><a href="posts/capitulo-1-o-homem-que-sonhava-numeros.html">Capítulo 1</a></li>
+        <li><a href="posts/capitulo-2-o-homem-que-sonhava-numeros.html">Capítulo 2</a></li>
+        <li><a href="posts/capitulo-3-o-homem-que-sonhava-numeros.html">Capítulo 3</a></li>
+        <li><a href="posts/capitulo-4-o-homem-que-sonhava-numeros.html">Capítulo 4</a></li>
+        <li><a href="posts/capitulo-5-o-homem-que-sonhava-numeros.html">Capítulo 5</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
 </aside>
 <main class="conteudo"><section class="hero"><h1>ZAMBRIA</h1><p class="hero-sub">O Insólito Presente - Estudos sobre fenômenos que ficam na fronteira entre o conhecido e o inexplicável.</p></section></main>
 </div>
@@ -241,6 +274,39 @@
     function fecharSerieBlueBook() { const ultimo = serieItensBlueBook.length - 1; serieItensBlueBook.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieListaBlueBook.style.display = 'none'; serieListaBlueBook.style.visibility = 'hidden'; serieItensBlueBook.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnBlueBook.setAttribute('aria-expanded', 'false'); }
     serieBtnBlueBook.addEventListener('click', () => { const aberto = serieListaBlueBook.style.display === 'block'; if (aberto) { fecharSerieBlueBook(); } else { abrirSerieBlueBook(); } });
     serieBtnBlueBook.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnBlueBook.click(); } });
+  }
+
+  /* Handler da série O Algoritmo da Memória */
+  const serieBtnOAlgoritmoDaMemoria = document.getElementById('serie-o-algoritmo-da-memoria');
+  const serieListaOAlgoritmoDaMemoria = document.getElementById('capitulos-o-algoritmo-da-memoria');
+  if (serieBtnOAlgoritmoDaMemoria && serieListaOAlgoritmoDaMemoria) {
+    const serieItensOAlgoritmoDaMemoria = Array.from(serieListaOAlgoritmoDaMemoria.querySelectorAll('li'));
+    function abrirSerieOAlgoritmoDaMemoria() { serieListaOAlgoritmoDaMemoria.style.display = 'block'; serieListaOAlgoritmoDaMemoria.style.visibility = 'visible'; void serieListaOAlgoritmoDaMemoria.offsetHeight; serieItensOAlgoritmoDaMemoria.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnOAlgoritmoDaMemoria.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieOAlgoritmoDaMemoria() { const ultimo = serieItensOAlgoritmoDaMemoria.length - 1; serieItensOAlgoritmoDaMemoria.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieListaOAlgoritmoDaMemoria.style.display = 'none'; serieListaOAlgoritmoDaMemoria.style.visibility = 'hidden'; serieItensOAlgoritmoDaMemoria.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnOAlgoritmoDaMemoria.setAttribute('aria-expanded', 'false'); }
+    serieBtnOAlgoritmoDaMemoria.addEventListener('click', () => { const aberto = serieListaOAlgoritmoDaMemoria.style.display === 'block'; if (aberto) { fecharSerieOAlgoritmoDaMemoria(); } else { abrirSerieOAlgoritmoDaMemoria(); } });
+    serieBtnOAlgoritmoDaMemoria.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnOAlgoritmoDaMemoria.click(); } });
+  }
+
+  /* Handler da série A Última Estação */
+  const serieBtnAUltimaEstacao = document.getElementById('serie-a-ultima-estacao');
+  const serieListaAUltimaEstacao = document.getElementById('capitulos-a-ultima-estacao');
+  if (serieBtnAUltimaEstacao && serieListaAUltimaEstacao) {
+    const serieItensAUltimaEstacao = Array.from(serieListaAUltimaEstacao.querySelectorAll('li'));
+    function abrirSerieAUltimaEstacao() { serieListaAUltimaEstacao.style.display = 'block'; serieListaAUltimaEstacao.style.visibility = 'visible'; void serieListaAUltimaEstacao.offsetHeight; serieItensAUltimaEstacao.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnAUltimaEstacao.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieAUltimaEstacao() { const ultimo = serieItensAUltimaEstacao.length - 1; serieItensAUltimaEstacao.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieListaAUltimaEstacao.style.display = 'none'; serieListaAUltimaEstacao.style.visibility = 'hidden'; serieItensAUltimaEstacao.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnAUltimaEstacao.setAttribute('aria-expanded', 'false'); }
+    serieBtnAUltimaEstacao.addEventListener('click', () => { const aberto = serieListaAUltimaEstacao.style.display === 'block'; if (aberto) { fecharSerieAUltimaEstacao(); } else { abrirSerieAUltimaEstacao(); } });
+    serieBtnAUltimaEstacao.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnAUltimaEstacao.click(); } });
+  }
+
+  /* Handler da série O Homem que Sonhava Números */
+  const serieBtnOHomemQueSonhavaNumeros = document.getElementById('serie-o-homem-que-sonhava-numeros');
+  const serieListaOHomemQueSonhavaNumeros = document.getElementById('capitulos-o-homem-que-sonhava-numeros');
+  if (serieBtnOHomemQueSonhavaNumeros && serieListaOHomemQueSonhavaNumeros) {
+    const serieItensOHomemQueSonhavaNumeros = Array.from(serieListaOHomemQueSonhavaNumeros.querySelectorAll('li'));
+    function abrirSerieOHomemQueSonhavaNumeros() { serieListaOHomemQueSonhavaNumeros.style.display = 'block'; serieListaOHomemQueSonhavaNumeros.style.visibility = 'visible'; void serieListaOHomemQueSonhavaNumeros.offsetHeight; serieItensOHomemQueSonhavaNumeros.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnOHomemQueSonhavaNumeros.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieOHomemQueSonhavaNumeros() { const ultimo = serieItensOHomemQueSonhavaNumeros.length - 1; serieItensOHomemQueSonhavaNumeros.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieListaOHomemQueSonhavaNumeros.style.display = 'none'; serieListaOHomemQueSonhavaNumeros.style.visibility = 'hidden'; serieItensOHomemQueSonhavaNumeros.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnOHomemQueSonhavaNumeros.setAttribute('aria-expanded', 'false'); }
+    serieBtnOHomemQueSonhavaNumeros.addEventListener('click', () => { const aberto = serieListaOHomemQueSonhavaNumeros.style.display === 'block'; if (aberto) { fecharSerieOHomemQueSonhavaNumeros(); } else { abrirSerieOHomemQueSonhavaNumeros(); } });
+    serieBtnOHomemQueSonhavaNumeros.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnOHomemQueSonhavaNumeros.click(); } });
   }
 
   /* === TOGGLE SIDEBAR + CATEGORIAS (primeiro nível) === */
