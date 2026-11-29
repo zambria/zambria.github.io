@@ -86,9 +86,15 @@ C:\USUARIO\ZAMBRIA.GITHUB.IO\
 │   │   ├── prompt-axxa.md  
 │   │   ├── prompt-escritor.md  
 │   │   └── prompt-intel-web-security.md  
-│   └── ESPECIFICACAO.md                 ← Protocolo formal (frontmatter, thread_id, TTL)  
+│   └── ESPECIFICACAO.md                 ← Protocolo formal (frontmatter, thread_id, TTL)
 │
-├── review\ficcoes\                      ← ARQUIVO ANTIGO (IGNORADO - zero reaproveitamento)  
+├── HISTÓRIAS ORIGINAIS\                ← NOVA PASTA DE ENTRADA (outro agent deposita aqui)
+│   ├── o-algoritmo-da-memoria/          ← Séries com capítulos depositados pelo outro agent
+│   ├── a-ultima-estacao/
+│   ├── o-homem-que-sonhava-numeros/
+│   └── [novas-series]/
+│
+├── review\ficcoes\                      ← ARQUIVO ANTIGO (IGNORADO - zero reaproveitamento)
 │   └── *.md                             ← NÃO USAR sob hipótese alguma  
 │
 ├── sinais\                              ← LEGADO (será removido)  
@@ -177,6 +183,17 @@ Você é a autoridade máxima sobre o site ZAMBRIA. Único agente autorizado a e
 **Passo 0 — Health check:** ler `status-site.json` antes de qualquer ação.
 
 **Passo 0.5 — Asserção de Integridade:** confirmar que `index.html` termina com `</html>`; confirmar que nenhum ficheiro em `posts/` contém `href="posts/"`. Se violado: registar anomalia em `caixa-de-mensagens/entrada/` e reparar apenas a quebra estrutural (nunca conteúdo).
+
+**Passo 0.6 — Verificação de HISTÓRIAS ORIGINAIS:** ler `C:\USUARIO\ZAMBRIA.GITHUB.IO\HISTÓRIAS ORIGINAIS\` e suas subpastas. Para cada história encontrada:
+- Ler o arquivo de metadados (se existir `meta.json` ou frontmatter YAML no primeiro capítulo).
+- Validar: título, slug da série, número do capítulo, total de capítulos, categoria, fontes reais, tom sombrio, ≥20.000 caracteres de texto puro.
+- Criar `posts/capitulo-X-[slug].html` com a estrutura padrão do site (sidebar idêntica, handler JS dedicado, btnVoltar, nav-capitulos).
+- Atualizar `index.html`: adicionar categoria/sub-série na sidebar + handler JS dedicado se a série ainda não existir.
+- Fazer `git add`, `commit`, `push` para publicar.
+- Atualizar `agencia/axxa/listas/series-em-desenvolvimento.json` com a nova série e progresso.
+- Atualizar `agencia/axxa/listas/temas-ja-pesquisados.json` marcando como concluído.
+- Atualizar `agencia/integracao/status-site.json`.
+- Mover a história processada para `HISTÓRIAS ORIGINAIS/_processado/` (não apagar).
 
 **Passo 1 — Pesquisa e escrita (via Faceta Criador):** escolher tema de `temas-potenciais.json`, depositar solicitação em `caixa-de-mensagens/entrada/` para a Faceta Criador.
 
