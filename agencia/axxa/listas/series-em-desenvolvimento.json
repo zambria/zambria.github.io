@@ -1,0 +1,308 @@
+{
+  "series_em_desenvolvimento": [
+    {
+      "slug": "operacao-prato",
+      "titulo": "Operacao Prato",
+      "categoria": "Ufologia Militar Brasileira",
+      "capitulos_planejados": 13,
+      "capitulos_publicados": 6,
+      "proximo_capitulo": 7,
+      "status": "ativo",
+      "iniciado_em": "2026-11-24",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "Arquivo Nacional BR (ARX.0.0.184)",
+        "Entrevista Capitao Hollanda",
+        "Relatorio Medico-Psiquiatrico",
+        "Fotos REG 075/076",
+        "Documento DOW-UAP-D172"
+      ],
+      "observacao": "Capitulo 6 publicado: Documentos FAB Desclassificados. Proximo: capitulo 7 - documentos CIA e envolvimento americano no acobertamento."
+    },
+    {
+      "slug": "continentes-perdidos",
+      "titulo": "Continentes Perdidos / Atlantis",
+      "categoria": "Arqueologia Proibida / Mitologia",
+      "capitulos_planejados": 8,
+      "capitulos_publicados": 3,
+      "proximo_capitulo": 4,
+      "status": "ativo",
+      "iniciado_em": "2026-11-24",
+      "ultima_atualizacao": "2026-11-24",
+      "fontes_principais": [
+        "Platao (Timeu e Critias)",
+        "Geologia: Meltwater Pulses",
+        "Lemuria: Sclater, Sangam",
+        "Evidencias submarinas: Bimini, Yonaguni"
+      ],
+      "observacao": "Continuar do capitulo 4. Foco em evidencias fisicas vs mitologia. Lemuria, Mu, conexoes globais."
+    },
+    {
+      "slug": "arquivo-inga",
+      "titulo": "Arquivo Inga - Pedra do Inga e a Escrita Desconhecida",
+      "categoria": "Arqueologia Proibida",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 1,
+      "proximo_capitulo": 2,
+      "status": "ativo",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "IPHAN - tombamento Monumento Nacional (30/11/1944)",
+        "Revista APMED (ISSN 2965-4262)",
+        "Pesquisa de Gabriele Baraldi (497 sinais, hitita)",
+        "Padre Inácio Rolim (teoria fenícia, século XIX)"
+      ],
+      "observacao": "Capitulo 1 publicado: A Parede que Nao Fala. Proximo: capitulo 2 - Padre Inacio Rolim e letras fenícias."
+    },
+    {
+      "slug": "mapinguari",
+      "titulo": "Mapinguari - Besta da Amazonia",
+      "categoria": "Criptozoologia",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 2,
+      "proximo_capitulo": 3,
+      "status": "ativo",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "Oren, David C. - Xenarthrans.org",
+        "Oren, David C. - Goeldiana Zoologia (1993)",
+        "DAP/IPHAN - Mapinguari",
+        "ICF Amazônia - Lenda do Mapinguari",
+        "Cryptid Archives - David Oren"
+      ],
+      "observacao": "Capitulos 1 e 2 publicados (2026-11-29). Proximo: capitulo 3 - A preguiça que não deveria estar viva."
+    },
+    {
+      "slug": "civilizacao-amazonica-pre-colombiana",
+      "titulo": "Civilizacoes Amazonicas Pre-Colombianas",
+      "categoria": "Arqueologia Proibida",
+      "capitulos_planejados": 6,
+      "capitulos_publicados": 1,
+      "proximo_capitulo": 2,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "Revista Amazonia - LiDAR, 8-10 milhoes de habitantes pre-1500",
+        "Veja / Abril - Projeto Amazonia Revelada, 955 estradas no Acre",
+        "O Antagonista - Povo Upano, 2.000 anos, 10-30 mil habitantes",
+        "pt.wikipedia.org - Arqueologia amazonica, Stéphen Rostain, 30 mil pessoas ha 2.500 anos",
+        "PNAS / Science - 450+ geoglifos no Acre, 20.000+ terraplanagens"
+      ],
+      "observacao": "Capitulo 1 publicado: A Floresta que Engoliu Cidades (2026-11-29). Proximo: capitulo 2 - LiDAR, Xingu, Upano, povo Upano."
+    },
+    {
+      "slug": "geoglifos-amazonia",
+      "titulo": "Geoglifos da Amazonia",
+      "categoria": "Arqueologia Proibida",
+      "capitulos_planejados": 5,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "Nature - 20.000+ terraplanagens pre-coloniais (29/07/2026)",
+        "Science - Peripato et al. (06/10/2023)",
+        "PNAS - 450+ geoglifos no Acre (2017)",
+        "UNESCO - Geoglyphs of Acre (tentative list)",
+        "Revista Pesquisa FAPESP - Denise Schaan / Alceu Ranzi"
+      ],
+      "observacao": "Pauta entregue ao Escritor. Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA. Aguardando escrita do capítulo 1."
+    },
+    {
+      "slug": "evento-tunguska-1908",
+      "titulo": "Evento Tunguska 1908",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 5,
+      "capitulos_publicados": 1,
+      "proximo_capitulo": 2,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "G1 - Ronaldo Rogério de Freitas Mourão (15/07/2008)",
+        "Wikipedia - Tunguska event",
+        "Olhar Digital (27/06/2025)"
+      ],
+      "observacao": "Capitulo 1 publicado: A Manha em que a Taiga Explodiu (2026-11-29). Proximo: capitulo 2 - Kulik e as expedições."
+    },
+    {
+      "slug": "projeto-blue-book-eua",
+      "titulo": "Projeto Blue Book - Arquivo Secreto da USAF",
+      "categoria": "Ufologia Internacional",
+      "capitulos_planejados": 6,
+      "capitulos_publicados": 1,
+      "proximo_capitulo": 2,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "Arquivos Nacionais dos EUA (NARA) - registros desclassificados, microfilme T-1206",
+        "Relatório Condon - Universidade do Colorado (abril 1968)",
+        "Academia Nacional de Ciências - revisão (08/01/1969)",
+        "Fact Sheet USAF - Projeto Blue Book",
+        "FBI Vault - arquivos Projeto Blue Book"
+      ],
+      "observacao": "Capítulo 1 publicado: O Arquivo que o Governo Fechou (2026-11-29). Próximo: capítulo 2 - Wright-Patterson e os 701 não resolvidos."
+    },
+    {
+      "slug": "luzes-hessdalen",
+      "titulo": "Luzes de Hessdalen - Vale de Holtalen, Noruega",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 1,
+      "proximo_capitulo": 2,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "Project Hessdalen - hessdalen.org/about (Erling P. Strand)",
+        "Wikipedia EN - Hessdalen lights",
+        "JSE - Teodorani (2004), 18(2):217-251",
+        "JSE - Paiva & Taft (2011), 25(2):265-271",
+        "CNN Brasil / IFLScience - bateria natural do vale"
+      ],
+      "observacao": "Capitulo 1 publicado: O Vale que Acende (2026-11-29). Proximo: capitulo 2 - A caçada instrumentada."
+    },
+    {
+      "slug": "hum-taos",
+      "titulo": "Hum de Taos e Zumbidos Globais",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 5,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "Los Angeles Times - 01/09/1993",
+        "Acoustical Society of America - Echoes, outono 1995 (Mullins & Kelly)",
+        "Chicago Tribune - 26/12/1993",
+        "Factum Obscura - The Global Hum",
+        "Orlando Sentinel - 10/07/1993"
+      ],
+      "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_1800_pesquisador_escritor_hum-taos.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "sinais-wow-e-radioastronomia",
+      "titulo": "Sinal Wow! - O Sinal de Radio de 1977",
+      "categoria": "Ufologia Internacional",
+      "capitulos_planejados": 5,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "Wikipedia EN - Wow! signal",
+        "Ohio State University Radio Observatory - bigear.org/wow.htm",
+        "BBC News Mundo - 16/08/2017",
+        "Space.com - hipotese do cometa 266P/Christensen rejeitada por Ehman",
+        "arXiv 2408.08513 - reanalise de 2024"
+      ],
+      "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_1815_pesquisador_escritor_sinal-wow.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "assombracao-documentada-casos-policiais",
+      "titulo": "Assombracao Documentada - Casos Policiais e Periciais",
+      "categoria": "Sobrenatural Documentado",
+      "capitulos_planejados": 5,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "Enfield poltergeist - 284 Green Street, Londres, 1977-1979 (Wikipedia, IOPAR)",
+        "WPC Carolyn Heeps - depoimento assinado para Maurice Grosse (SPR), 1977",
+        "Rosenheim poltergeist - escritorio de Sigmund Adam, Konigstrasse 13, Baviera, outono 1967 (Wikipedia, Monstropedia)",
+        "Fisicos Friedbert Karger e Gerhard Zicha (Instituto Max Planck) - relatorio: efeito nao explicavel pela fisica existente",
+        "Castelinho da Rua Apa - Sao Paulo, 12/05/1937, triplo homicidio nao esclarecido, inquérito policial inconcluso (Atlas Obscura)"
+      ],
+      "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_1830_pesquisador_escritor_assombracao-documentada-casos-policiais.md). Relatorio bruto em SUGESTOES DE TEMA / SOBRENATURAL. Padroes: Silencio Oficial, Testemunha Oficial, Eco Temporal. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+      },
+      {
+      "slug": "projeto-montauk",
+      "titulo": "Projeto Montauk",
+      "categoria": "Conspiracos Historicas",
+      "capitulos_planejados": 5,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "Wikipedia EN - Montauk Air Force Station (base real 1942-1981, Camp Hero State Park)",
+        "Radomes.org - Montauk AFS History (SAGE AN/FPS-35, 733o Radar Squadron, inativacao 1981)",
+        "Nichols & Moon - The Montauk Project: Experiments in Time (Sky Books, 1992)",
+        "pt.wikipedia.org - Projeto Montauk (alegacoes, falta de evidencias)",
+        "National Security Archive GWU - MKUltra documentos, Comite Church 1975",
+        "Aventuras na Historia - Montauk e Stranger Things, necao militar"
+      ],
+      "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_1745_pesquisador_escritor_projeto-montauk.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES. Aguardando escrita do capitulo 1. Serie nova na categoria conspiracos."
+      },
+      {
+        "slug": "ferramentas-impossiveis-ooparts",
+        "titulo": "OOPArts - Ferramentas Impossiveis em Rochas Antigas",
+        "categoria": "Arqueologia Proibida",
+        "capitulos_planejados": 5,
+        "capitulos_publicados": 0,
+        "proximo_capitulo": 1,
+        "status": "ativa",
+        "iniciado_em": "2026-11-29",
+        "ultima_atualizacao": "2026-11-29",
+        "fontes_principais": [
+          "Edgepedia - London Hammer (Texas, 1934/1936, rocha Cretacea ~110-115 Ma)",
+          "Wikipedia EN - Klerksdorp sphere (Ottosdal, Africa do Sul, pirofílita 2.8-3 Bi anos)",
+          "Edgepedia - Baghdad Battery (Khujut Rabu, Iraque, 1936, perdido no saque de 2003)",
+          "Wikipedia EN - Antikythera mechanism (naufrágio de Antikythera, 1901, seculo II a.C.)"
+        ],
+        "observacao": "Serie nova em arqueologia-proibida. Pauta entregue ao Escritor em 2026-11-29 (20261129_1900_pesquisador_escritor_ferramentas-impossiveis-ooparts.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA. Aguardando escrita do capitulo 1."
+      },
+      {
+        "slug": "pinturas-astronautas-arte-antiga",
+        "titulo": "Pinturas com Astronautas - Discos Voadores na Arte Antiga",
+        "categoria": "Arte Antiga Anomala",
+        "capitulos_planejados": 4,
+        "capitulos_publicados": 0,
+        "proximo_capitulo": 1,
+        "status": "ativa",
+        "iniciado_em": "2026-11-29",
+        "ultima_atualizacao": "2026-11-29",
+        "fontes_principais": [
+          "Afresco da Crucificacao - Mosteiro Visoki Decani (Kosovo/Servia, c. 1350)",
+          "Madonna com Sao Giovannino - Palazzo Vecchio, Florenca (seculo XV, Colecao Loeser)",
+          "UNESCO - Rock Drawings in Valcamonica (inscricao 1979, primeiro sitio italiano)",
+          "Ancient Nerds - Flying Discs in European Religious Art (analise critica paleocontato)"
+        ],
+        "observacao": "Nova categoria no site (Arte Antiga Anomala). Pauta entregue ao Escritor em 2026-11-29. Relatorio bruto em SUGESTOES DE TEMA / ARTE-ANTIGA-ANOMALA. Aguardando escrita do capitulo 1. Serie nova na categoria arte-antiga-anomala."
+      },
+      {
+        "slug": "chupa-chupa-colares",
+        "titulo": "Chupa-Chupa - Ataques de Luz em Colares, Para",
+        "categoria": "Ufologia Brasileira",
+        "capitulos_planejados": 4,
+        "capitulos_publicados": 0,
+        "proximo_capitulo": 1,
+        "status": "ativa",
+        "iniciado_em": "2026-11-29",
+        "ultima_atualizacao": "2026-11-29",
+        "fontes_principais": [
+          "Arquivo Nacional BR (ARX.0.0.184) - Registro de Observacoes I COMAR, setembro de 1977 a novembro de 1978",
+          "Depoimento Dra. Wellaide Cecim Carvalho - Linha Direta Misterio (TV Globo, 25/08/2005)",
+          "Entrevista Capitao Uyrange Hollanda - Revista UFO (edicoes 54/55, 1997)",
+          "Relatorio militar - ataque a Claudomira Rodrigues da Paixao (18/10/1977), Internet Archive"
+        ],
+        "observacao": "Serie nova em ufologia brasileira (fenomeno chupa-chupa, Colares/Para, 1977). Pauta entregue ao Escritor em 2026-11-29 (20261129_1830_pesquisador_escritor_chupa-chupa-colares.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. 6 fontes reais. Conexao Eco Temporal com serie Operacao Prato. Aguardando escrita do capitulo 1."
+      }
+    ],
+      "series_planejadas_proximas": [
+    "varginha-1996",
+    "civilizacao-amazonica-pre-colombiana"
+  ],
+  "ultima_atualizacao": "2026-11-29T19:00:00-02:00",
+  "versao": 1
+}

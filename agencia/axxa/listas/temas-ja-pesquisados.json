@@ -1,0 +1,158 @@
+{
+  "temas_ja_pesquisados": [
+    {
+      "slug": "operacao-prato",
+      "titulo": "Operação Prato",
+      "categoria": "Ufologia Militar Brasileira",
+      "capitulos_publicados": 6,
+      "ultimo_capitulo": 6,
+      "data_ultima_publicacao": "2026-11-29",
+      "status": "ativo",
+      "observacao": "Série principal — capítulos 1-5 publicados. Capítulo 6: Varginha 1996 adicionado. Fim prematuro da operação, morte do Capitão Hollanda, solicitação DIA/EUA 2008-2009, documento DOW-UAP-D172."
+    },
+    {
+      "slug": "continentes-perdidos",
+      "titulo": "Continentes Perdidos / Atlântida",
+      "categoria": "Arqueologia Proibida / Mitologia",
+      "capitulos_publicados": 3,
+      "ultimo_capitulo": 3,
+      "data_ultima_publicacao": "2026-11-24",
+      "status": "ativo",
+      "observacao": "Série secundária — continuar do capítulo 4 em diante. Cap 1: Atlântida, Cap 2: Lemúria, Cap 3: Conexões e Legado."
+    },
+    {
+      "slug": "arquivo-inga",
+      "titulo": "Arquivo Inga - Pedra do Inga e a Escrita Desconhecida",
+      "categoria": "Arqueologia Proibida",
+      "capitulos_publicados": 1,
+      "ultimo_capitulo": 1,
+      "data_ultima_publicacao": "2026-11-29",
+      "status": "ativo",
+      "observacao": "Capitulo 1 publicado: A Parede que Nao Fala. Proximo: capitulo 2 - Padre Inacio Rolim e letras fenícias."
+    },
+    {
+      "slug": "mapinguari",
+      "titulo": "Mapinguari - Besta da Amazonia",
+      "categoria": "Criptozoologia",
+      "capitulos_publicados": 2,
+      "ultimo_capitulo": 2,
+      "data_ultima_publicacao": "2026-11-29",
+      "status": "ativo",
+      "observacao": "Capitulos 1 e 2 publicados: Os Depoimentos do Tapajos e Os Sete Caçadores. Proximo: capitulo 3 - A preguiça que não deveria estar viva."
+    },
+    {
+      "slug": "civilizacao-amazonica-pre-colombiana",
+      "titulo": "Civilizacoes Amazonicas Pre-Colombianas",
+      "categoria": "Arqueologia Proibida",
+      "capitulos_publicados": 1,
+      "ultimo_capitulo": 1,
+      "data_ultima_publicacao": "2026-11-29",
+      "status": "ativo",
+      "observacao": "Capitulo 1 publicado: A Floresta que Engoliu Cidades. Proximo: capitulo 2 - LiDAR, Xingu, Upano. Pauta entregue em 2026-11-29, escrita concluida e publicada no mesmo dia."
+    },
+    {
+      "slug": "evento-tunguska-1908",
+      "titulo": "Evento Tunguska 1908",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 1,
+      "ultimo_capitulo": 1,
+      "data_ultima_publicacao": "2026-11-29",
+      "status": "ativo",
+      "observacao": "Capitulo 1 publicado: A Manha em que a Taiga Explodiu. Proximo: capitulo 2 - Kulik e as expedições."
+    },
+    {
+      "slug": "projeto-blue-book-eua",
+      "titulo": "Projeto Blue Book - Arquivo Secreto da Força Aérea dos EUA",
+      "categoria": "Ufologia Internacional",
+      "capitulos_publicados": 1,
+      "ultimo_capitulo": 1,
+      "data_ultima_publicacao": "2026-11-29",
+      "status": "ativo",
+      "observacao": "Capítulo 1 publicado: O Arquivo que o Governo Fechou. Próximo: capítulo 2 - Wright-Patterson e os 701 não resolvidos."
+    },
+    {
+      "slug": "luzes-hessdalen",
+      "titulo": "Luzes de Hessdalen",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 1,
+      "ultimo_capitulo": 1,
+      "data_ultima_publicacao": "2026-11-29",
+      "status": "ativo",
+      "observacao": "Capitulo 1 publicado: O Vale que Acende. Proximo: capitulo 2 - A caçada instrumentada."
+    },
+    {
+      "slug": "hum-taos",
+      "titulo": "Hum de Taos e Zumbidos Globais",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_1800_pesquisador_escritor_hum-taos.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. 5 fontes reais (Los Angeles Times 1993, Acoustical Society of America Echoes 1995 Mullins & Kelly, Chicago Tribune 1993, Factum Obscura, Orlando Sentinel 1993). Padroes detectados: Silencio Oficial, Eco Temporal, Local Proibido. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "sinais-wow-e-radioastronomia",
+      "titulo": "Sinal Wow! - O Sinal de Radio de 1977",
+      "categoria": "Ufologia Internacional / Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_1815_pesquisador_escritor_sinal-wow.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. 6 fontes reais (Wikipedia EN, bigear.org OSU, BBC News Mundo, Smithsonian Air & Space, Space.com, arXiv 2408.08513). Sinal detectado uma vez, nunca repetido, origem nao determinada. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "assombracao-documentada-casos-policiais",
+      "titulo": "Assombracao Documentada - Casos Policiais e Periciais",
+      "categoria": "Sobrenatural Documentado",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_1830_pesquisador_escritor_assombracao-documentada-casos-policiais.md). Relatorio bruto em SUGESTOES DE TEMA / SOBRENATURAL. Padroes: Silencio Oficial, Testemunha Oficial, Eco Temporal. Aguardando escrita. Nao repetir pesquisa."
+      },
+      {
+      "slug": "projeto-montauk",
+      "titulo": "Projeto Montauk - Controle Mental e Viagem no Tempo",
+      "categoria": "Conspiracos Historicas",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_1745_pesquisador_escritor_projeto-montauk.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES. 6 fontes reais (base Camp Hero/Montauk AFS documentada, livro Nichols & Moon 1992, MKUltra/Comite Church). Padroes: Silencio Oficial, Local Proibido, Eco Temporal (Experimento Filadelfia). Aguardando escrita. Nao repetir pesquisa."
+      },
+      {
+        "slug": "ferramentas-impossiveis-ooparts",
+        "titulo": "OOPArts - Ferramentas Impossiveis em Rochas Antigas",
+        "categoria": "Arqueologia Proibida",
+        "capitulos_publicados": 0,
+        "ultimo_capitulo": null,
+        "data_ultima_publicacao": null,
+        "status": "aguardando_escritor",
+        "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_1900_pesquisador_escritor_ferramentas-impossiveis-ooparts.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA. 4 fontes reais (London Hammer, Esferas de Klerksdorp, Bateria de Bagdade, Mecanismo de Antikythera). Padroes: Eco Temporal, Artefato Anomalo. Objetos fora do tempo; tecnologia perdida ou datacao errada? Aguardando escrita. Nao repetir pesquisa."
+      },
+      {
+        "slug": "pinturas-astronautas-arte-antiga",
+        "titulo": "Pinturas com Astronautas - Discos Voadores na Arte Antiga",
+        "categoria": "Arte Antiga Anomala",
+        "capitulos_publicados": 0,
+        "ultimo_capitulo": null,
+        "data_ultima_publicacao": null,
+        "status": "aguardando_escritor",
+        "observacao": "Nova categoria no site (Arte Antiga Anomala): zero capitulos publicados. Pauta entregue ao Escritor em 2026-11-29 (20261129_1815_pesquisador_escritor_pinturas-astronautas-arte-antiga.md). Relatorio bruto em SUGESTOES DE TEMA / ARTE-ANTIGA-ANOMALA. 4 fontes reais (afresco Visoki Decani c. 1350, Madonna com Sao Giovannino Palazzo Vecchio seculo XV, petroglifos Val Camonica UNESCO 1979, analises ceticas de paleocontato). Padroes: Eco Temporal, Artefato Anomala, Silencio Oficial. Aguardando escrita. Nao repetir pesquisa."
+      },
+      {
+        "slug": "chupa-chupa-colares",
+        "titulo": "O Fenomeno Chupa-Chupa: Ataques de Luz em Colares, Para (1977)",
+        "categoria": "Ufologia Brasileira",
+        "capitulos_publicados": 0,
+        "ultimo_capitulo": null,
+        "data_ultima_publicacao": null,
+        "status": "aguardando_escritor",
+        "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_1830_pesquisador_escritor_chupa-chupa-colares.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261129_1830_pesquisa_chupa-chupa-colares.md. Seis fontes reais (Arquivo Nacional BR ARX.0.0.184 - Registro de Observacoes I COMAR; BBC News Brasil - ataques de setembro de 1977 e depoimento Wellaide Cecim ao Linha Direta 25/08/2005; UFO.com.br - medico Wellaide Cecim e sintomas das vitimas; Catve.com - entrevista Hollanda Revista UFO 1997 e morte 02/10/1997; Portal Vigilia - comando de setembro de 1977 a dezembro de 1978, suicidio e laudo IML; Internet Archive - relatorios militares e ataque a Claudomira Rodrigues da Paixao em 18/10/1977). Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal (conexao com serie Operacao Prato). Aguardando escrita. Nao repetir pesquisa."
+      }
+    ],
+      "series_concluidas_ou_abandonadas": [],
+      "temas_rejeitados_insuficiente_conteudo": [],
+  "ultima_atualizacao": "2026-11-29T19:30:00-02:00",
+  "versao": 1
+}
