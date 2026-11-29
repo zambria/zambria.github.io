@@ -191,6 +191,17 @@
     serieBtnMapinguari.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnMapinguari.click(); } });
   }
 
+  /* Handler da série Evento Tunguska 1908 */
+  const serieBtnEventoTunguska = document.getElementById('serie-evento-tunguska-1908');
+  const serieListaEventoTunguska = document.getElementById('capitulos-evento-tunguska-1908');
+  if (serieBtnEventoTunguska && serieListaEventoTunguska) {
+    const serieItensEventoTunguska = Array.from(serieListaEventoTunguska.querySelectorAll('li'));
+    function abrirSerieEventoTungusca() { serieListaEventoTunguska.style.display = 'block'; serieListaEventoTunguska.style.visibility = 'visible'; void serieListaEventoTunguska.offsetHeight; serieItensEventoTunguska.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnEventoTunguska.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieEventoTunguska() { const ultimo = serieItensEventoTunguska.length - 1; serieItensEventoTunguska.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieListaEventoTunguska.style.display = 'none'; serieListaEventoTunguska.style.visibility = 'hidden'; serieItensEventoTunguska.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnEventoTunguska.setAttribute('aria-expanded', 'false'); }
+    serieBtnEventoTunguska.addEventListener('click', () => { const aberto = serieListaEventoTunguska.style.display === 'block'; if (aberto) { fecharSerieEventoTunguska(); } else { abrirSerieEventoTungusca(); } });
+    serieBtnEventoTunguska.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnEventoTunguska.click(); } });
+  }
+
   /* === TOGGLE SIDEBAR + CATEGORIAS (primeiro nível) === */
   const btn = document.getElementById('btnToggleSidebar');
   const shell = document.querySelector('.site-shell');
