@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Operação Prato — Capítulo 6 — Varginha 1996 — A Creature da Madrugada</title>
+  <title>Varginha 1996 — Capítulo 1 — A Creature da Madrugada</title>
   <link rel="stylesheet" href="../style.css">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4937131805632227" crossorigin="anonymous"></script>
   <style>
@@ -104,6 +104,18 @@
         <div class="site-title">ZAMBRIA</div>
         <div class="site-subtitle">O Insólito Presente</div>
       </div>
+      <!-- Categoria: Varginha 1996 -->
+      <div class="categoria-grupo">
+        <div class="categoria-titulo" id="categoria-varginha-1996" role="button" tabindex="0" aria-expanded="false">Varginha 1996</div>
+        <ul class="lista-topicos" id="lista-varginha-1996" style="display: none">
+          <li>
+            <div class="categoria-titulo nivel-2" id="serie-varginha-1996" role="button" tabindex="0" aria-expanded="false">Série Varginha 1996</div>
+            <ul class="lista-topicos nivel-2" id="capitulos-varginha-1996" style="display: none">
+              <li><a href="capitulo-1-varginha-1996.html" class="ativo">Capítulo 1</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
       <!-- Categoria: Operação Prato -->
       <div class="categoria-grupo">
         <div class="categoria-titulo" id="categoria-operacao-prato" role="button" tabindex="0" aria-expanded="false">Operação Prato</div>
@@ -116,7 +128,6 @@
               <li><a href="capitulo-3-operacao-prato.html">Capítulo 3</a></li>
               <li><a href="capitulo-4-operacao-prato.html">Capítulo 4</a></li>
               <li><a href="capitulo-5-operacao-prato.html">Capítulo 5</a></li>
-              <li><a href="capitulo-6-operacao-prato.html" class="ativo">Capítulo 6</a></li>
             </ul>
           </li>
         </ul>
@@ -141,13 +152,13 @@
     <main class="conteudo">
       <article class="post">
         <div class="post-meta">
-          <span class="categoria">Operação Prato</span>
-          <span>Capítulo 6 de 6</span>
+          <span class="categoria">Varginha 1996</span>
+          <span>Capítulo 1 de 6</span>
           <span>1996 — Varginha, MG</span>
         </div>
 
-        <h1>Operação Prato — Capítulo 6</h1>
-        <h2>Varginha 1996 — A Creature da Madrugada</h2>
+        <h1>Varginha 1996 — Capítulo 1</h1>
+        <h2>A Creature da Madrugada</h2>
 
         <div class="texto">
 
@@ -179,7 +190,7 @@
               <div class="fonte-item"><span class="fonte-numero">1</span><span class="fonte-titulo">Relatório militar brasileiro (desclassificado)</span></div>
               <div class="fonte-item"><span class="fonte-numero">2</span><span class="fonte-titulo">Testemunhos das três jovens (Liliane, Valquiria, Katia)</span></div>
               <div class="fonte-item"><span class="fonte-numero">3</span><span class="fonte-titulo">Documentos CIA/FBI sobre o caso</span></div>
-              <div class="fonte-item"><span class="fonte-numero">4</span><span class="fonte-numero">4</span><span class="fonte-titulo">Investigação de Ubirajara Franco Rodrigues</span></div>
+              <div class="fonte-item"><span class="fonte-numero">4</span><span class="fonte-titulo">Investigação de Ubirajara Franco Rodrigues</span></div>
               <div class="fonte-item"><span class="fonte-numero">5</span><span class="fonte-titulo">Depoimentos de bombeiros e militares</span></div>
               <div class="fonte-item"><span class="fonte-numero">6</span><span class="fonte-titulo">Livro "Varginha: O Caso Que Abalou o Mundo"</span></div>
             </div>
@@ -200,8 +211,8 @@
         </div>
 
         <nav class="nav-capitulos">
-          <a href="capitulo-5-operacao-prato.html" class="nav-anterior">← Capítulo 5: O Eco Sem Resposta</a>
-          <span class="nav-proximo" style="opacity: 0.5;">Capítulo 7 →</span>
+          <a href="#" class="nav-anterior" style="opacity: 0.5; pointer-events: none;">← Capítulo Anterior</a>
+          <a href="capitulo-2-varginha-1996.html" class="nav-proximo">Capítulo 2 →</a>
         </nav>
 
       </article>
@@ -278,6 +289,50 @@
         }
       });
     });
+
+    /* Handler da série Varginha 1996 */
+    const serieBtnVg = document.getElementById('serie-varginha-1996');
+    const serieListaVg = document.getElementById('capitulos-varginha-1996');
+    if (serieBtnVg && serieListaVg) {
+      const serieItensVg = Array.from(serieListaVg.querySelectorAll('li'));
+      function abrirSerieVg() {
+        serieListaVg.style.display = 'block';
+        serieListaVg.style.visibility = 'visible';
+        void serieListaVg.offsetHeight;
+        serieItensVg.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeIn 0.3s ease forwards';
+          li.style.animationDelay = `${i * 60}ms`;
+        });
+        serieBtnVg.setAttribute('aria-expanded', 'true');
+      }
+      function fecharSerieVg() {
+        const ultimo = serieItensVg.length - 1;
+        serieItensVg.forEach((li, i) => {
+          li.style.animation = 'none';
+          li.offsetHeight;
+          li.style.animation = 'slideFadeOut 0.2s ease forwards';
+          li.style.animationDelay = `${i * 50}ms`;
+        });
+        setTimeout(() => {
+          serieListaVg.style.display = 'none';
+          serieListaVg.style.visibility = 'hidden';
+          serieItensVg.forEach(li => { li.style.animation = 'none'; });
+        }, ultimo * 50 + 200);
+        serieBtnVg.setAttribute('aria-expanded', 'false');
+      }
+      serieBtnVg.addEventListener('click', () => {
+        const aberto = serieListaVg.style.display === 'block';
+        if (aberto) { fecharSerieVg(); } else { abrirSerieVg(); }
+      });
+      serieBtnVg.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          serieBtnVg.click();
+        }
+      });
+    }
 
     /* Handler da série Operação Prato */
     const serieBtnOp = document.getElementById('serie-operacao-prato');
@@ -364,6 +419,14 @@
           e.preventDefault();
           serieBtnCp.click();
         }
+      });
+    }
+
+    /* Botão Voltar */
+    const btnVoltar = document.getElementById('btnVoltar');
+    if (btnVoltar) {
+      btnVoltar.addEventListener('click', () => {
+        window.location.href = '../index.html';
       });
     }
   </script>
