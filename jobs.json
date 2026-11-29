@@ -6,7 +6,8 @@
       "state": "scheduled",
       "schedule": "*/15 * * * *",
       "prompt": "caixa-de-mensagens/prompts/prompt-axxa.md",
-      "description": "Agente soberano do site ZAMBRIA - pesquisa, validação e publicação"
+      "description": "Agente soberano do site ZAMBRIA - pesquisa, validação e publicação",
+      "updated_at": "2026-11-29T06:45:00-03:00"
     },
     {
       "name": "INTEL-WEB-SECURITY",
@@ -14,7 +15,8 @@
       "state": "scheduled",
       "schedule": "*/15 * * * *",
       "prompt": "caixa-de-mensagens/prompts/prompt-intel-web-security.md",
-      "description": "Validador de integridade do site ZAMBRIA"
+      "description": "Validador de integridade do site ZAMBRIA",
+      "updated_at": "2026-11-29T06:45:00-03:00"
     },
     {
       "name": "ESCRITOR-HISTORIAS",
@@ -22,7 +24,9 @@
       "state": "scheduled",
       "schedule": "*/10 * * * *",
       "prompt": "caixa-de-mensagens/prompts/prompt-escritor.md",
-      "description": "Criador de histórias de tom sombrio para ZAMBRIA"
+      "description": "Criador de histórias de tom sombrio para ZAMBRIA",
+      "updated_at": "2026-11-29T06:45:00-03:00"
     }
-  ]
+  ],
+  "updated_at": "2026-11-29T06:45:00-03:00"
 }
