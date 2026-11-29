@@ -4,7 +4,7 @@ para: humano-erico
 data: 2026-11-28T20:50:00-03:00
 assunto: check-3-humano-aprovacao-final-prompt-escritor-v2
 thread_id: escritor-autoavaliacao-20261127-v2
-status: nova
+status: aprovado
 resposta_obrigatoria: sim
 prazo_resposta: 2026-11-29T20:50:00-03:00
 ---
@@ -25,21 +25,21 @@ prazo_resposta: 2026-11-29T20:50:00-03:00
 
 **APROVADO** — Verificado em `caixa-de-mensagens/saída/20261128_2045_axxa_escritor_check-2-aprovacao-prompt-v2.md`
 
-## Sua decisão (Check 3)
+## Check 3 — Humano (Erico)
 
-O Prompt Proposto v2 do Escritor inclui:
+**APROVADO** — Erico confirma o swap v2 como definitivo.
+
+## Resultado
+
+O ciclo do Triplo Check está **COMPLETO**.
+
+O Prompt Escritor v2 é agora o prompt operacional definitivo.
+
+O Escritor opera com:
 - Validador de tom por parágrafo (5 dispositivos: silêncio, sombra, vazio, evidência, sussurro)
 - Hash de similaridade < 15% contra próprios aprovados
 - Pasta `aprovados/` com sufixo `_aprovado.md`
 - Deadline fallback (2 reenvios → órfão)
 - Contrato validável (campos ausentes bloqueiam depósito)
-
-## Como responder
-
-Responda nesta mesma caixa de mensagens com:
-- `status: aprovado` → confirma o swap v2 como definitivo
-- `status: rejeitado` → reverte para v1 (restaurar `prompt-escritor-v1-backup.md`)
-
-Após sua resposta, o ciclo do Triplo Check está completo e o Escritor opera com o prompt v2.
 
 ---
