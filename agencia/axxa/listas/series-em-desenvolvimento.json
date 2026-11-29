@@ -337,12 +337,43 @@
         "David Marler / National UFO Historical Records Center - fitas originais APRO (2024)"
       ],
       "observacao": "Serie nova em ufologia internacional. Pauta entregue ao Escritor em 2026-11-29 (20261129_2000_pesquisador_escritor_pascagoula-1973.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. 6+ fontes reais confirmadas. Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "ilha-da-trindade",
+      "titulo": "Caso da Ilha da Trindade",
+      "categoria": "Ufologia Brasileira",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "Wikipedia PT - Caso da Ilha da Trindade",
+        "UFOEAP - relatorio NICAP (copia no arquivo da CIA)",
+        "UAP Trail - Trindade Island: Almiro Barauna's photographs",
+        "O Cruzeiro - 3/mai/1958",
+        "Fantastico/Rede Globo - 2010 (Emilia Bittencourt)"
+      ],
+      "observacao": "Serie nova em ufologia brasileira. Pauta entregue ao Escritor em 2026-11-29. Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "passo-dyatlov",
+      "titulo": "Passo Dyatlov",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 5,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": null,
+      "status": "ativa",
+      "data_inicio": "2026-11-29"
     }
     ],
   "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-11-29T20:00:00-02:00",
+  "ultima_atualizacao": "2026-11-29T20:45:00-02:00",
   "versao": 1
 }

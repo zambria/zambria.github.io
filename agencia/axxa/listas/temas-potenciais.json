@@ -328,6 +328,45 @@
       "status": "em_execucao",
       "adicionado_em": "2026-11-24",
       "observacao": "O arquivo oficial do governo EUA. Base para toda ufologia moderna. Documentos reais, nao especulacao. Pauta entregue ao Escritor em 2026-11-29 (20261129_1831_pesquisador_escritor_projeto-blue-book-eua.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. 12.618 avistamentos, 701 nao identificados. Padroes: Silencio Oficial, Testemunhas Apagadas, Local Proibido, Eco Temporal (Operacao Prato, Varginha). Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "ilha-da-trindade-1958",
+      "titulo": "Caso da Ilha da Trindade - OVNI sobre a Marinha do Brasil",
+      "categoria": "Ufologia Brasileira",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia PT - Caso da Ilha da Trindade (16/01/1958, NE Almirante Saldanha, Almiro Barauna, quatro fotos)",
+        "UFOEAP - relatorio NICAP com copia no arquivo da CIA (exames da Marinha e Servico Aerofotogrametrico Cruzeiro do Sul)",
+        "UAP Trail - Trindade Island: Almiro Barauna's photographs",
+        "O Cruzeiro - reportagem 3/mai/1958 (publicacao original das imagens)",
+        "Fantastico/Rede Globo (2010) - declaracao de Emilia Bittencourt sobre Barauna"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-29",
+      "data_pesquisa": "2026-11-29",
+      "pauta_entregue": "20261129_1935_pesquisador_escritor_ilha-da-trindade-1958.md",
+      "observacao": "Caso da Marinha do Brasil, 16/01/1958: quatro fotos de objeto discoide sobre a Ilha da Trindade (Atlantico Sul), objeto nunca identificado, Marinha nao autenticou definitivamente, Projeto Blue Book (EUA) considerou fraude. Padroes: Silencio Oficial, Local Proibido (ilha restrita da Marinha), Testemunha Desaparecida (Barauna levou a versao definitiva). Eco Temporal com Operacao Prato (1977) - fotos militares classificadas, analise oficial inconclusa, silencio institucional. Nao repetir pesquisa."
+    },
+    {
+      "slug": "passo-dyatlov",
+      "titulo": "Passo Dyatlov - Nove Mortes nos Urais, 1959",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Inquerito da Procuradoria da URSS (1959) - 'forca desconhecida compelente'",
+        "Comunicado da Procuradoria-Geral da Russia (11/07/2020) - Andrei Kuryakov, veredito avalanche",
+        "Gaume & Puzrin, Communications Earth & Environment (Nature), 28/01/2021, DOI 10.1038/s43247-020-00081-8",
+        "BBC News - Mystery of Dyatlov Pass (radiacao, KGB em Ivdel, declaracoes de Lev Ivanov)",
+        "Relato radiologico de A.F. Levashov (Servico Sanitario-Epidemiologico de Sverdlovsk, 27/05/1959)"
+      ],
+      "capitulos_estimados": 5,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-29",
+      "data_pesquisa": "2026-11-29",
+      "pauta_entregue": "20261129_2045_pesquisador_escritor_passo-dyatlov.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261129_2045_pesquisa_passo-dyatlov.md",
+      "observacao": "Nove excursionistas mortos na noite de 1-2/02/1959 no Kholat Syakhl ('Montanha da Morte'), Urais do Norte. Tenda rasgada por dentro, ferimentos incompativeis com hipotermia, vestigios de radiacao, inquerito russo reaberto em 2019 e encerrado em 2020 com veredito de avalanche, contestado por especialistas e parentes. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Pauta entregue ao Escritor em 2026-11-29. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -342,6 +381,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-11-29T19:30:00-02:00",
+  "ultima_atualizacao": "2026-11-29T20:45:00-02:00",
   "versao": 1
 }
