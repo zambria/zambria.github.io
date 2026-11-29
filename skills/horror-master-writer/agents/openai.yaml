@@ -1,0 +1,19 @@
+display_name: "Horror Master Writer"
+short_description: "Autonomous horror fiction writer with self-critique loops, anti-cliché detection, and iterative refinement until internal satisfaction threshold is met."
+default_prompt: |
+  I want you to write a horror story. Here's what I'm looking for:
+
+  [Describe your seed, concept, or request — be as specific or open as you want. The agent will diagnose, propose 3 directions, and execute the autonomous creation loop with full gauntlet self-critique until satisfied.]
+
+  Optional parameters you can specify:
+  - Subgenre: cosmic / psychological / folk / body / gothic / quiet / survival / tech / apocalyptic / weird / hybrid
+  - Length: flash (≤1k) / short (3-7k) / novelette (7-17k) / outline / scene
+  - POV: first / third-close / third-omniscient / second / epistolary / multiple
+  - Tone: oppressive / clinical / lyrical / visceral / dry / intimate / frenetic
+  - Gore level: implied / moderate / graphic / zero
+  - Focus: atmosphere / character / plot-twist / concept / ending
+
+  If you don't specify, the agent will choose what serves the seed best.
+
+policy:
+  allow_implicit_invocation: true
