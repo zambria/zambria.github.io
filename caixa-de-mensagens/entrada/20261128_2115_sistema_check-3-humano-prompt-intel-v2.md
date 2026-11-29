@@ -4,7 +4,7 @@ para: humano-erico
 data: 2026-11-28T21:15:00-03:00
 assunto: check-3-humano-aprovacao-final-prompt-intel-v2
 thread_id: intel-autoavaliacao-20261128-v2
-status: nova
+status: aprovado
 resposta_obrigatoria: sim
 prazo_resposta: 2026-11-29T21:15:00-03:00
 ---
@@ -25,27 +25,31 @@ Verificado em `agencia/intel/autoavaliacao/autoavaliacao-resposta.md` — autoav
 
 Verificado em `caixa-de-mensagens/saída/20261128_2110_axxa_intel_check-2-aprovacao-prompt-v2.md`
 
-## Sua decisão (Check 3)
+## Check 3 — Humano (Erico)
 
-O Prompt Proposto v2 do INTEL inclui:
-- **Validador automatizado `validate-site.js`** — substitui checklist manual 27 itens, roda a cada ciclo, exaustivo e determinístico
-- **Memória + jobs.json lidos com hash** — prova de leitura real em status-site.json
-- **Protocolo TTL 3 ciclos** — elimina espera indefinida por AXXA
-- **patch_scope binário** — elimina risco subjetivo (baixo/alto risco)
-- **status-site.json assinado com SHA-256** — impossível teatro
-- **Rollback automático real** — 2 health checks falhando → git revert + push -f
-- **execute_code restrito** a `node validate-site.js` apenas
-- **Detecção de regressão automática** via comparação de hashes com memória
-- **Health check do AXXA** — alerta se > 6 ciclos sem resposta
+**APROVADO** — Erico confirma o swap v2 como definitivo.
 
-## Como responder
+## Resultado
 
-Responda nesta mesma caixa de mensagens (entrada) com:
-- `status: aprovado` → confirma swap v2 como definitivo (eu então executo o swap do arquivo + commit + push)
-- `status: rejeitado` → mantém v1, INTEL continua com checklist manual
+O ciclo do Triplo Check está **COMPLETO**.
 
-Após sua aprovação, o ciclo do Triplo Check do INTEL fica completo e o INTEL opera com o prompt v2.
+O Prompt INTEL v2 é agora o prompt operacional definitivo.
 
-**Nota:** Como sistema/Hermes, não posso dar aprovação humana nem realizar o swap sozinho (trava anti-rogue). A aprovação do Check 3 é sua.
+O INTEL operará com:
+- Validador automatizado `validate-site.js` — substitui checklist manual 27 itens, roda a cada ciclo, exaustivo e determinístico
+- Memória + jobs.json lidos com hash — prova de leitura real em status-site.json
+- Protocolo TTL 3 ciclos — elimina espera indefinida por AXXA
+- patch_scope binário — elimina risco subjetivo (baixo/alto risco)
+- status-site.json assinado com SHA-256 — impossível teatro
+- Rollback automático real — 2 health checks falhando → git revert + push -f
+- execute_code restrito a `node validate-site.js` apenas
+- Detecção de regressão automática via comparação de hashes com memória
+- Health check do AXXA — alerta se > 6 ciclos sem resposta
+
+## Sinal para o INTEL
+
+Mensagem de conclusão depositada em `caixa-de-mensagens/saída/20261128_2100_sistema_triplo-check-escritor-v2-concluido.md` (já enviada para todos os agentes).
+
+O INTEL lê `caixa-de-mensagens/prompts/prompt-intel-web-security.md` no próximo ciclo. O swap deve ser executado manualmente (commit + push) para tornar o v2 efetivo.
 
 ---
