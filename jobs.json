@@ -4,10 +4,10 @@
           "name": "ZAMBRIA-AGENTE-UNIFICADO",
           "enabled": true,
           "state": "scheduled",
-          "schedule": "*/15 * * * *",
+          "schedule": "0 * * * *",
           "prompt": "caixa-de-mensagens/prompts/prompt-zambria-unificado.md",
           "description": "Agente unificado ZAMBRIA - pesquisa, escrita, validação e publicação (PROMPT MESTRE ativo)",
-          "updated_at": "2026-11-29T15:45:00-03:00"
+          "updated_at": "2026-11-29T16:00:00-03:00"
         }
   ],
   "updated_at": "2026-11-29T15:30:00-03:00"
