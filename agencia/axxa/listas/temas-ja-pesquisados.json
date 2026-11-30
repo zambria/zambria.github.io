@@ -1005,6 +1005,21 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (criptozoologia). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 95/100: misterio nao resolvido (identidade da criatura nunca estabelecida; nenhuma prova genetica ou forense sobrevivente), fontes reais verificaveis (Arquivo Nacional Frances AE/II/2927, registos paroquiais da Lozere, Gazette de France 16/11/1764, obra de Jean-Marc Moriceau), potencial de 4 capitulos, tom sombrio intrinseco (criancas devoradas, tres anos de terror, Estado incapaz de nomear o inimigo). Pauta entregue ao Escritor em 2026-11-30 (20261130_1615_pesquisador_escritor_besta-do-gevaudan.md). Relatorio bruto em SUGESTÕES DE TEMA / CRIPTOZOOLOGIA / 20261130_1615_pesquisa_besta-do-gevaudan.md. Quatro fontes reais confirmadas. Padroes: Silencio Oficial, Eco Temporal, Local Proibido. Conexão com a série Operação Prato: silencio institucional, arquivo sem conclusão oficial, mistério que o Estado prefere não nomear. Nao repetir pesquisa."
+    },
+    {
+      "slug": "caso-roswell-1947",
+      "titulo": "Caso Roswell 1947 - Disco Voador, Mogul e Acobertamento Militar",
+      "categoria": "Ufologia Internacional / Conspiracos Historicas",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1745_pesquisador_escritor_caso-roswell-1947.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_1745_pesquisador_escritor_caso-roswell-1947.md, thread_id pesquisa-caso-roswell-1947-20261130). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261130_1745_pesquisa_caso-roswell-1947.md. Cinco fontes reais confirmadas (USAF The Roswell Report 1994 e Case Closed 1997, comunicado RAAF 8/07/1947, Major Jesse Marcel, National Archives/Blue Book sem documentacao de Roswell, GAO/ufodisclosure). Padroes: Silencio Oficial, Eco Temporal (conexao com Operacao Prato: versao oficial mudada, arquivo reservado, testemunha central). Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],

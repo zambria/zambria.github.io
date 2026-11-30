@@ -774,6 +774,17 @@
       "pauta_entregue": "20261130_1615_pesquisador_escritor_besta-do-gevaudan.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / CRIPTOZOOLOGIA / 20261130_1615_pesquisa_besta-do-gevaudan.md",
       "observacao": "Tema novo detectado na varredura de dominios (criptozoologia). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 95/100. Pauta entregue ao Escritor em 2026-11-30 (20261130_1615_pesquisador_escritor_besta-do-gevaudan.md). Relatorio bruto em SUGESTÕES DE TEMA / CRIPTOZOOLOGIA. Padroes: Silencio Oficial, Eco Temporal, Local Proibido. Conexao com Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Nao repetir pesquisa."
+    },
+    {
+      "tema": "caso-roswell-1947",
+      "dominio": "ufologia",
+      "descricao": "Caso Roswell 1947 - disco voador, Projeto Mogul e acobertamento militar dos EUA",
+      "pontuacao": 94,
+      "fontes_confirmadas": 5,
+      "potencial_series": 3,
+      "status": "pendente",
+      "data_adicao": "2026-11-30",
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional / conspiracoes historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido, fontes oficiais reais (USAF Roswell Report 1994/1997, arquivo RAAF 8/07/1947, National Archives), potencial de 3 capitulos, tom sombrio intrinseco (acobertamento militar, versao oficial mudada tres vezes, arquivo sem conclusao). Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Eco Temporal (conexao com Operacao Prato). Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
