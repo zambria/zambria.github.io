@@ -442,6 +442,17 @@
     }
 
     /* Botão Voltar */
-  </script>
+    /* Handler da série Série A Última Frequência */
+  const serieBtnALFrequencia = document.getElementById('serie-a-ultima-frequencia');
+  const serieBtnALFrequenciaLista = document.getElementById('capitulos-a-ultima-frequencia');
+  if (serieBtnALFrequencia && serieBtnALFrequenciaLista) {
+    const serieBtnALFrequenciaItens = Array.from(serieBtnALFrequenciaLista.querySelectorAll('li'));
+    function abrirSerieserieBtnALFrequencia() { serieBtnALFrequenciaLista.style.display = 'block'; serieBtnALFrequenciaLista.style.visibility = 'visible'; void serieBtnALFrequenciaLista.offsetHeight; serieBtnALFrequenciaItens.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnALFrequencia.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieserieBtnALFrequencia() { const ultimo = serieBtnALFrequenciaItens.length - 1; serieBtnALFrequenciaItens.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieBtnALFrequenciaLista.style.display = 'none'; serieBtnALFrequenciaLista.style.visibility = 'hidden'; serieBtnALFrequenciaItens.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnALFrequencia.setAttribute('aria-expanded', 'false'); }
+    serieBtnALFrequencia.addEventListener('click', () => { const aberto = serieBtnALFrequenciaLista.style.display === 'block'; if (aberto) { fecharSerieserieBtnALFrequencia(); } else { abrirSerieserieBtnALFrequencia(); } });
+    serieBtnALFrequencia.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnALFrequencia.click(); } });
+  }
+
+</script>
 </body>
 </html>

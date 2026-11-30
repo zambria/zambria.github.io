@@ -138,3 +138,5 @@ createSerieHandler('serie-o-silencio-de-blackwood', 'capitulos-o-silencio-de-bla
 
 // NOVA SÉRIE: A Biblioteca dos Nomes Apagados
 createSerieHandler('serie-a-biblioteca-dos-nomes-apagados', 'capitulos-a-biblioteca-dos-nomes-apagados');
+// NOVA SÉRIE: A Última Frequência
+createSerieHandler('serie-a-ultima-frequencia', 'capitulos-a-ultima-frequencia');

@@ -101,15 +101,15 @@
         "Oficios SNI, CENDOC, Casa Civil, Min. Defesa"
       ],
       "capitulos_estimados": 8,
-      "status": "aguardando_escritor",
-      "adicionado_em": "2026-11-24",
-      "data_pesquisa": "2026-11-30",
-      "pauta_entregue": "20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md",
-      "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_0530_pesquisa_operacao-prato-documentos-fab.md",
-      "observacao": "CONTINUACAO DIRETA da serie Operacao Prato (caps 7-13). Pauta entregue ao Escritor em 2026-11-30 (20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. 5 fontes reais confirmadas (ARX.0.0.184, Revista UFO 1997, DOW-UAP-D172, Diario do Para 20/11/2026, UAP Codex). Padroes: Silencio Oficial, Eco Temporal, Testemunha Desaparecida. Conexao com serie Operacao Prato existente. Nao repetir pesquisa."
-    },
-    {
-      "slug": "continentes-perdidos-evidencias",
+            "status": "aguardando_escritor",
+            "adicionado_em": "2026-11-24",
+            "data_pesquisa": "2026-11-30",
+            "pauta_entregue": "20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md",
+            "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_0530_pesquisa_operacao-prato-documentos-fab.md",
+            "observacao": "CONTINUACAO DIRETA da serie Operacao Prato (caps 7-13). Pauta entregue ao Escritor em 2026-11-30 (20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. 5 fontes reais confirmadas (ARX.0.0.184, Revista UFO 1997, DOW-UAP-D172, Diario do Para 20/11/2026, UAP Codex). Padroes: Silencio Oficial, Eco Temporal, Testemunha Desaparecida. Conexao com serie Operacao Prato existente. Nao repetir pesquisa."
+          },
+          {
+            "slug": "continentes-perdidos-evidencias",
       "titulo": "Continentes Perdidos - Evidencias Geologicas e Mitologicas",
       "categoria": "Arqueologia Proibida",
       "prioridade": "MEDIA",
@@ -548,30 +548,6 @@
       "pauta_entregue": "20261130_0445_pesquisador_escritor_valensole-1965.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_0445_pesquisa_valensole-1965.md",
       "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido, fontes reais verificaveis, potencial de 4 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-11-30. Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Nao repetir pesquisa."
-    },
-    {
-      "slug": "westall-1966",
-      "titulo": "Westall 1966 - Avistamento na Escola Westall, Melbourne",
-      "categoria": "Ufologia Internacional",
-      "prioridade": "ALTA",
-      "fontes_conhecidas": [
-        "Wikipedia - Westall UFO (06/04/1966, Clayton South, Victoria, Australia)",
-        "The Dandenong Journal, 14/04/1966 - 'Flying saucer mystery: school silent' (State Library Victoria)",
-        "The Dandenong Journal, 21/04/1966 - 'Who were 5 pilots?' (State Library Victoria)",
-        "The Age, 07/04/1966 - 'Object Perhaps Balloon'",
-        "Australian Flying Saucer Review no. 5 (VFSRS, julho de 1966) - relato do aluno e nota de Judith Magee (Internet Archive)",
-        "State Library Victoria - 'Strange lights in the sky: the Westall UFO event, 1966'",
-        "Documentario Westall '66 (SBS, 2010) e cobertura ABC (60o aniversario, 2026)",
-        "Keith Basterfield - hipotese balão HIBAL voo 292, arquivos destruídos em 1996",
-        "Bill Chalker - busca nos arquivos oficiais de OVNIs do governo australiano (1984), nenhum documento sobre Westall"
-      ],
-      "capitulos_estimados": 3,
-      "status": "aguardando_escritor",
-      "adicionado_em": "2026-11-30",
-      "data_pesquisa": "2026-11-30",
-      "pauta_entregue": "20261130_0615_pesquisador_escritor_westall-1966.md",
-      "relatorio_bruto": "SUGESTÕES DE TEMA / UFOLOGIA / 20261130_0615_pesquisa_westall-1966.md",
-      "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Avistamento em massa de centenas de estudantes e professores em 06/04/1966 na Westall High School, Clayton South, Melbourne; objeto prateado pousou e decolou no The Grange; aeronaves leves nao identificadas o circundaram e os pilotos nunca foram localizados; escola proibiu entrevistas (Dandenong Journal, 14/04/1966); Forca Aerea visitou o local em 09/04/1966 e relatou nada de interesse; proprietario queimou o campo; nenhum arquivo oficial localizado (Bill Chalker, 1984; busca nos arquivos governamentais australianos). Padroes: Silencio Oficial, Local Proibido, Eco Temporal (conexao com serie Operacao Prato: avistamento em massa, silencio institucional, arquivo sem conclusao). Pontuacao alta: mistério nao resolvido, fontes reais verificaveis, potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-11-30. Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261130_0615_pesquisa_westall-1966.md. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -586,6 +562,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-11-30T06:15:00-02:00",
+  "ultima_atualizacao": "2026-11-30T04:45:00-02:00",
   "versao": 1
 }
