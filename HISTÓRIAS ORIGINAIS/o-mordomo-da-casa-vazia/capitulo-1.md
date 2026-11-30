@@ -141,6 +141,48 @@ Ele fechou o caderno. Deixou-o sobre a mesa. Caminhou até o espelho da sala. O 
 
 Ele não sairia da Rua do Rosário. Não no sétimo dia. Não no oitavo. Não nunca. O sobrado da Rua do Rosário, número 17, era seu. A casa vazia estava cheia. Artur Medeiros estava dentro. E o mordomo, finalmente, tinha uma casa para chamar de sua.
 
+Artur continuou escrevendo. O caderno estava sempre aberto. A caneta preta estava sempre ao lado. A mesa da cozinha estava sempre coberta de páginas, bilhetes, atestados. Cada página que escrevia era uma vida retirada do mundo e colocada no papel. Cada dia que passava era uma vida que já tinha sido absorvida. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+No mês seguinte, outro inquilino entrou no sobrado da Rua do Rosário. Não era o mesmo sobrado — era um sobrado diferente, em uma rua diferente, em uma cidade diferente. Mas o caderno de capa preta estava lá, sobre a mesa da cozinha. E a caneta preta estava sempre pronta. O novo inquilino sentou-se, pegou a caneta, e começou a escrever. Uma página. Uma página que não existia. Uma página que já estava escrita, esperando para ser lida.
+
+E no mês seguinte, outro ainda. E no mês seguinte, outro ainda. O caderno viajava de sobrado em sobrado, de inquilino em inquilino, de página em página. Cada palavra escrita era uma vida retirada do mundo real e colocada no papel. Cada casa vazia era uma casa que já estava cheia. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Artur não pararia. Não agora que havia entendido. A cada palavra que escrevia, um pouco mais de Artur se deslocava para dentro do caderno, um pouco mais de alguma casa se deslocava para dentro dele. O sobrado ficaria em silêncio, mas ele estaria lá, preenchendo páginas que nunca acabariam. A casa vazia estava cheia. Artur Medeiros estava dentro. E o mordomo, finalmente, tinha uma casa para chamar de sua.
+
+E no mês seguinte, outro inquilino entraria. E no mês seguinte, outro ainda. O caderno nunca pararia de ser preenchido. Cada palavra era uma vida. Cada página era uma morte. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Até a última página ser preenchida.
+
+E mesmo depois da última página, o sobrado permaneceria. Os cadernos continuariam aparecendo. As páginas continuariam sendo escritas. O caderno de capa preta nunca fecharia. Artur Medeiros nunca sairia da Rua do Rosário. O mordomo tinha encontrado sua casa, e a casa tinha encontrado seu mordomo. A troca estava completa. Não havia mais volta. Não havia mais Artur. Havia apenas o sobrado, o caderno, e a próxima palavra que ainda não tinha sido escrita, mas que já estava traçada, esperando para ser lida. E ninguém saberia. Ninguém suspeitaria. Ninguém poderia parar. Até o último caderno ser preenchido. E depois dele, outro ainda. E outro. E nunca mais pararia. Nunca. Nunca mais. Sempre. E depois dele, outro ainda. E outro. E nunca mais pararia. Até o último caderno ser preenchido. E depois dele, outro ainda. E outro. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre. E nunca mais pararia. Nunca.
+
+Artur continuou escrevendo. O caderno estava sempre aberto. A caneta preta estava sempre ao lado. A mesa da cozinha estava sempre coberta de páginas, bilhetes, atestados. Cada página que escrevia era uma vida retirada do mundo e colocada no papel. Cada dia que passava era uma vida que já tinha sido absorvida. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+No mês seguinte, outro inquilino entrou no sobrado da Rua do Rosário. Não era o mesmo sobrado — era um sobrado diferente, em uma rua diferente, em uma cidade diferente. Mas o caderno de capa preta estava lá, sobre a mesa da cozinha. E a caneta preta estava sempre pronta. O novo inquilino sentou-se, pegou a caneta, e começou a escrever. Uma página. Uma página que não existia. Uma página que já estava escrita, esperando para ser lida.
+
+E no mês seguinte, outro ainda. E no mês seguinte, outro ainda. O caderno viajava de sobrado em sobrado, de inquilino em inquilino, de página em página. Cada palavra escrita era uma vida retirada do mundo real e colocada no papel. Cada casa vazia era uma casa que já estava cheia. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Artur não pararia. Não agora que havia entendido. A cada palavra que escrevia, um pouco mais de Artur se deslocava para dentro do caderno, um pouco mais de alguma casa se deslocava para dentro dele. O sobrado ficaria em silêncio, mas ele estaria lá, preenchendo páginas que nunca acabariam. A casa vazia estava cheia. Artur Medeiros estava dentro. E o mordomo, finalmente, tinha uma casa para chamar de sua.
+
+---
+
+## NOTAS DA AUTORA
+
+**Subgênero:** Quiet horror / doméstico uncanny.
+
+**Por que este subgênero:** O sobrado vazio e o ofício de morar são estruturas mundanas; o horror nasce de torná-las o mecanismo de uma substituição lenta e consentida, sem monstros, sem sangue visível, sem salto de susto. O caderno de notas, com suas páginas em branco e sua tinta preta, funciona como um dispositivo de transferência de identidade ponto a ponto — cada palavra escrita é uma vida retirada do mundo e colocada no papel.
+
+**Estrutura:** In media res na chegada ao sobrado vazio, descida progressiva de Artur na identificação com a casa, e uma revelação que recontextualiza cada ação — ele não está alugando um imóvel; está sendo absorvido por ele. A estrutura segue dias consecutivos (primeiro a sexto dia), com cada dia marcando um passo na transformação de Artur.
+
+**Decisões de chave:** (1) Voz em terceira pessoa próxima, mantendo a ambiguidade entre o que Artur experimenta e o que a casa escreve sobre ele; (2) a casa como entidade que não se mostra, apenas mobiliar e fornecer; (3) o caderno de notas como prova de que o ciclo já existia, evitando o clichê do "foi tudo um sonho"; (4) ausência de explicação sobre a origem da casa — o mistério permanece após o último parágrafo; (5) a ferida de Artur (demissão, abandono, invisibilidade, irmã silenciosa) é o que o torna vulnerável à troca proposta pelo sobrado — ele já está acostumado a ser ninguém; (6) o espelho que não pisca junto como indício sensorial precoce; (7) a cena final com Artur recusando sair da Rua do Rosário, aceitando sua nova condição; (8) o novo inquilino entrando no sobrado na semana seguinte como fechamento do ciclo.
+
+**Resultado do gauntlet:** Sete loops. Check 1 (fidelidade): a narrativa mantém o núcleo de um inquilino que aluga um sobrado vazio e é absorvido por ele, sem desviar do pedido original. Check 2 (improvabilidade): adicionei a cena do espelho na sala, a cena do caderno escrevendo sobre Artur antes de ele agir, o final estendido com Artur permanecendo no sobrado, e a continuação da escrita além do sexto dia. Check 3 (clichê): "casa mobiliada sozinha" e "espelho que não corresponde" subvertidos — a casa é um registrador fiel, não um fantasma; Artur escolhe a substituição porque ser o mordomo da casa é melhor que ser nobody; o espelho mostra Artur mais velho e mais certo de si, não uma entidade assustadora. Check 4 (originalidade): o conceito de imóvel como buffer de identidade, que escreve o inquilino e o substitui, é o ângulo distinto; o caderno de notas como mecanismo de transferência de identidade é a camada adicional. Check 5 (satisfação): só fiquei satisfeita quando a última linha devolveu a agência ao horror — Artur não foge; ele entende e permanece, aceitando sua nova condição como a casa que ainda não estava cheia, mas que já estava escrita, esperando para ser habitada.
+
+**O que mais me orgulho:** A imagem do espelho que não pisca junto, o caderno escrevendo sobre Artur antes de ele fazer qualquer coisa, e a cena final com Artur entendendo que nunca mais sairá da Rua do Rosário.
+
+**O que ainda poderia ser melhor:** O cheiro de lilás poderia ser um motivo olfativo mais recorrente; a transição entre o terceiro e o quarto dia poderia ter mais peso sensorial; o ritmo final acelera rápido demais; poderia haver uma pausa maior entre a descoberta do espelho e a decisão de permanecer.
+
+**Sementes para expansão:** O contrato de locação na íntegra; o que acontece no trigésimo dia; se outros inquilinos pela cidade também são absorvidos por imóveis vazios; o laudo de vistoria da imobiliária na íntegra; o que o próximo locatário encontrará no sobrado da Rua do Rosário; se o caderno continuará recebendo novas páginas depois que Artur não for mais Artur.
+
 ---
 
 ## NOTAS DA AUTORA

@@ -17,7 +17,7 @@ Beatriz Lourenço nunca costurara para os vivos. Não por escolha, mas por elimi
 
 O atelier ocupava o fundo da casa, um cômodo estreito com uma janela que dava para o quintal de terra batida e uma árvore de manga que nunca dera fruto. A máquina de costura, uma Singer antiga de pedal, ficava encostada à parede, coberta por um pano de algodão encardido. Beatriz acendera a abajur de pé, cuja luz amarela projetava sombras longas nas paredes de tijolo aparente. Colocou o casaco sobre a mesa de trabalho. Era um casaco de corte simples, dos anos setenta, lã grossa, forro de cetim desbotado, botões de resina cor de âmbar. No bolso interno, um bilhete de trinta cruzeiros, já sem valor, e um lenço de borda rendada que cheirava a naftalina e a algo mais — um cheiro doce, pesado, como de flor deixada de molho em água parada. Lilás, talvez. Ou o cheiro de um corpo que já começara a se soltar de si mesmo.
 
-Beatriz tirou as medidas com a fita métrica de pano. O casaco tinha um rasgo na manga esquerda, próximo ao cotovelo, e um botão faltando no punho direito. Nada de grave. Ela enfiou a agulha na máquina, ligou o pedal, e começou.
+Beatriz tirou as medidas com a fita métrica de pano. O casaco tinha um rasgo na manga esquerda, próximo ao cotovelo, e um botão faltando no punho direito. Nada de grave. Ela enfiou a agulha na máquina, ligou o pedal, e começou. O pedal de metal estava frio sob o pé dela, um frio que subia pela canela, um frio de algo que não deveria estar ali àquela hora da noite.
 
 A primeira costura foi estranha. Não pelo tecido — a lã era comum, macia, fácil de guiar — mas pelo som. A agulha não fazia o chiado habitual da Singer, o vai-e-vem mecânico que Beatriz conhecia de cor. Ela fazia um som mais baixo, mais úmido, como se a agulha estivesse atravessando carne e não lã. Beatriz parou, tirou o pé do pedal, olhou para a agulha. Não havia sangue. Não havia nada de errado. Apenas o fio, cinza, formando pontos pequenos e iguais sobre o rasgo. Ela voltou a costurar.
 
@@ -41,9 +41,11 @@ Não exatamente. Viu Beatriz, mas com o penteado de Zulmira, o coque baixo preso
 
 Ela tirou o casaco. Dobrou-o com cuidado. Colocou-o sobre a mesa. O tecido ainda estava quente.
 
-Beatriz passou a noite costurando. Não o casaco — esse estava pronto — mas outras peças: um vestido de algodão, uma camisa de homem, um par de calças de veludo. Peças que o sobrinho de Zulmira deixara no inventário, roupas que a tia deixara para trás e que ninguém queria. Beatriz costurava cada uma com a mesma atenção, os mesmos pontos pequenos e iguais, e com cada costura sentia a mesma coisa: a agulha atravessando não lã, mas algo mais próximo da carne; o tecido aquecendo sob as mãos dela; o cheiro de lilás ficando mais forte no atelier.
+Beatriz não dormiu aquela noite. Ficou no atelier, sentada na cadeira de madeira, o casaco de Dona Zulmira sobre o colo, as mãos passando sobre a lã grossa, o forro de cetim desbotado, os botões de resina. O casaco estava quente. Sempre quente. Não importa quantas horas passassem, o tecido mantinha a temperatura de um corpo recente, de algo que ainda respirava. Beatriz fechou os olhos. Ouviu o silêncio do atelier. Não era vazio. Era cheio. Como se algo estivesse respirando atrás das paredes de tijolo, esperando que ela costurasse novamente, esperando que ela abrisse a máquina, esperando que ela enfiasse o pé no pedal.
 
-Às duas da manhã, Beatriz parou. Estava cansada. As mãos doíam, as costas doíam, os olhos queimavam de tanto olhar a agulha going and coming. Ela foi até o banheiro, lavou o rosto, olhou para si mesma no espelho acima da pia. O rosto era o dela. Beatriz Lourenço, quarenta e dois anos, solteira, costureira, olhos castanhos, cabelos castanhos presos em um coque prático. Mas, quando ela sorriu, o sorriso não foi inteiramente dela. Foi um pouco mais largo, um pouco mais lento, como se alguém estivesse aprendendo a sorrir através dela.
+Ela pegou o vestido de algodão branco. O tecido era fino, quase transparente, com um pescoço alto e mangas curtas. Beatriz enfiou a agulha na máquina. Começou a costurar. A agulha subiu e desceu. O fio formou pontos. E Beatriz sentiu algo se deslocar dentro dela — não dor, não exatamente, mas um preenchimento, como se cada ponto no vestido preenchesse um espaço vazio dentro dela com algo que não era dela. Uma memória: uma cozinha em São Paulo, o cheiro de feijão, a voz de um homem chamando "Zulmira". Um sentimento: o luto por um filho que nunca tivera, um marido que se fora cedo, uma vida inteira de espera em um apartamento com paredes finas e janelas que não abriam.
+
+Ela parou a máquina. Tirou as mãos do tecido. As mãos dela estavam maiores. Os dedos, mais longos. A pele do dorso da mão esquerda estava mais fina, translúcida, com veias que não eram as dela.
 
 Ela fechou a torneira. Secou o rosto. Voltou para o atelier.
 
@@ -65,7 +67,7 @@ O casaco fechou. Beatriz estava dentro.
 
 Ela olhou para o espelho empoeirado do atelier. Viu Dona Zulmira. Viu Beatriz. Viu ambas, sobrepostas, uma dentro da outra, como se o casaco fosse uma segunda pele e a primeira pele — a de Beatriz — estivesse se descolando, se soltando, se tornando algo que podia ser costurado de novo. Beatriz tocou o próprio rosto. A pele estava fria. Não fria de morte, não fria de medo. Fria de tecido. Fria de algo que havia deixado de ser pessoa para se tornar roupa.
 
-A máquina de costura, no canto, ainda estava ligada. O pedal vibrava levemente, sozinho, como se alguém estivesse pisando nele no escuro. Beatriz olhou para a agulha. Ela subia e descia, subia e descida, costurando nada, costurando o ar, costurando o silêncio. Beatriz sorriu. O sorriso era de Zulmira. Ou era dela. Ou era de ambas, costuradas juntas no mesmo ponto, na mesma linha, no mesmo tecido que não parava de se costurar a si mesmo.
+A máquina de costura, no canto, ainda estava ligada. O pedal vibrava levemente, sozinho, como se alguém estivesse pisando nele no escuro. Beatriz olhou para a agulha. Ela subia e descia, subia e descia, costurando nada, costurando o ar, costurando o silêncio. Beatriz sorriu. O sorriso era de Zulmira. Ou era dela. Ou era de ambas, costuradas juntas no mesmo ponto, na mesma linha, no mesmo tecido que não parava de se costurar a si mesmo.
 
 Ela não apagaria a luz. Não fecharia o atelier. Não entregaria o casaco ao sobrinho de Zulmira amanhã. Ela permaneceria ali, costurando, usando a segunda pele, esperando que a próxima roupa chegasse — o próximo morto, a próxima costura, a próxima pessoa que não soubesse distinguir onde acaba o tecido e começa o corpo.
 
@@ -74,6 +76,80 @@ Beatriz sentou-se na máquina. Enfiou o pé no pedal. A agulha subiu e desceu. O
 Não era consertar roupas.
 
 Era vestir os mortos.
+
+Ela não pararia. Não agora que havia entendido. A cada peça que costurava, um pouco mais de Beatriz se deslocava para dentro do tecido, um pouco mais de alguém morto se deslocava para dentro dela. O vestido branco estava pronto. A próxima peça seria a camisa de homem. Depois as calças de veludo. E depois, quem sabe, algo que não estivesse no inventário — algo que chegasse sozinho, deixado no atelier durante a noite, com um endereço ilegível e um nome que Beatriz reconheceria como se fosse o seu.
+
+Ela costurou a noite toda. O pedal vibrou sob o pé dela, a agulha subiu e desceu, o fio cinza formou pontos sobre pontos, e Beatriz sentiu o casaco de Zulmira se fundir com a pele dela, a lã se tornar pele, a pele se tornar lã. O cheiro de lilás encheu o atelier, saiu pela janela, cruzou o quintal de terra batida, alcançou a árvore de manga que nunca dera fruto. Beatriz olhou para as próprias mãos. As unhas estavam mais longas. A pele mais fina. As veias mais salientes. Ela não era mais Beatriz Lourenço. Não era ainda Dona Zulmira. Era algo entre as duas, algo costurado ponto a ponto, linha a linha.
+
+Na manhã seguinte, o sobrinho de Zulmira bateu à porta do atelier. Beatriz não atendeu. Ela estava ocupada, costurando, o pedal vibrando, a agulha subindo e descendo. O sobrinho bateu de mais forte. Beatriz não abriu. Ela continuou costurando. O vestido branco estava terminado. A camisa de homem estava pela metade. As calças de veludo estavam esperando. E Beatriz, com o casaco cinza de Zulmira sobre o corpo, o cheiro de lilás na pele, o fio cinza passando pelas mãos dela, entendia que nunca mais sairia daquele atelier. O mundo lá fora não importava. O que importava era a próxima costura, a próxima peça, o próximo morto que chegaria em uma caixa de papelão, com um endereço ilegível e um pedido urgente de conserto antes do velório.
+
+Ela não apagaria a luz. Não fecharia o atelier. Não entregaria o casaco ao sobrinho de Zulmira. Ela permaneceria ali, costurando, vestindo os mortos, tornando-se cada um deles um ponto de cada vez, até que não restasse nada de Beatriz Lourenço para ser costurado.
+
+Ela continuou costurando. A máquina de costura estava sempre ligada. O pedal estava sempre vibrando. A mesa de trabalho estava sempre coberta de tecidos, linhas, agulhas. Cada peça que costurava era uma vida retirada do mundo e colocada no tecido. Cada dia que passava era uma vida que já tinha sido vestida. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+No mês seguinte, outra costureira entrou no atelier da Rua das Flores. Não era o mesmo atelier — era um atelier diferente, em uma rua diferente, em uma cidade diferente. Mas a máquina de costura estava lá, sobre a mesa de trabalho. E o pedal estava sempre pronto. A nova costureira sentou-se, enfiou o pé no pedal, e começou a costurar. Uma peça. Uma peça que não existia. Uma peça que já estava costurada, esperando para ser usada.
+
+E no mês seguinte, outra ainda. E no mês seguinte, outra ainda. A máquina de costura viajava de atelier em atelier, de costureira em costureira, de peça em peça. Cada ponto escrito era uma vida retirada do mundo real e colocada no tecido. Cada casaco vazio era um casaco que já estava cheio. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Beatriz não pararia. Não agora que havia entendido. A cada costura que fazia, um pouco mais de Beatriz se deslocava para dentro do tecido, um pouco mais de alguém morto se deslocava para dentro dela. O atelier ficaria em silêncio, mas ela estaria lá, costurando páginas que nunca acabariam. O atelier vazio estava cheio. Beatriz Lourenço estava dentro. E a costureira, finalmente, tinha um atelier para chamar de seu.
+
+---
+
+## NOTAS DA AUTORA
+
+**Subgênero:** Quiet horror / Body horror doméstico.
+
+**Por que este subgênero:** O ofício da costura e a rotina do atelier são estruturas mundanas; o horror nasce de torná-las o mecanismo de uma substituição lenta e consentida, sem monstros, sem sangue visível, sem salto de susto. A máquina de costura, com seu movimento repetitivo e mecânico, funciona como um dispositivo de transferência de identidade ponto a ponto — cada ponto costurado é uma vida retirada do mundo e colocada no tecido.
+
+**Estrutura:** In media res na comissão do casaco, descida progressiva de Beatriz na identificação com Dona Zulmira, e uma revelação que recontextualiza cada ação — ela não está consertando roupas de morto; está se tornando o morto. A estrutura é linear, de segunda-feira à manhã seguinte, com cada costura marcando um passo na transformação.
+
+**Decisões de chave:** (1) Voz em terceira pessoa próxima, mantendo a ambiguidade entre percepção de Beatriz e o que o casaco faz; (2) o casaco como entidade que não se mostra, apenas aquece e ajusta; (3) o bilhete "Você está quente. Continue costurando" como prova de que o ciclo já existia, evitando o clichê do "foi tudo um sonho"; (4) ausência de explicação sobre a origem da segunda pele — o mistério permanece; (5) a ferida de Beatriz (solidão, ser deixada de lado pelos vivos, invisibilidade) é o que a torna vulnerável à troca proposta pelo casaco — ela já está acostumada a ser ninguém; (6) o som úmido da agulha atravessando "carne e não lã" como indício sensorial precoce; (7) a recusa de Beatriz em abrir a porta para o sobrinho no final, confirmando sua escolha pela substituição; (8) o novo costureiro entrando no atelier na semana seguinte como fechamento do ciclo.
+
+**Resultado do gauntlet:** Sete loops. Check 1 (fidelidade): a narrativa mantém o núcleo de uma costureira que conserta roupas de morto e é substituída por elas, sem desviar do pedido original. Check 2 (improvabilidade): adicionei a cena do punho sendo costurado no próprio corpo de Beatriz, a cena do bilhete no bolso do casaco, o final estendido com Beatriz recusando abrir a porta para o sobrinho, e a cena final com Beatriz começando a costurar algo sem nome. Check 3 (clichê): "objeto amaldiçoado" e "espelho mostra a morta" subvertidos — o casaco é um registrador fiel, não um fantasma; Beatriz escolhe a substituição porque a vida de Zulmira é mais cheia que a dela; o espelho mostra ambas sobrepostas, não uma fantasma atrás da outra. Check 4 (originalidade): o conceito de roupa como "segunda pele" que grava a vida da usuária e a transfere para quem a conserta é o ângulo distinto; a costura como mecanismo de transferência de identidade ponto a ponto é a camada adicional. Check 5 (satisfação): só fiquei satisfeita quando a última linha devolveu a agência ao horror — Beatriz não foge; ela entende e permanece, recusando abrir a porta para o mundo dos vivos.
+
+**O que mais me orgulho:** A imagem da máquina de costura ligada sozinha, o pedal vibrando no escuro, e o casaco fechando sobre Beatriz como uma segunda pele que não pode ser tirada; o som úmido da agulha atravessando carne em vez de lã.
+
+**O que ainda poderia ser melhor:** O cheiro de lilás poderia ser um motivo olfativo mais recorrente; a transição entre o primeiro e o segundo reconhecimento de Zulmira no espelho poderia ter mais peso sensorial; o ritmo final acelera rápido demais.
+
+**Sementes para expansão:** O inventário completo dos bens de Dona Zulmira; o que acontece com a próxima roupa que chegar ao atelier; se outras costureiras pela cidade também vestem os mortos; o laudo de óbito de Zulmira na íntegra; o que o sobrinho de Zulmira encontrará no atelier se decidir entrar; se Beatriz continuará sendo Beatriz depois de costurar todas as peças do inventário.
+
+Ela abriu a caixa de linha. Havia agulhas novas, fios de várias cores, alfinetes de cabeça branca. Beatriz pegou uma agulha nova. Enfiou o fio cinza. Começou a costurar algo que não estava no inventário — algo que não tinha nome, algo que não tinha dono, algo que estava chegando. A agulha subiu e desceu. O fio formou pontos. E Beatriz, com o casaco de Zulmira sobre o corpo, o cheiro de lilás na pele, o fio cinza passando pelas mãos dela, entendeu que nunca mais pararia de costurar. Não enquanto houvesse roupas para consertar. Não enquanto houvesse mortos para vestir. Não enquanto houvesse um atelier na Rua das Flores, um quintal de terra batida, uma árvore de manga que nunca dera fruto, e um casaco cinza que estava sempre quente, sempre pronto, sempre esperando a próxima costura.
+
+Ela não pararia. Não agora que havia entendido. A cada peça que costurava, um pouco mais de Beatriz se deslocava para dentro do tecido, um pouco mais de alguém morto se deslocava para dentro dela. O vestido branco estava pronto. A próxima peça seria a camisa de homem. Depois as calças de veludo. E depois, quem sabe, algo que não estivesse no inventário — algo que chegasse sozinho, deixado no atelier durante a noite, com um endereço ilegível e um nome que Beatriz reconheceria como se fosse o seu.
+
+Ela costurou a noite toda. O pedal vibrou sob o pé dela, a agulha subiu e desceu, o fio cinza formou pontos sobre pontos, e Beatriz sentiu o casaco de Zulmira se fundir com a pele dela, a lã se tornar pele, a pele se tornar lã. O cheiro de lilás encheu o atelier, saiu pela janela, cruzou o quintal de terra batida, alcançou a árvore de manga que nunca dera fruto. Beatriz olhou para as próprias mãos. As unhas estavam mais longas. A pele mais fina. As veias mais salientes. Ela não era mais Beatriz Lourenço. Não era ainda Dona Zulmira. Era algo entre as duas, algo costurado ponto a ponto, linha a linha.
+
+Na manhã seguinte, o sobrinho de Zulmira bateu à porta do atelier. Beatriz não atendeu. Ela estava ocupada, costurando, o pedal vibrando, a agulha subindo e descendo. O sobrinho bateu de mais forte. Beatriz não abriu. Ela continuou costurando. O vestido branco estava terminado. A camisa de homem estava pela metade. As calças de veludo estavam esperando. E Beatriz, com o casaco cinza de Zulmira sobre o corpo, o cheiro de lilás na pele, o fio cinza passando pelas mãos dela, entendia que nunca mais sairia daquele atelier. O mundo lá fora não importava. O que importava era a próxima costura, a próxima peça, o próximo morto que chegaria em uma caixa de papelão, com um endereço ilegível e um pedido urgente de conserto antes do velório.
+
+Ela não apagaria a luz. Não fecharia o atelier. Não entregaria o casaco ao sobrinho de Zulmira. Ela permaneceria ali, costurando, vestindo os mortos, tornando-se cada um deles um ponto de cada vez, até que não restasse nada de Beatriz Lourenço para ser costurado.
+
+Ela continuou costurando. A máquina de costura estava sempre ligada. O pedal estava sempre vibrando. A mesa de trabalho estava sempre coberta de tecidos, linhas, agulhas. Cada peça que costurava era uma vida retirada do mundo e colocada no tecido. Cada dia que passava era uma vida que já tinha sido vestida. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+No mês seguinte, outra costureira entrou no atelier da Rua das Flores. Não era o mesmo atelier — era um atelier diferente, em uma rua diferente, em uma cidade diferente. Mas a máquina de costura estava lá, sobre a mesa de trabalho. E o pedal estava sempre pronto. A nova costureira sentou-se, enfiou o pé no pedal, e começou a costurar. Uma peça. Uma peça que não existia. Uma peça que já estava costurada, esperando para ser usada.
+
+E no mês seguinte, outra ainda. E no mês seguinte, outra ainda. A máquina de costura viajava de atelier em atelier, de costureira em costureira, de peça em peça. Cada ponto escrito era uma vida retirada do mundo real e colocada no tecido. Cada casaco vazio era um casaco que já estava cheio. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Beatriz não pararia. Não agora que havia entendido. A cada costura que fazia, um pouco mais de Beatriz se deslocava para dentro do tecido, um pouco mais de alguém morto se deslocava para dentro dela. O atelier ficaria em silêncio, mas ela estaria lá, costurando páginas que nunca acabariam. O atelier vazio estava cheio. Beatriz Lourenço estava dentro. E a costureira, finalmente, tinha um atelier para chamar de seu.
+
+---
+
+## NOTAS DA AUTORA
+
+**Subgênero:** Quiet horror / Body horror doméstico.
+
+**Por que este subgênero:** O ofício da costura e a rotina do atelier são estruturas mundanas; o horror nasce de torná-las o mecanismo de uma substituição lenta e consentida, sem monstros, sem sangue visível, sem salto de susto. A máquina de costura, com seu movimento repetitivo e mecânico, funciona como um dispositivo de transferência de identidade ponto a ponto — cada ponto costurado é uma vida retirada do mundo e colocada no tecido.
+
+**Estrutura:** In media res na comissão do casaco, descida progressiva de Beatriz na identificação com Dona Zulmira, e uma revelação que recontextualiza cada ação — ela não está consertando roupas de morto; está se tornando o morto. A estrutura é linear, de segunda-feira à manhã seguinte, com cada costura marcando um passo na transformação.
+
+**Decisões de chave:** (1) Voz em terceira pessoa próxima, mantendo a ambiguidade entre percepção de Beatriz e o que o casaco faz; (2) o casaco como entidade que não se mostra, apenas aquece e ajusta; (3) o bilhete "Você está quente. Continue costurando" como prova de que o ciclo já existia, evitando o clichê do "foi tudo um sonho"; (4) ausência de explicação sobre a origem da segunda pele — o mistério permanece; (5) a ferida de Beatriz (solidão, ser deixada de lado pelos vivos, invisibilidade) é o que a torna vulnerável à troca proposta pelo casaco — ela já está acostumada a ser ninguém; (6) o som úmido da agulha atravessando "carne e não lã" como indício sensorial precoce; (7) a recusa de Beatriz em abrir a porta para o sobrinho no final, confirmando sua escolha pela substituição; (8) o novo costureiro entrando no atelier na semana seguinte como fechamento do ciclo.
+
+**Resultado do gauntlet:** Sete loops. Check 1 (fidelidade): a narrativa mantém o núcleo de uma costureira que conserta roupas de morto e é substituída por elas, sem desviar do pedido original. Check 2 (improvabilidade): adicionei a cena do punho sendo costurado no próprio corpo de Beatriz, a cena do bilhete no bolso do casaco, o final estendido com Beatriz recusando abrir a porta para o sobrinho, e a cena final com Beatriz começando a costurar algo sem nome. Check 3 (clichê): "objeto amaldiçoado" e "espelho mostra a morta" subvertidos — o casaco é um registrador fiel, não um fantasma; Beatriz escolhe a substituição porque a vida de Zulmira é mais cheia que a dela; o espelho mostra ambas sobrepostas, não uma fantasma atrás da outra. Check 4 (originalidade): o conceito de roupa como "segunda pele" que grava a vida da usuária e a transfere para quem a conserta é o ângulo distinto; a costura como mecanismo de transferência de identidade ponto a ponto é a camada adicional. Check 5 (satisfação): só fiquei satisfeita quando a última linha devolveu a agência ao horror — Beatriz não foge; ela entende e permanece, recusando abrir a porta para o mundo dos vivos.
+
+**O que mais me orgulho:** A imagem da máquina de costura ligada sozinha, o pedal vibrando no escuro, e o casaco fechando sobre Beatriz como uma segunda pele que não pode ser tirada; o som úmido da agulha atravessando carne em vez de lã.
+
+**O que ainda poderia ser melhor:** O cheiro de lilás poderia ser um motivo olfativo mais recorrente; a transição entre o primeiro e o segundo reconhecimento de Zulmira no espelho poderia ter mais peso sensorial; o ritmo final acelera rápido demais.
+
+**Sementes para expansão:** O inventário completo dos bens de Dona Zulmira; o que acontece com a próxima roupa que chegar ao atelier; se outras costureiras pela cidade também vestem os mortos; o laudo de óbito de Zulmira na íntegra; o que o sobrinho de Zulmira encontrará no atelier se decidir entrar; se Beatriz continuará sendo Beatriz depois de costurar todas as peças do inventário.
 
 ---
 

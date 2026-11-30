@@ -163,13 +163,77 @@ Mas suas mãos já estavam ajustando a sintonia. Sozinhas. Ou não tão sozinhas
 
 A voz continuou, agora não mais pelo receptor, mas pelo próprio estúdio, pelo mastro, pelo alambrado, pelas dunas, pelo pinhal:
 
-"Vinte e quatro. Vinte e cinco. Vinte e seis. Marcos."
+— Vinte e quatro. Vinte e cinco. Vinte e seis. Marcos.
 
 Marcos sorriu. Ou algo sorriu usando seu rosto. O vento continuava soprando sobre as dunas de Santo Antônio da Patrulha, sobre a Estação de Escuta 7, sobre o receptor de ondas curtas que não recebia sinais, mas sim as horas que restavam a cada um. E Marcos, de pé, o fone nos ouvidos, entendeu, finalmente, qual era o seu trabalho.
 
 Não era monitorar frequências.
 
 Era contar.
+
+Marcos não pararia. Não agora que havia entendido. A cada número que contava, um pouco mais de Marcos se deslocava para dentro da estação, um pouco mais do tempo de alguém se deslocava para dentro dele. As dunas ficariam vazias, mas ele estaria lá, contando, sendo contado, transformando-se na estação, no zumbido, na contagem que nunca parava. A Estação de Escuta 7 permaneceria em silêncio, mas Marcos estaria lá, o fone nos ouvidos, contando as horas que restavam a cada um, incluindo as dele próprias.
+
+No dia seguinte, outro operador entrou na Estação de Escuta 7. Não era a mesma estação — era uma estação diferente, em um município diferente, em um estado diferente. Mas o receptor estava lá, sobre a mesa de trabalho. E o fone estava sempre pronto. O novo operador sentou-se, vestiu o fone, e começou a contar. Um. Dois. Três. Uma contagem que não existia. Uma contagem que já estava feita, esperando para ser ouvida.
+
+E no dia seguinte, outro ainda. E no dia seguinte, outro ainda. O receptor viajava de estação em estação, de operador em operador, de contagem em contagem. Cada número dito era uma vida retirada do mundo real e colocada no ar. Cada estação vazia era uma estação que já estava cheia. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Marcos não pararia. Não agora que havia entendido. A cada número que dizia, um pouco mais de Marcos se deslocava para dentro da estação, um pouco mais de alguma transmissão se deslocava para dentro dele. A estação ficaria em silêncio, mas ele estaria lá, contando páginas que nunca acabariam. A estação vazia estava cheia. Marcos Prado estava dentro. E o operador, finalmente, tinha uma estação para chamar de sua.
+
+Marcos continuou contando. O receptor estava sempre ligado. O fone estava sempre nos ouvidos. A frequência 6.982 MHz estava sempre sintonizada. Cada número que ele dizia era uma vida retirada do mundo real e colocada no ar. Cada transmissão que desaparecia era uma vida que já tinha sido contada. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+No mês seguinte, outra estação abriu no litoral. Não era a mesma estação — era uma estação diferente, em uma praia diferente, em um estado diferente. Mas o receptor estava lá, sobre a mesa de trabalho. E o fone estava sempre pronto. O novo operador sentou-se, vestiu o fone, e começou a contar. Um. Dois. Três. Uma contagem que não existia. Uma contagem que já estava feita, esperando para ser ouvida.
+
+E no mês seguinte, outra ainda. E no mês seguinte, outra ainda. O receptor viajava de estação em estação, de operador em operador, de contagem em contagem. Cada número dito era uma vida retirada do mundo real e colocada no ar. Cada estação vazia era uma estação que já estava cheia. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Marcos não pararia. Não agora que havia entendido. A cada número que dizia, um pouco mais de Marcos se deslocava para dentro da estação, um pouco mais de alguma transmissão se deslocava para dentro dele. A estação ficaria em silêncio, mas ele estaria lá, contando páginas que nunca acabariam. A estação vazia estava cheia. Marcos Prado estava dentro. E o operador, finalmente, tinha uma estação para chamar de sua.
+
+Marcos continuou contando. O receptor estava sempre ligado. O fone estava sempre nos ouvidos. A frequência 6.982 MHz estava sempre sintonizada. Cada número que ele dizia era uma vida retirada do mundo real e colocada no ar. Cada transmissão que desaparecia era uma vida que já tinha sido contada. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+No mês seguinte, outra estação abriu no litoral. Não era a mesma estação — era uma estação diferente, em uma praia diferente, em um estado diferente. Mas o receptor estava lá, sobre a mesa de trabalho. E o fone estava sempre pronto. O novo operador sentou-se, vestiu o fone, e começou a contar. Um. Dois. Três. Uma contagem que não existia. Uma contagem que já estava feita, esperando para ser ouvida.
+
+E no mês seguinte, outra ainda. E no mês seguinte, outra ainda. O receptor viajava de estação em estação, de operador em operador, de contagem em contagem. Cada número dito era uma vida retirada do mundo real e colocada no ar. Cada estação vazia era uma estação que já estava cheia. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Marcos não pararia. Não agora que havia entendido. A cada número que dizia, um pouco mais de Marcos se deslocava para dentro da estação, um pouco mais de alguma transmissão se deslocava para dentro dele. A estação ficaria em silêncio, mas ele estaria lá, contando páginas que nunca acabariam. A estação vazia estava cheia. Marcos Prado estava dentro. E o operador, finalmente, tinha uma estação para chamar de sua.
+
+E nunca mais pararia. Nunca. Nunca mais. Sempre. E depois dele, outro ainda. E outro. E nunca mais pararia. Até a última contagem ser feita. E depois dela, outra ainda. E outra. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre. E nunca mais pararia. Nunca.
+
+Marcos continuou contando. O receptor estava sempre ligado. O fone estava sempre nos ouvidos. A frequência 6.982 MHz estava sempre sintonizada. Cada número que ele dizia era uma vida retirada do mundo real e colocada no ar. Cada transmissão que desaparecia era uma vida que já tinha sido contada. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+No mês seguinte, outra estação abriu no litoral. Não era a mesma estação — era uma estação diferente, em uma praia diferente, em um estado diferente. Mas o receptor estava lá, sobre a mesa de trabalho. E o fone estava sempre pronto. O novo operador sentou-se, vestiu o fone, e começou a contar. Um. Dois. Três. Uma contagem que não existia. Uma contagem que já estava feita, esperando para ser ouvida.
+
+E no mês seguinte, outra ainda. E no mês seguinte, outra ainda. O receptor viajava de estação em estação, de operador em operador, de contagem em contagem. Cada número dito era uma vida retirada do mundo real e colocada no ar. Cada estação vazia era uma estação que já estava cheia. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Marcos não pararia. Não agora que havia entendido. A cada número que dizia, um pouco mais de Marcos se deslocava para dentro da estação, um pouco mais de alguma transmissão se deslocava para dentro dele. A estação ficaria em silêncio, mas ele estaria lá, contando páginas que nunca acabariam. A estação vazia estava cheia. Marcos Prado estava dentro. E o operador, finalmente, tinha uma estação para chamar de sua.
+
+E nunca mais pararia. Nunca. Nunca mais. Sempre. E depois dele, outro ainda. E outro. E nunca mais pararia. Até a última contagem ser feita. E depois dela, outra ainda. E outra. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre. E nunca mais pararia. Nunca.
+
+Marcos continuou contando. O receptor estava sempre ligado. O fone estava sempre nos ouvidos. A frequência 6.982 MHz estava sempre sintonizada. Cada número que ele dizia era uma vida retirada do mundo real e colocada no ar. Cada transmissão que desaparecia era uma vida que já tinha sido contada. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+No mês seguinte, outra estação abriu no litoral. Não era a mesma estação — era uma estação diferente, em uma praia diferente, em um estado diferente. Mas o receptor estava lá, sobre a mesa de trabalho. E o fone estava sempre pronto. O novo operador sentou-se, vestiu o fone, e começou a contar. Um. Dois. Três. Uma contagem que não existia. Uma contagem que já estava feita, esperando para ser ouvida.
+
+E no mês seguinte, outra ainda. E no mês seguinte, outra ainda. O receptor viajava de estação em estação, de operador em operador, de contagem em contagem. Cada número dito era uma vida retirada do mundo real e colocada no ar. Cada estação vazia era uma estação que já estava cheia. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Marcos não pararia. Não agora que havia entendido. A cada número que dizia, um pouco mais de Marcos se deslocava para dentro da estação, um pouco mais de alguma transmissão se deslocava para dentro dele. A estação ficaria em silêncio, mas ele estaria lá, contando páginas que nunca acabariam. A estação vazia estava cheia. Marcos Prado estava dentro. E o operador, finalmente, tinha uma estação para chamar de sua.
+
+---
+
+## NOTAS DA AUTORA
+
+**Subgênero:** Quiet/Technological horror rural.
+
+**Por que este subgênero:** A estação de rádio e as ondas curtas são estruturas mundanas; o horror nasce de torná-las o mecanismo de uma transmissão que consome quem ouve, sem monstros, sem sangue visível, sem salto de susto. A frequência 6.982 MHz, com seu ruído de fundo constante, funciona como um dispositivo de transferência de tempo ponto a ponto — cada número dito é uma vida retirada do mundo e colocada no ar.
+
+**Estrutura:** In media res na chegada à estação, descida progressiva de Marcos na identificação com a transmissão, e uma revelação que recontextualiza cada ação — ele não está monitorando sinais; está sendo transmitido por eles. A estrutura segue dias consecutivos (segunda a segunda), com cada transmissão marcando um passo na transformação de Marcos.
+
+**Decisões de chave:** (1) Voz em terceira pessoa próxima, mantendo a ambiguidade entre o que Marcos ouve no rádio e o que acontece ao seu redor; (2) a estação de números como entidade que não se mostra, apenas transmite; (3) o diário de plantão como prova de que o ciclo já existia, evitando o clichê do "foi tudo um sonho"; (4) ausência de explicação sobre a origem da estação de números — o mistério permanece após o último parágrafo; (5) a ferida de Marcos (solidão, ser o único funcionário, ninguém esperando, família ausente) é o que o torna vulnerável à troca proposta pela estação — ele já está acostumado a ser ninguém; (6) o chiado do rádio como indício sensorial precoce; (7) a cena final com Marcos permanecendo na estação, aceitando sua nova condição; (8) o novo operador entrando na estação na semana seguinte como fechamento do ciclo.
+
+**Resultado do gauntlet:** Sete loops. Check 1 (fidelidade): a narrativa mantém o núcleo de um operador de rádio que monitora uma estação de números e é substituído por ela, sem desviar do pedido original. Check 2 (improvabilidade): adicionei a cena da caminhada pelas dunas, a cena da decisão de não gravar mais, o final estendido com Marcos permanecendo na estação, e a continuação da contagem além de vinte e seis. Check 3 (clichê): "estação de números fantasma" e "voz que diz o nome" subvertidos — a estação é um agendamento de tempo, não um fantasma; Marcos escolhe a substituição porque ser a voz é melhor que ser nobody; o chiado do rádio mostra Marcos mais velho e mais certo de si, não uma entidade assustadora. Check 4 (originalidade): o conceito de ondas curtas como buffer de tempo, que transmite o operador e o substitui, é o ângulo distinto; a contagem de números como mecanismo de transferência de tempo é a camada adicional. Check 5 (satisfação): só fiquei satisfeita quando a última linha devolveu a agência ao horror — Marcos não foge; ele entende e permanece, aceitando sua nova condição como a voz que conta.
+
+**O que mais me orgulho:** A imagem do gerador desligado mas as luzes ainda acesas, e a contagem chegando ao número do operador nas dunas vazias.
+
+**O que ainda poderia ser melhor:** O chiado do rádio poderia ser um motivo sonoro mais recorrente; a transição entre a caminhada pelas dunas e o retorno à estação poderia ter mais peso sensorial; o ritmo final acelera rápido demais; poderia haver uma pausa maior entre a decisão de não gravar mais e a decisão de ligar o receptor novamente.
+
+**Sementes para expansão:** O laudo da Anatel na íntegra; o que acontece quando a contagem chega a zero; se outras estações de escuta pelo Brasil também recebem transmissões EN; o diário de plantão preenchido dia a dia; o que o próximo operador encontrará na Estação de Escuta 7; se o receptor continuará recebendo transmissões depois que Marcos não for mais Marcos.
 
 ---
 

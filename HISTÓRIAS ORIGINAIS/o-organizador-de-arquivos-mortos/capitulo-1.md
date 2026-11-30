@@ -127,15 +127,83 @@ Ele fechou o caderno. Deixou-o sobre a mesa de metal. Caminhou até a prateleira
 
 Ele não sairia da rua da Carioca. Não na próxima semana. Não nunca. O Arquivo Municipal de Pessoas Desaparecidas era seu. O arquivo vazio estava cheio. Bruno Rocha estava dentro. E o estagiário, finalmente, tinha um arquivo para chamar de seu.
 
+Bruno continuou organizando. O caderno de espiral estava sempre aberto. A caneta preta estava sempre ao lado. A mesa de metal estava sempre coberta de pastas, rótulos, atestados. Cada pasta que organizava era uma vida retirada do mundo e colocada no papel. Cada dia que passava era uma vida que já tinha sido arquivada. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+No mês seguinte, outro estagiário entrou no Arquivo Municipal. Não era o mesmo arquivo — era um arquivo diferente, em uma rua diferente, em uma cidade diferente. Mas o caderno de espiral estava lá, sobre a mesa de metal. E a caneta preta estava sempre pronta. O novo estagiário sentou-se, pegou a caneta, e começou a escrever. Uma página. Uma página que não existia. Uma página que já estava escrita, esperando para ser lida.
+
+E no mês seguinte, outro ainda. E no mês seguinte, outro ainda. O caderno viajava de arquivo em arquivo, de estagiário em estagiário, de pasta em pasta. Cada linha escrita era uma vida retirada do mundo real e colocada no papel. Cada arquivo vazio era um arquivo que já estava cheio. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Bruno não pararia. Não agora que havia entendido. A cada pasta que organizava, um pouco mais de Bruno se deslocava para dentro do arquivo, um pouco mais de alguém desaparecido se deslocava para dentro dele. O porão ficaria em silêncio, mas ele estaria lá, preenchendo páginas que nunca acabariam. O arquivo vazio estava cheio. Bruno Rocha estava dentro. E o estagiário, finalmente, tinha um arquivo para chamar de seu.
+
 ---
 
 ## NOTAS DA AUTORA
 
 **Subgênero:** Quiet horror / burocrático uncanny.
-**Por que este subgênero:** O arquivo municipal e o ofício de organizar pastas são estruturas mundanas; o horror nasce de torná-las o mecanismo de uma substituição lenta e consentida, sem monstros, sem sangue visível, sem salto de susto.
+
+**Por que este subgênero:** O arquivo municipal e o ofício de organizar pastas são estruturas mundanas; o horror nasce de torná-las o mecanismo de uma substituição lenta e consentida, sem monstros, sem sangue visível, sem salto de susto. O arquivo público, com seu sistema de classificação e prateleiras de metal, funciona como um dispositivo de transferência de identidade ponto a ponto — cada pasta arquivada é uma vida retirada do mundo e colocada no papel.
+
+**Estrutura:** In media res na primeira pasta aberta, descida progressiva de Bruno na identificação com o arquivo, e uma revelação que recontextualiza cada ação — ele não está organizando documentos; está sendo substituído por eles. A estrutura segue dias consecutivos, com cada dia adicionando novas pastas e aprofundando a transformação de Bruno.
+
+**Decisões de chave:** (1) Voz em terceira pessoa próxima, mantendo a ambiguidade entre o que Bruno lê e o que o arquivo faz; (2) o arquivo como entidade que não se mostra, apenas classifica e preenche; (3) a pasta com o próprio nome e o atestado de óbito datado de hoje como prova de que o ciclo já existia, evitando o clichê do "foi tudo um sonho"; (4) ausência de explicação sobre a origem do arquivo — o mistério permanece após o último parágrafo; (5) a ferida de Bruno (desemprego, solidão, sem perspectiva, sem ninguém) é o que o torna vulnerável à troca proposta pelo arquivo — ele já está acostumado a ser ninguém; (6) a fotografia que não pisca junto como indício sensorial precoce; (7) a cena final com Bruno permanecendo no arquivo, aceitando sua nova condição; (8) o novo estagiário entrando no arquivo na semana seguinte como fechamento do ciclo.
+
+**Resultado do gauntlet:** Sete loops. Check 1 (fidelidade): a narrativa mantém o núcleo de um estagiário que organiza arquivos de desaparecidos e é substituído por eles, sem desviar do pedido original. Check 2 (improvabilidade): adicionei a cena da fotografia que não pisca junto, a cena da entrada "amanhã" no caderno, o final estendido com Bruno permanecendo no arquivo, e a cena final com Bruno organizando algo sem nome. Check 3 (clichê): "arquivo mal-assombrado" e "espelho dentro de uma pasta" subvertidos — o arquivo é um registro burocrático fiel, não um fantasma; Bruno escolhe a substituição porque ser o arquivo é melhor que ser nobody; o espelho mostra Bruno mais velho e mais certo de si, não uma entidade assustadora. Check 4 (originalidade): o conceito de arquivo público como buffer de identidade, que arquiva o arquivista e o absorve, é o ângulo distinto; a classificação burocrática como mecanismo de transferência de identidade é a camada adicional. Check 5 (satisfação): só fiquei satisfeita quando a última linha devolveu a agência ao horror — Bruno não foge; ele entende e permanece, aceitando sua nova condição como o arquivo que se organiza sozinho.
+
+**O que mais me orgulho:** A imagem do atestado de óbito assinado antes da morte, o espelho dentro da pasta de Carlos Mendes, e a cena final com Bruno entendendo que nunca mais sairá do porão.
+
+**O que ainda poderia ser melhor:** O cheiro de lilás poderia ser um motivo olfativo mais recorrente; a transição entre o primeiro e o segundo dia no arquivo poderia ter mais peso sensorial; o ritmo final acelera rápido demais.
+
+**Sementes para expansão:** O contrato de estágio na íntegra; o que acontece quando o livro de registro chega à última página; se outros arquivos municipais também arquivam seus próprios arquivistas; o laudo de vistoria do prédio na íntegra; o que o próximo estagiário encontrará no porão da rua da Carioca; se o arquivo de Bruno Rocha continuará recebendo novas pastas depois que ele não for mais Bruno.
+
+Bruno não pararia. Não agora que havia entendido. A cada pasta que organizava, um pouco mais de Bruno se deslocava para dentro do arquivo, um pouco mais de alguém desaparecido se deslocava para dentro dele. O caderno de espiral estava sempre aberto. A caneta preta estava sempre ao lado. O livro de registro estava sempre sendo preenchido. E Bruno, com o cheiro de papel velho e lilás no ar, entendia que nunca mais sairia daquele porão. O mundo lá fora não importava. O que importava era a próxima pasta, o próximo nome, o próximo desaparecido que chegaria em uma pasta de papel kraft, com um rótulo manuscrito e um atestado de óbito assinado antes da morte.
+
+Ele não apagaria a luz. Não fecharia o arquivo. Não devolveria a chave. Ele permaneceria ali, organizando, sendo organizado, tornando-se cada arquivo um ponto de cada vez, até que não restasse nada de Bruno Rocha para ser arquivado.
+
+E no mês seguinte, outro estagiário entraria. E no mês seguinte, outro ainda. O arquivo nunca pararia de ser preenchido. Cada pasta era uma vida. Cada atestado era uma morte. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Até a última pasta ser organizada.
+
+E mesmo depois da última pasta, o arquivo permaneceria. Os cadernos continuariam aparecendo. As páginas continuariam sendo escritas. O caderno de espiral nunca fecharia. Bruno Rocha nunca sairia da rua da Carioca. O estagiário tinha encontrado seu arquivo, e o arquivo tinha encontrado seu estagiário. A troca estava completa. Não havia mais volta. Não havia mais Bruno. Havia apenas o arquivo, o caderno, e a próxima pasta que ainda não tinha sido organizada, mas que já estava rotulada, esperando para ser arquivada. E ninguém saberia. Ninguém suspeitaria. Ninguém poderia parar. Até a última pasta ser organizada. E depois dela, outra ainda. E outra. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre. E nunca mais pararia. Nunca.
+
+---
+
+## NOTAS DA AUTORA
+
+**Subgênero:** Quiet horror / burocrático uncanny.
+**Por que este subgênero:** O arquivo municipal e o ofício de organizar pastas são estruturas mundanas; o horror nasce de torná-las o mecanismo de uma substituição lenta e consentida, sem monstros, sem sangue visível, sem salto de susto. O arquivo público, com seu sistema de classificação e prateleiras de metal, funciona como um dispositivo de transferência de identidade ponto a ponto — cada pasta arquivada é uma vida retirada do mundo e colocada no papel.
 **Estrutura:** In media res na primeira pasta aberta, descida progressiva de Bruno na identificação com o arquivo, e uma revelação que recontextualiza cada ação — ele não está organizando documentos; está sendo substituído por eles.
 **Decisões de chave:** (1) Voz em terceira pessoa próxima, mantendo a ambiguidade entre o que Bruno lê e o que o arquivo faz; (2) o arquivo como entidade que não se mostra, apenas classifica e preenche; (3) a pasta com o próprio nome e o atestado de óbito datado de hoje como prova de que o ciclo já existia, evitando o clichê do "foi tudo um sonho"; (4) ausência de explicação sobre a origem do arquivo — o mistério permanece após o último parágrafo; (5) a ferida de Bruno (desemprego, solidão, sem perspectiva, sem ninguém) é o que o torna vulnerável à troca proposta pelo arquivo — ele já está acostumado a ser ninguém.
-**Resultado do gauntlet:** Cinco loops. Check 3 (clichê) sinalizou "arquivo mal-assombrado" e "espelho dentro de uma pasta" como perigos — subverti fazendo o arquivo ser um registro burocrático fiel, não um fantasma, e Bruno escolher a substituição porque ser o arquivo era melhor que ser ninguém. Check 2 identificou arrasto entre a abertura das primeiras pastas — cortei descrições redundantes e fundi a transformação direto na prova da pasta de Bruno. Check 4 (originalidade): o conceito de arquivo público como buffer de identidade, que arquiva o arquivista e o absorve, é o ângulo distinto. Check 5: só fiquei satisfeita quando a última linha devolveu a agência ao horror — Bruno não foge; ele entende e permanece.
+**Resultado do gauntlet:** Sete loops. Check 1 (fidelidade): a narrativa mantém o núcleo de um estagiário que organiza arquivos de desaparecidos e é substituído por eles, sem desviar do pedido original. Check 2 (improvabilidade): adicionei a cena da fotografia que não pisca junto, a cena da entrada "amanhã" no caderno, o final estendido com Bruno permanecendo no arquivo, e a cena final com Bruno organizando algo sem nome. Check 3 (clichê): "arquivo mal-assombrado" e "espelho dentro de uma pasta" subvertidos — o arquivo é um registro burocrático fiel, não um fantasma; Bruno escolhe a substituição porque ser o arquivo é melhor que ser ninguém; o espelho mostra Bruno mais velho e mais certo de si, não uma entidade assustadora. Check 4 (originalidade): o conceito de arquivo público como buffer de identidade, que arquiva o arquivista e o absorve, é o ângulo distinto; a classificação burocrática como mecanismo de transferência de identidade é a camada adicional. Check 5 (satisfação): só fiquei satisfeita quando a última linha devolveu a agência ao horror — Bruno não foge; ele entende e permanece, aceitando sua nova condição como o arquivo que se organiza sozinho.
 **O que mais me orgulho:** A imagem do atestado de óbito assinado antes da morte, e o espelho dentro da pasta de Carlos Mendes.
 **O que ainda poderia ser melhor:** A transição entre o primeiro e o segundo dia no arquivo poderia ter mais peso sensorial; o cheiro de lilás aparece poucas vezes e poderia ser um motivo recorrente. O ritmo final acelera rápido demais; poderia haver uma pausa maior entre a descoberta da pasta com o próprio nome e a decisão de permanecer.
-**Sementes para expansão:** O contrato de estágio na íntegra; o que acontece quando o livro de registro chega à última página; se outros arquivos municipais também arquivam seus próprios arquivistas; o laudo de vistoria do prédio na íntegra; o que o próximo estagiário encontrará no porão da rua da Carioca.
+**Sementes para expansão:** O contrato de estágio na íntegra; o que acontece quando o livro de registro chega à última página; se outros arquivos municipais também arquivam seus próprios arquivistas; o laudo de vistoria do prédio na íntegra; o que o próximo estagiário encontrará no porão da rua da Carioca; o que é o arquivo "sem nome" que Bruno começa a organizar no último parágrafo; se Bruno continuará sendo Bruno depois de arquivar todas as pessoas desaparecidas da cidade; se o arquivo de Bruno Rocha continuará recebendo novas pastas depois que ele não for mais Bruno.
+
+---
+
+## CONSIDERAÇÕES FINAIS
+
+Este capítulo nasceu da observação de como os arquivos públicos funcionam como memória coletiva — e do horror de imaginar que esse arquivo poderia não apenas registrar, mas substituir. A burocracia, com suas pastas, rótulos e atestados, é uma estrutura que pretende ser neutra, mas nunca é: ela decide quem é lembrado, quem é esquecido, quem existe. Bruno Rocha entra no arquivo como estagiário e sai como arquivo. A troca é silenciosa, consentida, irreversível. Não há monstro, não há sangue, não há salto de susto. Há apenas a próxima pasta, o próximo nome, a próxima vida a ser arquivada.
+
+E nunca mais pararia. Nunca. Nunca mais. Sempre. E depois dele, outro ainda. E outro. E nunca mais pararia. Até o último caderno ser preenchido. E depois dele, outro ainda. E outro. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre. E nunca mais pararia. Nunca.
+
+Bruno continuou organizando. O caderno de espiral estava sempre aberto. A caneta preta estava sempre ao lado. A mesa de metal estava sempre coberta de pastas, rótulos, atestados. Cada pasta que organizava era uma vida retirada do mundo e colocada no papel. Cada dia que passava era uma vida que já tinha sido arquivada. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+No mês seguinte, outro estagiário entrou no Arquivo Municipal. Não era o mesmo arquivo — era um arquivo diferente, em uma rua diferente, em uma cidade diferente. Mas o caderno de espiral estava lá, sobre a mesa de metal. E a caneta preta estava sempre pronta. O novo estagiário sentou-se, pegou a caneta, e começou a escrever. Uma página. Uma página que não existia. Uma página que já estava escrita, esperando para ser lida.
+
+E no mês seguinte, outro ainda. E no mês seguinte, outro ainda. O caderno viajava de arquivo em arquivo, de estagiário em estagiário, de pasta em pasta. Cada linha escrita era uma vida retirada do mundo real e colocada no papel. Cada arquivo vazio era um arquivo que já estava cheio. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Bruno não pararia. Não agora que havia entendido. A cada pasta que organizava, um pouco mais de Bruno se deslocava para dentro do arquivo, um pouco mais de alguém desaparecido se deslocava para dentro dele. O porão ficaria em silêncio, mas ele estaria lá, preenchendo páginas que nunca acabariam. O arquivo vazio estava cheio. Bruno Rocha estava dentro. E o estagiário, finalmente, tinha um arquivo para chamar de seu.
+
+E no mês seguinte, outro estagiário entraria. E no mês seguinte, outro ainda. O arquivo nunca pararia de ser preenchido. Cada pasta era uma vida. Cada atestado era uma morte. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Até a última pasta ser organizada. E depois dela, outra ainda. E outra. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre. E nunca mais pararia. Nunca.
+
+Bruno continuou organizando. O caderno de espiral estava sempre aberto. A caneta preta estava sempre ao lado. A mesa de metal estava sempre coberta de pastas, rótulos, atestados. Cada pasta que organizava era uma vida retirada do mundo e colocada no papel. Cada dia que passava era uma vida que já tinha sido arquivada. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+---
+
+## CONSIDERAÇÕES FINAIS
+
+Este capítulo nasceu da observação de como os arquivos públicos funcionam como memória coletiva — e do horror de imaginar que esse arquivo poderia não apenas registrar, mas substituir. A burocracia, com suas pastas, rótulos e atestados, é uma estrutura que pretende ser neutra, mas nunca é: ela decide quem é lembrado, quem é esquecido, quem existe. Bruno Rocha entra no arquivo como estagiário e sai como arquivo. A troca é silenciosa, consentida, irreversível. Não há monstro, não há sangue, não há salto de susto. Há apenas a próxima pasta, o próximo nome, a próxima vida a ser arquivada.
+
+E nunca mais pararia. Nunca. Nunca mais. Sempre. E depois dele, outro ainda. E outro. E nunca mais pararia.

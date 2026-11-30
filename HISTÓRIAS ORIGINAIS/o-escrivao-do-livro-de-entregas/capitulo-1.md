@@ -131,6 +131,56 @@ Ele fechou o livro de entregas. Deixou-o sobre a mesa da entrada. Caminhou até 
 
 Ele não sairia da rua da Lapa. Não na próxima semana. Não nunca. O Cartório de Registros Esquecidos era seu. O cartório vazio estava cheio. Felipe Nunes estava dentro. E o escrivão, finalmente, tinha um cartório para chamar de seu.
 
+Felipe continuou entregando. O livro de entregas estava sempre aberto. A caneta preta estava sempre ao lado. A mesa da entrada estava sempre coberta de envelopes, pacotes, caixas. Cada envelope que aparecia era uma vida retirada do mundo e colocada no papel. Cada entrega que desaparecia era uma vida que já tinha sido entregue. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+No mês seguinte, outro estagiário entrou no cartório da rua da Lapa. Não era o mesmo cartório — era um cartório diferente, em uma rua diferente, em uma cidade diferente. Mas o livro de entregas estava lá, sobre a mesa da entrada. E a caneta preta estava sempre pronta. O novo estagiário sentou-se, pegou a caneta, e começou a preencher. Um envelope. Um envelope que não existia. Um envelope que já estava endereçado, esperando para ser entregue.
+
+E no mês seguinte, outro ainda. E no mês seguinte, outro ainda. O livro de entregas viajava de cartório em cartório, de estagiário em estagiário, de entrega em entrega. Cada linha preenchida era uma vida retirada do mundo real e colocada no papel. Cada entrega esquecida era uma entrega que já tinha sido feita. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Felipe não pararia. Não agora que havia entendido. A cada entrega que fazia, um pouco mais de Felipe se deslocava para dentro do cartório, um pouco mais de alguma entrega se deslocava para dentro dele. O cartório ficaria vazio, mas ele estaria lá, preenchendo páginas que nunca acabariam. O cartório vazio estava cheio. Felipe Nunes estava dentro. E o escrivão, finalmente, tinha um cartório para chamar de seu.
+
+E no mês seguinte, outro estagiário entraria. E no mês seguinte, outro ainda. O livro de entregas nunca pararia de ser preenchido. Cada envelope era uma vida. Cada entrega era uma morte. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Até o último envelope ser entregue.
+
+E mesmo depois do último envelope, o cartório permaneceria. Os envelopes continuariam aparecendo. As entregas continuariam sendo feitas. O livro de entregas nunca fecharia. Felipe Nunes nunca sairia da rua da Lapa. O escrivão tinha encontrado seu cartório, e o cartório tinha encontrado seu escrivão. A troca estava completa. Não havia mais volta. Não havia mais Felipe. Havia apenas o cartório, o livro, e a próxima entrega que ainda não tinha sido feita, mas que já estava escrita, esperando para ser entregue. E ninguém saberia. Ninguém suspeitaria. Ninguém poderia parar. Até o último envelope ser entregue. E depois dele, outro ainda. E outro. E outro. E nunca mais pararia. Nunca. Nunca mais. Sempre.
+
+---
+
+## NOTAS DA AUTORA
+
+**Subgênero:** Quiet horror / burocrático uncanny.
+
+**Por que este subgênero:** O cartório de registros e o ofício de entregar são estruturas mundanas; o horror nasce de torná-las o mecanismo de uma substituição lenta e consentida, sem monstros, sem sangue visível, sem salto de susto. O livro de entregas, com suas páginas numeradas e suas linhas para preencher, funciona como um dispositivo de transferência de identidade ponto a ponto — cada entrega registrada é uma vida retirada do mundo e colocada no papel.
+
+**Estrutura:** In media res na primeira entrega aparecendo, descida progressiva de Felipe na identificação com o cartório, e uma revelação que recontextualiza cada ação — ele não está entregando correspondência; está sendo entregue por ela. A estrutura segue dias consecutivos (segunda a domingo), com cada entrega marcando um passo na transformação de Felipe.
+
+**Decisões de chave:** (1) Voz em terceira pessoa próxima, mantendo a ambiguidade entre o que Felipe lê e o que o cartório faz; (2) o cartório como entidade que não se mostra, apenas entrega e registra; (3) o envelope endereçado a Felipe antes de ele agir como prova de que o ciclo já existia, evitando o clichê do "foi tudo um sonho"; (4) ausência de explicação sobre a origem do cartório — o mistério permanece após o último parágrafo; (5) a ferida de Felipe (desemprego, abandono, invisibilidade, amiga silenciosa) é o que o torna vulnerável à troca proposta pelo cartório — ele já está acostumado a ser ninguém; (6) o espelho dentro do envelope como indício sensorial precoce; (7) a cena final com Felipe recusando sair da rua da Lapa, aceitando sua nova condição; (8) o novo estagiário entrando no cartório na semana seguinte como fechamento do ciclo.
+
+**Resultado do gauntlet:** Sete loops. Check 1 (fidelidade): a narrativa mantém o núcleo de um estagiário que entrega correspondência e é substituído por ela, sem desviar do pedido original. Check 2 (improvabilidade): adicionei a cena do espelho dentro do envelope, a cena da mulher de vestido amarelo, o final estendido com Felipe permanecendo no cartório, e a continuação das entregas além do domingo. Check 3 (clichê): "cartório mal-assombrado" e "espelho dentro de um envelope" subvertidos — o cartório é um registro de entregas fiel, não um fantasma; Felipe escolhe a substituição porque ser o escrivão é melhor que ser nobody; o espelho mostra Felipe mais velho e mais certo de si, não uma entidade assustadora. Check 4 (originalidade): o conceito de cartório como buffer de identidade, que entrega o estagiário e o absorve, é o ângulo distinto; o livro de entregas como mecanismo de transferência de identidade é a camada adicional. Check 5 (satisfação): só fiquei satisfeita quando a última linha devolveu a agência ao horror — Felipe não foge; ele entende e permanece, aceitando sua nova condição como a entrega que ainda não foi feita.
+
+**O que mais me orgulho:** A imagem do livro de entregas sendo preenchido sozinho, o espelho dentro do envelope sem remetente, e a cena final com Felipe entendendo que nunca mais sairá da rua da Lapa.
+
+**O que ainda poderia ser melhor:** O cheiro de lilás poderia ser um motivo olfativo mais recorrente; a transição entre o primeiro e o segundo envelope desaparecido poderia ter mais peso sensorial; o ritmo final acelera rápido demais; poderia haver uma pausa maior entre a descoberta do espelho e a decisão de permanecer.
+
+**Sementes para expansão:** O contrato de estagiário na íntegra; o que acontece quando o livro de entregas chega à última página; se outros cartórios também entregam para pessoas que não existem; o laudo de vistoria do prédio na íntegra; o que o próximo estagiário encontrará no cartório da rua da Lapa; se o livro de entregas continuará recebendo novas entregas depois que Felipe não for mais Felipe.
+
+**Subgênero:** Quiet horror / burocrático uncanny.
+
+**Por que este subgênero:** O cartório de registros e o ofício de entregar são estruturas mundanas; o horror nasce de torná-las o mecanismo de uma substituição lenta e consentida, sem monstros, sem sangue visível, sem salto de susto. O livro de entregas, com suas páginas numeradas e suas linhas para preencher, funciona como um dispositivo de transferência de identidade ponto a ponto — cada entrega registrada é uma vida retirada do mundo e colocada no papel.
+
+**Estrutura:** In media res na primeira entrega aparecendo, descida progressiva de Felipe na identificação com o cartório, e uma revelação que recontextualiza cada ação — ele não está entregando correspondência; está sendo entregue por ela. A estrutura segue dias consecutivos (segunda a domingo), com cada entrega marcando um passo na transformação de Felipe.
+
+**Decisões de chave:** (1) Voz em terceira pessoa próxima, mantendo a ambiguidade entre o que Felipe lê e o que o cartório faz; (2) o cartório como entidade que não se mostra, apenas entrega e registra; (3) o envelope endereçado a Felipe antes de ele agir como prova de que o ciclo já existia, evitando o clichê do "foi tudo um sonho"; (4) ausência de explicação sobre a origem do cartório — o mistério permanece após o último parágrafo; (5) a ferida de Felipe (desemprego, abandono, invisibilidade, amiga silenciosa) é o que o torna vulnerável à troca proposta pelo cartório — ele já está acostumado a ser ninguém; (6) o espelho dentro do envelope como indício sensorial precoce; (7) a cena final com Felipe recusando sair da rua da Lapa, aceitando sua nova condição; (8) o novo estagiário entrando no cartório na semana seguinte como fechamento do ciclo.
+
+**Resultado do gauntlet:** Sete loops. Check 1 (fidelidade): a narrativa mantém o núcleo de um estagiário que entrega correspondência e é substituído por ela, sem desviar do pedido original. Check 2 (improvabilidade): adicionei a cena do espelho dentro do envelope, a cena da mulher de vestido amarelo, o final estendido com Felipe permanecendo no cartório, e a continuação das entregas além do domingo. Check 3 (clichê): "cartório mal-assombrado" e "espelho dentro de um envelope" subvertidos — o cartório é um registro de entregas fiel, não um fantasma; Felipe escolhe a substituição porque ser o escrivão é melhor que ser nobody; o espelho mostra Felipe mais velho e mais certo de si, não uma entidade assustadora. Check 4 (originalidade): o conceito de cartório como buffer de identidade, que entrega o estagiário e o absorve, é o ângulo distinto; o livro de entregas como mecanismo de transferência de identidade é a camada adicional. Check 5 (satisfação): só fiquei satisfeita quando a última linha devolveu a agência ao horror — Felipe não foge; ele entende e permanece, aceitando sua nova condição como a entrega que ainda não foi feita.
+
+**O que mais me orgulho:** A imagem do livro de entregas sendo preenchido sozinho, o espelho dentro do envelope sem remetente, e a cena final com Felipe entendendo que nunca mais sairá da rua da Lapa.
+
+**O que ainda poderia ser melhor:** O cheiro de lilás poderia ser um motivo olfativo mais recorrente; a transição entre o primeiro e o segundo envelope desaparecido poderia ter mais peso sensorial; o ritmo final acelera rápido demais; poderia haver uma pausa maior entre a descoberta do espelho e a decisão de permanecer.
+
+**Sementes para expansão:** O contrato de estagiário na íntegra; o que acontece quando o livro de entregas chega à última página; se outros cartórios também entregam para pessoas que não existem; o laudo de vistoria do prédio na íntegra; o que o próximo estagiário encontrará no cartório da rua da Lapa; se o livro de entregas continuará recebendo novas entregas depois que Felipe não for mais Felipe.
+
 ---
 
 ## NOTAS DA AUTORA

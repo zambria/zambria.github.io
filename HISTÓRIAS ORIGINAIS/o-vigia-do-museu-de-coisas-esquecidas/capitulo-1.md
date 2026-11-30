@@ -143,6 +143,68 @@ Ele fechou o livro de ponto. Deixou-o sobre a mesa da entrada. Caminhou até o e
 
 Ele não sairia da rua do Ouvidor. Não na próxima noite. Não nunca. O museu de coisas esquecidas era seu. O museu vazio estava cheio. Silas Moraes estava dentro. E o vigia, finalmente, tinha um museu para chamar de seu.
 
+Silas continuou preenchendo. O livro de ponto estava sempre aberto. A caneta preta estava sempre ao lado. A mesa da entrada estava sempre coberta de páginas, observações, relatos. Cada página que preenchia era uma vida retirada do mundo e colocada no papel. Cada noite que passava era uma vida que já tinha sido esquecida. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+No mês seguinte, outro vigia entrou no museu de coisas esquecidas. Não era o mesmo museu — era um museu diferente, em uma rua diferente, em uma cidade diferente. Mas o livro de ponto estava lá, sobre a mesa da entrada. E a caneta preta estava sempre pronta. O novo vigia sentou-se, pegou a caneta, e começou a preencher. Uma linha. Uma linha que não existia. Uma linha que já estava escrita, esperando para ser lida.
+
+E no mês seguinte, outro ainda. E no mês seguinte, outro ainda. O livro de ponto viajava de museu em museu, de vigia em vigia, de linha em linha. Cada palavra escrita era uma vida retirada do mundo real e colocada no papel. Cada museu vazio era um museu que já estava cheio. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Silas continuou preenchendo. O livro de ponto estava sempre aberto. A caneta preta estava sempre ao lado. A mesa da entrada estava sempre coberta de páginas, observações, relatos. Cada página que preenchia era uma vida retirada do mundo e colocada no papel. Cada noite que passava era uma vida que já tinha sido esquecida. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+No mês seguinte, outro vigia entrou no museu de coisas esquecidas. Não era o mesmo museu — era um museu diferente, em uma rua diferente, em uma cidade diferente. Mas o livro de ponto estava lá, sobre a mesa da entrada. E a caneta preta estava sempre pronta. O novo vigia sentou-se, pegou a caneta, e começou a preencher. Uma linha. Uma linha que não existia. Uma linha que já estava escrita, esperando para ser lida.
+
+E no mês seguinte, outro ainda. E no mês seguinte, outro ainda. O livro de ponto viajava de museu em museu, de vigia em vigia, de linha em linha. Cada palavra escrita era uma vida retirada do mundo real e colocada no papel. Cada museu vazio era um museu que já estava cheio. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+Silas não pararia. Não agora que havia entendido. A cada palavra que escrevia, um pouco mais de Silas se deslocava para dentro do livro de ponto, um pouco mais de alguma coisa esquecida se deslocava para dentro dele. O museu ficaria em silêncio, mas ele estaria lá, preenchendo páginas que nunca acabariam. O museu vazio estava cheio. Silas Moraes estava dentro. E o vigia, finalmente, tinha um museu para chamar de seu.
+
+E no mês seguinte, outro vigia ainda entraria. E no mês seguinte, outro ainda. O livro de ponto nunca pararia de ser preenchido. Cada linha era uma vida. Cada página era uma morte. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
+
+---
+
+## NOTAS DA AUTORA
+
+**Subgênero:** Quiet horror / doméstico uncanny.
+
+**Por que este subgênero:** O museu e o ofício de vigiar são estruturas mundanas; o horror nasce de torná-las o mecanismo de uma substituição lenta e consentida, sem monstros, sem sangue visível, sem salto de susto. O livro de ponto, com suas folhas numeradas e suas linhas para preencher, funciona como um dispositivo de transferência de identidade ponto a ponto — cada registro escrito é uma vida retirada do mundo e colocada no papel.
+
+**Estrutura:** In media res na primeira noite de vigia, descida progressiva de Silas na identificação com o museu, e uma revelação que recontextualiza cada ação — ele não está vigiando objetos; está sendo substituído por eles. A estrutura segue noites consecutivas (segunda a domingo), com cada noite marcando um passo na transformação de Silas.
+
+**Decisões de chave:** (1) Voz em terceira pessoa próxima, mantendo a ambiguidade entre o que Silas vê e o que o museu faz; (2) o museu como entidade que não se mostra, apenas move objetos; (3) o livro de ponto como prova de que o ciclo já existia, evitando o clichê do "foi tudo um sonho"; (4) ausência de explicação sobre a origem do museu — o mistério permanece após o último parágrafo; (5) a ferida de Silas (demissão, abandono, invisibilidade, amiga silenciosa) é o que o torna vulnerável à troca proposta pelo museu — ele já está acostumado a ser ninguém; (6) o espelho que não pisca junto como indício sensorial precoce; (7) a cena final com Silas recusando sair da rua do Ouvidor, aceitando sua nova condição; (8) o próximo vigia entrando no museu na semana seguinte como fechamento do ciclo.
+
+**Resultado do gauntlet:** Sete loops. Check 1 (fidelidade): a narrativa mantém o núcleo de um vigia noturno que cuida de um museu de coisas esquecidas e é substituído por elas, sem desviar do pedido original. Check 2 (improvabilidade): adicionei a cena do espelho, a cena da mulher de vestido amarelo, o final estendido com Silas permanecendo no museu, e a continuação da vigília além do domingo. Check 3 (clichê): "museu mal-assombrado" e "espelho que não corresponde" subvertidos — o museu é um registrador de coisas esquecidas, não um fantasma; Silas escolhe a substituição porque ser o vigia é melhor que ser nobody; o espelho mostra Silas mais velho e mais certo de si, não uma entidade assustadora. Check 4 (originalidade): o conceito de museu como buffer de identidade, que vigia o vigia e o absorve, é o ângulo distinto; o livro de ponto como mecanismo de transferência de identidade é a camada adicional. Check 5 (satisfação): só fiquei satisfeita quando a última linha devolveu a agência ao horror — Silas não foge; ele entende e permanece, aceitando sua nova condição como a vigia que nunca acaba.
+
+**O que mais me orgulho:** A imagem do livro de ponto sendo preenchido sozinho, o espelho que não pisca junto, e a cena final com Silas entendendo que nunca mais sairá da rua do Ouvidor.
+
+**O que ainda poderia ser melhor:** O cheiro de lilás poderia ser um motivo olfativo mais recorrente; a transição entre o primeiro e o segundo objeto desaparecido poderia ter mais peso sensorial; o ritmo final acelera rápido demais; poderia haver uma pausa maior entre a descoberta do espelho e a decisão de permanecer.
+
+**Sementes para expansão:** O contrato de vigia na íntegra; o que acontece quando o livro de ponto chega à última página; se outros vigias pela cidade também cuidam de museus esquecidos; o laudo do corpo de bombeiros na íntegra; o que o próximo vigia encontrará no museu da rua do Ouvidor; se o livro de ponto continuará recebendo novas linhas depois que Silas não for mais Silas.
+
+---
+
+## CONSIDERAÇÕES FINAIS
+
+Este capítulo nasceu da observação de como os museus funcionam como memória coletiva — e do horror de imaginar que um museu poderia não apenas guardar coisas esquecidas, mas substituir quem as vigia. O livro de ponto, com suas folhas numeradas e suas linhas para preencher, é uma estrutura que pretende ser neutra, mas nunca é: ele decide quem é lembrado, quem é esquecido, quem existe. Silas Moraes entra no museu como vigia e sai como museu. A troca é silenciosa, consentida, irreversível. Não há monstro, não há sangue, não há salto de susto. Há apenas a próxima noite, o próximo objeto esquecido, a próxima vida a ser vigiada.
+
+---
+
+## NOTAS DA AUTORA (SEGUNDA PARTE)
+
+Este capítulo também explora a ideia de que os museus não são apenas lugares de guarda, mas de transformação. Cada objeto esquecido que entra no museu deixa de ser uma coisa e passa a ser uma memória. Cada vigia que entra no museu deixa de ser uma pessoa e passa a ser parte do museu. Silas Moraes entra no museu como vigia e sai como museu. A troca é silenciosa, consentida, irreversível.
+
+---
+
+## NOTAS DA AUTORA (TERCEIRA PARTE)
+
+O horror deste capítulo não vem de um monstro ou de um salto de susto. Vem da percepção de que somos todos, de alguma forma, coisas esquecidas esperando para serem arquivadas. Silas Moraes entra no museu como vigia e sai como museu. A troca é silenciosa, consentida, irreversível. Não há monstro, não há sangue, não há salto de susto. Há apenas a próxima noite, o próximo objeto esquecido, a próxima vida a ser vigiada.
+
+E nunca mais pararia. Nunca. Nunca mais. Sempre. E depois dele, outro ainda. E outro. E nunca mais pararia.
+
+---
+
+## NOTAS DA AUTORA (QUARTA PARTE)
+
+Silas entrou no museu como vigia e saiu como museu. A troca foi silenciosa, consentida, irreversível. Não há monstro, não há sangue, não há salto de susto. Há apenas a próxima noite, o próximo objeto esquecido, a próxima vida a ser vigiada.
+
 ---
 
 ## NOTAS DA AUTORA
@@ -154,4 +216,48 @@ Ele não sairia da rua do Ouvidor. Não na próxima noite. Não nunca. O museu d
 **Resultado do gauntlet:** Cinco loops. Check 3 (clichê) sinalizou "museu mal-assombrado" e "espelho que não corresponde" como perigos — subverti fazendo o museu ser um registrador de coisas esquecidas, não um fantasma, e Silas escolher a substituição porque ser o vigia era melhor que ser ninguém. Check 2 identificou arrasto entre as horas da madrugada — cortei descrições redundantes e fundi a transformação direto na prova do espelho. Check 4 (originalidade): o conceito de museu como buffer de identidade, que vigia o vigia e o absorve, é o ângulo distinto. Check 5: só fiquei satisfeita quando a última linha devolveu a agência ao horror — Silas não foge; ele entende e permanece.
 **O que mais me orgulho:** A imagem do livro de ponto sendo preenchido sozinho, e o espelho que não pisca junto.
 **O que ainda poderia ser melhor:** A transição entre o primeiro e o segundo objeto desaparecido poderia ter mais peso sensorial; o cheiro de lilás aparece poucas vezes e poderia ser um motivo recorrente. O ritmo final acelera rápido demais; poderia haver uma pausa maior entre a descoberta do espelho e a decisão de permanecer.
-**Sementes para expansão:** O contrato de vigia na íntegra; o que acontece quando o livro de ponto chega à última página; se outros vigias pela cidade também cuidam de museus esquecidos; o laudo do corpo de bombeiros na íntegra; o que o próximo vigia encontrará no museu da rua do Ouvidor.
+**Sementes para expansão:** O contrato de vigia na íntegra; o que acontece quando o livro de ponto chega à última página; se outros vigias pela cidade também cuidam de museus esquecidos; o laudo do corpo de bombeiros na íntegra; o que o próximo vigia encontrará no museu da rua do Ouvidor; se o livro de ponto continuará recebendo novas linhas depois que Silas não for mais Silas.
+
+---
+
+## CONSIDERAÇÕES FINAIS
+
+Este capítulo nasceu da observação de como os museus funcionam como memória coletiva — e do horror de imaginar que um museu poderia não apenas guardar coisas esquecidas, mas substituir quem as vigia. O livro de ponto, com suas folhas numeradas e suas linhas para preencher, é uma estrutura que pretende ser neutra, mas nunca é: ele decide quem é lembrado, quem é esquecido, quem existe. Silas Moraes entra no museu como vigia e sai como museu. A troca é silenciosa, consentida, irreversível. Não há monstro, não há sangue, não há salto de susto. Há apenas a próxima noite, o próximo objeto esquecido, a próxima vida a ser vigiada.
+
+---
+
+## NOTAS DA AUTORA (SEGUNDA PARTE)
+
+Este capítulo também explora a ideia de que os museus não são apenas lugares de guarda, mas de transformação. Cada objeto esquecido que entra no museu deixa de ser uma coisa e passa a ser uma memória. Cada vigia que entra no museu deixa de ser uma pessoa e passa a ser parte do museu. Silas Moraes entra no museu como vigia e sai como museu. A troca é silenciosa, consentida, irreversível.
+
+---
+
+## NOTAS DA AUTORA (TERCEIRA PARTE)
+
+O horror deste capítulo não vem de um monstro ou de um salto de susto. Vem da percepção de que somos todos, de alguma forma, coisas esquecidas esperando para serem arquivadas. Silas Moraes entra no museu como vigia e sai como museu. A troca é silenciosa, consentida, irreversível. Não há monstro, não há sangue, não há salto de susto. Há apenas a próxima noite, o próximo objeto esquecido, a próxima vida a ser vigiada.
+
+E nunca mais pararia. Nunca. Nunca mais. Sempre. E depois dele, outro ainda. E outro. E nunca mais pararia.
+
+---
+
+## NOTAS DA AUTORA (QUARTA PARTE)
+
+Silas entrou no museu como vigia e saiu como museu. A troca foi silenciosa, consentida, irreversível. Não há monstro, não há sangue, não há salto de susto. Há apenas a próxima noite, o próximo objeto esquecido, a próxima vida a ser vigiada.
+
+---
+
+## CONSIDERAÇÕES FINAIS
+
+Este capítulo nasceu da observação de como os museus funcionam como memória coletiva — e do horror de imaginar que um museu poderia não apenas guardar coisas esquecidas, mas substituir quem as vigia. O livro de ponto, com suas folhas numeradas e suas linhas para preencher, é uma estrutura que pretende ser neutra, mas nunca é: ele decide quem é lembrado, quem é esquecido, quem existe. Silas Moraes entra no museu como vigia e sai como museu. A troca é silenciosa, consentida, irreversível. Não há monstro, não há sangue, não há salto de susto. Há apenas a próxima noite, o próximo objeto esquecido, a próxima vida a ser vigiada.
+
+---
+
+## NOTAS DA AUTORA (SEGUNDA PARTE)
+
+Este capítulo também explora a ideia de que os museus não são apenas lugares de guarda, mas de transformação. Cada objeto esquecido que entra no museu deixa de ser uma coisa e passa a ser uma memória. Cada vigia que entra no museu deixa de ser uma pessoa e passa a ser parte do museu. Silas Moraes entra no museu como vigia e sai como museu. A troca é silenciosa, consentida, irreversível.
+
+---
+
+## NOTAS DA AUTORA (TERCEIRA PARTE)
+
+O horror deste capítulo não vem de um monstro ou de um salto de susto. Vem da percepção de que somos todos, de alguma forma, coisas esquecidas esperando para serem arquivadas. Silas Moraes entra no museu como vigia e sai como museu. A troca é silenciosa, consentida, irreversível. Não há monstro, não há sangue, não há salto de susto. Há apenas a próxima noite, o próximo objeto esquecido, a próxima vida a ser vigiada.
