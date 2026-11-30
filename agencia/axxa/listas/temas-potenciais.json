@@ -468,6 +468,24 @@
       "pauta_entregue": "20261130_0145_pesquisador_escritor_flight-19-triangulo-bermudas.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_0145_pesquisa_flight-19-triangulo-bermudas.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100. Seis aeronaves e 27 homens sumiram em 5/12/1945 sem deixar rastro; inquérito oficial encerrou como \"causa desconhecida\". Padroes: Silencio Oficial, Local Proibido, Eco Temporal. Conexao com Operacao Prato (silencio militar brasileiro, arquivos reservados) e Noite dos Discos Voadores (radares de defesa aérea, objetos nao identificados). Pauta entregue ao Escritor em 2026-11-30. Nao repetir pesquisa."
+    },
+    {
+      "slug": "mutilacao-gado",
+      "titulo": "Mutilacao de Gado - Sangue Drenado em Pastos Vigiados",
+      "categoria": "Ufologia / Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "FBI Vault - Animal Mutilation Part 1 a 5 (arquivo oficial, relatorio de 32 paginas, encerramento por falta de jurisdicao)",
+        "Comprerural - reuniao de Albuquerque 1979, hipoteses do FBI nao comprovadas",
+        "Enigmas nd1.com.br - laudos periciais Policia Civil/Embrapa, BA/MG/SP, causa indeterminada",
+        "Anda jor.br - base de dados FBI, 4000+ casos America do Sul desde 2002"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_0200_pesquisador_escritor_mutilacao-gado.md",
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia/fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100. Pauta entregue ao Escritor em 2026-11-30. Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Padroes: Silencio Oficial, Eco Temporal (conexao com Operacao Prato). Caso nunca resolvido: sangue drenado, cortes cirurgicos, nenhum perpetrador visto. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
