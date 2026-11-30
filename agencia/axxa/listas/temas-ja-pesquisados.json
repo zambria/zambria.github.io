@@ -689,6 +689,21 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_0845_pesquisador_escritor_farol-flannan-1900.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_0845_pesquisa_farol-flannan-1900.md. Três fontes reais confirmadas (Northern Lighthouse Board, National Records of Scotland, imprensa da época/Press and Journal). Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal. Três faroleiros desapareceram de um farol rochoso no Atlantico entre 13 e 15/12/1900; corpos nunca encontrados; inquérito oficial encerrou como acidente sem audiencia formal; nenhum corpo, nenhuma palavra final, sequencia desconhecida. Nao repetir pesquisa."
+    },
+    {
+      "slug": "serrote-do-letreiro",
+      "titulo": "Serrote do Letreiro - Pegadas de Dinossauro e Arte Rupestre",
+      "categoria": "Arqueologia Proibida",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_0803_pesquisador_escritor_serrote-do-letreiro.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (arqueologia-proibida). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Sitio Serrote do Letreiro, Vale dos Dinossauros, Sousa, sertao da Paraiba: pegadas fossilizadas de dinossauros (teropodes, sauropodes, ornitopodes), Cretaceo Inferior, ~140 millones de anos, ao lado das quais povos pre-coloniais gravaram petroglifos entre 2.600 e 9.400 anos atras, nunca sobrepondo as pegadas. Unico sitio do mundo com essa associação (Iphan). Estudo de Troiano et al. publicado 19/03/2024 em Scientific Reports (Nature). Significado das gravuras ainda desconhecido. Pauta entregue ao Escritor em 2026-11-30 (20261130_0803_pesquisador_escritor_serrote-do-letreiro.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261130_0803_pesquisa_serrote-do-letreiro.md. Seis fontes reais confirmadas (Iphan, Scientific Reports/Nature, Folha de S.Paulo, G1, Pesquisa FAPESP, Archaeology Magazine). Padroes: Artefato Anomalo, Eco Temporal, Silencio Oficial (significado nunca decifrado; sitio em propriedade privada, sem protecao integral inicial). Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
