@@ -1,0 +1,65 @@
+</article></main></div>
+<script>
+  function setupToggle(btnId, listId) {
+    const btn = document.getElementById(btnId);
+    const list = document.getElementById(listId);
+    if (!btn || !list) return;
+    const itens = Array.from(list.querySelectorAll('li'));
+    function abrir() {
+      list.style.display = 'block'; list.style.visibility = 'visible';
+      void list.offsetHeight;
+      itens.forEach((li, idx) => {
+        li.style.animation = 'none'; li.offsetHeight;
+        li.style.animation = 'slideFadeIn 0.3s ease forwards';
+        li.style.animationDelay = `${idx * 60}ms`;
+      });
+      btn.setAttribute('aria-expanded', 'true');
+    }
+    function fechar() {
+      const ultimo = itens.length - 1;
+      itens.forEach((li, idx) => {
+        li.style.animation = 'none'; li.offsetHeight;
+        li.style.animation = 'slideFadeOut 0.2s ease forwards';
+        li.style.animationDelay = `${idx * 50}ms`;
+      });
+      setTimeout(() => {
+        list.style.display = 'none'; list.style.visibility = 'hidden';
+        itens.forEach(li => { li.style.animation = 'none'; });
+      }, ultimo * 50 + 200);
+      btn.setAttribute('aria-expanded', 'false');
+    }
+    btn.addEventListener('click', () => { const aberto = list.style.display === 'block'; if (aberto) { fechar(); } else { abrir(); } });
+    btn.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); btn.click(); } });
+  }
+  setupToggle('categoria-operacao-prato', 'lista-operacao-prato');
+  setupToggle('serie-operacao-prato', 'capitulos-operacao-prato');
+  setupToggle('categoria-varginha-1996', 'lista-varginha-1996');
+  setupToggle('serie-varginha-1996', 'capitulos-varginha-1996');
+  setupToggle('categoria-continentes-perdidos', 'lista-continentes-perdidos');
+  setupToggle('serie-continentes-perdidos', 'capitulos-continentes-perdidos');
+  setupToggle('categoria-criptozoologia', 'lista-criptozoologia');
+  setupToggle('serie-mapinguari', 'capitulos-mapinguari');
+  setupToggle('categoria-arqueologia-proibida', 'lista-arqueologia-proibida');
+  setupToggle('serie-civilizacao-amazonica-pre-colombiana', 'capitulos-civilizacao-amazonica-pre-colombiana');
+  setupToggle('serie-arquivo-inga', 'capitulos-arquivo-inga');
+  setupToggle('categoria-fenomenos-inexplicaveis', 'lista-fenomenos-inexplicaveis');
+  setupToggle('serie-evento-tunguska-1908', 'capitulos-evento-tunguska-1908');
+  setupToggle('serie-luzes-hessdalen', 'capitulos-luzes-hessdalen');
+  setupToggle('categoria-ufologia-internacional', 'lista-ufologia-internacional');
+  setupToggle('serie-projeto-blue-book-eua', 'capitulos-projeto-blue-book-eua');
+  setupToggle('categoria-arquiteto-do-medo', 'lista-arquiteto-do-medo');
+  setupToggle('serie-o-algoritmo-da-memoria', 'capitulos-o-algoritmo-da-memoria');
+  setupToggle('serie-a-ultima-estacao', 'capitulos-a-ultima-estacao');
+  setupToggle('serie-o-homem-que-sonhava-numeros', 'capitulos-o-homem-que-sonhava-numeros');
+  setupToggle('serie-o-silencio-de-blackwood', 'capitulos-o-silencio-de-blackwood');
+  setupToggle('serie-a-biblioteca-dos-nomes-apagados', 'capitulos-a-biblioteca-dos-nomes-apagados');
+  setupToggle('serie-colares-prato', 'capitulos-colares-prato');
+  setupToggle('serie-hora-oficial', 'capitulos-hora-oficial');
+  setupToggle('serie-sinal-wow', 'capitulos-sinal-wow');
+  setupToggle('serie-a-luz-que-chama-pelo-nome', 'capitulos-a-luz-que-chama-pelo-nome');
+  setupToggle('serie-o-cartorio-dos-vivos', 'capitulos-o-cartorio-dos-vivos');
+  setupToggle('categoria-noite-dos-discos-voadores', 'lista-noite-dos-discos-voadores');
+  setupToggle('serie-noite-dos-discos-voadores', 'capitulos-noite-dos-discos-voadores');
+</script>
+</body>
+</html>

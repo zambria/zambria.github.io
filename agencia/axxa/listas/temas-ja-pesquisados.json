@@ -554,10 +554,25 @@
         "capitulos_planejados": 5,
         "capitulos_entregues": 1,
         "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_0345_pesquisador_escritor_caso-betty-barney-hill-1961.md, thread_id pesquisa-caso-betty-barney-hill-1961-20261130). Resposta do Escritor em 2026-11-30T05:00:00-02:00: capitulo 1 escrito, revisado, entregue e publicado (HISTORIAS ORIGINAIS/caso-betty-e-barney-hill/capitulo-1.md, 32.183 caracteres, commit 1e99dcd, ja no ar no GitHub Pages). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261130_0345_pesquisa_caso-betty-barney-hill-1961.md. Sequestro Hill, 19-20/09/1961, White Mountains, NH. Capitulos 2 a 5 pendentes. Nao repetir pesquisa."
+      },
+      {
+        "slug": "caso-sodder-1945",
+        "titulo": "Caso Sodder - Desaparecimento de cinco crianças, Fayetteville, West Virginia (1945)",
+        "categoria": "Fenomenos Inexplicaveis",
+        "capitulos_publicados": 0,
+        "ultimo_capitulo": null,
+        "data_ultima_publicacao": null,
+        "status": "aguardando_escritor",
+        "data_pesquisa": "2026-11-30",
+        "pauta_entregue": "20261130_0545_pesquisador_escritor_caso-sodder-1945.md",
+        "escritor_responsavel": "escritor",
+        "capitulos_planejados": 3,
+        "capitulos_entregues": 0,
+        "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_0545_pesquisador_escritor_caso-sodder-1945.md, thread_id pesquisa-caso-sodder-1945-20261130). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_0545_pesquisa_caso-sodder-1945.md. Incêndio na véspera de Natal de 1945 destruiu a casa da família Sodder em Fayetteville, WV; cinco crianças (Maurice 14, Martha 12, Louis 9, Jennie 8, Betty 5) desapareceram, nenhum osso ou dente encontrado; inquérito do coroner atribuiu a fiação defeituosa; certidões de óbito emitidas em 30/12/1945; FBI (J. Edgar Hoover) recusou jurisdição em 1947; legislatura de WV realizou audiências em 1950 e o governador encerrou o caso; escavação de 1949 e laudo do Smithsonian sobre quatro vértebras sem exposição ao fogo. Fontes: Wikipedia EN/PT, Doe Network, Anomaly Registry, R7/Segredos do Mundo. Padrões: Silêncio Oficial, Testemunha Desaparecida, Eco Temporal. Caso nunca resolvido; aguardando escrita. Não repetir pesquisa."
       }
     ],
     "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-11-30T05:15:00-02:00",
+  "ultima_atualizacao": "2026-11-30T05:45:00-02:00",
   "versao": 1
 }
