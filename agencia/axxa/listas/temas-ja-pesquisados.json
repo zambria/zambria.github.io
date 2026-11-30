@@ -659,6 +659,21 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_0700_pesquisador_escritor_museu-gardner-heist-1990.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261130_0700_pesquisa_museu-gardner-heist-1990.md. Tres fontes reais confirmadas (FBI, pagina oficial do museu Isabella Stewart Gardner, Associated Press). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Maior roubo de arte dos EUA, nao resolvido, sem prisao, molduras vazias ainda expostas. Nao repetir pesquisa."
+    },
+    {
+      "slug": "ilha-queimada-grande",
+      "titulo": "Ilha da Queimada Grande - Ilha das Cobras, Itanhaem (SP)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_0830_pesquisador_escritor_ilha-queimada-grande.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 5,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 95/100: misterio nao resolvido (proibicao oficial extrema, destino dos faroleiros nunca esclarecido), fontes reais verificaveis (Wikipedia pt, BBC Portugues, Marinha do Brasil, ICMBio, Instituto Butantan, ARIE 5/11/1985), potencial de 5 capitulos, tom sombrio intrinseco (ilha proibida, serpente letal, farol abandonado, silencio oficial). Pauta entregue ao Escritor em 2026-11-30 (20261130_0830_pesquisador_escritor_ilha-queimada-grande.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_0830_pesquisa_ilha-queimada-grande.md. Padroes: Silencio Oficial, Local Proibido, Eco Temporal. Conexao com Operacao Prato via acobertamento institucional e arquivo nunca totalmente liberado. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
