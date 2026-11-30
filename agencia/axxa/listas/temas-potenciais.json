@@ -678,6 +678,26 @@
       "pauta_entregue": "20261130_1445_pesquisador_escritor_lars-mittank.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1445_pesquisa_lars-mittank.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Lars Mittank, 28 anos, desaparecido em 08/07/2014 no Aeroporto de Varna, Bulgaria; ultimo visto em CCTV correndo para a floresta; caso nao resolvido. Pontuacao alta: misterio nao resolvido, fontes reais verificaveis, potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Nao repetir pesquisa."
+    },
+    {
+      "slug": "luzes-brown-mountain",
+      "titulo": "Luzes de Brown Mountain - Carolina do Norte, EUA",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "USGS Circular 646 - George R. Mansfield, Origin of the Brown Mountain Light in North Carolina (1922/1971)",
+        "USGS - Science or Superstition?, 30/10/2024",
+        "Appalachian State University - monitoramento de Daniel Caton, luz nao explicada 07/2016",
+        "Charlotte Daily Observer - 24/09/1913, primeiro relato publicado",
+        "NCpedia - Brown Mountain Lights"
+      ],
+      "capitulos_estimados": 5,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1500_pesquisador_escritor_luzes-brown-mountain.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1500_pesquisa_luzes-brown-mountain.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido (residuo de 1916 com trens parados e luz de 2016 capturada em camera), fontes oficiais reais (USGS), potencial de 5 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Eco Temporal. Conexao com serie Operacao Prato. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
