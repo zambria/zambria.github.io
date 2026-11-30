@@ -140,3 +140,5 @@ createSerieHandler('serie-o-silencio-de-blackwood', 'capitulos-o-silencio-de-bla
 createSerieHandler('serie-a-biblioteca-dos-nomes-apagados', 'capitulos-a-biblioteca-dos-nomes-apagados');
 // NOVA SÉRIE: A Última Frequência
 createSerieHandler('serie-a-ultima-frequencia', 'capitulos-a-ultima-frequencia');
+// NOVA SÉRIE: Valensole 1965
+createSerieHandler('serie-valensole-1965', 'capitulos-valensole-1965');

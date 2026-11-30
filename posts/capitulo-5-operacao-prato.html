@@ -779,6 +779,18 @@
     serieBtnALFrequencia.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnALFrequencia.click(); } });
   }
 
+
+
+  /* Handler da série Série Valensole 1965 */
+  const serieBtnValensole1965 = document.getElementById('serie-valensole-1965');
+  const serieListaValensole1965 = document.getElementById('capitulos-valensole-1965');
+  if (serieBtnValensole1965 && serieListaValensole1965) {
+    const serieItensValensole1965 = Array.from(serieListaValensole1965.querySelectorAll('li'));
+    function abrirSerieValensole1965() { serieListaValensole1965.style.display = 'block'; serieListaValensole1965.style.visibility = 'visible'; void serieListaValensole1965.offsetHeight; serieItensValensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnValensole1965.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieValensole1965() { const ultimo = serieItensValensole1965.length - 1; serieItensValensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieListaValensole1965.style.display = 'none'; serieListaValensole1965.style.visibility = 'hidden'; serieItensValensole1965.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnValensole1965.setAttribute('aria-expanded', 'false'); }
+    serieBtnValensole1965.addEventListener('click', () => { const aberto = serieListaValensole1965.style.display === 'block'; if (aberto) { fecharSerieValensole1965(); } else { abrirSerieValensole1965(); } });
+    serieBtnValensole1965.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnValensole1965.click(); } });
+  }
 </script>
     </main>
 
