@@ -731,8 +731,10 @@
         "Third Reich Ruins - Project Riese"
       ],
       "capitulos_estimados": 3,
-      "status": "pendente",
+      "status": "aguardando_escritor",
       "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1615_pesquisador_escritor_projeto-riese.md",
       "observacao": "Tema novo detectado na varredura de dominios (conspiracos historicas / arqueologia proibida). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 98/100: propósito nunca estabelecido, documentacao destruida, milhares de prisioneiros mortos, potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue em 2026-11-30 (20261130_1615_pesquisador_escritor_projeto-riese.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES. Padroes: Silencio Oficial, Local Proibido, Eco Temporal (conexao com Operacao Prato via arquivo militar sem conclusao). Nao repetir pesquisa."
     },
     {
@@ -782,8 +784,10 @@
       "pontuacao": 94,
       "fontes_confirmadas": 5,
       "potencial_series": 3,
-      "status": "pendente",
+      "status": "aguardando_escritor",
       "data_adicao": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1745_pesquisador_escritor_caso-roswell-1947.md",
       "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional / conspiracoes historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido, fontes oficiais reais (USAF Roswell Report 1994/1997, arquivo RAAF 8/07/1947, National Archives), potencial de 3 capitulos, tom sombrio intrinseco (acobertamento militar, versao oficial mudada tres vezes, arquivo sem conclusao). Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Eco Temporal (conexao com Operacao Prato). Nao repetir pesquisa."
     }
   ],
@@ -799,6 +803,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-11-30T16:45:00-02:00",
+  "ultima_atualizacao": "2026-11-30T19:15:00-02:00",
   "versao": 1
 }
