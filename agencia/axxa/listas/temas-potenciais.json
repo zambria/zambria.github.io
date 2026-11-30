@@ -789,6 +789,26 @@
       "data_pesquisa": "2026-11-30",
       "pauta_entregue": "20261130_1745_pesquisador_escritor_caso-roswell-1947.md",
       "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional / conspiracoes historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido, fontes oficiais reais (USAF Roswell Report 1994/1997, arquivo RAAF 8/07/1947, National Archives), potencial de 3 capitulos, tom sombrio intrinseco (acobertamento militar, versao oficial mudada tres vezes, arquivo sem conclusao). Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Eco Temporal (conexao com Operacao Prato). Nao repetir pesquisa."
+    },
+    {
+      "slug": "asha-degree",
+      "titulo": "Desaparecimento de Asha Degree - Carolina do Norte, 2000",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "FBI.gov - ficha de procurada e posters (recompensa ate US$ 50.000)",
+        "NCSBI - caso frio, pessoa desaparecida, 2/14/2000, Shelby, Condado de Cleveland",
+        "FBI - 'Looking for Asha', 20o aniversario, 14/02/2020",
+        "FBI Charlotte - comunicado de imprensa, recompensa US$ 25.000, 15o aniversario",
+        "Shelby Star / Gaston Gazette - 12/02/2026, reclassificacao como homicidio, suspeitos nomeados 04/2026"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_2145_pesquisador_escritor_asha-degree.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_2145_pesquisa_asha-degree.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Menina de 9 anos desaparecida em 14/02/2000 em Shelby, Cleveland County, Carolina do Norte; vista caminhando sozinha na NC Highway 18 durante tempestade; mochila encontrada enterrada em 2001 a 42 km de distancia; nunca localizada. Caso reclassificado como homicidio em 02/2025; cinco membros de mesma família nomeados como suspeitos em 04/2026; sem corpos, sem prisoes, inquerito aberto. Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal. Pontuacao alta: mistério nao resolvido, fontes oficiais reais, potencial de 3 capitulos, tom sombrio intrinseco. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -803,6 +823,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-11-30T19:15:00-02:00",
+  "ultima_atualizacao": "2026-11-30T19:45:00-02:00",
   "versao": 1
 }
