@@ -400,8 +400,28 @@
     "Sobrenatural Documentado",
     "Arte Antiga Anomala",
     "Operacoes Militares Secretas",
-    "Continentes Perdidos"
+    "Continentes Perdidos",
+    {
+      "slug": "marfa-lights",
+      "titulo": "Marfa Lights - Luzes de Mitchell Flat, Texas",
+      "categoria": "Fenomenos Inexplicaveis / Ufologia Internacional",
+      "prioridade": "MEDIA",
+      "fontes_conhecidas": [
+        "Handbook of Texas / Texas State Historical Association (Julia Cauble Smith, 1995, revisada 2017)",
+        "Estudo UT Dallas, Society of Physics Students (2004) - farois na US 67",
+        "Estudo Texas State University (2008, publicado AJP 2009) - espectroscopia",
+        "James Bunnell, estudo instrumentado 2001-2009 (3 estacoes, 9 cameras, 34 testemunhas)",
+        "American Journal of Physics 77(8), 697-703 (2009); Journal of Atmospheric and Solar-Terrestrial Physics 73(13), 1953-1958 (2011)"
+      ],
+      "capitulos_estimados": 4,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-29",
+      "data_pesquisa": "2026-11-29",
+      "pauta_entregue": "20261129_2300_pesquisador_escritor_marfa-lights.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261129_2300_pesquisa_marfa-lights.md",
+      "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_2300_pesquisador_escritor_marfa-lights.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. 5 fontes reais confirmadas (Handbook of Texas, UT Dallas 2004, Texas State/AJP 2009, Bunnell 2001-2009, JSATP 2011). Luzes nao identificadas registradas desde 1883 sobre Mitchell Flat, West Texas; viewing center oficial do Texas (US 90, ~US$ 720.000); estudo de Bunnell conclui que ~3% dos eventos permanecem inexplicados, incluindo EBLO de 3 horas em 03/06/2005. Padroes: Silencio Oficial, Eco Temporal, Local Proibido. Conexao Eco Temporal com serie Luzes de Hessdalen (luzes nao identificadas, estudo instrumentado, causa oficial contestada) e Operacao Prato. Aguardando escrita. Nao repetir pesquisa."
+    }
   ],
-  "ultima_atualizacao": "2026-11-29T21:15:00-02:00",
+  "ultima_atualizacao": "2026-11-29T23:00:00-02:00",
   "versao": 1
 }

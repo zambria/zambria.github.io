@@ -481,12 +481,33 @@
         "Historico do Cecil Hotel - Travel Channel / LA Magazine / CNN"
       ],
       "observacao": "Nova serie em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-11-29 (20261129_2230_pesquisador_escritor_elisa-lam-cecil-hotel.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "marfa-lights",
+      "titulo": "Marfa Lights - Luzes de Mitchell Flat, Texas",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": null,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "Handbook of Texas / Texas State Historical Association (Julia Cauble Smith)",
+        "Estudo UT Dallas (2004) - farois na US 67",
+        "Estudo Texas State / American Journal of Physics (2009) - espectroscopia",
+        "James Bunnell, estudo instrumentado 2001-2009 (~3% nao explicados)",
+        "Journal of Atmospheric and Solar-Terrestrial Physics (2011) - EBLO de 03/06/2005"
+      ],
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-11-29. Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Aguardando escrita do capitulo 1."
     }
     ],
     "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-11-29T22:30:00-02:00",
+  "ultima_atualizacao": "2026-11-29T23:00:00-02:00",
   "versao": 1
 }
