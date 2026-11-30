@@ -915,10 +915,25 @@
       "capitulos_planejados": 5,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_1500_pesquisador_escritor_luzes-brown-mountain.md, thread_id pesquisa-luzes-brown-mountain-20261130). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1500_pesquisa_luzes-brown-mountain.md. Cinco fontes reais confirmadas (USGS Circular 646/Mansfield 1922, USGS Science or Superstition 30/10/2024, Appalachian State/Caton luz 07/2016, Charlotte Daily Observer 24/09/1913, NCpedia). Padroes: Silencio Oficial, Eco Temporal. Luzes nao identificadas sobre a crista de Brown Mountain desde 1913; USGS investigou 1913 e 1922 e encerrou; luzes continuaram em 1916 com trens parados e em 2016 capturada em camera sem fonte. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "travis-walton-1975",
+      "titulo": "Travis Walton - Abducao de 1975 (Snowflake, Arizona)",
+      "categoria": "Ufologia Internacional",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1600_pesquisador_escritor_travis-walton-1975.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 5,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261130_1600_pesquisa_travis-walton-1975.md. Fontes: APRO Bulletin nov/1975, DPS do Arizona (poligrafo C. E. Gilson), xerife do Condado de Navajo, livro de Walton (1978), National Enquirer 13/07/1976. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com serie Operacao Prato). Caso nunca resolvido: nenhum corpo, nenhum destroco, nenhum relatorio oficial de encerramento. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-11-30T14:45:00-03:00",
+  "ultima_atualizacao": "2026-11-30T16:30:00-03:00",
   "versao": 1
 }

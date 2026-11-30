@@ -698,6 +698,26 @@
       "pauta_entregue": "20261130_1500_pesquisador_escritor_luzes-brown-mountain.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1500_pesquisa_luzes-brown-mountain.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido (residuo de 1916 com trens parados e luz de 2016 capturada em camera), fontes oficiais reais (USGS), potencial de 5 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Eco Temporal. Conexao com serie Operacao Prato. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "travis-walton-1975",
+      "titulo": "Travis Walton - Abducao de 1975 (Snowflake, Arizona)",
+      "categoria": "Ufologia Internacional",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "APRO Bulletin, vol. 24, no. 5 (novembro de 1975) - relatorio de campo de Raymond Jordan (Internet Archive / ufoevidence.org)",
+        "Departamento de Seguranca Publica do Arizona - poligrafo C. E. Gilson, 10/11/1975 (seis tripulantes: cinco aprovados, um inconclusivo)",
+        "Xerife do Condado de Navajo - comunicado de desaparecido as 19h35 de 05/11/1975; buscas com 40-50 homens e helicoptero",
+        "Travis Walton, Fire in the Sky: The Walton Experience (Skyfire Productions, 1978/2010) - relato em primeira pessoa",
+        "National Enquirer, 13/07/1976 - premio de US$ 5.000 (UFO Case of the Year)"
+      ],
+      "capitulos_estimados": 5,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1600_pesquisador_escritor_travis-walton-1975.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / UFOLOGIA / 20261130_1600_pesquisa_travis-walton-1975.md",
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido (nenhum corpo, nenhum destroco, nenhum relatorio oficial de encerramento), fontes reais verificaveis (APRO Bulletin nov/1975, DPS do Arizona, xerife do Condado de Navajo), potencial de 5 capitulos, tom sombrio intrinseco (desaparecimento sem corpo, arquivo policial nunca fechado). Pauta entregue ao Escritor em 2026-11-30 (20261130_1600_pesquisador_escritor_travis-walton-1975.md). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com serie Operacao Prato). Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -712,6 +732,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-11-30T14:45:00-03:00",
+  "ultima_atualizacao": "2026-11-30T16:30:00-03:00",
   "versao": 1
 }
