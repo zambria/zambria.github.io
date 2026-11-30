@@ -494,10 +494,40 @@
         "capitulos_planejados": 4,
         "capitulos_entregues": 0,
         "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pauta entregue ao Escritor em 2026-11-30 (20261130_0445_pesquisador_escritor_valensole-1965.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261130_0445_pesquisa_valensole-1965.md. Cinco fontes reais confirmadas (Wikipedia IT, UAP Globe, UAP Codex, UFO Evidence, The UFO Library). Padroes: Silencio Oficial, Testemunha Desaparecida (civil paralisado sem explicacao), Eco Temporal, Local Proibido. Lavrador Maurice Masse paralisado por dois seres em campo de lavanda em 1/07/1965; marcas fisicas medidas pela gendarmaria (buraco cilindrico, sulcos em cruz, calcio 18,3%); lavanda sem regenerar ate 1975; caso classificado D (nao identificado) pelo GEIPAN; estudo COMETA 1999 valida plausibilidade. Conexao Eco Temporal com Operacao Prato (testemunha civil silenciada, marcas fisicas, arquivo sem conclusao). Nao repetir pesquisa."
+      },
+      {
+        "slug": "shag-harbour-1967",
+        "titulo": "Shag Harbour 1967 - Objeto na Agua, Nova Escócia",
+        "categoria": "Ufologia Internacional / Fenomenos Inexplicaveis",
+        "capitulos_publicados": 0,
+        "ultimo_capitulo": null,
+        "data_ultima_publicacao": null,
+        "status": "aguardando_escritor",
+        "data_pesquisa": "2026-11-30",
+        "pauta_entregue": "20261130_0500_pesquisador_escritor_shag-harbour-1967.md",
+        "escritor_responsavel": "escritor",
+        "capitulos_planejados": 3,
+        "capitulos_entregues": 0,
+        "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 95/100: misterio nao resolvido, fontes oficiais reais (Departamento de Defesa Nacional do Canada, Biblioteca e Arquivos do Canada, RCMP, Guarda Costeira, Comite Condon), potencial de 3 capitulos, tom sombrio intrinseco (objeto mergulhou, busca infrutifera, nunca identificado). Pauta entregue ao Escritor em 2026-11-30. Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261130_0500_pesquisa_shag-harbour-1967.md. Padroes: Silencio Oficial, Local Proibido, Eco Temporal (conexao com Operacao Prato: busca militar, arquivos reservados, nao-resolucao oficial). Nao repetir pesquisa."
+      },
+      {
+        "slug": "flatwoods-braxton-condado-1952",
+        "titulo": "Monstro de Flatwoods - Braxton County, Virgínia Ocidental (1952)",
+        "categoria": "Criptozoologia / Ufologia Internacional",
+        "capitulos_publicados": 0,
+        "ultimo_capitulo": null,
+        "data_ultima_publicacao": null,
+        "status": "aguardando_escritor",
+        "data_pesquisa": "2026-11-30",
+        "pauta_entregue": "20261130_0515_pesquisador_escritor_flatwoods-braxton-condado-1952.md",
+        "escritor_responsavel": "escritor",
+        "capitulos_planejados": 3,
+        "capitulos_entregues": 0,
+        "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_0515_pesquisador_escritor_flatwoods-braxton-condado-1952.md). Relatorio bruto em SUGESTOES DE TEMA / CRIPTOZOOLOGIA / 20261130_0515_pesquisa_flatwoods-braxton-condado-1952.md. Cinco fontes reais (Wikipedia EN, Monstropedia, OverClassified, braxtonwv.org oficial do condado, Spooky Valley com Internet Archive e Chronicling America). Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal (conexao com Operacao Prato e Cash-Landrum). Encontro em 12/09/1952 em Flatwoods, Braxton County, WV; entidade de ~3 metros com neblina toxica; sintomas documentados pelo Dr. Raymond Hunter; cachorro de Eugene Lemon morto em outubro de 1952 sem necropsia; arquivo do Projeto Blue Book (17/09/1952) encerrou como meteorito sem investigacao de campo; nunca explicado oficialmente. Nao repetir pesquisa."
       }
     ],
     "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-11-30T04:45:00-02:00",
+  "ultima_atualizacao": "2026-11-30T05:15:00-02:00",
   "versao": 1
 }
