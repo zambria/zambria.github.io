@@ -614,6 +614,21 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_0645_pesquisador_escritor_skinwalker-ranch-aawsap.md, thread_id pesquisa-skinwalker-ranch-aawsap-20261130). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261130_0645_pesquisa_skinwalker-ranch-aawsap.md. Fontes: arquivo DOW-UAP-D174 (relatorio BAASS 'Utah Ranch Investigation', 60 paginas, equipes de campo 22-26/03 e 19-23/04/2010, liberado em 23/10/2026 via war.gov/ufo), relatorio mensal BAASS D173 (11/2009, vigilancia 24 horas desde 03/08/2009), relatorio BAASS D169 (03/2009, estudo 'The UFO Assault on Brazil, com epicentro em Colares', 1977-2003, mais de 370 investigacoes de campo, 514 vitimas), lote de 40 documentos e 3 videos militares desclassificados (20/11/2026) e programa AAWSAP da DIA (2008-2012, contrato de 22 milhoes de dolares com BAASS). Padroes: Silencio Oficial, Eco Temporal, Testemunha Desaparecida, Local Proibido. Conexao direta documentada com a serie Operacao Prato: o mesmo programa AAWSAP que investigou o rancho de Utah produziu o estudo sobre Colares (1977-2003, 514 vitimas) nos mesmos arquivos desclassificados. Tema novo, nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Nao repetir pesquisa."
+    },
+    {
+      "slug": "caso-vilas-boas-1957",
+      "titulo": "Caso Vilas-Boas - Primeira Abducao Documentada (1957)",
+      "categoria": "Ufologia Brasileira",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_0745_pesquisador_escritor_caso-vilas-boas-1957.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 5,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_0745_pesquisador_escritor_caso-vilas-boas-1957.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261130_0745_pesquisa_caso-vilas-boas-1957.md. Tres fontes reais confirmadas (depoimento transcrito e notas clínicas do Dr. Olavo Fontes, 22/02/1958; Fenomenum cronologia e sintomas; Wikipédia com nascimento/morte e explicacao CIA nao comprovada). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com serie Operacao Prato e Caso Pascagoula). Primeira abducao documentada com exame medico da historia; contato imediato de quinto grau. Antonio nao returou a versao ate morrer em 17/01/1991. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
