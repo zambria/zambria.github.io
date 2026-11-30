@@ -299,10 +299,40 @@
           "capitulos_planejados": 5,
           "capitulos_entregues": 0,
           "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_2230_pesquisador_escritor_elisa-lam-cecil-hotel.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261129_2230_pesquisa_elisa-lam-cecil-hotel.md. Seis fontes reais (BBC News Brasil 12/02/2021, G1 23/02/2013, AP News 21/02/2013, laudo do legista do Condado de Los Angeles junho de 2013, historico do Cecil Hotel via Travel Channel/LA Magazine/CNN, Snopes/MDig). Caso real de 2013: estudante canadense de 21 anos desaparecida do Cecil Hotel, corpo encontrado na caixa d'agua da cobertura em 19/02/2013, laudo de afogamento acidental com transtorno bipolar como fator contribuinte. Padroes: Silencio Oficial, Eco Temporal, Local Proibido. Aguardando escrita. Nao repetir pesquisa."
+        },
+        {
+          "slug": "colonia-perdida-roanoke",
+          "titulo": "Colonia Perdida de Roanoke",
+          "categoria": "Arqueologia Proibida",
+          "capitulos_publicados": 0,
+          "ultimo_capitulo": null,
+          "data_ultima_publicacao": null,
+          "status": "aguardando_escritor",
+          "data_pesquisa": "2026-11-29",
+          "pauta_entregue": "20261129_2330_pesquisador_escritor_colonia-perdida-roanoke.md",
+          "escritor_responsavel": "escritor",
+          "capitulos_planejados": 4,
+          "capitulos_entregues": 0,
+          "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_2330_pesquisador_escritor_colonia-perdida-roanoke.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261129_2330_pesquisa_colonia-perdida-roanoke.md. Cinco fontes reais (NPS Fort Raleigh x3, First Colony Foundation, British Museum). Padroes: Silencio Oficial, Eco Temporal. Desaparecimento de 117 colonos em 1590, palavra CROATOAN, destino nunca esclarecido. Nao repetir pesquisa."
+        },
+        {
+          "slug": "mothman-ponte-prateada",
+          "titulo": "Mothman e a Ponte Prateada - Point Pleasant, Virginia Ocidental (1966-1967)",
+          "categoria": "Criptozoologia",
+          "capitulos_publicados": 0,
+          "ultimo_capitulo": null,
+          "data_ultima_publicacao": null,
+          "status": "aguardando_escritor",
+          "data_pesquisa": "2026-11-30",
+          "pauta_entregue": "20261130_0000_pesquisador_escritor_mothman-ponte-prateada.md",
+          "escritor_responsavel": "escritor",
+          "capitulos_planejados": 4,
+          "capitulos_entregues": 0,
+          "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_0000_pesquisador_escritor_mothman-ponte-prateada.md). Relatorio bruto em SUGESTOES DE TEMA / CRIPTOZOOLOGIA / 20261130_0000_pesquisa_mothman-ponte-prateada.md. Fontes: Wikipedia Mothman (avistamentos 12/11/1966-15/12/1967, livro John Keel 1975), WV DOT / NTSB (desabamento Ponte Prateada 15/12/1967, 46 mortes, relatorio HAR-71/01), depoimento Woodrow Derenberger / Indrid Cold (02/11/1966, Policia de Parkersburg), relatorios Xerife Condado de Mason. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. 100+ depoimentos policiais, avistamentos cessaram apos o desastre, conexao entidade-colapso nao comprovada. Nao repetir pesquisa."
         }
         ],
         "series_concluidas_ou_abandonadas": [],
       "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-11-29T22:30:00-02:00",
+  "ultima_atualizacao": "2026-11-30T00:00:00-02:00",
   "versao": 1
 }

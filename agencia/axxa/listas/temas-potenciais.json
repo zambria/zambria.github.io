@@ -388,6 +388,26 @@
       "pauta_entregue": "20261129_2115_pesquisador_escritor_colonia-hospitalar-pedro-ii.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / SOBRENATURAL / 20261129_2115_pesquisa_colonia-hospitalar-pedro-ii.md",
       "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_2115_pesquisador_escritor_colonia-hospitalar-pedro-ii.md). Relatorio bruto em SUGESTOES DE TEMA / SOBRENATURAL. Seis fontes reais confirmadas (Arbex 2013, MPF inquisito 2026, O Tempo 15/05/2026, Super.abril, PUC-SP 2013, AL-SP Comissao da Verdade). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal, Local Proibido. Caso de horror institucional documentado: 60.000 mortes entre 1930-1980, cadaveres vendidos a faculdades, sem responsabilizacao. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "mothman-ponte-prateada",
+      "titulo": "Mothman e a Ponte Prateada - Point Pleasant, Virginia Ocidental (1966-1967)",
+      "categoria": "Criptozoologia",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia EN - Mothman (avistamentos 12/11/1966 a 15/12/1967, livro John Keel 1975)",
+        "WV Department of Transportation - Silver Bridge (desabamento 15/12/1967, 46 vitimas)",
+        "NTSB - Collapse of U.S. 35 Highway Bridge, relatorio HAR-71/01 (1970)",
+        "Depoimento Woodrow Derenberger / Indrid Cold (02/11/1966, Policia de Parkersburg)",
+        "Relatorios do Xerife do Condado de Mason (100+ declaracoes de testemunhas)"
+      ],
+      "capitulos_estimados": 4,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_0000_pesquisador_escritor_mothman-ponte-prateada.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / CRIPTOZOOLOGIA / 20261130_0000_pesquisa_mothman-ponte-prateada.md",
+      "observacao": "Tema novo detectado na varredura de dominios (criptozoologia/fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 95/100. Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Conexao entre avistamentos da entidade alada e colapso da ponte nunca comprovada oficialmente."
     }
   ],
   "categorias_cobertas": [
@@ -402,6 +422,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-11-29T21:15:00-02:00",
+  "ultima_atualizacao": "2026-11-30T00:00:00-02:00",
   "versao": 1
 }

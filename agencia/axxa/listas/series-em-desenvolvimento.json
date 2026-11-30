@@ -481,12 +481,50 @@
         "Historico do Cecil Hotel - Travel Channel / LA Magazine / CNN"
       ],
       "observacao": "Nova serie em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-11-29 (20261129_2230_pesquisador_escritor_elisa-lam-cecil-hotel.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "colonia-perdida-roanoke",
+      "titulo": "Colonia Perdida de Roanoke",
+      "categoria": "Arqueologia Proibida",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-11-29",
+      "ultima_atualizacao": "2026-11-29",
+      "fontes_principais": [
+        "NPS - Fort Raleigh, 1587: The Lost Colony",
+        "NPS - Fort Raleigh, 1590 Rescue Voyage",
+        "NPS - Fort Raleigh, Major Theories of the Lost Colony",
+        "First Colony Foundation - escavacoes Bertie County (Sites X e Y)",
+        "British Museum - mapa La Virginea Pars, John White"
+      ],
+      "observacao": "Pauta entregue ao Escritor em 2026-11-29. Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA. Aguardando escrita do capitulo 1. Conexao Eco Temporal com civilizacao-amazonica-pre-colombiana (povo sumido)."
+    },
+    {
+      "slug": "mothman-ponte-prateada",
+      "titulo": "Mothman e a Ponte Prateada",
+      "categoria": "Criptozoologia",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-11-30",
+      "ultima_atualizacao": "2026-11-30",
+      "fontes_principais": [
+        "Wikipedia EN - Mothman",
+        "WV DOT - Silver Bridge",
+        "NTSB - HAR-71/01",
+        "Depoimento Derenberger / Indrid Cold (02/11/1966)",
+        "Xerife do Condado de Mason - declaracoes de testemunhas"
+      ],
+      "observacao": "Pauta entregue ao Escritor em 2026-11-30. Relatorio bruto em SUGESTOES DE TEMA / CRIPTOZOOLOGIA. Aguardando escrita do capitulo 1."
     }
     ],
     "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-11-29T22:30:00-02:00",
+  "ultima_atualizacao": "2026-11-30T00:00:00-02:00",
   "versao": 1
 }
