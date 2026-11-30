@@ -101,12 +101,15 @@
         "Oficios SNI, CENDOC, Casa Civil, Min. Defesa"
       ],
       "capitulos_estimados": 8,
-      "status": "em_andamento",
-      "adicionado_em": "2026-11-24",
-      "observacao": "CONTINUACAO DIRETA da serie Operacao Prato (caps 6-13). Material oficial vasto. Prioridade maxima."
-    },
-    {
-      "slug": "continentes-perdidos-evidencias",
+            "status": "aguardando_escritor",
+            "adicionado_em": "2026-11-24",
+            "data_pesquisa": "2026-11-30",
+            "pauta_entregue": "20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md",
+            "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_0530_pesquisa_operacao-prato-documentos-fab.md",
+            "observacao": "CONTINUACAO DIRETA da serie Operacao Prato (caps 7-13). Pauta entregue ao Escritor em 2026-11-30 (20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. 5 fontes reais confirmadas (ARX.0.0.184, Revista UFO 1997, DOW-UAP-D172, Diario do Para 20/11/2026, UAP Codex). Padroes: Silencio Oficial, Eco Temporal, Testemunha Desaparecida. Conexao com serie Operacao Prato existente. Nao repetir pesquisa."
+          },
+          {
+            "slug": "continentes-perdidos-evidencias",
       "titulo": "Continentes Perdidos - Evidencias Geologicas e Mitologicas",
       "categoria": "Arqueologia Proibida",
       "prioridade": "MEDIA",
