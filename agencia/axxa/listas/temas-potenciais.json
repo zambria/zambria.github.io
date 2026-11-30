@@ -548,6 +548,25 @@
       "pauta_entregue": "20261130_0445_pesquisador_escritor_valensole-1965.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_0445_pesquisa_valensole-1965.md",
       "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido, fontes reais verificaveis, potencial de 4 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-11-30. Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Nao repetir pesquisa."
+    },
+    {
+      "slug": "skinwalker-ranch-aawsap",
+      "titulo": "Skinwalker Ranch - Programa AAWSAP do Pentagono e Arquivos Desclassificados",
+      "categoria": "Ufologia Internacional",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Arquivo DOW-UAP-D174 - Relatorio BAASS 'Utah Ranch Investigation' (abril de 2010, 60 paginas, liberado 23/10/2026, war.gov/ufo)",
+        "Relatorios mensais BAASS D169 (03/2009) e D173 (11/2009) - estudo sobre Colares e vigilancia do rancho",
+        "Programa AAWSAP da DIA (2008-2012, contrato de 22 milhoes de dolares com BAASS)",
+        "Lote de 40 documentos e 3 videos militares desclassificados (20/11/2026)"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_0645_pesquisador_escritor_skinwalker-ranch-aawsap.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_0645_pesquisa_skinwalker-ranch-aawsap.md",
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional / conspiracoes historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido, fontes oficiais reais (arquivos desclassificados DIA/BAASS), potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Eco Temporal, Testemunha Desaparecida, Local Proibido. Conexao direta documentada com a serie Operacao Prato: o mesmo programa AAWSAP que investigou o rancho produziu o estudo 'The UFO Assault on Brazil, com epicentro em Colares' (1977-2003, 370+ investigacoes, 514 vitimas). Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -562,6 +581,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-11-30T04:45:00-02:00",
+  "ultima_atualizacao": "2026-11-30T06:45:00-02:00",
   "versao": 1
 }
