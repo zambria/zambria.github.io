@@ -567,23 +567,6 @@
       "pauta_entregue": "20261130_0645_pesquisador_escritor_skinwalker-ranch-aawsap.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_0645_pesquisa_skinwalker-ranch-aawsap.md",
       "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional / conspiracoes historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido, fontes oficiais reais (arquivos desclassificados DIA/BAASS), potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Eco Temporal, Testemunha Desaparecida, Local Proibido. Conexao direta documentada com a serie Operacao Prato: o mesmo programa AAWSAP que investigou o rancho produziu o estudo 'The UFO Assault on Brazil, com epicentro em Colares' (1977-2003, 370+ investigacoes, 514 vitimas). Nao repetir pesquisa."
-    },
-    {
-      "slug": "museu-gardner-heist-1990",
-      "titulo": "Roubo ao Museu Isabella Stewart Gardner, Boston (1990)",
-      "categoria": "Conspiracoes Historicas",
-      "prioridade": "ALTA",
-      "fontes_conhecidas": [
-        "FBI - caso Isabella Stewart Gardner Museum Heist (fbi.gov)",
-        "Museu Isabella Stewart Gardner - pagina oficial do roubo (gardnermuseum.org/about/theft)",
-        "Associated Press - maior roubo de arte dos EUA, nao resolvido",
-        "Boston Globe - guarda Richard Abath sob suspeita, video de vigilancia",
-        "Smithsonian Magazine / NPR - recompensa de US$ 10 milhoes, FBI identifica organizacao criminosa"
-      ],
-      "capitulos_estimados": 3,
-      "status": "pendente",
-      "adicionado_em": "2026-11-30",
-      "observacao": "Tema novo detectado na varredura de dominios (arte/crime nao resolvido). Nao consta em temas-ja-pesquisados.json nem em temas-potenciais.json. 3 fontes reais confirmadas (FBI, museu oficial, AP). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Pauta entregue em 2026-11-30 (20261130_0700_pesquisador_escritor_museu-gardner-heist-1990.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES."
     }
   ],
   "categorias_cobertas": [
@@ -598,6 +581,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-11-30T06:45:00-02:00",
+  "ultima_atualizacao": "2026-11-30T08:00:00-02:00",
   "versao": 1
 }

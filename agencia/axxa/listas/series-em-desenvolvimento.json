@@ -842,12 +842,31 @@
           "Wikipedia PT - nascimento 07/05/1934, morte 17/01/1991, coleta de sangue, fêmea humanoide, explicação CIA não comprovada"
         ],
         "observacao": "Serie nova em ufologia brasileira. Primeira abducao documentada com exame medico da historia (São Francisco de Sales, MG, 15-16/10/1957). Pauta entregue ao Escritor em 2026-11-30 (20261130_0745_pesquisador_escritor_caso-vilas-boas-1957.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Aguardando escrita do capitulo 1. Conexao Eco Temporal com serie Operacao Prato (silencio institucional, arquivos ufologicos brasileiros) e Caso Pascagoula (abducao sem prova fisica). Nao repetir pesquisa."
+      },
+      {
+        "slug": "tumulo-qin-shi-huang",
+        "titulo": "Tumulo de Qin Shi Huang - O Mausoleu Selado de Xian",
+        "categoria": "Arqueologia Proibida",
+        "capitulos_planejados": 5,
+        "capitulos_publicados": 0,
+        "proximo_capitulo": 1,
+        "status": "ativa",
+        "iniciado_em": "2026-11-30",
+        "ultima_atualizacao": "2026-11-30",
+        "fontes_principais": [
+          "Sima Qian - Shiji (Registros do Grande Historiador), seculo I a.C.",
+          "Scientific Reports / Nature Portfolio - emissao de mercurio no tumulo de Qin, 26/06/2020",
+          "UNESCO - Mausoleu do Imperador Qin Shi Huang, Patrimonio Mundial (1987), Xian, Shaanxi",
+          "Radiografia de muons e radar - camara funeraria central nunca aberta",
+          "Autoridades chinesas de patrimonio - recusa oficial de abertura"
+        ],
+        "observacao": "Serie nova em arqueologia-proibida. Tumulo do primeiro imperador da China (morto em 210 a.C.) nunca aberto; rios de mercurio e armadilhas descritas por Sima Qian; cientistas detectaram mercurio anomal no solo (2020); arqueologos se recusam a abrir por limites de preservacao e perigo. Pauta entregue ao Escritor em 2026-11-30 (20261130_0800_pesquisador_escritor_tumulo-qin-shi-huang.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA. Padroes: Silencio Oficial, Local Proibido, Eco Temporal. Nao repetir pesquisa."
       }
       ],
       "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-11-30T06:45:00-02:00",
+  "ultima_atualizacao": "2026-11-30T08:00:00-02:00",
   "versao": 1
 }
