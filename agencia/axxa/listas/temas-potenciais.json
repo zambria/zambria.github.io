@@ -829,6 +829,26 @@
       "pauta_entregue": "20261130_2030_pesquisador_escritor_falcon-lake-1967.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_2030_pesquisa_falcon-lake-1967.md",
       "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional / fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido, fontes oficiais reais, potencial de 5 capitulos, tom sombrio intrinseco (queimaduras em grade, arquivo sem conclusao, ministro recusa liberar relatorio). Padroes: Silencio Oficial, Eco Temporal, Arquivo Sem Conclusao. Conexao com Operacao Prato (silencio militar, objeto pousado, arquivo reservado). Pauta entregue ao Escritor em 2026-11-30. Nao repetir pesquisa."
+    },
+    {
+      "slug": "helios-522-voo-fantasma",
+      "titulo": "Helios 522 - Voo Fantasma de Atenas (2005)",
+      "categoria": "Fenomenos Inexplicaveis / Aviação",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Relatorio AAIASB 11/2006 (04/10/2006) - acidente do voo HCY522 em Grammatiko, Grecia",
+        "FAA Lessons Learned HCY522 - governo dos Estados Unidos",
+        "Wikipedia EN - Helios Airways Flight 522",
+        "Cyprus Mail - The downing of Flight 522, inquerito do juiz Panayiotis Kallis (2011)",
+        "To Vima - erro do engenheiro com seletor de pressurizacao em MAN"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_2115_pesquisador_escritor_helios-522-voo-fantasma.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_2115_pesquisa_helios-522-voo-fantasma.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / aviacao). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (tripulacao nao identificou a despressurizacao; uso de oxigenio de bordo; minutos finais do comissario Prodromou no cockpit), fontes oficiais reais (relatorio AAIASB 11/2006, FAA Lessons Learned HCY522), potencial de 3 capitulos, tom sombrio intrinseco (aviao voando sozinho com todos inconscientes; comissario sozinho no comando com oxigenio acabando). Padroes: Silencio Oficial, Eco Temporal. Conexao com a serie Operacao Prato: arquivo oficial sem conclusao completa e silencio institucional. Pauta entregue ao Escritor em 2026-11-30. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
