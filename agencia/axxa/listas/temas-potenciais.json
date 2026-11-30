@@ -486,6 +486,26 @@
       "data_pesquisa": "2026-11-30",
       "pauta_entregue": "20261130_0200_pesquisador_escritor_mutilacao-gado.md",
       "observacao": "Tema novo detectado na varredura de dominios (ufologia/fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100. Pauta entregue ao Escritor em 2026-11-30. Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Padroes: Silencio Oficial, Eco Temporal (conexao com Operacao Prato). Caso nunca resolvido: sangue drenado, cortes cirurgicos, nenhum perpetrador visto. Nao repetir pesquisa."
+    },
+    {
+      "slug": "mascaras-de-chumbo-morro-do-vintem",
+      "titulo": "Caso das Mascaras de Chumbo - Morro do Vintem, Niteroi (1966)",
+      "categoria": "Ufologia Brasileira",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia PT - Misterio das mascaras de chumbo",
+        "Linha Direta Justica / Rede Globo - roteiro e bilhete",
+        "O Arquivo - laudo IML e disco voar testemunhado",
+        "Unsolved Files - laudos necroscopicos IML 3051/66 e 3052/66",
+        "Blog do Astronomo - cronologia e testemunhas"
+      ],
+      "capitulos_estimados": 4,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_0215_pesquisador_escritor_mascaras-de-chumbo-morro-do-vintem.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_0215_pesquisa_mascaras-de-chumbo-morro-do-vintem.md",
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia/fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100. Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Dois tecnicos mortos, causa indeterminada, inquerito perdido, arquivo sem solucao. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
