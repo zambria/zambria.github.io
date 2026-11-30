@@ -855,6 +855,21 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao estimada 98/100. Pauta entregue ao Escritor em 2026-11-30 (20261130_1245_pesquisador_escritor_mulher-de-isdal.md, thread_id pesquisa-mulher-de-isdal-20261130). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1245_pesquisa_mulher-de-isdal.md. Fontes reais: Wikipedia (caso 134/70, 29/11/1970), BBC News (13/05/2017, reabertura 2016, isotopios e DNA), NRK Dokumentar (29/11/2016, oito identidades falsas, black notice da Interpol). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Corpo queimado, digitais lixadas, oito identidades falsas, caderno codificado, caso encerrado sem identificacao. Nao repetir pesquisa."
+    },
+    {
+      "slug": "lago-vostok",
+      "titulo": "Lago Vostok - Lago Subglacial sob a Estacao Antartica Russa",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1300_pesquisador_escritor_lago-vostok.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pauta entregue ao Escritor em 2026-11-30 (20261130_1300_pesquisador_escritor_lago-vostok.md, thread_id pesquisa-lago-vostok-20261130). Lago Vostok: corpo de agua doce sob 3.768 m de gelo na Antartida Oriental, junto à Estação Vostok russa, isolado por ate 30 milhões de anos; perfuracao russa atingiu a superficie em 05/02/2012 e foi suspensa por risco de contaminação; amostras revelaram microrganismos incluindo bacteriana w123-10 (2016) sem correspondencia em banco de dados internacional; estudo de 2022 aponta possivel contaminação; sem catalogo definitivo da vida no lago. Padroes: Silencio Oficial, Local Proibido, Eco Temporal. Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1300_pesquisa_lago-vostok.md. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],

@@ -640,6 +640,26 @@
       "pauta_entregue": "20261130_1415_pesquisador_escritor_overtoun-bridge.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1415_pesquisa_overtoun-bridge.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Eco Temporal, Local Proibido. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "lago-vostok",
+      "titulo": "Lago Vostok - Lago Subglacial sob a Estacao Antartica Russa",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia PT - Lago Vostok - https://pt.wikipedia.org/wiki/Lago_Vostok",
+        "Super.abril - Mistério no Lago Vostok - https://super.abril.com.br/ciencia/misterio-no-lago-vostok",
+        "O Globo - 27/10/2026 - https://oglobo.globo.com/mundo/clima-e-ciencia/noticia/2026/10/27/como-e-a-base-de-pesquisa-russa-que-chegou-a-menor-temperatura-registrada-no-mundo-e-e-analoga-a-futura-estacao-lunar.ghtml",
+        "ZAP / Expresso - https://zap.aeiou.pt/segredos-esconde-maior-lago-da-antartida-185154",
+        "O Antagonista - https://oantagonista.com.br/ladooa/entretenimento/rascunho-automaticoo-lago-escondido-sob-quase-4-km-de-gelo-na-antartida-onde-sinais-de-vida-desafiaram-15-milhoes-de-anos-de-isolamento"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1300_pesquisador_escritor_lago-vostok.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1300_pesquisa_lago-vostok.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pauta entregue ao Escritor em 2026-11-30 (20261130_1300_pesquisador_escritor_lago-vostok.md). Lago Vostok: corpo de agua doce sob 3.768 m de gelo na Antartida Oriental, junto à Estação Vostok russa, isolado por ate 30 milhões de anos; perfuracao russa atingiu a superficie em 05/02/2012 e foi suspensa por risco de contaminação; amostras revelaram microrganismos incluindo bacteriana w123-10 (2016) sem correspondencia em banco de dados internacional; estudo de 2022 aponta possivel contaminação; sem catalogo definitivo da vida no lago. Padroes: Silencio Oficial, Local Proibido, Eco Temporal. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
