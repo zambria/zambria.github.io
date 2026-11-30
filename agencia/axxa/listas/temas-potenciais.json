@@ -849,6 +849,25 @@
       "pauta_entregue": "20261130_2115_pesquisador_escritor_helios-522-voo-fantasma.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_2115_pesquisa_helios-522-voo-fantasma.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / aviacao). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (tripulacao nao identificou a despressurizacao; uso de oxigenio de bordo; minutos finais do comissario Prodromou no cockpit), fontes oficiais reais (relatorio AAIASB 11/2006, FAA Lessons Learned HCY522), potencial de 3 capitulos, tom sombrio intrinseco (aviao voando sozinho com todos inconscientes; comissario sozinho no comando com oxigenio acabando). Padroes: Silencio Oficial, Eco Temporal. Conexao com a serie Operacao Prato: arquivo oficial sem conclusao completa e silencio institucional. Pauta entregue ao Escritor em 2026-11-30. Nao repetir pesquisa."
+    },
+    {
+      "slug": "phoenix-lights-1997",
+      "titulo": "Phoenix Lights - Luzes Sobre o Arizona (1997)",
+      "categoria": "Ufologia Internacional",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia EN - Phoenix Lights (13/03/1997, duas fases, 10.000-20.000 testemunhas)",
+        "UAP Trail - The Phoenix Lights (milhares de testemunhas, relato do governador, nenhum sensor oficial)",
+        "New Paradigm Institute - Case Study Phoenix Lights 1997 (governador Fife Symington)",
+        "The UFO Library - Phoenix Lights 1997 (10.000-20.000 testemunhas, primeiro evento nao explicado)",
+        "Las Vegas Sun / AP 24/07/1997 (militares confirmam bengalas A-10 Operacao Snowbird)"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_2230_pesquisador_escritor_phoenix-lights-1997.md",
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 95/100: misterio nao resolvido (primeira fase - formação V - sem explicacao oficial), fontes oficiais reais, potencial de 3 capitulos, tom sombrio intrinseco (milhares de testemunhas, governador em exercicio, arquivo sem conclusao). Pauta entregue ao Escritor em 2026-11-30 (20261130_2230_pesquisador_escritor_phoenix-lights-1997.md). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261130_2230_pesquisa_phoenix-lights-1997.md. Padroes: Silencio Oficial, Eco Temporal (conexao com Operacao Prato e Noite dos Discos Voadores). Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
