@@ -674,10 +674,25 @@
       "capitulos_planejados": 5,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 95/100: misterio nao resolvido (proibicao oficial extrema, destino dos faroleiros nunca esclarecido), fontes reais verificaveis (Wikipedia pt, BBC Portugues, Marinha do Brasil, ICMBio, Instituto Butantan, ARIE 5/11/1985), potencial de 5 capitulos, tom sombrio intrinseco (ilha proibida, serpente letal, farol abandonado, silencio oficial). Pauta entregue ao Escritor em 2026-11-30 (20261130_0830_pesquisador_escritor_ilha-queimada-grande.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_0830_pesquisa_ilha-queimada-grande.md. Padroes: Silencio Oficial, Local Proibido, Eco Temporal. Conexao com Operacao Prato via acobertamento institucional e arquivo nunca totalmente liberado. Nao repetir pesquisa."
+    },
+    {
+      "slug": "farol-flannan-1900",
+      "titulo": "Farol de Flannan - Desaparecimento de Tres Faroleiros (1900)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_0845_pesquisador_escritor_farol-flannan-1900.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_0845_pesquisador_escritor_farol-flannan-1900.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_0845_pesquisa_farol-flannan-1900.md. Três fontes reais confirmadas (Northern Lighthouse Board, National Records of Scotland, imprensa da época/Press and Journal). Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal. Três faroleiros desapareceram de um farol rochoso no Atlantico entre 13 e 15/12/1900; corpos nunca encontrados; inquérito oficial encerrou como acidente sem audiencia formal; nenhum corpo, nenhuma palavra final, sequencia desconhecida. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-11-30T08:00:00-02:00",
+  "ultima_atualizacao": "2026-11-30T08:45:00-02:00",
   "versao": 1
 }

@@ -880,9 +880,23 @@
           "SCC10 / Costanorte / Diario de Pernambuco - desembarque proibido desde 1918"
         ],
         "observacao": "Serie nova em fenomenos-inexplicaveis. Ilha desabitada a 35 km do litoral de SP, acesso proibido pela Marinha desde 1918, jararaca-ilhoa endemica e letal, farol automatizado em 1925, ARIE criada em 5/11/1985 sob gestao do ICMBio. Pauta entregue ao Escritor em 2026-11-30 (20261130_0830_pesquisador_escritor_ilha-queimada-grande.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Padroes: Silencio Oficial, Local Proibido, Eco Temporal. Conexao com Operacao Prato via acobertamento institucional. Aguardando escrita do capitulo 1."
-      }
-      ],
-      "series_planejadas_proximas": [
+        },
+        {
+          "serie": "farol-flannan-1900",
+          "titulo": "Farol de Flannan - Desaparecimento de Tres Faroleiros (1900)",
+          "categoria": "Fenomenos Inexplicaveis",
+          "capitulos_planejados": 3,
+          "capitulos_publicados": 0,
+          "capitulos_em_escrita": 0,
+          "ultimo_capitulo": null,
+          "proximo_capitulo_previsto": 1,
+          "status": "ativa",
+          "data_inicio": "2026-11-30",
+          "ultima_atualizacao": "2026-11-30",
+          "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-11-30 (20261130_0845_pesquisador_escritor_farol-flannan-1900.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal (conexao com Operacao Prato: silencio institucional, arquivo sem conclusao, testemunhas que desapareceram). Aguardando escrita do capitulo 1."
+        }
+        ],
+        "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
