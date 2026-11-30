@@ -704,10 +704,40 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (arqueologia-proibida). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Sitio Serrote do Letreiro, Vale dos Dinossauros, Sousa, sertao da Paraiba: pegadas fossilizadas de dinossauros (teropodes, sauropodes, ornitopodes), Cretaceo Inferior, ~140 millones de anos, ao lado das quais povos pre-coloniais gravaram petroglifos entre 2.600 e 9.400 anos atras, nunca sobrepondo as pegadas. Unico sitio do mundo com essa associação (Iphan). Estudo de Troiano et al. publicado 19/03/2024 em Scientific Reports (Nature). Significado das gravuras ainda desconhecido. Pauta entregue ao Escritor em 2026-11-30 (20261130_0803_pesquisador_escritor_serrote-do-letreiro.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261130_0803_pesquisa_serrote-do-letreiro.md. Seis fontes reais confirmadas (Iphan, Scientific Reports/Nature, Folha de S.Paulo, G1, Pesquisa FAPESP, Archaeology Magazine). Padroes: Artefato Anomalo, Eco Temporal, Silencio Oficial (significado nunca decifrado; sitio em propriedade privada, sem protecao integral inicial). Nao repetir pesquisa."
+    },
+    {
+      "slug": "sindrome-de-havana",
+      "titulo": "Síndrome de Havana - Ataques Não Explicados a Diplomatas e Espiões dos EUA",
+      "categoria": "Conspiracoes Historicas",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_0915_pesquisador_escritor_sindrome-de-havana.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 5,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_0915_pesquisador_escritor_sindrome-de-havana.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261130_0915_pesquisa_sindrome-de-havana.md. Cinco fontes reais confirmadas (Wikipedia PT, National Security Archive CDC via FOIA, National Security Archive ARB SECRET/NOFORN, BBC News Brasil, DW Portugues). Padroes: Silencio Oficial, Eco Temporal, Testemunha Desaparecida. Conexao com serie Operacao Prato via silencio institucional e arquivo nunca totalmente liberado. Nao repetir pesquisa."
+    },
+    {
+      "slug": "madeira-mamere",
+      "titulo": "Madeira-Mamore - Ferrovia do Diabo",
+      "categoria": "Conspiracos Historicas / Ferrovias Mortais",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1000_pesquisador_escritor_madeira-mamere.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_1000_pesquisador_escritor_madeira-mamere.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261130_1000_pesquisa_madeira-mamere.md. Cinco fontes reais confirmadas (Folha de S.Paulo 2025, Super.abril, SESC SP, Decreto 5.161/1904 - Tratado de Petropolis, processo MPF 28/10/2025). Padroes: Silencio Oficial, Local Proibido, Eco Temporal. Numero real de mortos nunca conhecido (1.552 registrados vs 30.000+ estimados); registros fora do Hospital da Candelaria nao existem. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-11-30T08:45:00-02:00",
+  "ultima_atualizacao": "2026-11-30T10:00:00-02:00",
   "versao": 1
 }
