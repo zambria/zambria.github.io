@@ -351,6 +351,9 @@ Marcos não desligou o gravador. Ele não poderia. A fita nunca acaba. E alguém
 
 ---
 
+Marcos passou a mão sobre o carretel do gravador. O plástico estava frio. Não frio de ar-condicionado, não frio de sol. Frio de tecido. Frio de algo que havia deixado de ser máquina para se tornar ouvido. Ele girou o carretel com o dedo. A fita girava. Não havia som. Não havia voz. Apenas o zumbido, baixo, constante, como se algo estivesse gravando dentro do aparelho, sem fita, sem suporte, sem meio. Marcos fechou os olhos. Quando os abriu, o visor mostrava 47 minutos. Sempre 47 minutos. A gravação nunca acabava. E ele estava dentro dela, ponto a ponto, frequência a frequência, contando as horas que restavam a cada um, incluindo as dele próprias, até que alguém, daqui a cinquenta anos, apertasse play e ouvisse a voz de Marcos Ribeiro dizendo: a gente está aqui.
+---
+
 ## Autor's Notes (para o usuário)
 
 **Concept:** Um técnico de radiofrequência enviado para desativar uma estação de escuta abandonada descobre fitas analógicas de 1977 que contêm suas próprias vozes — e uma presença que usa o rádio como porta.

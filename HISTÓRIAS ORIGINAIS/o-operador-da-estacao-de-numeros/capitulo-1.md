@@ -217,6 +217,9 @@ Marcos não pararia. Não agora que havia entendido. A cada número que dizia, u
 
 ---
 
+Marcos passou a mão sobre o mostrador do receptor. O plástico estava quente. Não quente de eletricidade, não quente de atrito. Quente como pele. Ele girou o botão de sintonia, devagar, de 6.982 para 6.983, de volta para 6.982. O chiado mudou. Ficou mais denso. Mais próximo. Ele colocou o ouvido contra o alto-falante. Não havia voz. Apenas o zumbido, baixo, constante, como se algo estivesse respirando dentro do aparelho, esperando que ele ajustasse a frequência certa, esperando que ele se tornasse o próximo número na contagem que nunca parava. O fone de ouvido estava sobre a mesa, os fios emaranhados como veias, os auriculares ainda ecoando com o som da própria voz de Marcos, contando, sempre contando, nunca parando.
+---
+
 ## NOTAS DA AUTORA
 
 **Subgênero:** Quiet/Technological horror rural.

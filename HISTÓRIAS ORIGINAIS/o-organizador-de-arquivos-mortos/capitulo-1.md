@@ -137,6 +137,9 @@ Bruno não pararia. Não agora que havia entendido. A cada pasta que organizava,
 
 ---
 
+Bruno tocou o rótulo da pasta. O papel kraft estava áspero. Não áspero de poeira, não áspero de tempo. Áspero como pele. Ele passou o dedo sobre o nome escrito à mão. Bruno Rocha. Desaparecido em 30 de novembro de 2026. A tinta estava úmida. Não úmida de caneta, não úmida de umidade. Úmida como pele. Bruno fechou os olhos. Quando os abriu, o rótulo tinha mudado. Uma linha a mais. Uma data a mais. O arquivo estava crescendo, pasta a pasta, rótulo a rótulo, classificando vidas que não existiam mais, arquivando pessoas que ainda estavam ali, sentadas na mesa de metal, preenchendo páginas que nunca acabariam. O porão ficaria em silêncio, mas ele estaria lá, organizando, sendo organizado, tornando-se cada arquivo um ponto de cada vez.
+---
+
 ## NOTAS DA AUTORA
 
 **Subgênero:** Quiet horror / burocrático uncanny.

@@ -147,6 +147,9 @@ E mesmo depois do último envelope, o cartório permaneceria. Os envelopes conti
 
 ---
 
+Felipe passou o dedo sobre a página em branco do livro de entregas. O papel estava frio. Não frio de ar-condicionado, não frio de sol. Frio de tecido. Frio de algo que havia deixado de ser papel para se tornar registro. Ele pegou a caneta preta. A ponta tocou o papel. Não houve som de tinta escorrendo. Apenas a linha aparecendo, preta, fina, traçando um endereço que não existia, um nome que não era o dele, uma entrega que já tinha sido feita. Felipe olhou para a página. O endereço era o do cartório. O nome era Felipe Nunes. A entrega estava completa. Ele fechou o livro. Deixou-o sobre a mesa. A caneta preta estava sempre ao lado, sempre pronta, sempre esperando o próximo endereço, o próximo envelope, a próxima vida que não soubesse distinguir onde acaba o cartório e começa o corpo.
+---
+
 ## NOTAS DA AUTORA
 
 **Subgênero:** Quiet horror / burocrático uncanny.

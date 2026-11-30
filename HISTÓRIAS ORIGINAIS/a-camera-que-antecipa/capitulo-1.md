@@ -113,6 +113,9 @@ O prédio Vista do Sol permaneceu em silêncio. A rua Sete de Setembro continuou
 
 ---
 
+Petra passou o dedo sobre a fita VHS. O plástico estava frio. Não frio de ar-condicionado, não frio de sol. Frio de tecido. Frio de algo que havia deixado de ser suporte para se tornar memória. Ela colocou a fita no gravador. Apertou play. O chiado preencheu o quarto. Não havia imagem. Não havia som. Apenas o ruído, branco, constante, como se algo estivesse sendo gravado dentro da fita, sem câmera, sem lente, sem meio. Petra fechou os olhos. Quando os abriu, a tela mostrava o corredor do décimo andar. A porta do 102. Aberta. E Petra — Petra do vestido azul, cabelo solto — parada no batente, olhando para a câmera, a mão direita estendida em direção à lente. A gravação não tinha acabado. Nunca acabaria. E Petra estava dentro dela, quadro a quadro, segundo a segundo, esperando que alguém, algum dia, apertasse play e visse o futuro que já havia acontecido.
+---
+
 ## NOTAS DA AUTORA
 
 **Subgênero:** Quiet/Technological horror doméstico.

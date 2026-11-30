@@ -117,6 +117,9 @@ E no mês seguinte, outro ainda. E no mês seguinte, outro ainda. O caderno de c
 
 ---
 
+Ricardo passou o dedo sobre a planta baixa. O grafite estava úmido. Não úmido de tinta, não úmido de suor. Úmido como pele. Ele afiou o lápis com a navalha, o grafite caindo em espiral sobre o papel vegetal, cada espiral um círculo perfeito, cada círculo um cômodo que ainda não existia. A ponta do lápis tocou o papel. Não houve som. Não havia riscado. Apenas a linha aparecendo, fina, precisa, traçando uma parede que não estava ali antes, uma porta que não tinha batente, uma janela que não dava para lugar nenhum. Ricardo fechou os olhos. Quando os abriu, o desenho estava maior. Uma linha a mais. Um cômodo a mais. A casa crescia no papel, linha a linha, ponto a ponto, e Ricardo sentia o peso do lápis na mão como se fosse o peso de seu próprio corpo, sendo traçado, sendo preenchido, sendo habitado.
+---
+
 ## NOTAS DA AUTORA
 
 Ricardo continuou desenhando. O lápis subia e descia. O papel vegetal se enchia de linhas. Cada casa que ele desenhava era uma casa a menos no mundo real, uma casa a mais no papel. O estúdio ficaria em silêncio, mas ele estaria lá, preenchendo páginas que nunca acabariam. O homem que não se apresentou não voltaria mais. Não precisava. O trabalho já estava feito. O caderno de capa preta estava sempre aberto. A caneta preta estava sempre ao lado. O papel vegetal estava sempre em branco, esperando para ser preenchido.

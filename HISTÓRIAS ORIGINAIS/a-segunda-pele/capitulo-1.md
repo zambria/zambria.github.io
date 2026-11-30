@@ -95,6 +95,9 @@ Beatriz não pararia. Não agora que havia entendido. A cada costura que fazia, 
 
 ---
 
+Beatriz passou o dedo sobre a agulha da máquina. O metal estava frio. Não frio de ar-condicionado, não frio de sol. Frio de tecido. Frio de algo que havia deixado de ser ferramenta para se tornar pele. Ela enfiou o fio cinza no olho da agulha. O fio deslizou, macio, constante, como se estivesse sendo puxado por algo do outro lado do tecido. A agulha subiu e desceu. O ponto se formou. E Beatriz sentiu algo se deslocar dentro dela — não dor, não exatamente, mas um preenchimento, como se cada ponto na próxima peça preenchesse um espaço vazio dentro dela com algo que não era dela. A máquina estava ligada. O pedal estava vibrando. Ela não pararia de costurar. Não enquanto houvesse roupas para consertar. Não enquanto houvesse mortos para vestir.
+---
+
 ## NOTAS DA AUTORA
 
 **Subgênero:** Quiet horror / Body horror doméstico.

@@ -165,6 +165,9 @@ Artur não pararia. Não agora que havia entendido. A cada palavra que escrevia,
 
 ---
 
+Artur passou a mão sobre o assoalho de madeira. A superfície estava lisa. Não lisa de cera, não lisa de tempo. Lisa como pele. Ele colocou o ouvido contra a tábua. Não havia som. Não havia respiração. Apenas o silêncio, cheio, constante, como se a casa estivesse esperando que ele escrevesse a próxima página, que ele abrisse o caderno, que ele enfiasse a caneta no papel e começasse a preencher as linhas que nunca acabariam. A chave estava no bolso. A porta estava fechada. Mas a casa estava aberta. E Artur estava dentro, escrevendo, sendo escrito, tornando-se cada página um ponto de cada vez, até que não restasse nada de Artur Medeiros para ser habitado.
+---
+
 ## NOTAS DA AUTORA
 
 **Subgênero:** Quiet horror / doméstico uncanny.

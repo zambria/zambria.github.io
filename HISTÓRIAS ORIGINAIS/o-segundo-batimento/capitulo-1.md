@@ -267,6 +267,9 @@ Esperou que alguém, algum dia, viesse ouvir também.
 
 ---
 
+Elena colocou o estetoscópio sobre a mesa. O metal estava frio. Não frio de ar-condicionado, não frio de sol. Frio de tecido. Frio de algo que havia deixado de ser instrumento para se tornar órgão. Ela passou o dedo sobre o diafragma. O metal cedeu sob a ponta do dedo, como se fosse carne, como se estivesse respirando, como se estivesse esperando que ela colocasse as olivas nos ouvidos novamente, que ela ouvisse o segundo batimento, o batimento que não era dela, o batimento que estava crescendo, que estava assumindo o comando, que estava transformando o corpo dela em um campo, em uma lavoura, em uma colheita que não pararia. O silêncio do posto estava cheio. Era um silêncio que sabia o nome dela. Era um silêncio que não queria mais deixá-la ir.
+---
+
 ## AUTOR'S NOTES
 
 **Concept:** Uma agente de saúde comunitária descobre que, após sete noites de luzes insólitas sobre o sertão, todos os moradores de sua vila — e finalmente ela própria — desenvolvem um segundo batimento cardíaco não identificável, revelando que o corpo humano é um campo que foi semeado.
