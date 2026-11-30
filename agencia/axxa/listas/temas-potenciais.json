@@ -428,6 +428,26 @@
       "pauta_entregue": "20261130_0030_pesquisador_escritor_noite-dos-discos-voadores.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_0030_pesquisa_noite-dos-discos-voadores.md",
       "observacao": "Tema novo detectado na varredura de dominios (ufologia/fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 95/100. Objetos nunca identificados; arquivos oficiais sem conclusao definitiva. Padroes: Silencio Oficial, Local Proibido, Eco Temporal (conexao com Operacao Prato - silencio militar brasileiro, arquivos reservados, objetos que somem e reaparecem no radar). Pauta entregue ao Escritor em 2026-11-30. Nao repetir pesquisa."
+    },
+    {
+      "slug": "somerton-man-taman-shud",
+      "titulo": "Somerton Man - Caso Taman Shud",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Arquivo do coroner 53/1958, State Records of South Australia",
+        "Relatorio CIB da Policia da Australia do Sul, 22/12/1948",
+        "Arquivo da Commonwealth Police sobre o nome 'Keanic', 1949",
+        "Tabela de digitais e odontologica do corpo, 1948",
+        "Letras cifradas no verso do Rubaiyat de Omar Caiame",
+        "Primary Source Material, Derek Abbott - University of Adelaide"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_0100_pesquisador_escritor_somerton-man-taman-shud.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos inexplicaveis / conspiracoes historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 98/100. Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Corpo nao identificado (01/12/1948, Adelaide), cifra indecifrável, analise da Defesa Australiana parcialmente classificada, inquerito encerrado sem solucao em 14/03/1958. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
