@@ -990,6 +990,21 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_1645_pesquisador_escritor_zumbido-bristol.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1645_pesquisa_zumbido-bristol.md. Seis fontes reais confirmadas (BBC News Magazine 19/01/2016, BBC News council investigation, Vasudevan & Gordon 1977 Universidade de Southampton, PLOS One/Drexl 2026, Bristol Post, Low Frequency Noise journal). Padroes: Silencio Oficial, Eco Temporal. Ruído de baixa frequência relatado em Bristol desde os anos 1970, ouvido apenas por uma minoria (~1 em 50), causa nunca encontrada; ministro declarou o assunto sem estudo futuro; impacto documentado na saúde de moradores. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "besta-do-gevaudan",
+      "titulo": "Besta do Gévaudan - Os Ataques de 1764-1767, França",
+      "categoria": "Criptozoologia",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1615_pesquisador_escritor_besta-do-gevaudan.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (criptozoologia). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 95/100: misterio nao resolvido (identidade da criatura nunca estabelecida; nenhuma prova genetica ou forense sobrevivente), fontes reais verificaveis (Arquivo Nacional Frances AE/II/2927, registos paroquiais da Lozere, Gazette de France 16/11/1764, obra de Jean-Marc Moriceau), potencial de 4 capitulos, tom sombrio intrinseco (criancas devoradas, tres anos de terror, Estado incapaz de nomear o inimigo). Pauta entregue ao Escritor em 2026-11-30 (20261130_1615_pesquisador_escritor_besta-do-gevaudan.md). Relatorio bruto em SUGESTÕES DE TEMA / CRIPTOZOOLOGIA / 20261130_1615_pesquisa_besta-do-gevaudan.md. Quatro fontes reais confirmadas. Padroes: Silencio Oficial, Eco Temporal, Local Proibido. Conexão com a série Operação Prato: silencio institucional, arquivo sem conclusão oficial, mistério que o Estado prefere não nomear. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],

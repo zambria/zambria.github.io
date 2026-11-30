@@ -755,6 +755,25 @@
       "pauta_entregue": "20261130_1645_pesquisador_escritor_zumbido-bristol.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1645_pesquisa_zumbido-bristol.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (20-100 Hz, apenas ~1 em 50 pessoas ouve), fontes reais verificaveis (BBC, Universidade de Southampton, PLOS One 2026, Bristol Post), potencial de 4 capitulos, tom sombrio intrinseco (ruído que enlouquece, ministro recusa estudo futuro). Padroes: Silencio Oficial, Eco Temporal. Conexao com Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Nao repetir pesquisa."
+    },
+    {
+      "slug": "besta-do-gevaudan",
+      "titulo": "Besta do Gévaudan - Os Ataques de 1764-1767, França",
+      "categoria": "Criptozoologia",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Arquivo Nacional da França (AE/II/2927) - relatório oficial da investigação",
+        "Registos paroquiais de sepultamento da Lozère e Ardèche (1764-1767)",
+        "Gazette de France - primeira notícia, 16/11/1764",
+        "Jean-Marc Moriceau - estudo sobre ataques de lobos na França (2007)"
+      ],
+      "capitulos_estimados": 4,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1615_pesquisador_escritor_besta-do-gevaudan.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / CRIPTOZOOLOGIA / 20261130_1615_pesquisa_besta-do-gevaudan.md",
+      "observacao": "Tema novo detectado na varredura de dominios (criptozoologia). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 95/100. Pauta entregue ao Escritor em 2026-11-30 (20261130_1615_pesquisador_escritor_besta-do-gevaudan.md). Relatorio bruto em SUGESTÕES DE TEMA / CRIPTOZOOLOGIA. Padroes: Silencio Oficial, Eco Temporal, Local Proibido. Conexao com Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
