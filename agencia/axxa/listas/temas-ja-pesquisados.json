@@ -764,6 +764,21 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_1030_pesquisador_escritor_caso-db-cooper.md, thread_id pesquisa-caso-db-cooper-20261130). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1030_pesquisa_caso-db-cooper.md. Quatro fontes reais confirmadas (FBI.gov caso D.B. Cooper, FBI press release Seattle 08/07/2016, HistoryLink.org achado Tena Bar 10/02/1980, Wikipedia EN D.B. Cooper). Sequestro do voo 305 em 24/11/1971, Portland para Seattle, resgate de 200.000 dolares, salto entre Seattle e Reno apos as 20h, identidade nunca descoberta, caso encerrado pelo FBI em 08/07/2016 apos 45 anos, 5.800 dolares recuperados em 1980. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com Operacao Prato e Noite dos Discos Voadores). Tema novo detectado na varredura de dominios; nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "manuscrito-voynich",
+      "titulo": "Manuscrito Voynich - Beinecke MS 408",
+      "categoria": "Arte Antiga Anomala",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1030_pesquisador_escritor_manuscrito-voynich.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_1030_pesquisador_escritor_manuscrito-voynich.md, thread_id pesquisa-manuscrito-voynich-20261130). Relatorio bruto em SUGESTOES DE TEMA / ARTE-ANTIGA-ANOMALA / 20261130_1030_pesquisa_manuscrito-voynich.md. Quatro fontes reais confirmadas (Beinecke Library Yale MS 408, dataacao radiocarbografica University of Arizona/Greg Hodgins 2009 - 1404 a 1438, William Friedman NSA, Mary DImperio NSA 1978 'The Voynich Manuscript: An Elegant Enigma'). Codigo medieval de pergaminho (vellum), escrita desconhecida, nunca decifrado, cerca de 240 paginas sobrevivem de 272 estimadas, pelo menos 14 folhas faltantes. Autor, idioma e propósito desconhecidos. Plantas botanicas nao identificadas em ilustracoes. Padroes: Silencio Oficial, Eco Temporal, Artefato Anomalo. Conexao com Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Tema novo detectado na varredura de dominios; nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
