@@ -213,30 +213,15 @@
                                   </ul>
                                 </li>
     <li>
-      <div class="categoria-titulo nivel-2" id="serie-valensole-1965" role="button" tabindex="0" aria-expanded="false">Série Valensole 1965</div>
-      <ul class="lista-topicos nivel-2" id="capitulos-valensole-1965" style="display: none">
-        <li><a href="posts/capitulo-1-valensole-1965.html" class="ativo">Capítulo 1</a></li>
+          <div class="categoria-titulo nivel-2" id="serie-valensole-1965" role="button" tabindex="0" aria-expanded="false">Série Valensole 1965</div>
+          <ul class="lista-topicos nivel-2" id="capitulos-valensole-1965" style="display: none">
+            <li><a href="posts/capitulo-1-valensole-1965.html" class="ativo">Capítulo 1</a></li>
+          </ul>
+        </li>
       </ul>
-    </li>
-                                </ul>
-                                </div>
-<!-- Categoria: Noite dos Discos Voadores -->
-<div class="categoria-grupo">
-  <div class="categoria-titulo" id="categoria-noite-dos-discos-voadores" role="button" tabindex="0" aria-expanded="false">Noite dos Discos Voadores</div>
-  <ul class="lista-topicos" id="lista-noite-dos-discos-voadores" style="display: none">
-    <li>
-      <div class="categoria-titulo nivel-2" id="serie-noite-dos-discos-voadores" role="button" tabindex="0" aria-expanded="false">Série Noite dos Discos Voadores</div>
-      <ul class="lista-topicos nivel-2" id="capitulos-noite-dos-discos-voadores" style="display: none">
-        <li><a href="posts/capitulo-1-noite-dos-discos-voadores.html" class="ativo">Capítulo 1</a></li>
-      <div class="categoria-titulo nivel-2" id="serie-a-ultima-frequencia" role="button" tabindex="0" aria-expanded="false">Série A Última Frequência</div>
-      <ul class="lista-topicos nivel-2" id="capitulos-a-ultima-frequencia" style="display: none">
-        <li><a href="capitulo-1-a-ultima-frequencia.html" class="ativo">Capítulo 1</a></li>
-      </ul>
-      </ul>
-    </li>
-  </ul>
-</div>
-                                </aside>
+    </div>
+    </div>
+    </aside>
 <main class="conteudo"><section class="hero"><h1>ZAMBRIA</h1><p class="hero-sub">O Insólito Presente - Estudos sobre fenômenos que ficam na fronteira entre o conhecido e o inexplicável.</p></section></main>
 </div>
 <script>
@@ -532,17 +517,6 @@
       }
     });
   });
-  /* Handler da série Série A Última Frequência */
-  const serieBtnALFrequencia = document.getElementById('serie-a-ultima-frequencia');
-  const serieBtnALFrequenciaLista = document.getElementById('capitulos-a-ultima-frequencia');
-  if (serieBtnALFrequencia && serieBtnALFrequenciaLista) {
-    const serieBtnALFrequenciaItens = Array.from(serieBtnALFrequenciaLista.querySelectorAll('li'));
-    function abrirSerieserieBtnALFrequencia() { serieBtnALFrequenciaLista.style.display = 'block'; serieBtnALFrequenciaLista.style.visibility = 'visible'; void serieBtnALFrequenciaLista.offsetHeight; serieBtnALFrequenciaItens.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnALFrequencia.setAttribute('aria-expanded', 'true'); }
-    function fecharSerieserieBtnALFrequencia() { const ultimo = serieBtnALFrequenciaItens.length - 1; serieBtnALFrequenciaItens.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieBtnALFrequenciaLista.style.display = 'none'; serieBtnALFrequenciaLista.style.visibility = 'hidden'; serieBtnALFrequenciaItens.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnALFrequencia.setAttribute('aria-expanded', 'false'); }
-    serieBtnALFrequencia.addEventListener('click', () => { const aberto = serieBtnALFrequenciaLista.style.display === 'block'; if (aberto) { fecharSerieserieBtnALFrequencia(); } else { abrirSerieserieBtnALFrequencia(); } });
-    serieBtnALFrequencia.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnALFrequencia.click(); } });
-  }
-
 
 
   /* Handler da série Série Valensole 1965 */
