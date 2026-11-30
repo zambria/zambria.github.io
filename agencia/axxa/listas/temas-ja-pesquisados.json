@@ -885,10 +885,25 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / aviacao). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pauta entregue ao Escritor em 2026-11-30 (20261130_1250_pesquisador_escritor_voo-mh370-malaisia.md, thread_id pesquisa-voo-mh370-malaisia-20261130). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1250_pesquisa_voo-mh370-malaisia.md. Quatro fontes reais confirmadas (ATSB investigacao AE-2014-054 e busca overview, BEA/NBC/Reuters identificacao do flaperon de Reuniao, Inmarsat/ATSB analise dos handshakes ate 08:19 MYT). Desaparecimento em 08/03/2014 de Boeing 777 com 239 pessoas, Kuala Lumpur para Pequim; transponder desligado, aeronave voou mais de seis horas ate ultimo handshake no sul do Oceano Indico, fuselagem e caixas-pretas nunca localizadas; busca suspensa em 17/01/2017 sem solucao; relatorio final MIASIT 30/07/2018 reconhece impossibilidade de conclusoes definitivas. Padroes: Silencio Oficial, Local Proibido, Eco Temporal, Testemunha Desaparecida. Conexao Eco Temporal com serie Operacao Prato (silencio institucional, arquivos reservados, nao-resolucao oficial). Nao repetir pesquisa."
+    },
+    {
+      "slug": "lars-mittank",
+      "titulo": "Desaparecimento de Lars Mittank - Aeroporto de Varna, Bulgaria (2014)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1445_pesquisador_escritor_lars-mittank.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_1445_pesquisador_escritor_lars-mittank.md, thread_id pesquisa-lars-mittank-20261130). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1445_pesquisa_lars-mittank.md. Tres fontes reais confirmadas (Wikipedia PT, Wikipedia EN, Misterios do Mundo). Desaparecimento em 08/07/2014, Aeroporto de Varna, Bulgaria; ultimo visto em CCTV correndo para a floresta adjacente; caso nao resolvido apos 12 anos. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Tema novo detectado na varredura de dominios; nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-11-30T14:15:00-03:00",
+  "ultima_atualizacao": "2026-11-30T14:45:00-03:00",
   "versao": 1
 }
