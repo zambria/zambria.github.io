@@ -587,6 +587,25 @@
       "pauta_entregue": "20261130_1005_pesquisador_escritor_luzes-de-marfa.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1005_pesquisa_luzes-de-marfa.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (luzes relatadas desde 1883, antes de automoveis; cerca de 3% dos eventos instrumentados sem explicacao convencional, Bunnell), fontes reais verificaveis, potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Eco Temporal. Conexao com Operacao Prato (luzes nao identificadas sobre o solo, silencio institucional, arquivo nunca concluido). Nao repetir pesquisa."
+    },
+    {
+      "slug": "caso-db-cooper",
+      "titulo": "Caso D.B. Cooper - NORJAK",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "FBI.gov - D.B. Cooper Hijacking (sequestro 24/11/1971, voo 305, resgate 200.000 dolares, quatro paraquedas)",
+        "FBI press release Seattle - suspensao da investigacao NORJAK em 08/07/2016 apos 45 anos",
+        "HistoryLink.org - achado de 5.800 dolares em Tena Bar, 10/02/1980, numeros de serie confirmados",
+        "Wikipedia EN - D. B. Cooper (identidade e destino desconhecidos)"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1030_pesquisador_escritor_caso-db-cooper.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1030_pesquisa_caso-db-cooper.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido, fontes oficiais reais, potencial de 3 capitulos, tom sombrio intrinseco (homem que salta na noite e desaparece; FBI encerra caso sem resposta). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com Operacao Prato e Noite dos Discos Voadores). Pauta entregue ao Escritor em 2026-11-30. Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
