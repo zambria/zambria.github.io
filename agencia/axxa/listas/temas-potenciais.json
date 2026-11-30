@@ -734,6 +734,27 @@
       "status": "pendente",
       "adicionado_em": "2026-11-30",
       "observacao": "Tema novo detectado na varredura de dominios (conspiracos historicas / arqueologia proibida). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 98/100: propósito nunca estabelecido, documentacao destruida, milhares de prisioneiros mortos, potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue em 2026-11-30 (20261130_1615_pesquisador_escritor_projeto-riese.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES. Padroes: Silencio Oficial, Local Proibido, Eco Temporal (conexao com Operacao Prato via arquivo militar sem conclusao). Nao repetir pesquisa."
+    },
+    {
+      "slug": "zumbido-bristol",
+      "titulo": "Zumbido de Bristol - O Ruído Sem Fonte",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "BBC News Magazine - 'The strange case of the Bristol hum' (19/01/2016)",
+        "BBC News - 'Bristol hum: Council investigates mystery noise'",
+        "IFLScience - Vasudevan & Gordon (1977), ISVR Universidade de Southampton",
+        "ScienceDaily / PLOS One - Drexl et al. (2026), DOI 10.1371/journal.pone.0326818",
+        "Bristol Post - 'Mum driven to hell and back by the Bristol Hum'",
+        "Low Frequency Noise and Phantom Sounds - nenhuma fonte física identificada"
+      ],
+      "capitulos_estimados": 4,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1645_pesquisador_escritor_zumbido-bristol.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1645_pesquisa_zumbido-bristol.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (20-100 Hz, apenas ~1 em 50 pessoas ouve), fontes reais verificaveis (BBC, Universidade de Southampton, PLOS One 2026, Bristol Post), potencial de 4 capitulos, tom sombrio intrinseco (ruído que enlouquece, ministro recusa estudo futuro). Padroes: Silencio Oficial, Eco Temporal. Conexao com Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -748,6 +769,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-11-30T16:15:00-02:00",
+  "ultima_atualizacao": "2026-11-30T16:45:00-02:00",
   "versao": 1
 }

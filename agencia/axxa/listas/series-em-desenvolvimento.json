@@ -1081,12 +1081,46 @@
         "Atlas Obscura - Secret Tunnels Nazi Project Riese Poland"
       ],
       "observacao": "Serie nova em conspiracos historicas. Pauta entregue ao Escritor em 2026-11-30 (20261130_1615_pesquisador_escritor_projeto-riese.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES. Tunneis nazistas 1943-1945, proposito desconhecido, documentacao destruida, trabalho escravo e pelo menos 5.000 mortos. Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "tehran-1976",
+      "titulo": "Caso Tehera 1976 - Interceptacao F-4",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-11-30",
+      "ultima_atualizacao": "2026-11-30",
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-11-30 (20261130_1700_pesquisador_escritor_tehran-1976.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Padroes: Silencio Oficial, Eco Temporal (conexao com Operacao Prato). Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "zumbido-bristol",
+      "titulo": "Zumbido de Bristol",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-11-30",
+      "ultima_atualizacao": "2026-11-30",
+      "fontes_principais": [
+        "BBC News Magazine - 'The strange case of the Bristol hum', 19/01/2016",
+        "BBC News - 'Bristol hum: Council investigates mystery noise'",
+        "Vasudevan & Gordon (1977) - Instituto de Som e Vibração, Universidade de Southampton",
+        "Drexl et al., PLOS One 2026 - DOI 10.1371/journal.pone.0326818",
+        "Bristol Post - caso Val Cross, impacto na qualidade de vida",
+        "Low Frequency Noise and Phantom Sounds - nenhuma fonte física identificada para o Hum"
+      ],
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-11-30 (20261130_1645_pesquisador_escritor_zumbido-bristol.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS. Ruído de baixa frequência (20-100 Hz) relatado em Bristol desde os anos 1970, ouvido apenas por uma minoria (~1 em 50), causa nunca encontrada; conselhos e ministro rejeitaram estudo futuro. Padroes: Silencio Oficial, Eco Temporal. Conexão com Operação Prato via silêncio institucional e arquivo sem conclusão. Aguardando escrita do capítulo 1."
     }
   ],
   "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-11-30T16:15:00-02:00",
+  "ultima_atualizacao": "2026-11-30T16:45:00-02:00",
   "versao": 1
 }
