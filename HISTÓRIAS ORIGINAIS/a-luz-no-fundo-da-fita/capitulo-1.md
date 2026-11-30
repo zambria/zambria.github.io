@@ -183,6 +183,25 @@ Daniel permaneceu sentado. O igarapé murmurava baixo. A luz piscava — ou não
 
 Daniel não abriu. Não precisava. A porta já estava aberta. A forma já estava ali. A voz já estava dentro. A fita já estava gravada. E não havia mais nada a fazer, apenas continuar ouvindo, continuar gravando, continuar sendo o arquivo, até que não houvesse mais nada de Daniel, a não ser o som.
 
+Ele abriu os olhos. A luz ainda estava lá, fixa, branca, pairando sobre o igarapé. A forma ainda estava ao lado, imóvel. O Revox ainda estava parado. E Daniel entendia, com uma clareza que doía, que a gravação não tinha acabado. Ela apenas tinha mudado de fase. O loop não era um círculo fechado. Era uma espiral. Cada volta trazia algo novo, algo pior, algo mais perto.
+
+Daniel pegou a fita. Colocou-a de volta na caixa. Fechou a caixa. Guardou-a debaixo do braço. Levantou-se. Caminhou até a porta. O trancador ainda não abria. A janela ainda não se quebrava. O abrigo ainda estava lá, concreto, madeira, vidro, fita, voz.
+
+Ele se sentou de novo. Pegou o Revox. Colocou a fita no carretel de reprodução. Acionou play.
+
+Chiado. Silêncio. E então, muito baixo, quase perdido no chiado, uma voz. Não a dele. Não exatamente. Uma voz que soava como a dele, mas mais velha, mais cansada, mais distante — como se tivesse gravado a si mesma cem vezes, mil vezes, como se cada gravação tivesse desgastado um pouco da humanidade, deixando só o som.
+
+— Você chegou ao abrigo às cinco e meia da tarde, disse a voz. Carregou a primeira caixa. Ligou o ventilador. Ouviu a si mesmo. Decidiu não desligar. Está ouvindo agora. Está ouvindo a si mesmo decidir continuar.
+
+Daniel quis falar. Não conseguiu. Ele era a gravação. Ele era o arquivo. Ele era o sinal.
+
+— Não tente falar, disse a voz. A fala é para quem ainda tem corpo.
+
+Daniel permaneceu sentado. O igarapé murmurava. A luz piscava — ou não piscava mais, ou piscava em um ritmo que ele não conseguia mais distinguir do seu próprio coração. A fita girava, ou não girava, ou girava apenas em sua cabeça. E Daniel entendia, finalmente, que não estava sozinho no abrigo. Nunca estivera. Estava ouvindo a si mesmo, e a si mesmo estava ouvindo de volta, e o passo do outro lado da porta era o seu próprio passo, vindo do futuro, vindo da fita, vindo de algum lugar que não tinha nome e que agora batia à porta.
+
+Daniel não abriu. Não precisava. A porta já estava aberta. A forma já estava ali. A voz já estava dentro. A fita já estava gravada. E não havia mais nada a fazer, apenas continuar ouvindo, continuar gravando, continuar sendo o arquivo, até que não houvesse mais nada de Daniel, a não ser o som.
+
+E, no fim — ou no começo, ou no meio, ou em algum lugar fora do tempo — a caixa sem etiqueta seria encontrada. Por um novo arquivista. Por um novo cabo. Por um novo técnico que não faz perguntas. Ele abriria a caixa. Colocaria a fita no Revox. Daria play. Ouviria a si mesmo. Ouviria Daniel. Ouviria o que Daniel era agora. E o loop começaria de novo, ou continuaria, ou nunca tinha parado, e a luz piscaria sobre o igarapé, e o irmão, Ricardo, estaria em algum lugar onde o som era a única coisa real, e o som era a fita, e a fita era o arquivo, e o arquivo era ele, e não havia como desligar.
 ---
 
 ## II
