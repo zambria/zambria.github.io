@@ -1035,10 +1035,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_2145_pesquisador_escritor_asha-degree.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_2145_pesquisa_asha-degree.md. Cinco fontes reais confirmadas (FBI.gov ficha de procurada, NCSBI caso frio, FBI 'Looking for Asha', press release FBI Charlotte 15o aniversario, Shelby Star 12/02/2026). Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal. Desaparecimento em 14/02/2000, menina de 9 anos, Shelby, Cleveland County, Carolina do Norte; vista caminhando na NC Highway 18 na madrugada; mochila encontrada enterrada em 2001 a 42 km de distancia; nunca localizada. Caso reclassificado como homicidio em 02/2025, cinco membros de mesma família nomeados como suspeitos em 04/2026, sem corpos nem prisoes. Nao repetir pesquisa."
+    },
+    {
+      "slug": "mary-celeste",
+      "titulo": "Mary Celeste - Navio Fantasma do Atlantico (1872)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_2015_pesquisador_escritor_mary-celeste.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 5,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_2015_pesquisador_escritor_mary-celeste.md, thread_id pesquisa-mary-celeste-20261130). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_2015_pesquisa_mary-celeste.md. Seis fontes reais confirmadas (audiencia do Tribunal Vice-Almirantado de Gibraltar, 1872-1873; laudo do medico J. Patron, janeiro de 1873; premio de salvamento de 14/03/1873; documentos do PEM Phillips Library; relatos da Gibraltar Chronicle e Smithsonian Magazine). Navio encontrado abando em 4/12/1872 a leste dos Acores, bote salva-vidas desaparecido, dez pessoas nunca mais vistas ou ouvidas. Inquerito oficial encerrou sem conclusao criminal nem alternativa. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida, Eco Temporal. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-11-30T19:45:00-02:00",
+  "ultima_atualizacao": "2026-11-30T20:15:00-02:00",
   "versao": 1
 }
