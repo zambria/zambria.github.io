@@ -639,12 +639,43 @@
         "Governo da Nova Scotia - Oak Island Treasure Act (2010)"
       ],
       "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-11-30 (20261130_0300_pesquisador_escritor_oak-island-money-pit.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Cinco fontes reais. Tesouro nunca encontrado, poço alaga sozinho, seis mortes documentadas, origem desconhecida desde 1795. Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "rendlesham-floresta",
+      "titulo": "Rendlesham Floresta",
+      "categoria": "Ufologia Internacional",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-11-30",
+      "ultima_atualizacao": "2026-11-30",
+      "observacao": "Serie nova em ufologia-internacional. Pauta entregue ao Escritor em 2026-11-30 (20261130_0415_pesquisador_escritor_rendlesham-floresta.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Aguardando escrita do capitulo 1. Conexao Eco Temporal com serie Operacao Prato (silencio militar, arquivos reservados) e com Noite dos Discos Voadores (1986)."
+    },
+    {
+      "slug": "hinterkaifeck-fazenda-bavaria",
+      "titulo": "Hinterkaifeck - Sextuplo Homicidio na Fazenda Baviera",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-11-30",
+      "ultima_atualizacao": "2026-11-30",
+      "fontes_principais": [
+        "Wikipedia - Hinterkaifeck murders",
+        "Anomaly Registry - Hinterkaifeck Murders (AR-0013), laudo Aumuller 05/04/1922",
+        "Fachhochschule Furstenfeldbruck - revisao policial 2007"
+      ],
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-11-30 (20261130_0430_pesquisador_escritor_hinterkaifeck-fazenda-bavaria.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Sextuplo nao resolvido na Baviera, 1922; autor permaneceu na fazenda por quatro dias com os corpos. Aguardando escrita do capitulo 1."
     }
   ],
   "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-11-30T03:00:00-03:00",
+  "ultima_atualizacao": "2026-11-30T04:30:00-02:00",
   "versao": 1
 }
