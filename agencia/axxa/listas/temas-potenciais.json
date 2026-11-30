@@ -506,6 +506,24 @@
       "pauta_entregue": "20261130_0215_pesquisador_escritor_mascaras-de-chumbo-morro-do-vintem.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_0215_pesquisa_mascaras-de-chumbo-morro-do-vintem.md",
       "observacao": "Tema novo detectado na varredura de dominios (ufologia/fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100. Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Dois tecnicos mortos, causa indeterminada, inquerito perdido, arquivo sem solucao. Nao repetir pesquisa."
+    },
+    {
+      "slug": "bennington-triangulo",
+      "titulo": "Triangulo de Bennington - Desaparecimentos em Vermont, EUA (1945-1950)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Vermont State Police - caso Paula Welden nao resolvido (vsp.vermont.gov/unsolved/missing/c/welden)",
+        "Wikipedia EN - Bennington Triangle e Disappearance of Paula Jean Welden",
+        "ColdCaseIndex - Paula Jean Welden, caso nao resolvido (coldcaseindex.com)"
+      ],
+      "capitulos_estimados": 5,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_0400_pesquisador_escritor_bennington-triangulo.md",
+      "escritor_responsavel": "escritor",
+      "observacao": "Tema detectado na varredura de dominios (fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (cinco sumicos, quatro corpos nunca encontrados), fontes reais (Vermont State Police, Wikipedia, ColdCaseIndex), potencial de 5 capitulos, tom sombrio intrinseco (floresta que nao devolve), nao reaproveitado. Pauta entregue ao Escritor em 2026-11-30 (20261130_0400_pesquisador_escritor_bennington-triangulo.md). Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal. Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
