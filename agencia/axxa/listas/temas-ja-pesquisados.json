@@ -479,10 +479,25 @@
         "capitulos_planejados": 4,
         "capitulos_entregues": 0,
         "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_0430_pesquisador_escritor_hinterkaifeck-fazenda-bavaria.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_0430_pesquisa_hinterkaifeck-fazenda-bavaria.md. Sextuplo nao resolvido na fazenda isolada de Waidhofen, Baviera, Alemanha, na noite de 31/03/1922; autor permaneceu na propriedade por quatro dias com os seis corpos; caso encerrado em 1955 sem acusacao; revisao da academia policial da Baviera em 2007 nao divulgou nome do suspeito. Padroes: Silencio Oficial, Local Proibido, Eco Temporal. Tres fontes reais (Wikipedia, Anomaly Registry com laudo Aumuller 05/04/1922 e arquivo policial da Baviera, Fachhochschule Furstenfeldbruck 2007). Nao repetir pesquisa."
+      },
+      {
+        "slug": "valensole-1965",
+        "titulo": "Valensole - Pouso na Lavoura, Provença, França (1965)",
+        "categoria": "Ufologia Internacional",
+        "capitulos_publicados": 0,
+        "ultimo_capitulo": null,
+        "data_ultima_publicacao": null,
+        "status": "aguardando_escritor",
+        "data_pesquisa": "2026-11-30",
+        "pauta_entregue": "20261130_0445_pesquisador_escritor_valensole-1965.md",
+        "escritor_responsavel": "escritor",
+        "capitulos_planejados": 4,
+        "capitulos_entregues": 0,
+        "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pauta entregue ao Escritor em 2026-11-30 (20261130_0445_pesquisador_escritor_valensole-1965.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261130_0445_pesquisa_valensole-1965.md. Cinco fontes reais confirmadas (Wikipedia IT, UAP Globe, UAP Codex, UFO Evidence, The UFO Library). Padroes: Silencio Oficial, Testemunha Desaparecida (civil paralisado sem explicacao), Eco Temporal, Local Proibido. Lavrador Maurice Masse paralisado por dois seres em campo de lavanda em 1/07/1965; marcas fisicas medidas pela gendarmaria (buraco cilindrico, sulcos em cruz, calcio 18,3%); lavanda sem regenerar ate 1975; caso classificado D (nao identificado) pelo GEIPAN; estudo COMETA 1999 valida plausibilidade. Conexao Eco Temporal com Operacao Prato (testemunha civil silenciada, marcas fisicas, arquivo sem conclusao). Nao repetir pesquisa."
       }
     ],
     "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-11-30T04:30:00-02:00",
+  "ultima_atualizacao": "2026-11-30T04:45:00-02:00",
   "versao": 1
 }

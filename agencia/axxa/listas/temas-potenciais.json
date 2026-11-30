@@ -524,6 +524,27 @@
       "pauta_entregue": "20261130_0400_pesquisador_escritor_bennington-triangulo.md",
       "escritor_responsavel": "escritor",
       "observacao": "Tema detectado na varredura de dominios (fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (cinco sumicos, quatro corpos nunca encontrados), fontes reais (Vermont State Police, Wikipedia, ColdCaseIndex), potencial de 5 capitulos, tom sombrio intrinseco (floresta que nao devolve), nao reaproveitado. Pauta entregue ao Escritor em 2026-11-30 (20261130_0400_pesquisador_escritor_bennington-triangulo.md). Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal. Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "valensole-1965",
+      "titulo": "Valensole - Pouso na Lavoura, Provença, França (1965)",
+      "categoria": "Ufologia Internacional",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia IT - Avvistamento di UFO di Valensole",
+        "UAP Globe - The Valensole Lavender-Field Landing",
+        "UAP Codex - Valensole 1965",
+        "UFO Evidence - The Valensole Case",
+        "The UFO Library - Valensole Encounter",
+        "GEIPAN / COMETA 1999"
+      ],
+      "capitulos_estimados": 4,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_0445_pesquisador_escritor_valensole-1965.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_0445_pesquisa_valensole-1965.md",
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido, fontes reais verificaveis, potencial de 4 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-11-30. Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -538,6 +559,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-11-30T00:00:00-02:00",
+  "ultima_atualizacao": "2026-11-30T04:45:00-02:00",
   "versao": 1
 }
