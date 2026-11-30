@@ -1064,12 +1064,29 @@
         "National Enquirer, 13/07/1976 - premio US$ 5.000"
       ],
       "observacao": "Serie nova em ufologia-internacional. Pauta entregue ao Escritor em 2026-11-30 (20261130_1600_pesquisador_escritor_travis-walton-1975.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Desaparecimento de Travis Walton em 05/11/1975 perto de Heber, Arizona; reaparecimento em 11/11 sem prova física; arquivo policial nunca encerrado. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com serie Operacao Prato). Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "projeto-riese",
+      "titulo": "Projeto Riese - Tunneis Nazistas da Silésia",
+      "categoria": "Conspiracoes Historicas",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-11-30",
+      "ultima_atualizacao": "2026-11-30",
+      "fontes_principais": [
+        "Wikipedia - Project Riese",
+        "Edgepedia - Project Riese",
+        "Atlas Obscura - Secret Tunnels Nazi Project Riese Poland"
+      ],
+      "observacao": "Serie nova em conspiracos historicas. Pauta entregue ao Escritor em 2026-11-30 (20261130_1615_pesquisador_escritor_projeto-riese.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES. Tunneis nazistas 1943-1945, proposito desconhecido, documentacao destruida, trabalho escravo e pelo menos 5.000 mortos. Aguardando escrita do capitulo 1."
     }
   ],
   "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-11-30T16:30:00-03:00",
+  "ultima_atualizacao": "2026-11-30T16:15:00-02:00",
   "versao": 1
 }

@@ -945,10 +945,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (sobrenatural documentado). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (crime nunca esclarecido; versoes da policia, dos legistas e de livro de 2015 conflitam), fontes reais verificaveis (Wikipedia PT, Folha de S.Paulo 2026, UOL Splash, SESC SP, Super.abril, Terra), potencial de 3 capitulos, tom sombrio intrinseco (chacina familiar, mansao abandonada, poltergeist, EVP). Pauta entregue ao Escritor em 2026-11-30 (20261130_1545_pesquisador_escritor_castelinho-da-rua-apa.md). Relatorio bruto em SUGESTÕES DE TEMA / SOBRENATURAL / 20261130_1545_pesquisa_castelinho-da-rua-apa.md. Padroes: Silencio Oficial, Eco Temporal, Local Proibido. Nao repetir pesquisa."
+    },
+    {
+      "slug": "projeto-riese",
+      "titulo": "Projeto Riese - Tunneis Nazistas da Baixa Silésia (1943-1945)",
+      "categoria": "Conspiracoes Historicas",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1615_pesquisador_escritor_projeto-riese.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_1615_pesquisador_escritor_projeto-riese.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261130_1615_pesquisa_projeto-riese.md. Tres fontes reais confirmadas (Wikipedia Project Riese, Edgepedia Project Riese, Atlas Obscura Podziemne Miasto Osowka). Padroes: Silencio Oficial, Local Proibido, Eco Temporal. Tunneis nazistas 1943-1945 na Baixa Silésia; proposito desconhecido, documentacao destruida, pelo menos 5.000 prisioneiros assassinados na obra. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-11-30T16:30:00-03:00",
+  "ultima_atualizacao": "2026-11-30T16:15:00-02:00",
   "versao": 1
 }

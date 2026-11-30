@@ -718,6 +718,22 @@
       "pauta_entregue": "20261130_1600_pesquisador_escritor_travis-walton-1975.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / UFOLOGIA / 20261130_1600_pesquisa_travis-walton-1975.md",
       "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido (nenhum corpo, nenhum destroco, nenhum relatorio oficial de encerramento), fontes reais verificaveis (APRO Bulletin nov/1975, DPS do Arizona, xerife do Condado de Navajo), potencial de 5 capitulos, tom sombrio intrinseco (desaparecimento sem corpo, arquivo policial nunca fechado). Pauta entregue ao Escritor em 2026-11-30 (20261130_1600_pesquisador_escritor_travis-walton-1975.md). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com serie Operacao Prato). Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "projeto-riese",
+      "titulo": "Projeto Riese - Tunneis Nazistas da Baixa Silésia (1943-1945)",
+      "categoria": "Conspiracoes Historicas",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia - Project Riese",
+        "Edgepedia - Project Riese",
+        "Atlas Obscura - Secret Tunnels Nazi Project Riese Poland",
+        "Third Reich Ruins - Project Riese"
+      ],
+      "capitulos_estimados": 3,
+      "status": "pendente",
+      "adicionado_em": "2026-11-30",
+      "observacao": "Tema novo detectado na varredura de dominios (conspiracos historicas / arqueologia proibida). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 98/100: propósito nunca estabelecido, documentacao destruida, milhares de prisioneiros mortos, potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue em 2026-11-30 (20261130_1615_pesquisador_escritor_projeto-riese.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES. Padroes: Silencio Oficial, Local Proibido, Eco Temporal (conexao com Operacao Prato via arquivo militar sem conclusao). Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -732,6 +748,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-11-30T16:30:00-03:00",
+  "ultima_atualizacao": "2026-11-30T16:15:00-02:00",
   "versao": 1
 }
