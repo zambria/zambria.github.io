@@ -607,6 +607,40 @@
       "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1030_pesquisa_caso-db-cooper.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido, fontes oficiais reais, potencial de 3 capitulos, tom sombrio intrinseco (homem que salta na noite e desaparece; FBI encerra caso sem resposta). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com Operacao Prato e Noite dos Discos Voadores). Pauta entregue ao Escritor em 2026-11-30. Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Aguardando escrita. Nao repetir pesquisa."
     }
+,
+    {
+      "tema": "frederick-valentich",
+      "dominio": "fenomenos-inexplicaveis",
+      "descricao": "Desaparecimento de Frederick Valentich - Estreito de Bass, Australia (21/10/1978)",
+      "pontuacao": 98,
+      "fontes_confirmadas": 4,
+      "potencial_series": 3,
+      "status": "aguardando_escritor",
+      "data_adicao": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1200_pesquisador_escritor_frederick-valentich.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1200_pesquisa_frederick-valentich.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / aviacao). Piloto desaparece em transmissao de radio relatando aeronave nao identificada sobre o Estreito de Bass; causa nunca determinada; arquivo oficial encerrado sem solucao. Pontuacao 98/100. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com Operacao Prato: objeto nao identificado, silencio institucional, arquivo sem conclusao). Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "overtoun-bridge",
+      "titulo": "Overtoun Bridge - Ponte dos Caes (Escocia)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia - Overtoun Bridge",
+        "Morbid Index - Overtoun Bridge dog deaths explained",
+        "Strange Happen - Why Do Dogs Jump Off Overtoun Bridge",
+        "Scottish SPCA / RSPB - investigacoes de campo"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1415_pesquisador_escritor_overtoun-bridge.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1415_pesquisa_overtoun-bridge.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Eco Temporal, Local Proibido. Aguardando escrita. Nao repetir pesquisa."
+    }
   ],
   "categorias_cobertas": [
     "Ufologia Brasileira",
@@ -620,6 +654,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-11-30T08:00:00-02:00",
+  "ultima_atualizacao": "2026-11-30T14:15:00-03:00",
   "versao": 1
 }
