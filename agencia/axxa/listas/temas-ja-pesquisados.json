@@ -584,10 +584,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_0615_pesquisador_escritor_westall-1966.md, thread_id pesquisa-westall-1966-20261130). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261130_0615_pesquisa_westall-1966.md. Cinco fontes reais confirmadas (Wikipedia, Dandenong Journal 14/04 e 21/04/1966 via State Library Victoria, The Age 07/04/1966, Australian Flying Saucer Review no. 5 VFSRS julho 1966, documentario Westall '66 SBS 2010 e cobertura ABC 60o aniversario 2026). Padroes: Silencio Oficial, Local Proibido, Eco Temporal (conexao com serie Operacao Prato). Avistamento em massa em 06/04/1966; aeronaves e pilotos nunca identificados; nenhum arquivo oficial localizado. Nao repetir pesquisa."
+    },
+    {
+      "slug": "ubatuba-1957",
+      "titulo": "Caso Ubatuba - Explosao de OVNI na Praia das Toninhas, SP (1957)",
+      "categoria": "Ufologia Brasileira",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_0630_pesquisador_escritor_ubatuba-1957.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia brasileira). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido (objeto nunca identificado, fragmentos sumidos), fontes reais verificaveis (Portal Vigilia, Arquivo UFO, Wikipedia PT, ufo.com.br, Curiosidades de Ubatuba), potencial de 3 capitulos, tom sombrio intrinseco (fragmentos de metal nunca explicados, navios militares retiraram o objeto do mar, arquivo jamais concluido). Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Eco Temporal, Testemunha Desaparecida (assinatura ilegível da carta). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261130_0630_pesquisa_ubatuba-1957.md. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-11-30T06:15:00-02:00",
+  "ultima_atualizacao": "2026-11-30T06:30:00-02:00",
   "versao": 1
 }
