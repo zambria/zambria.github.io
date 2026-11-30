@@ -734,6 +734,21 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_1000_pesquisador_escritor_madeira-mamere.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261130_1000_pesquisa_madeira-mamere.md. Cinco fontes reais confirmadas (Folha de S.Paulo 2025, Super.abril, SESC SP, Decreto 5.161/1904 - Tratado de Petropolis, processo MPF 28/10/2025). Padroes: Silencio Oficial, Local Proibido, Eco Temporal. Numero real de mortos nunca conhecido (1.552 registrados vs 30.000+ estimados); registros fora do Hospital da Candelaria nao existem. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "luzes-de-marfa",
+      "titulo": "Luzes de Marfa - Texas, EUA",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1005_pesquisador_escritor_luzes-de-marfa.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100. Pauta entregue ao Escritor em 2026-11-30 (20261130_1005_pesquisador_escritor_luzes-de-marfa.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1005_pesquisa_luzes-de-marfa.md. Cinco fontes reais (Wikipedia, TSHA, BBC Travel 2018, Edgepedia, OverClassified). Padroes: Silencio Oficial, Eco Temporal. Luzes relatadas desde 1883, antes de automoveis; estudo UT Dallas 2004 e Texas State 2008/2009 atribuem a maioria das luzes a farois da US 67, mas cerca de 3% dos eventos de Bunnell permanecem sem explicacao, incluindo EBLO de 03/06/2005. Caso nunca encerrado oficialmente. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],

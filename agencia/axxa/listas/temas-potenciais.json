@@ -567,6 +567,26 @@
       "pauta_entregue": "20261130_0645_pesquisador_escritor_skinwalker-ranch-aawsap.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_0645_pesquisa_skinwalker-ranch-aawsap.md",
       "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional / conspiracoes historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido, fontes oficiais reais (arquivos desclassificados DIA/BAASS), potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Eco Temporal, Testemunha Desaparecida, Local Proibido. Conexao direta documentada com a serie Operacao Prato: o mesmo programa AAWSAP que investigou o rancho produziu o estudo 'The UFO Assault on Brazil, com epicentro em Colares' (1977-2003, 370+ investigacoes, 514 vitimas). Nao repetir pesquisa."
+    },
+    {
+      "slug": "luzes-de-marfa",
+      "titulo": "Luzes de Marfa - Texas, EUA",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia - Marfa lights (primeiro registro 1883, Robert Reed Ellison)",
+        "Texas State Historical Association - Handbook of Texas, Marfa Lights",
+        "BBC Travel - The mysterious Ghost Lights of Marfa, Texas (16/01/2018)",
+        "Edgepedia - Marfa lights (estudos UT Dallas 2004, Texas State 2008/2009, Bunnell 2001-2009)",
+        "OverClassified - Case File #298 Marfa Lights"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_1005_pesquisador_escritor_luzes-de-marfa.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1005_pesquisa_luzes-de-marfa.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (luzes relatadas desde 1883, antes de automoveis; cerca de 3% dos eventos instrumentados sem explicacao convencional, Bunnell), fontes reais verificaveis, potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-11-30. Padroes: Silencio Oficial, Eco Temporal. Conexao com Operacao Prato (luzes nao identificadas sobre o solo, silencio institucional, arquivo nunca concluido). Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
