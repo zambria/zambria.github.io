@@ -1001,6 +1001,25 @@
       "pauta_entregue": "20261201_0230_pesquisador_escritor_vela-incidente-atlantico-sul.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / CONPIRACOES / 20261201_0230_pesquisa_vela-incidente-atlantico-sul.md",
       "observacao": "Tema novo detectado na varredura de dominios (conspiracos historicas / ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 93/100: misterio nao resolvido (double flash de explosao nuclear nunca assumido por nenhum governo), fontes reais verificaveis (documentos desclassificados do Arquivo Nacional e Biblioteca Carter dos EUA, painel scientifico da CIA de 10/1979, painel Ruina de 05/1980, briefing do National Security Archive de 22/09/2019), potencial de 3 capitulos, tom sombrio intrinseco (teste nuclear secreto em plena era do Tratado de Banimento Parcial, cobertura diplomatica, arquivos parcialmente redigidos ate hoje). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via sigilo institucional e arquivo militar sem conclusao oficial). Pauta entregue ao Escritor em 2026-12-01 (20261201_0230_pesquisador_escritor_vela-incidente-atlantico-sul.md). Nao repetir pesquisa."
+    },
+    {
+      "slug": "chupacabra-porto-rico-1995",
+      "titulo": "Chupacabra - O Sugar-Cabras de Porto Rico (1995)",
+      "categoria": "Criptozoologia",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia - Chupacabra (primeiros relatos em Porto Rico, 1995; oito ovelhas em Orocovis, março de 1995; Madelyne Tolentino, Canóvanas, agosto de 1995)",
+        "UAP Codex - Puerto Rico chupacabra 1995 (Orocovis, Canóvanas e Yabucoa; Héctor García, Depto. de Agricultura de PR; El Tiempo, 8/12/1995)",
+        "Skeptical Inquirer - Benjamin Radford, Chupacabra Revisited (abril de 2025) - avistamento de Tolentino, 7-11/08/1995, ligação com o filme Species",
+        "Radford, Benjamin - Tracking the Chupacabra (University of New Mexico Press, 2011, ISBN 978-0-8263-5015-2)"
+      ],
+      "capitulos_estimados": 4,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0330_pesquisador_escritor_chupacabra-porto-rico-1995.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / CRIPTOZOOLOGIA / 20261201_0330_pesquisa_chupacabra-porto-rico-1995.md",
+      "observacao": "Tema novo detectado na varredura de dominios (criptozoologia). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 94/100: primeiro ataque associado ao fenômeno em março de 1995 (oito ovelhas, ferimentos perfurantes, exsanguinação alegada em Orocovis), descrição definidora de Madelyne Tolentino em Canóvanas na segunda semana de agosto de 1995 (~150 animais mortos, caçadas armadas), corpo nunca encontrado, laudos inconclusos (Dr. David Morales, Depto. de Agricultura de PR: 300 vítimas analisadas, não exsangüinadas), teoria de Radford ligando a descrição ao filme Species (1995). Padroes: Silêncio Oficial, Testemunha Desaparecida, Eco Temporal, Artefato Anomalo. Conexão com Operação Prato via arquivo sem conclusão oficial e silêncio institucional. Pauta entregue ao Escritor em 2026-12-01. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1015,6 +1034,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-01T02:15:00-02:00",
+  "ultima_atualizacao": "2026-12-01T03:30:00-02:00",
   "versao": 1
 }
