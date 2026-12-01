@@ -121,9 +121,11 @@
         "Evidencias submarinas: Bimini Road, Yonaguni, Cuba (2001)"
       ],
       "capitulos_estimados": 5,
-      "status": "em_andamento",
+      "status": "aguardando_escritor",
       "adicionado_em": "2026-11-24",
-      "observacao": "CONTINUACAO da serie Continentes Perdidos (caps 4-8). Foco em evidencias fisicas vs mitologia."
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0300_pesquisador_escritor_continentes-perdidos-evidencias.md",
+      "observacao": "CONTINUACAO da serie Continentes Perdidos (caps 4-8). Foco em evidencias fisicas vs mitologia. Pauta entregue ao Escritor em 2026-12-01 (20261201_0300_pesquisador_escritor_continentes-perdidos-evidencias.md). Fontes reais verificadas: Platão Timeu/Critias (fonte primaria Atlantis), Bimini Road (Bahamas, 1968), Monumento de Yonaguni (Japão, 1986), Philip Sclater Lemuria (Quarterly Journal of Science, 1864). Padroes: Silencio Oficial, Eco Temporal. Conexao com Operacao Prato via arquivo sem conclusao oficial. Nao repetir pesquisa."
     },
     {
       "slug": "chupa-chupa-colares",
