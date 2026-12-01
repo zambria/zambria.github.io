@@ -1734,12 +1734,31 @@
         "Edgepedia / ColdCaseIndex - arquivo VicPD 12-47309, Historical Case Review Unit"
       ],
       "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_1730_pesquisador_escritor_emma-fillipoff.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1730_pesquisa_emma-fillipoff.md. Desaparecimento em 28/11/2012 em Victoria, Colúmbia Britânica; nunca localizada, sem corpo, sem suspeito identificado, arquivo aberto. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao. Conexao com Operacao Prato via arquivo institucional sem conclusao oficial. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    },
+    {
+      "slug": "mapa-piri-reis",
+      "titulo": "Mapa de Piri Reis - Mapa-Mundis Otomano de 1513",
+      "categoria": "Arqueologia Proibida",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "fontes_principais": [
+        "SciELO - Anais do Museu Paulista, 'A carta náutica de Piri Reis (Piri Reis Haritasi), 1513'",
+        "UNESCO - Memory of the World, 'The Piri Reis World Map (1513)'",
+        "Wikipedia EN - 'Piri Reis map'"
+      ],
+      "observacao": "Serie nova em arqueologia-proibida. Pauta entregue ao Escritor em 2026-12-01 (20261201_1815_pesquisador_escritor_mapa-piri-reis.md). Relatorio bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261201_1815_pesquisa_mapa-piri-reis.md. Mapa-mundi de 1513 do almirante otomano Piri Reis, redescoberto em Topkapi em 09/11/1929; mapa-fonte de Colombo desaparecido; dois tercos do mapa perdidos; secao sul jamais explicada oficialmente. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
     }
   ],
   "series_planejadas_proximadas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-01T17:30:00-02:00",
+  "ultima_atualizacao": "2026-12-01T18:15:00-02:00",
   "versao": 1
 }

@@ -1399,6 +1399,24 @@
       "pauta_entregue": "20261201_1730_pesquisador_escritor_emma-fillipoff.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1730_pesquisa_emma-fillipoff.md",
       "observacao": "Tema novo detectado na varredura de dominios de 2026-12-01 (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (corpo nunca localizado, destino oficial desconhecido), fontes reais verificaveis, potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via arquivo institucional sem conclusao oficial. Pauta entregue ao Escritor em 2026-12-01. Nao repetir pesquisa."
+    },
+    {
+      "slug": "mapa-piri-reis",
+      "titulo": "Mapa de Piri Reis - Mapa-Mundis Otomano de 1513",
+      "categoria": "Arqueologia Proibida",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "SciELO - Anais do Museu Paulista, 'A carta náutica de Piri Reis (Piri Reis Haritasi), 1513', Max Justo Guedes",
+        "UNESCO - Memory of the World, 'The Piri Reis World Map (1513)', Topkapı Palace Museum Library",
+        "Wikipedia EN - 'Piri Reis map'"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1815_pesquisador_escritor_mapa-piri-reis.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261201_1815_pesquisa_mapa-piri-reis.md",
+      "observacao": "Tema novo detectado na varredura de dominios (arqueologia-proibida). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido (mapa-fonte de Colombo desaparecido, dois tercos do mapa perdidos, secao sul jamais explicada oficialmente), fontes reais verificaveis (SciELO, UNESCO, Wikipedia), potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-01. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: arquivo institucional sem conclusao oficial e fonte central desaparecida). Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1413,6 +1431,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-01T17:30:00-02:00",
+  "ultima_atualizacao": "2026-12-01T18:15:00-02:00",
   "versao": 1
 }
