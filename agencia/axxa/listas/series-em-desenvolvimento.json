@@ -1379,12 +1379,49 @@
       "data_inicio": "2026-12-01",
       "ultima_atualizacao": "2026-12-01",
       "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_0415_pesquisador_escritor_floresta-hoia-baciu.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Floresta de ~295 ha a oeste de Cluj-Napoca, Transilvania; disco fotografado por Emil Barnea em 18/08/1968; arquivo de Alexandru Sift sumido apos 1993; sem registro oficial de desaparecimentos. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato. Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "criancas-verdes-de-woolpit",
+      "titulo": "Criancas Verdes de Woolpit - Inglaterra, seculo XII",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "fontes_principais": [
+        "William of Newburgh - Historia rerum Anglicarum, livro I, capitulo 27 (c. 1189)",
+        "Ralph of Coggeshall - Chronicon Anglicanum (anos 1220)",
+        "Analise academica moderna - cronicas medievais lado a lado (JSTOR / UMCS)"
+      ],
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Duas criancas de pele verde aparecem em Woolpit, Suffolk, Inglaterra, durante a colheita do seculo XII (reinado do rei Stephen, 1135-1154 segundo William of Newburgh); falam lingua desconhecida e dizem vir de Sao Martinho, terra soturna e sem sol alem de um grande rio; o menino morre, a menina sobrevive e perde a cor verde. Nenhuma explicacao oficial fecha o caso ate hoje. Pauta entregue ao Escritor em 2026-12-01 (20261201_0430_pesquisador_escritor_criancas-verdes-de-woolpit.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal, Arquivo Sem Conclusao. Conexao com Operacao Prato via cronico medieval sem conclusao oficial e silencio institucional. Nao repetir pesquisa."
+    },
+    {
+      "slug": "socorro-1964-zamora",
+      "titulo": "Incidencia Socorro 1964 - Lonnie Zamora",
+      "categoria": "Ufologia Internacional",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "fontes_principais": [
+        "Documento oficial USAF (war.gov) - UNIDENTIFIED FLYING OBJECT SOCORRO, NEW MEXICO, APRIL 24, 1964",
+        "Projeto Blue Book - caso classificado Nao Identificado",
+        "Depoimento Sgt. Sam Chavez, Policia Estadual do Novo Mexico - quatro depressoes, arbustos queimados",
+        "Fotos do local, 25/04/1964"
+      ],
+      "observacao": "Serie nova em ufologia-internacional. Sargento da policia de Socorro, Novo Mexico, avista objeto em formato de ovo com duas figuras em macaco branco e insígnia vermelha em 24/04/1964; objeto decola com labareda azul-alaranjada; marcas fisicas no solo e vegetacao queimada; Projeto Blue Book encerrou como Nao Identificado; nunca explicado. Pauta entregue ao Escritor em 2026-12-01 (20261201_0445_pesquisador_escritor_incidencia-socorro-1964.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Aguardando escrita do capitulo 1. Conexao Eco Temporal com serie Operacao Prato (arquivo militar sem conclusao, silencio institucional). Nao repetir pesquisa."
     }
   ],
   "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-01T04:00:00-02:00",
+  "ultima_atualizacao": "2026-12-01T04:45:00-02:00",
   "versao": 1
 }

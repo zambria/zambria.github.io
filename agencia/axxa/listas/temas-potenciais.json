@@ -1053,6 +1053,41 @@
       "pauta_entregue": "20261201_0400_pesquisador_escritor_yuba-city-five.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0400_pesquisa_yuba-city-five.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: mistério nao resolvido, arquivo oficial aberto (Case #1978-21, carta do Xerife-Coroner Wendell Anderson, 10/2020), potencial de 5 capitulos, tom sombrio intrinseco (cinco jovens com deficiencia intelectual, inanição em trailer com comida disponível, um nunca encontrado). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com Operacao Prato via arquivo policial sem conclusao e silencio institucional). Pauta entregue ao Escritor em 2026-12-01. Nao repetir pesquisa."
+    },
+    {
+      "slug": "criancas-verdes-de-woolpit",
+      "titulo": "Criancas Verdes de Woolpit - Inglaterra, seculo XII",
+      "categoria": "Fenomenos Inexplicaveis",
+      "dominio": "fenomenos-inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_confirmadas": 3,
+      "potencial_series": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0430_pesquisador_escritor_criancas-verdes-de-woolpit.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0430_pesquisa_criancas-verdes-de-woolpit.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / arquivo medieval). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (duas cronicas medievais, sem solucao oficial ate hoje), fontes reais verificaveis (William of Newburgh c.1189, Ralph of Coggeshall c.1220s, analise academica moderna), potencial de 3 capitulos, tom sombrio intrinseco (criancas de pele verde encontradas em poços de lobo; menino morre; menina descreve terra subterranea de Sao Martinho). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal, Arquivo Sem Conclusao. Conexao com Operacao Prato via cronico sem conclusao oficial e silencio institucional. Pauta entregue ao Escritor em 2026-12-01 (20261201_0430_pesquisador_escritor_criancas-verdes-de-woolpit.md). Nao repetir pesquisa."
+    },
+    {
+      "slug": "socorro-1964-zamora",
+      "titulo": "Incidencia Socorro 1964 - Lonnie Zamora",
+      "categoria": "Ufologia Internacional",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Documento oficial USAF (war.gov) - UNIDENTIFIED FLYING OBJECT SOCORRO, NEW MEXICO, APRIL 24, 1964 - relato do Sgt. Lonnie Zamora e chamada do Sgt. Sam Chavez, 24-25/04/1964",
+        "Wikipedia - Lonnie Zamora incident, 24/04/1964, objeto em formato de ovo, duas figuras em macaco branco, insígnia vermelha",
+        "Projeto Blue Book - caso classificado como Nao Identificado (1 de 701 de 12.618 avistamentos)",
+        "Fotos do local em 25/04/1964 - quatro indentacoes no solo, arbustos queimados ainda fumegantes",
+        "Depoimento Sgt. Sam Chavez, Policia Estadual do Novo Mexico - quatro depressoes rasas no solo, brasa"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0445_pesquisador_escritor_incidencia-socorro-1964.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261201_0445_pesquisa_incidencia-socorro-1964.md",
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (caso oficialmente Nao Identificado pelo Projeto Blue Book), fontes oficiais reais (documento USAF war.gov, Blue Book, Policia Estadual do Novo Mexico), potencial de 3 capitulos, tom sombrio intrinseco (policial em panico, figuras em branco no deserto, objeto decola sem explicacao). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo militar sem conclusao oficial e silencio institucional). Pauta entregue ao Escritor em 2026-12-01. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1067,6 +1102,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-01T04:00:00-02:00",
+  "ultima_atualizacao": "2026-12-01T04:45:00-02:00",
   "versao": 1
 }
