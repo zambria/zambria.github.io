@@ -1701,12 +1701,45 @@
       "iniciado_em": "2026-12-01",
       "ultima_atualizacao": "2026-12-01",
       "observacao": "Serie nova em ufologia-internacional. Pauta entregue ao Escritor em 2026-12-01 (20261201_1630_pesquisador_escritor_kecksburg-1965.md). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261201_1630_pesquisa_kecksburg-1965.md. Fogo-brilhante em 09/12/1965 sobre seis estados dos EUA e Ontario; objeto acorn com marcas tipo hieróglifos removido pelo exercito; arquivo da NASA perdido; versao oficial de meteoro sem confirmacao. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Conexao com a serie Operacao Prato. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    },
+    {
+      "slug": "eldorado-dos-carajas",
+      "titulo": "Eldorado dos Carajas - Massacre da Curva do S",
+      "categoria": "Conspiracos Historicas",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "observacao": "Serie nova em conspiracos-historicas. Pauta entregue ao Escritor em 2026-12-01 (20261201_1700_pesquisador_escritor_eldorado-dos-carajas.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato). Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "emma-fillipoff",
+      "titulo": "Desaparecimento de Emma Fillipoff - Victoria, Canada (2012)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "fontes_principais": [
+        "Wikipedia PT - Desaparecimento de Emma Fillipoff",
+        "Times Colonist - caso ainda ativo, arquivo VicPD, depoimento da mãe Shelley Fillipoff",
+        "Edgepedia / ColdCaseIndex - arquivo VicPD 12-47309, Historical Case Review Unit"
+      ],
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_1730_pesquisador_escritor_emma-fillipoff.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1730_pesquisa_emma-fillipoff.md. Desaparecimento em 28/11/2012 em Victoria, Colúmbia Britânica; nunca localizada, sem corpo, sem suspeito identificado, arquivo aberto. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao. Conexao com Operacao Prato via arquivo institucional sem conclusao oficial. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
     }
   ],
   "series_planejadas_proximadas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-01T15:15:00-02:00",
+  "ultima_atualizacao": "2026-12-01T17:30:00-02:00",
   "versao": 1
 }

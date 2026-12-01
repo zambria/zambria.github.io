@@ -1381,6 +1381,24 @@
       "pauta_entregue": "20261201_1715_pesquisador_escritor_allagash-1976.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / UFOLOGIA / 20261201_1715_pesquisa_allagash-1976.md",
       "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional / abducoes). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (perda de tempo de 3-4 horas sem explicacao convencional; fogueira reduziu a brasas em minutos), fontes reais verificaveis, potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao. Conexao com a serie Operacao Prato via testemunha central que se retira e arquivo nunca fechado oficialmente. Pauta entregue ao Escritor em 2026-12-01 (20261201_1715_pesquisador_escritor_allagash-1976.md). Nao repetir pesquisa."
+    },
+    {
+      "slug": "emma-fillipoff",
+      "titulo": "Desaparecimento de Emma Fillipoff - Victoria, Canada (2012)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia PT - Desaparecimento de Emma Fillipoff - https://pt.wikipedia.org/wiki/Desaparecimento_de_Emma_Fillipoff",
+        "Times Colonist - Mother holds out hope 14 years after daughter's disappearance - https://www.timescolonist.com/local-news/mother-holds-out-hope-14-years-after-daughters-disappearance-13070819",
+        "Edgepedia / ColdCaseIndex - Disappearance of Emma Fillipoff - https://www.edgepedia.org/disappearance-of-emma-fillipoff"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1730_pesquisador_escritor_emma-fillipoff.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1730_pesquisa_emma-fillipoff.md",
+      "observacao": "Tema novo detectado na varredura de dominios de 2026-12-01 (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (corpo nunca localizado, destino oficial desconhecido), fontes reais verificaveis, potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via arquivo institucional sem conclusao oficial. Pauta entregue ao Escritor em 2026-12-01. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1395,6 +1413,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-01T17:15:00-02:00",
+  "ultima_atualizacao": "2026-12-01T17:30:00-02:00",
   "versao": 1
 }

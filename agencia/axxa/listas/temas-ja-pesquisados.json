@@ -1739,10 +1739,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional / abducoes). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (perda de tempo de 3-4 horas; quatro depoimentos consistentes sob hipnose com um deles retirado em 2016), fontes reais verificaveis (livro de Raymond Fowler 1993, The County 2016, UAP Codex, The UFO Library, Unsolved Mysteries), potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao. Conexao com a serie Operacao Prato via arquivo sem conclusao oficial e testemunha central que se retira. Pauta entregue ao Escritor em 2026-12-01 (20261201_1715_pesquisador_escritor_allagash-1976.md). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261201_1715_pesquisa_allagash-1976.md. Cinco fontes reais confirmadas. Nao repetir pesquisa."
+    },
+    {
+      "slug": "emma-fillipoff",
+      "titulo": "Desaparecimento de Emma Fillipoff - Victoria, Canada (2012)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1730_pesquisador_escritor_emma-fillipoff.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-01 (20261201_1730_pesquisador_escritor_emma-fillipoff.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1730_pesquisa_emma-fillipoff.md. Emma Alexandra Fillipoff, 26 anos, desapareceu em 28/11/2012 em Victoria, Columbia Britânica, vista pela ultima vez entre 19h15 e 20h em frente ao Hotel Empress falando com policiais do VicPD; nunca mais localizada, sem corpo, sem suspeito, arquivo 12-47309 aberto na Historical Case Review Unit. Fontes: Wikipedia PT, Times Colonist, Edgepedia/ColdCaseIndex. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via arquivo institucional sem conclusao oficial. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T17:15:00-02:00",
+  "ultima_atualizacao": "2026-12-01T17:30:00-02:00",
   "versao": 1
 }
