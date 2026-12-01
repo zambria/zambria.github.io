@@ -1409,6 +1409,21 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / conspiracoes-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Estacao de ondas curtas russa em 4625 kHz que transmite um zumbido monocordo 24h/dia desde pelo menos 1982, interrompida por mensagens de voz em russo (primeira em 24/12/1997; mensagem NAIMINA em 23/08/2010; trecho de Lago dos Cisnes em 2010). Propriedade nunca confirmada por nenhum governo; chamada de 'radio do dia do juizo final' mas nao ligada ao sistema Dead Hand. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via arquivo estatal sem conclusao oficial e silencio institucional. Pauta entregue ao Escritor em 2026-12-01 (20261201_0715_pesquisador_escritor_estacoes-numeros-uvb-76.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0715_pesquisa_estacoes-numeros-uvb-76.md. Cinco fontes reais confirmadas. Nao repetir pesquisa."
+    },
+    {
+      "slug": "milagre-do-sol-fatima",
+      "titulo": "Milagre do Sol - Fatima, Cova da Iria (1917)",
+      "categoria": "Sobrenatural Documentado",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0815_pesquisador_escritor_milagre-do-sol-fatima.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (sobrenatural-documentado). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (sol que dançou, movimentos fora das leis cosmicas, nunca explicado oficialmente), fontes reais verificaveis (O Seculo 15/10/1917, Avelino de Almeida, Documentacao Critica de Fatima, Agencia Ecclesia), potencial de 3 capitulos, tom sombrio intrinseco (multidão que clamava misericordia, duas criancas mortas jovens - Francisco 1919, Jacinta 1920 - Lucia ate 2005, terceiro segredo). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal, Arquivo Sem Conclusao. Pauta entregue ao Escritor em 2026-12-01 (20261201_0815_pesquisador_escritor_milagre-do-sol-fatima.md). Relatorio bruto em SUGESTÕES DE TEMA / SOBRENATURAL / 20261201_0815_pesquisa_milagre-do-sol-fatima.md. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
