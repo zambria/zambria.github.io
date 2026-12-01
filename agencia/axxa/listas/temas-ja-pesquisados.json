@@ -1290,10 +1290,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido (objetos triangulares nunca identificados; Forca Aerea Belga descartou explicacoes convencionais sem apresentar alternativa), fontes reais verificaveis (Wikipedia EN/PT, UAP Codex, ufouap.net, ENIGMA ATLAS), potencial de 3 capitulos, tom sombrio intrinseco (triangulos silenciosos sobre territorio da OTAN, travamentos de radar sem confirmacao visual). Pauta entregue ao Escritor em 2026-12-01 (20261201_0345_pesquisador_escritor_onda-belga-ovnis.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261201_0345_pesquisa_onda-belga-ovnis.md. Padroes: Silencio Oficial, Eco Temporal (conexao com Operacao Prato: arquivo militar sem conclusao oficial, objetos no radar nao identificados, sigilo institucional). Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "yuba-city-five",
+      "titulo": "Yuba City Five - Desaparecimento na Plumas National Forest",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0400_pesquisador_escritor_yuba-city-five.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 5,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: mistério nao resolvido, arquivo oficial aberto (Case #1978-21, carta do Xerife-Coroner Wendell Anderson, 10/2020), potencial de 5 capitulos, tom sombrio intrinseco. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com Operacao Prato via arquivo policial sem conclusao e silencio institucional). Pauta entregue ao Escritor em 2026-12-01. Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0400_pesquisa_yuba-city-five.md. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T03:30:00-02:00",
+  "ultima_atualizacao": "2026-12-01T04:00:00-02:00",
   "versao": 1
 }

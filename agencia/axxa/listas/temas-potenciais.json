@@ -1034,6 +1034,25 @@
       "pauta_entregue": "20261201_0345_pesquisador_escritor_onda-belga-ovnis.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / UFOLOGIA / 20261201_0345_pesquisa_onda-belga-ovnis.md",
       "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 93/100: misterio nao resolvido, fontes reais verificaveis (Wikipedia EN/PT, UAP Codex, ufouap.net, ENIGMA ATLAS), potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-01 (20261201_0345_pesquisador_escritor_onda-belga-ovnis.md). Padroes: Silencio Oficial, Eco Temporal. Conexao com Operacao Prato via arquivo militar sem conclusao oficial. Nao repetir pesquisa."
+    },
+    {
+      "slug": "yuba-city-five",
+      "titulo": "Yuba City Five - Desaparecimento na Plumas National Forest (1978)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia - Yuba County Five",
+        "A&E - What Happened to the Yuba County Five",
+        "Solve the Case / Xerife do Condado de Yuba (CA) - Case #1978-21, status Open",
+        "Digital Spy - What happened to Gary Mathias of the Yuba Five?"
+      ],
+      "capitulos_estimados": 5,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0400_pesquisador_escritor_yuba-city-five.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0400_pesquisa_yuba-city-five.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: mistério nao resolvido, arquivo oficial aberto (Case #1978-21, carta do Xerife-Coroner Wendell Anderson, 10/2020), potencial de 5 capitulos, tom sombrio intrinseco (cinco jovens com deficiencia intelectual, inanição em trailer com comida disponível, um nunca encontrado). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com Operacao Prato via arquivo policial sem conclusao e silencio institucional). Pauta entregue ao Escritor em 2026-12-01. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1048,6 +1067,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-01T03:30:00-02:00",
+  "ultima_atualizacao": "2026-12-01T04:00:00-02:00",
   "versao": 1
 }
