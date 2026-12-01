@@ -1769,10 +1769,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-01 (20261201_1815_pesquisador_escritor_mapa-piri-reis.md). Relatorio bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261201_1815_pesquisa_mapa-piri-reis.md. Fontes: SciELO Anais do Museu Paulista, UNESCO Memory of the World, Wikipedia EN. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via arquivo estatal sem conclusao oficial e mapa-fonte desaparecido. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "uap-nimitz-tic-tac-2004",
+      "titulo": "UAP Nimitz - Encontro Tic Tac, 2004",
+      "categoria": "Ufologia Internacional",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1900_pesquisador_escritor_uap-nimitz-tic-tac-2004.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional / fenomenos aereos nao identificados). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Encontro em 14/11/2004 entre o grupo de ataque do porta-avioes USS Nimitz (CVN-68) e um objeto nao identificado rastreado pelo cruzador de misseis guiados USS Princeton (CG-59) via radar SPY-1B do sistema Aegis; interceptacao visual do comandante David Fravor, esquadrao VFA-41 Black Aces, e da tenente-comandante Alex Dietrich; video FLIR1 oficial; objeto permanece sem identificacao pelo governo dos EUA. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com a serie Operacao Prato: silencio militar, arquivo nao resolvido, objetos no radar nao identificados). Pauta entregue ao Escritor em 2026-12-01. Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261201_1900_pesquisa_uap-nimitz-tic-tac-2004.md. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T18:15:00-02:00",
+  "ultima_atualizacao": "2026-12-01T19:00:00-02:00",
   "versao": 1
 }
