@@ -1492,12 +1492,30 @@
       "data_inicio": "2026-12-01",
       "ultima_atualizacao": "2026-12-01",
       "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_0500_pesquisador_escritor_brandon-lawson.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0500_pesquisa_brandon-lawson.md. Desaparecimento em 08/08/2013 na US 277, Condado de Coke, Texas; chamada de 43 segundos ao 911; caminhonete abandonada; corpo nunca localizado; cold case dos Texas Rangers. Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal. Conexao com Operacao Prato via arquivo policial sem conclusao oficial. Aguardando escrita do capitulo 1."
+    },
+    {
+      "serie": "salas-seladas-taj-mahal",
+      "titulo": "Taj Mahal - As 22 Salas Seladas",
+      "categoria": "Arqueologia Proibida / Conspiracos Historicas",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "fontes_principais": [
+        "PIL 236/2022, Dr Rajneesh Singh v. Ministry of Culture, HC Aláhabad (banco de Lucknow)",
+        "STF - rejeicao de abertura das 22 salas",
+        "ASI - fotos e posicao oficial sobre salas fechadas (17/05/2022)",
+        "Teoria Tejo Mahalaya, P. N. Oak"
+      ],
+      "observacao": "Serie nova em arqueologia-proibida. Pauta entregue ao Escritor em 2026-12-01 (20261201_0900_pesquisador_escritor_salas-seladas-taj-mahal.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA. Mausoleu de Agra com aproximadamente 22 salas dos poroes mantidas trancadas pelo ASI; peticao rejeitada nao-justiciavel (12/05/2022) e STF negou seguimento; conteudo nunca verificado cientificamente. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
     }
   ],
   "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-01T08:30:00-02:00",
+  "ultima_atualizacao": "2026-12-01T09:00:00-02:00",
   "versao": 1
 }
