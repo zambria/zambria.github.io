@@ -978,6 +978,27 @@
       "pauta_entregue": "20261201_0215_pesquisador_escritor_anneliese-michel.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / SOBRENATURAL / 20261201_0215_pesquisa_anneliese-michel.md",
       "observacao": "Tema novo detectado na varredura de dominios (sobrenatural-documentado). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Autopsia oficial, indiciamento e sentenca judicial de Aschaffenburg (1978) como documentos oficiais; misterio nao resolvido (possessao vs epilepsia); potencial de 3 capitulos; tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-01 (20261201_0215_pesquisador_escritor_anneliese-michel.md). Padroes: Silencio Oficial, Arquivo Sem Conclusao. Nao repetir pesquisa."
+    },
+    {
+      "slug": "vela-incidente-atlantico-sul",
+      "titulo": "Vela Incidente - Flash do Atlantico Sul (22/09/1979)",
+      "categoria": "Conspiracoes Historicas",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "National Security Archive - 'The Vela Flash: Forty Years Ago' (22/09/2019) - nsarchive.gwu.edu",
+        "Wikipedia - 'Vela incident' - en.wikipedia.org",
+        "Politico Magazine - 'What the U.S. Government Really Thought of Israel's Apparent 1979 Nuclear Test' (dez/2016)",
+        "Foreign Policy - 'Blast From the Past' (22/09/2019)",
+        "Ynetnews - 'Declassified documents indicate Israel and South Africa conducted nuclear test in 1979'"
+      ],
+      "capitulos_estimados": 3,
+      "pontuacao": 93,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0230_pesquisador_escritor_vela-incidente-atlantico-sul.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / CONPIRACOES / 20261201_0230_pesquisa_vela-incidente-atlantico-sul.md",
+      "observacao": "Tema novo detectado na varredura de dominios (conspiracos historicas / ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 93/100: misterio nao resolvido (double flash de explosao nuclear nunca assumido por nenhum governo), fontes reais verificaveis (documentos desclassificados do Arquivo Nacional e Biblioteca Carter dos EUA, painel scientifico da CIA de 10/1979, painel Ruina de 05/1980, briefing do National Security Archive de 22/09/2019), potencial de 3 capitulos, tom sombrio intrinseco (teste nuclear secreto em plena era do Tratado de Banimento Parcial, cobertura diplomatica, arquivos parcialmente redigidos ate hoje). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via sigilo institucional e arquivo militar sem conclusao oficial). Pauta entregue ao Escritor em 2026-12-01 (20261201_0230_pesquisador_escritor_vela-incidente-atlantico-sul.md). Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
