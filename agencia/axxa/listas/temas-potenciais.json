@@ -1207,6 +1207,26 @@
       "pauta_entregue": "20261201_0818_pesquisador_escritor_brian-shaffer.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0818_pesquisa_brian-shaffer.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (20 anos, sem corpo, sem imagem de saida do edificio coberto por cameras), fontes oficiais reais (FBI ViCAP, NamUs MP1709, Polícia de Columbus), potencial de 3 capitulos, tom sombrio intrinseco (desaparecer a vista de todos, arquivo policial com quatro caixas de evidencias, teorias nunca divulgadas). Pauta entregue ao Escritor em 2026-12-01 (20261201_0818_pesquisador_escritor_brian-shaffer.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0818_pesquisa_brian-shaffer.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo sem conclusao oficial e silencio institucional). Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "zodiac-killer",
+      "titulo": "Zodiac Killer - Assassino Não Identificado, Baía de São Francisco (1968-1969)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "FBI - arquivo The Zodiac Killer, 9-HQ-49911 (The Vault, partes 1-7)",
+        "The Zodiac Archive - arquivo de fontes primarias, quatro ataques confirmados, caso aberto",
+        "FBI / SFPD - comunicado 11/12/2020: caso continua em investigacao apos decifracao da Z340",
+        "Wikipedia EN - Zodiac Killer (cronologia, cifras, status do caso)",
+        "SF Chronicle / murderarchives - Z340 decifrada 05/12/2020; tentativa de genealogia genetica em 2018 sem resultado definitivo"
+      ],
+      "capitulos_estimados": 4,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0930_pesquisador_escritor_zodiac-killer.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0930_pesquisa_zodiac-killer.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido, fontes reais verificaveis, potencial de 4 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-01. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1221,6 +1241,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-01T09:00:00-02:00",
+  "ultima_atualizacao": "2026-12-01T09:30:00-02:00",
   "versao": 1
 }

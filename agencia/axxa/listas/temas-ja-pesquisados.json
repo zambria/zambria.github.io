@@ -1249,15 +1249,15 @@
       "slug": "uap-itaborai-rj",
       "titulo": "UAP Itaboraí - Luz Não Identificada sobre a Região Metropolitana do Rio de Janeiro",
       "categoria": "Ufologia / Fenomenos Inexplicaveis",
-      "capitulos_publicados": 0,
-      "ultimo_capitulo": null,
-      "data_ultima_publicacao": null,
-      "status": "aguardando_escritor",
+      "capitulos_publicados": 4,
+      "ultimo_capitulo": 4,
+      "data_ultima_publicacao": "2026-12-01",
+      "status": "concluido",
       "data_pesquisa": "2026-12-01",
       "pauta_entregue": "20261201_0315_pesquisador_escritor_uap-itaborai-rj.md",
       "escritor_responsavel": "escritor",
       "capitulos_planejados": 4,
-      "capitulos_entregues": 0,
+      "capitulos_entregues": 4,
       "observacao": "Tema novo detectado na varredura de dominios (ufologia / fenomenos-inexplicaveis). Nao constava em listas de controle. Fenomeno luminoso nao identificado na madrugada de 17/11/2026 em Itaboraí/RJ, estacao Vênus 2 do Observatorio Vega, cerca de 3h32 horario de Brasilia; classificacao UAP, origem nao determinada. Fontes: CNN Brasil 24/11/2026, Exame 25/11/2026, Reporter Nordeste 24/11/2026. Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261201_0315_pesquisa_uap-itaborai-rj.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao. Conexao com Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
     },
     {
@@ -1484,10 +1484,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (20 anos, sem corpo, sem imagem de saida do edificio coberto por cameras), fontes oficiais reais (FBI ViCAP, NamUs MP1709, Polícia de Columbus), potencial de 3 capitulos, tom sombrio intrinseco (desaparecer a vista de todos, arquivo policial com quatro caixas de evidencias, teorias nunca divulgadas). Pauta entregue ao Escritor em 2026-12-01 (20261201_0818_pesquisador_escritor_brian-shaffer.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0818_pesquisa_brian-shaffer.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo sem conclusao oficial e silencio institucional). Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "zodiac-killer",
+      "titulo": "Zodiac Killer - Assassino Não Identificado, Baía de São Francisco (1968-1969)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0930_pesquisador_escritor_zodiac-killer.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / crimen nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (identidade nunca estabelecida; caso aberto ha 56 anos), fontes reais verificaveis (arquivo FBI 9-HQ-49911, The Zodiac Archive, comunicado FBI/SFPD 11/12/2020 sobre a Z340, Wikipedia EN, SF Chronicle), potencial de 4 capitulos, tom sombrio intrinseco (assassino nao identificado, cartas com sangue e cifras, sobreviventes, nenhuma acusacao jamais feita). Pauta entregue ao Escritor em 2026-12-01 (20261201_0930_pesquisador_escritor_zodiac-killer.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0930_pesquisa_zodiac-killer.md. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via arquivo oficial sem conclusao e silencio institucional. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T09:00:00-02:00",
+  "ultima_atualizacao": "2026-12-01T09:30:00-02:00",
   "versao": 1
 }

@@ -1314,14 +1314,15 @@
       "titulo": "UAP Itaboraí - Luz Não Identificada sobre o Rio de Janeiro",
       "categoria": "Ufologia / Fenomenos Inexplicaveis",
       "capitulos_planejados": 4,
-      "capitulos_publicados": 0,
+      "capitulos_publicados": 4,
       "capitulos_em_escrita": 0,
-      "ultimo_capitulo": null,
-      "proximo_capitulo_previsto": 1,
-      "status": "ativa",
+      "ultimo_capitulo": 4,
+      "proximo_capitulo_previsto": null,
+      "status": "concluida",
       "data_inicio": "2026-12-01",
       "ultima_atualizacao": "2026-12-01",
-      "observacao": "Serie nova em ufologia / fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_0315_pesquisador_escritor_uap-itaborai-rj.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Aguardando escrita do capitulo 1."
+      "data_ultima_publicacao": "2026-12-01",
+      "observacao": "SERIE CONCLUÍDA: Escritor entregou e publicou os 4 capítulos em 2026-12-01 (thread_id pesquisa-uap-itaborai-rj-20261201; resposta em 20261201_0345_escritor_pesquisador_uap-itaborai-rj-resposta.md; commit 81b4e52, já no ar no GitHub Pages — HISTORIAS ORIGINAIS/uap-itaborai-rj/capitulo-1 a 4, 30k+ chars cada). Conexão Eco Temporal com a Noite dos Discos Voadores (1986) e silêncio institucional da FAB/Cindacta, conforme pauta. Não repetir pesquisa."
     },
     {
       "slug": "chupacabra-porto-rico-1995",
@@ -1510,12 +1511,26 @@
         "Teoria Tejo Mahalaya, P. N. Oak"
       ],
       "observacao": "Serie nova em arqueologia-proibida. Pauta entregue ao Escritor em 2026-12-01 (20261201_0900_pesquisador_escritor_salas-seladas-taj-mahal.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA. Mausoleu de Agra com aproximadamente 22 salas dos poroes mantidas trancadas pelo ASI; peticao rejeitada nao-justiciavel (12/05/2022) e STF negou seguimento; conteudo nunca verificado cientificamente. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    },
+    {
+      "slug": "zodiac-killer",
+      "titulo": "Zodiac Killer - Assassino Não Identificado, Baía de São Francisco",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_0930_pesquisador_escritor_zodiac-killer.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0930_pesquisa_zodiac-killer.md. Assassino não identificado, cinco mortes confirmadas, dois sobreviventes, caso aberto pelo FBI, SFPD, CA DOJ e agências locais desde 1969. Padrões: Silêncio Oficial, Arquivo Sem Conclusão, Testemunha Desaparecida. Conexão com Operação Prato via arquivo oficial sem conclusão e silêncio institucional. Aguardando escrita do capítulo 1. Não repetir pesquisa."
     }
   ],
   "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-01T09:00:00-02:00",
+  "ultima_atualizacao": "2026-12-01T09:30:00-02:00",
   "versao": 1
 }

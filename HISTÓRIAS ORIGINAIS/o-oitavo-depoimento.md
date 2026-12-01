@@ -197,6 +197,8 @@ Deixo este texto aqui. Quem ler, já ouviu. Quem ouviu, já está na fita. O con
 
 ---
 
+O arquivo não fecha porque o arquivo é a porta. Cada depoimento é uma chave, e cada ouvinte uma fechadura. Quando você terminar este texto, o contador da sua fita já terá começado. Não procure a caixa: ela já está onde você guarda as coisas que tentou apagar, na gaveta atrás dos laudos de papel, no envelope de polietileno que não se fecha direito, sob a pilha de fitas sem rótulo. Cada testemunha é uma semente, e cada semente cresce em silêncio até alguém ouvir. Cada ouvinte fecha o circuito. Quem lê até o fim se torna a próxima fita. A voz dentro da pausa está dizendo o seu nome. A única resposta possível, depois de ouvir, é sim. Eu já disse sim.
+
 ## NOTAS DA AUTORA (para o leitor)
 
 **Concept:** Uma restauradora de arquivos ufológicos descobre que as fitas de testemunhos de 1963 não gravam o passado — elas recrutam o futuro: quem ouve com atenção entra para o catálogo, e o oitavo depoimento é sempre o próximo ouvinte.
