@@ -1200,10 +1200,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / arqueologia-proibida). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 99/100: misterio nao resolvido (600-800 ossadas, dois grupos mortos com ate mil anos de intervalo, causa nunca determinada oficialmente), fontes reais verificaveis (BBC, Nature, National Geographic, Wikipedia), potencial de 3 capitulos, tom sombrio intrinseco. Padroes: Silencio Oficial, Eco Temporal, Testemunha Desaparecida. Conexao com Operacao Prato via arquivo sem conclusao oficial e silencio institucional. Pauta entregue ao Escritor em 2026-12-01 (20261201_0030_pesquisador_escritor_lago-roopkund.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEEXPLICAVEIS / 20261201_0030_pesquisa_lago-roopkund.md. Nao repetir pesquisa."
+    },
+    {
+      "slug": "mary-reeser-combustao-espontanea",
+      "titulo": "Mary Reeser - Combustao Humana Espontanea (1951)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0045_pesquisador_escritor_mary-reeser-combustao-espontanea.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-01 (20261201_0045_pesquisador_escritor_mary-reeser-combustao-espontanea.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEEXPLICAVEIS / 20261201_0045_pesquisa_mary-reeser-combustao-espontanea.md. Cinco fontes reais confirmadas (Aventuras na Historia, Wikipedia PT/EN, Preterhuman.net, The Dead History). Morte de Mary Hardy Reeser, 67 anos, em 2/7/1951 no apartamento 1 do 1200 Cherry St. NE, St. Petersburg, Florida; corpo reduzido a menos de 4,5 kg enquanto o apartamento permanecia ileso; FBI atribuiu ao efeito pavio (31/7/1951), detetive Cass Burgess declarou nao haver provas conclusivas; causa oficialmente desconhecida, caso nunca encerrado com certeza. Padroes: Silencio Oficial, Arquivo Sem Conclusao. Conexao com Operacao Prato via arquivo sem conclusao oficial e silencio institucional. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T00:30:00-02:00",
+  "ultima_atualizacao": "2026-12-01T00:45:00-02:00",
   "versao": 1
 }
