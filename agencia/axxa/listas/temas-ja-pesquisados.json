@@ -1499,10 +1499,25 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / crimen nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (identidade nunca estabelecida; caso aberto ha 56 anos), fontes reais verificaveis (arquivo FBI 9-HQ-49911, The Zodiac Archive, comunicado FBI/SFPD 11/12/2020 sobre a Z340, Wikipedia EN, SF Chronicle), potencial de 4 capitulos, tom sombrio intrinseco (assassino nao identificado, cartas com sangue e cifras, sobreviventes, nenhuma acusacao jamais feita). Pauta entregue ao Escritor em 2026-12-01 (20261201_0930_pesquisador_escritor_zodiac-killer.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0930_pesquisa_zodiac-killer.md. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via arquivo oficial sem conclusao e silencio institucional. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "enxame-drones-nova-jersey-2024",
+      "titulo": "Enxame de Drones sobre Nova Jersey, EUA (2024)",
+      "categoria": "Fenomenos Inexplicaveis / Ufologia Internacional",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1000_pesquisador_escritor_enxame-drones-nova-jersey.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 95/100: misterio nao resolvido, fontes oficiais reais, potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-01 (20261201_1000_pesquisador_escritor_enxame-drones-nova-jersey.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1000_pesquisa_enxame-drones-nova-jersey.md. Entre 18/11 e dezembro de 2024, objetos nao identificados (drones/UAS) sobrevoaram Nova Jersey e o leste dos EUA, incluindo areas sobre Picatinny Arsenal e Naval Weapons Station Earle, com TFRs sobre Picatinny e sobre o Trump National Golf Club em Bedminster. O FBI abriu investigacao em 20/11/2024; a nota conjunta FBI/DHS (12/12/2024) nao encontrou evidencia de ameaca, nexo estrangeiro ou atividade em grande escala; o Pentagono e a Casa Branca disseram nao saber os operadores nem os pontos de origem. Maioria dos avistamentos atribuida a aeronaves tripuladas e drones legais, mas as confirmacoes sobre instalacoes militares permanecem sem solucao. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: objetos nao identificados, arquivo sem conclusao oficial, silencio institucional). Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T09:30:00-02:00",
+  "ultima_atualizacao": "2026-12-01T10:00:00-02:00",
   "versao": 1
 }

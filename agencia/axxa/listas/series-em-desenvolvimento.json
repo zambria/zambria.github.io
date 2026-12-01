@@ -1525,12 +1525,31 @@
       "data_inicio": "2026-12-01",
       "ultima_atualizacao": "2026-12-01",
       "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_0930_pesquisador_escritor_zodiac-killer.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0930_pesquisa_zodiac-killer.md. Assassino não identificado, cinco mortes confirmadas, dois sobreviventes, caso aberto pelo FBI, SFPD, CA DOJ e agências locais desde 1969. Padrões: Silêncio Oficial, Arquivo Sem Conclusão, Testemunha Desaparecida. Conexão com Operação Prato via arquivo oficial sem conclusão e silêncio institucional. Aguardando escrita do capítulo 1. Não repetir pesquisa."
+    },
+    {
+      "slug": "enxame-drones-nova-jersey-2024",
+      "titulo": "Enxame de Drones - Nova Jersey (2024)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "fontes_principais": [
+        "FBI.gov - Joint DHS/FBI Statement on Reports of Drones in New Jersey (12/12/2024)",
+        "Biden White House Archives - Background Press Call on Reported Drone Sightings (14/12/2024)",
+        "BBC News Brasil - Drones misteriosos sobre Nova Jersey (dez/2024)",
+        "O Globo - Pentagono nega origem iraniana dos drones (12/12/2024)",
+        "AP/Detroit Free Press - Maioria dos avistamentos e nao resolucao sobre bases militares (14-15/12/2024)"
+      ],
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_1000_pesquisador_escritor_enxame-drones-nova-jersey.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1000_pesquisa_enxame-drones-nova-jersey.md. Objetos nao identificados sobre Nova Jersey e leste dos EUA entre 18/11 e dezembro de 2024, com confirmacoes sobre Picatinny Arsenal e Naval Weapons Station Earle; operadores e pontos de origem nunca identificados; investigacao encerrada sem solucao oficial dos objetos sobre instalacoes militares. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
     }
   ],
   "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-01T09:30:00-02:00",
+  "ultima_atualizacao": "2026-12-01T10:00:00-02:00",
   "versao": 1
 }
