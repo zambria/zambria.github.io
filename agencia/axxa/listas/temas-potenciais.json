@@ -1167,6 +1167,46 @@
       "pauta_entregue": "20261201_0900_pesquisador_escritor_salas-seladas-taj-mahal.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261201_0900_pesquisa_salas-seladas-taj-mahal.md",
       "observacao": "Tema novo detectado na varredura de dominios (arqueologia-proibida / conspiracoes-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (conteudo das 22 salas nunca verificado por abertura científica), fontes reais verificaveis (acordaos HC Aláhabad e STF, ASI, imprensa indiana), potencial de 3 capitulos, tom sombrio intrinseco (historia trancada, silencio institucional, arquivo nao investigado). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo estatal sem conclusao oficial). Pauta entregue ao Escritor em 2026-12-01. Nao repetir pesquisa."
+    },
+    {
+      "slug": "bloop-som-submarino",
+      "titulo": "O Bloop - Som Submarino Não Identificado (NOAA, 1997)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "NOAA National Ocean Service - What is the bloop? - https://oceanservice.noaa.gov/facts/bloop.html",
+        "NOAA PMEL - Acoustics Monitoring Program - Icequakes (Bloop) - https://www.pmel.noaa.gov/acoustics/sounds/bloop.html",
+        "Wikipedia - Bloop - https://en.wikipedia.org/wiki/Bloop",
+        "O Antagonista - Esse som no fundo do oceano deixou cientistas desconfiados por decadas",
+        "UAI - O som mais misterioso ja registrado no fundo do oceano"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0900_pesquisador_escritor_bloop-som-submarino.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0900_pesquisa_bloop-som-submarino.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Som submarino ultrabaixo gravado pela NOAA em 1997, detectado a mais de 4.800 km, atribuido oficialmente a icequake antartico mas sem identificacao do iceberg especifico; som nunca mais repetido. Fontes oficiais (NOAA.gov) verificaveis. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo estatal que encerra o caso sem identificar a fonte real). Pauta entregue ao Escritor em 2026-12-01. Nao repetir pesquisa."
+    },
+    {
+      "slug": "brian-shaffer",
+      "titulo": "Desaparecimento de Brian Shaffer",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "FBI ViCAP - Brian Randall Shaffer, Columbus, Ohio",
+        "NamUs - caso MP1709",
+        "Wikipedia EN - Disappearance of Brian Shaffer",
+        "Columbus Dispatch - 20 anos do caso (01/04/2026)",
+        "WCMH/FOX 8 - 'Unsolved Ohio' (03/04/2026)"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0818_pesquisador_escritor_brian-shaffer.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0818_pesquisa_brian-shaffer.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (20 anos, sem corpo, sem imagem de saida do edificio coberto por cameras), fontes oficiais reais (FBI ViCAP, NamUs MP1709, Polícia de Columbus), potencial de 3 capitulos, tom sombrio intrinseco (desaparecer a vista de todos, arquivo policial com quatro caixas de evidencias, teorias nunca divulgadas). Pauta entregue ao Escritor em 2026-12-01 (20261201_0818_pesquisador_escritor_brian-shaffer.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0818_pesquisa_brian-shaffer.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo sem conclusao oficial e silencio institucional). Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
