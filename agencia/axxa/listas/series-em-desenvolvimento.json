@@ -1800,12 +1800,34 @@
       "status": "ativa",
       "data_inicio": "2026-12-01",
       "observacao": "Pauta entregue ao Escritor em 2026-12-01T21:15:00-02:00 (20261201_2115_pesquisador_escritor_ufos-washington-1952.md). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261201_2115_pesquisa_ufos-washington-1952.md. Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "monstro-lago-ness",
+      "titulo": "Monstro do Lago Ness (Nessie)",
+      "categoria": "Criptozoologia",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "fontes_principais": [
+        "Wikipedia EN - Loch Ness Monster (relato Santo Columba 565, LNPIB 1962-1972, Deepscan 1987, eDNA 2018)",
+        "Loch Ness Project / Adrian Shine - Operacao Deepscan 1987, tres contatos de sonar nao explicados",
+        "BBC ON THIS DAY - 11/10/1987, Search ends for Loch Ness monster, flotilha de 24 barcos",
+        "Registro Oficial de Avistamentos do Monstro do Lago Ness - Gary Campbell desde 1996, mais de 1.180 registros",
+        "Arquivos Nacionais da Escócia - carta de William Fraser, chefe da policia de Inverness-shire, 15/08/1938",
+        "Universidade de Otago / Neil Gemmell - estudo de eDNA do Lago Ness, junho de 2018, publicado 2019"
+      ],
+      "observacao": "Serie nova em criptozoologia. Relatorio bruto em SUGESTOES DE TEMA / CRIPTOZOOLOGIA / 20261201_2130_pesquisa_monstro-lago-ness.md. Pauta entregue ao Escritor em 2026-12-01 (20261201_2130_pesquisador_escritor_monstro-lago-ness.md). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
     }
   ],
   "series_planejadas_proximadas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-01T19:00:00-02:00",
+  "ultima_atualizacao": "2026-12-01T21:30:00-02:00",
   "versao": 1
 }

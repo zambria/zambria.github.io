@@ -1829,10 +1829,40 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios de 01/12/2026. Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Radares do Aeroporto Nacional de Washington e da Base Andrews rastrearam alvos nao identificados sobre o espaco aereo restrito da capital dos EUA nos fins de semana de 19-20 e 26-27/07/1952; interceptacao de F-94 sem sucesso; coletiva do Gen. Samford (29/07/1952) atribuiu os fenomenos a inversoes de temperatura, tese contestada pelo proprio Project Blue Book (Ruppelt) e pelos arquivos militares, que mantiveram os casos como NAO IDENTIFICADO. Fontes: Arquivo Nacional (Project Blue Book), coletiva do Pentagono 29/07/1952, depoimentos de controladores e pilotos, relatorios Ruppelt (1956), McDonald (1970), AARO (2024). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com serie Operacao Prato: silencio militar, arquivo nunca concluido, objetos no radar nao identificados). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261201_2115_pesquisa_ufos-washington-1952.md. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "monstro-lago-ness",
+      "titulo": "Monstro do Lago Ness (Nessie), Escócia",
+      "categoria": "Criptozoologia",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_2130_pesquisador_escritor_monstro-lago-ness.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios de 01/12/2026. Nao constava em listas de controle. Mistério nao resolvido (criatura registrada desde 565, nenhum corpo, nenhum DNA de animal grande desconhecido, tres contatos de sonar de 1987 nunca explicados). Fontes: Wikipedia EN, Loch Ness Project/Adrian Shine, BBC 11/10/1987, Registro Oficial de Avistamentos Gary Campbell, carta oficial chefe da policia de Inverness-shire 15/08/1938 (Arquivos Nacionais da Escócia), estudo de eDNA Universidade de Otago 2018. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato). Relatorio bruto em SUGESTÕES DE TEMA / CRIPTOZOOLOGIA / 20261201_2130_pesquisa_monstro-lago-ness.md. Pauta entregue ao Escritor em 2026-12-01. Nao repetir pesquisa."
+    },
+    {
+      "slug": "kaspar-hauser",
+      "titulo": "Kaspar Hauser - O Menino de Nuremberg e o Enigma de Sua Origem",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_2145_pesquisador_escritor_kaspar-hauser.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios de 01/12/2026. Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Apareceu em 26/05/1828 na Unschlittplatz, Nuremberg, Alemanha, com ~16 anos, sem identificar-se, portando carta endereçada a um capitão e um livro de orações; relatou ter vivido trancado em cela escura. Assassinado com facada no peito no Hofgarten de Ansbach em 14/12/1833, morreu em 17/12/1833; autoria e motivação nunca esclarecidas apesar de recompensa de 10.000 Gulden do rei Luís I da Baviera. DNA (Der Spiegel 1996 e CNN 2024) descartou ligação com realeza de Baden; nascimento permanece desconhecido. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via arquivo estatal sem conclusao oficial e silencio institucional. Pauta entregue ao Escritor em 2026-12-01 (20261201_2145_pesquisador_escritor_kaspar-hauser.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_2145_pesquisa_kaspar-hauser.md. Fontes: DW.com (pt-br), Wikipedia PT, CNN (21/09/2024), hiPERhistoria (01/12/2026), Morbid Index. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T19:00:00-02:00",
+  "ultima_atualizacao": "2026-12-01T21:30:00-02:00",
   "versao": 1
 }
