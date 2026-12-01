@@ -104,9 +104,9 @@ Pegou a 14-783. Colocou no deck. Ouvir Dona Alzira até o fim. Depois o silênci
 
 Anotou em um caderno. Dr. Ribeiro. Janeiro. Janela para o lado leste. Nome apagado antes do registro.
 
-Ou usou a fita três vezes. Anotou cada palavra. Depois colocou a fita de volta. Saiu.
+Ouviu a fita três vezes. Anotou cada palavra. Depois colocou a fita de volta. Saiu.
 
-No sábado, foi à prefeitura. Não ao arquivo. À recepção. Pediu para ver o livro de nascimentos de janeiro de 1999. A funcionária, uma mulher jovem de óculos e blusa branca, perguntou por que. Clara disse que estava pesquisando genealogia. A funcionária hesitou, then disse que o arquivo de nascimentos ficava em outro prédio, na secretaria de saúde, e que precisava de autorização.
+No sábado, foi à prefeitura. Não ao arquivo. À recepção. Pediu para ver o livro de nascimentos de janeiro de 1999. A funcionária, uma mulher jovem de óculos e blusa branca, perguntou por que. Clara disse que estava pesquisando genealogia. A funcionária hesitou, então disse que o arquivo de nascimentos ficava em outro prédio, na secretaria de saúde, e que precisava de autorização.
 
 Clara saiu. Não foi à secretaria de saúde. Voltou para casa. Sentou na frente do computador. Pesquisou "Dr. Ribeiro Vargem Grande" no navegador. Nada. Pesquisou "hospital Vargem Grande janeiro 1999". Nada. Vargem Grande era uma cidade pequena de Minas Gerais, de uns vinte mil habitantes. Não tinha hospital grande. Tinha um pronto-socorro municipal, uma clínica particular, duas farmácias.
 
@@ -413,7 +413,7 @@ Só o silêncio. E a voz, ecoando na cabeça dela.
 
 Clara chegou ao apartamento. Subiu as escadas. Entrou. O apartamento cheirava a alho frito e a solidão.
 
-Ela sentou na frente do gravador. Colocou a cópia da 14-783. Aperto play.
+Ela sentou na frente do gravador. Colocou a cópia da 14-783. Apertou play.
 
 A voz falou. Clara ouviu. Ouviu tudo. Ouviu as regras que ela mesma tinha escrito, as três regras, o nome do Dr. Ribeiro, o mês de janeiro, a janela para o leste, o nome que seria apagado.
 
