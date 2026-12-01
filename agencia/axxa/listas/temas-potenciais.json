@@ -1126,6 +1126,25 @@
       "pauta_entregue": "20261201_0715_pesquisador_escritor_estacoes-numeros-uvb-76.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0715_pesquisa_estacoes-numeros-uvb-76.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / conspiracoes-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Estacao de ondas curtas russa em 4625 kHz que transmite um zumbido monocordo 24h/dia desde pelo menos 1982, interrompida por mensagens de voz em russo (primeira em 24/12/1997; mensagem NAIMINA em 23/08/2010; trecho de Lago dos Cisnes em 2010). Propriedade nunca confirmada por nenhum governo; chamada de 'radio do dia do juizo final' mas nao ligada ao sistema Dead Hand. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via arquivo estatal sem conclusao oficial e silencio institucional. Pauta entregue ao Escritor em 2026-12-01. Nao repetir pesquisa."
+    },
+    {
+      "slug": "desaparecimento-beaumont",
+      "titulo": "Desaparecimento das Criancas Beaumont",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "pontuacao": 100,
+      "fontes_confirmadas": 5,
+      "potencial_series": 3,
+      "status": "pendente",
+      "adicionado_em": "2026-12-01",
+      "fontes_conhecidas": [
+        "missingpersons.gov.au - Policia Federal Australiana / Centro Nacional de Coordenacao de Pessoas Desaparecidas, ficha Grant Beaumont",
+        "South Australia Police (SAPOL) - investigacao em andamento, Major Crime Investigation Branch, registro operacional divulgado",
+        "ABC News - reportagens de 02/02/2018 e 19/04/2023",
+        "Wikipedia - Disappearance of the Beaumont children",
+        "The Sydney Morning Herald / The Advertiser (Adelaide) - cobertura de 1966 e escavacoes subsequentes"
+      ],
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Tres irmaos sumidos em 26/01/1966 em Glenelg, Adelaide, nunca encontrados; inquerito policial aberto ha 60 anos; recompensa de A$1 milhao ainda vigente; suspeito nunca identificado. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal (possível ligacao com abducoes do Adelaide Oval em 1973, nunca comprovada). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0745_pesquisa_desaparecimento-beaumont.md. Pauta entregue em caixa-de-mensagens/saida/. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
