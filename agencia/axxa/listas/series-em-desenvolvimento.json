@@ -1416,12 +1416,24 @@
         "Fotos do local, 25/04/1964"
       ],
       "observacao": "Serie nova em ufologia-internacional. Sargento da policia de Socorro, Novo Mexico, avista objeto em formato de ovo com duas figuras em macaco branco e insígnia vermelha em 24/04/1964; objeto decola com labareda azul-alaranjada; marcas fisicas no solo e vegetacao queimada; Projeto Blue Book encerrou como Nao Identificado; nunca explicado. Pauta entregue ao Escritor em 2026-12-01 (20261201_0445_pesquisador_escritor_incidencia-socorro-1964.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Aguardando escrita do capitulo 1. Conexao Eco Temporal com serie Operacao Prato (arquivo militar sem conclusao, silencio institucional). Nao repetir pesquisa."
+    },
+    {
+      "slug": "crop-circles",
+      "titulo": "Crop Circles - Circulos nas Lavouras",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_0630_pesquisador_escritor_crop-circles.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0630_pesquisa_crop-circles.md. Aguardando escrita do capitulo 1."
     }
   ],
   "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-01T04:45:00-02:00",
+  "ultima_atualizacao": "2026-12-01T06:30:00-02:00",
   "versao": 1
 }

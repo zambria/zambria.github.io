@@ -1365,10 +1365,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (ufologia-internacional / fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 95/100: manha de 06/04/1966, mais de 200 estudantes e professores das escolas Westall High e Westall State School, Clayton South, Melbourne, viram um objeto prateado discodal descer no pascado The Grange e ser perseguido por cinco aeronaves leves nunca identificadas; The Age (07/04/1966) nao encontrou piloto comercial, privado ou da RAAF que reportasse algo incomum; o Bureau of Meteorology lançou balao de Laverton as 8h30; a RAAF afirma nao possuir arquivo do incidente; nenhum arquivo da Policia de Victoria ou do governo federal foi localizado apesar de pedidos FOI por duas decadas. Padroes: Silencio Oficial, Testemunhas Multiplas, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: silencio institucional, arquivo militar sem conclusao oficial, objetos no ceu nunca identificados). Pauta entregue ao Escritor em 2026-12-01. Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261201_0545_pesquisa_incidente-westall-1966.md. Seis fontes reais confirmadas. Nao repetir pesquisa."
+    },
+    {
+      "slug": "crop-circles",
+      "titulo": "Crop Circles - Circulos nas Lavouras (Inglaterra, 1978-presente)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0630_pesquisador_escritor_crop-circles.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pauta entregue ao Escritor em 2026-12-01 (20261201_0630_pesquisador_escritor_crop-circles.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0630_pesquisa_crop-circles.md. Tres fontes reais confirmadas (Levengood & Talbott 1999, Today 09/09/1991, Wikipedia). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T04:45:00-02:00",
+  "ultima_atualizacao": "2026-12-01T06:30:00-02:00",
   "versao": 1
 }
