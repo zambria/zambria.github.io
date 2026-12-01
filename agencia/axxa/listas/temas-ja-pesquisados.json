@@ -1424,10 +1424,40 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (sobrenatural-documentado). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (sol que dançou, movimentos fora das leis cosmicas, nunca explicado oficialmente), fontes reais verificaveis (O Seculo 15/10/1917, Avelino de Almeida, Documentacao Critica de Fatima, Agencia Ecclesia), potencial de 3 capitulos, tom sombrio intrinseco (multidão que clamava misericordia, duas criancas mortas jovens - Francisco 1919, Jacinta 1920 - Lucia ate 2005, terceiro segredo). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal, Arquivo Sem Conclusao. Pauta entregue ao Escritor em 2026-12-01 (20261201_0815_pesquisador_escritor_milagre-do-sol-fatima.md). Relatorio bruto em SUGESTÕES DE TEMA / SOBRENATURAL / 20261201_0815_pesquisa_milagre-do-sol-fatima.md. Nao repetir pesquisa."
+    },
+    {
+      "slug": "zumbido-de-windsor",
+      "titulo": "Zumbido de Windsor - Ruido Sem Fonte, Ontario (Canada)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0830_pesquisador_escritor_zumbido-de-windsor.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (zumbido de baixa frequencia ouvido por minoria desde 2011, fonte nunca confirmada oficialmente), fontes reais verificaveis (estudo financiado pelo governo canadense, Universidades de Windsor e Western Ontario, NRCan, BBC, UOL/NYT), potencial de 4 capitulos, tom sombrio intrinseco (ruido que adoece, silencio institucional, arquivo sem conclusao). Padroes: Silencio Oficial, Eco Temporal, Arquivo Sem Conclusao. Conexao com Operacao Prato via arquivo estatal sem conclusao oficial e silencio institucional. Pauta entregue ao Escritor em 2026-12-01 (20261201_0830_pesquisador_escritor_zumbido-de-windsor.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0830_pesquisa_zumbido-de-windsor.md. Quatro fontes reais confirmadas. Nao repetir pesquisa."
+    },
+    {
+      "slug": "brandon-lawson",
+      "titulo": "Desaparecimento de Brandon Lawson, Texas (2013)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0500_pesquisador_escritor_brandon-lawson.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Na madrugada de 8 para 9 de agosto de 2013, Brandon Lawson, 26 anos, desapareceu na US 277, Condado de Coke, Texas, apos chamada de 43 segundos ao 911; caminhonete abandonada, chaves e celular sumidos, corpo nunca localizado; caso aberto como cold case dos Texas Rangers. Fontes: Texas DPS Cold Case (caso 285), transcricao parcial da chamada 911, Xerife do Condado de Coke / San Angelo Standard-Times. Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal. Conexao com Operacao Prato via arquivo policial sem conclusao oficial. Pauta entregue ao Escritor em 2026-12-01 (20261201_0500_pesquisador_escritor_brandon-lawson.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0500_pesquisa_brandon-lawson.md. Tres fontes reais confirmadas. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T07:00:00-02:00",
+  "ultima_atualizacao": "2026-12-01T08:30:00-02:00",
   "versao": 1
 }

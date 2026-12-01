@@ -1135,7 +1135,9 @@
       "pontuacao": 100,
       "fontes_confirmadas": 5,
       "potencial_series": 3,
-      "status": "pendente",
+      "status": "aguardando_escritor",
+      "pauta_entregue": "20261201_0745_pesquisador_escritor_desaparecimento-beaumont.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0745_pesquisa_desaparecimento-beaumont.md",
       "adicionado_em": "2026-12-01",
       "fontes_conhecidas": [
         "missingpersons.gov.au - Policia Federal Australiana / Centro Nacional de Coordenacao de Pessoas Desaparecidas, ficha Grant Beaumont",

@@ -1464,12 +1464,40 @@
         "pt.wikipedia.org - Milagre do Sol"
       ],
       "observacao": "Serie nova em sobrenatural-documentado. Pauta entregue ao Escritor em 2026-12-01 (20261201_0815_pesquisador_escritor_milagre-do-sol-fatima.md). Relatorio bruto em SUGESTÕES DE TEMA / SOBRENATURAL / 20261201_0815_pesquisa_milagre-do-sol-fatima.md. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal, Arquivo Sem Conclusao. Nao repetir pesquisa."
+    },
+    {
+      "serie": "zumbido-de-windsor",
+      "titulo": "Zumbido de Windsor - Ruido Sem Fonte, Ontario",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_0830_pesquisador_escritor_zumbido-de-windsor.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0830_pesquisa_zumbido-de-windsor.md. Zumbido de baixa frequencia desde 2011 em Windsor, Ontario; estudo do governo canadense aponta Ilha Zug (US Steel, cerca de 35 Hz) como fonte provavel sem confirmacao definitiva; Ontario encerrou novos estudos. Padroes: Silencio Oficial, Eco Temporal, Arquivo Sem Conclusao. Conexao com Operacao Prato via arquivo estatal sem conclusao oficial. Aguardando escrita do capitulo 1."
+    },
+    {
+      "serie": "brandon-lawson",
+      "titulo": "Desaparecimento de Brandon Lawson, Texas (2013)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_0500_pesquisador_escritor_brandon-lawson.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0500_pesquisa_brandon-lawson.md. Desaparecimento em 08/08/2013 na US 277, Condado de Coke, Texas; chamada de 43 segundos ao 911; caminhonete abandonada; corpo nunca localizado; cold case dos Texas Rangers. Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal. Conexao com Operacao Prato via arquivo policial sem conclusao oficial. Aguardando escrita do capitulo 1."
     }
   ],
   "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-01T07:00:00-02:00",
+  "ultima_atualizacao": "2026-12-01T08:30:00-02:00",
   "versao": 1
 }
