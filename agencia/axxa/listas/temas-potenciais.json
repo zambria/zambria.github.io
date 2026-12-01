@@ -1283,6 +1283,44 @@
       "data_pesquisa": "2026-12-01",
       "pauta_entregue": "20261201_1345_pesquisador_escritor_axeman-nova-orleans-1918.md",
       "observacao": "Tema novo detectado na varredura de dominios de 2026-12-01 (fenomenos-inexplicaveis / conspiracoes-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json como pendente. Serial killer nunca identificado ativo em Nova Orleans de 22-23/05/1918 a 27/10/1919; metodo consistente (painel chisela na porta dos fundos, machado da propria casa, nada roubado, vitimas dormindo, mulheres primeiro), maioria de imigrantes italianos/merceeiros; carta publicada 13/03/1919 no Times-Picayune prometendo poupar casas com jazz a 0h15 de 19/03/1919 (noite em que a cidade tocou jazz e nao houve mortos); ataque de Gretna 10/03/1919 com bebe Mary Cortimiglia morta; dois inocentes processados (Besemer absolvido em 10 minutos, Jordanos condenados e soltos por retratacao); nunca identificado. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: silencio institucional, arquivo sem conclusao oficial). Pauta entregue ao Escritor em 2026-12-01 (20261201_1345_pesquisador_escritor_axeman-nova-orleans-1918.md). Nao repetir pesquisa."
+    },
+    {
+      "slug": "voo-twa-800",
+      "titulo": "Voo TWA 800 - Explosao no Atlantico e o Silencio das Testemunhas",
+      "categoria": "Fenomenos Inexplicaveis / Aviação Comercial",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "NTSB Aircraft Accident Report AAR-00/03 (DCA96MA070)",
+        "FAA Lessons Learned N93119 (TWA 800)",
+        "Los Angeles Times, FBI Ends Probe of TWA Flight 800 Crash, 19/11/1997",
+        "NTSB Response to Petition for Reconsideration, 2014"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1415_pesquisador_escritor_voo-twa-800.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1415_pesquisa_voo-twa-800.md",
+      "observacao": "Tema novo detectado na varredura de dominios de 2026-12-01 (fenomenos-inexplicaveis / aviacao comercial). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Explosao do voo TWA 800 em 17/07/1996 sobre East Moriches, Nova York; 230 mortos, sem sobreviventes; causa oficial (tanque de combustivel central) sem origem de ignicao determinada; centenas de testemunhas viram rasto ascendente interpretado como misil; FBI encerrou inquérito criminal sem ato criminoso; alegacao de fogo amigo e encobrimento nunca dissipada. Fontes: NTSB AAR-00/03, FAA Lessons Learned N93119, LA Times 19/11/1997, NTSB peticao de reconsideracao 2014. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via silencio institucional e arquivo sem resposta oficial). Nao repetir pesquisa."
+    },
+    {
+      "slug": "caso-loan-danilo-pena",
+      "titulo": "Caso Loan Danilo Peña - Desaparecimento em Corrientes (2024)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Ministerio de Seguridad de la Nación / argentina.gob.ar - ficha persona buscada Loan Danilo Peña",
+        "LA NACION - 'Loan y un pacto de impunidad', 23/07/2026",
+        "C5N - cronologia do desaparecimento e investigacao judicial",
+        "TN - cobertura do caso Loan Danilo Peña"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1445_pesquisador_escritor_caso-loan-danilo-pena.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1445_pesquisa_caso-loan-danilo-pena.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao estimada 97/100: misterio nao resolvido (corpo nunca localizado, destino oficial desconhecido), fontes oficiais reais (Argentina.gob.ar, LA NACION, C5N, TN), potencial de 3 capitulos, tom sombrio intrinseco (desaparecimento de crianca de 5 anos, pacto de silencio entre acusados, suspeita policial e familiar). Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo federal sem resposta oficial e silencio institucional). Pauta entregue ao Escritor em 2026-12-01. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1297,6 +1335,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-01T13:00:00-02:00",
+  "ultima_atualizacao": "2026-12-01T14:45:00-02:00",
   "versao": 1
 }

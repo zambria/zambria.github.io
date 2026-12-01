@@ -1604,10 +1604,40 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios de 2026-12-01 (fenomenos-inexplicaveis / conspiracoes-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json como pendente. Serial killer nunca identificado ativo em Nova Orleans de 22-23/05/1918 a 27/10/1919; metodo consistente (painel chisela na porta dos fundos, machado da propria casa, nada roubado, vitimas dormindo, mulheres primeiro), maioria de imigrantes italianos/merceeiros; carta publicada 13/03/1919 no Times-Picayune prometendo poupar casas com jazz a 0h15 de 19/03/1919 (noite em que a cidade tocou jazz e nao houve mortos); ataque de Gretna 10/03/1919 com bebe Mary Cortimiglia morta; dois inocentes processados (Besemer absolvido em 10 minutos, Jordanos condenados e soltos por retratacao); nunca identificado. Fontes: Wikipedia EN, Times-Picayune 13/03/1919, Smithsonian Magazine (Miriam C. Davis, fev/2018), The Historic New Orleans Collection. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: silencio institucional, arquivo sem conclusao oficial). Pauta entregue ao Escritor em 2026-12-01 (20261201_1345_pesquisador_escritor_axeman-nova-orleans-1918.md). Nao repetir pesquisa."
+    },
+    {
+      "slug": "voo-twa-800",
+      "titulo": "Voo TWA 800 - Explosao no Atlantico e o Silencio das Testemunhas",
+      "categoria": "Fenomenos Inexplicaveis / Aviação Comercial",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1415_pesquisador_escritor_voo-twa-800.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios de 2026-12-01 (fenomenos-inexplicaveis / aviacao comercial). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Explosao do voo TWA 800 em 17/07/1996 sobre East Moriches, Nova York; 230 mortos, sem sobreviventes; causa oficial (tanque de combustivel central) sem origem de ignicao determinada; centenas de testemunhas viram rasto ascendente interpretado como misil; FBI encerrou inquérito criminal sem ato criminoso; alegacao de fogo amigo e encobrimento nunca dissipada. Fontes: NTSB AAR-00/03, FAA Lessons Learned N93119, LA Times 19/11/1997, NTSB peticao de reconsideracao 2014. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via silencio institucional e arquivo sem resposta oficial). Nao repetir pesquisa."
+    },
+    {
+      "slug": "caso-loan-danilo-pena",
+      "titulo": "Caso Loan Danilo Peña - Desaparecimento em Corrientes (2024)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1445_pesquisador_escritor_caso-loan-danilo-pena.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-01 (20261201_1445_pesquisador_escritor_caso-loan-danilo-pena.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1445_pesquisa_caso-loan-danilo-pena.md. Quatro fontes reais confirmadas (Argentina.gob.ar ficha oficial de pessoa desaparecida; LA NACION 23/07/2026 sobre pacto de silencio e julgamento federal; C5N cronologia e imputados; TN cobertura do caso). Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via arquivo federal sem resposta oficial e silencio institucional. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T13:00:00-02:00",
+  "ultima_atualizacao": "2026-12-01T14:45:00-02:00",
   "versao": 1
 }

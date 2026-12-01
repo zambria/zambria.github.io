@@ -1586,12 +1586,53 @@
       "iniciado_em": "2026-12-01",
       "ultima_atualizacao": "2026-12-01",
       "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_1115_pesquisador_escritor_spring-heeled-jack.md, thread_id pesquisa-spring-heeled-jack-20261201). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1115_pesquisa_spring-heeled-jack.md. Agressor nunca identificado; ataques a mulheres em Londres e arredores entre setembro de 1837 e março de 1838; chamas azuis e saltos sobre muros sem explicacao fisica oficial; nunca houve condenacao nem responsavel nomeado. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida. Conexao Eco Temporal com Operacao Prato (arquivo institucional sem conclusao). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    },
+    {
+      "slug": "arquivo-nacional-ovnis-2024",
+      "titulo": "Arquivo Nacional: 26 Casos de OVNIs Relatados em 2024",
+      "categoria": "Ufologia Brasileira",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "fontes_principais": [
+        "Arquivo Nacional do Brasil - Fundo BR DFANBSB ARX - Objeto Voador Nao Identificado (SIAN)",
+        "O Globo - 26 relatos de 2024, 13/06/2025",
+        "CNN Brasil - 26 casos envolvendo OVNIs e avioes em 2024",
+        "Portal Vigilia - fichas SIAN dos relatos de 2024",
+        "Folha de S.Paulo - 777 casos oficiais de 1954 ao presente"
+      ],
+      "observacao": "Serie nova em ufologia brasileira. Pauta entregue ao Escritor em 2026-12-01 (20261201_1300_pesquisador_escritor_arquivo-nacional-ovnis-2024.md, thread_id pesquisa-arquivo-nacional-ovnis-2024-20261201). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261201_1300_pesquisa_arquivo-nacional-ovnis-2024.md. Cinco fontes reais confirmadas. Padroes: Silencio Oficial, Eco Temporal (conexao com Operacao Prato: mesmo arquivo militar BR DFANBSB ARX, mesmo silencio institucional, objetos no ceu brasileiro sem explicacao oficial). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    },
+    {
+      "slug": "voo-twa-800",
+      "titulo": "Voo TWA 800 - Explosao no Atlantico e o Silencio das Testemunhas",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "fontes_principais": [
+        "NTSB Aircraft Accident Report AAR-00/03 (DCA96MA070)",
+        "FAA Lessons Learned N93119 (TWA 800)",
+        "Los Angeles Times, 19/11/1997",
+        "NTSB Response to Petition for Reconsideration, 2014"
+      ],
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_1415_pesquisador_escritor_voo-twa-800.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1415_pesquisa_voo-twa-800.md. Explosao do voo TWA 800 em 17/07/1996 sobre East Moriches, Nova York; 230 mortos, sem sobreviventes; origem da ignicao nunca determinada; centenas de testemunhas viram rasto de luz interpretado como misil; FBI encerrou inquérito criminal sem ato criminoso; alegacao de fogo amigo nunca dissipada. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via silencio institucional e arquivo sem resposta oficial). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
     }
   ],
-  "series_planejadas_proximas": [
+  "series_planejadas_proximadas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-01T11:15:00-02:00",
+  "ultima_atualizacao": "2026-12-01T13:00:00-02:00",
   "versao": 1
 }
