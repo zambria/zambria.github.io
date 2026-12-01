@@ -886,7 +886,27 @@
       "data_pesquisa": "2026-11-30",
       "pauta_entregue": "20261130_2215_pesquisador_escritor_corpos-do-pantano-tollund-man.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261130_2215_pesquisa_corpos-do-pantano-tollund-man.md",
-      "observacao": "Tema novo detectado na varredura de dominios (arqueologia-proibida). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (por que Tollund Man foi morto), fontes reais verificaveis (Museu Silkeborg, Museu Nacional da Dinamarca, British Museum), potencial de 3 capitulos, tom sombrio intrinseco (corpo preservado por 2.400 anos com laço de couro no pescoço, deuses sem nome). Padroes: Eco Temporal (mesmo ritual repetido por séculos - Elling Woman, Grauballe Man, Lindow Man), Silêncio Oficial (cultura pré-alfabética sem registro do motivo). Conexão com serie Operação Prato via arquivo sem conclusão oficial e silêncio institucional. Nao repetir pesquisa."
+      "observacao": "Tema novo detectado na varredura de dominios (arqueologia-proibida). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (por que Tollund Man foi morto), fontes reais verificaveis (Museu Silkeborg, Museu Nacional da Dinamarca, British Museum), potencial de 3 capitulos, tom sombrio intrinseco (corpo preservado por 2.400 anos com laço de couro no pescoço, deuses sem nome). Padroes: Eco Temporal (mesmo ritual repetido por seculos - Elling Woman, Grauballe Man, Lindow Man), Silêncio Oficial (cultura pré-alfabética sem registro do motivo). Conexão com serie Operacao Prato via arquivo sem conclusão oficial e silêncio institucional. Nao repetir pesquisa."
+    },
+    {
+      "slug": "caso-guarapiranga-1988",
+      "titulo": "Caso Guarapiranga - Mutilacao Humana na Represa Billings, Sao Paulo",
+      "categoria": "Sobrenatural Documentado",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Laudo Necroscopico 645/88 - IML/SP, legistas Jorge Pereira de Oliveira e Claudio Roberto Zabeu",
+        "Laudo 01.072/88 - exame de local, 25a DP de Sao Paulo",
+        "Revista UFO edicao 25 (1993) - Encarnacao Zapata Garcia",
+        "Promotor Jose Roberto Cuenca - desarquivamento do inquerito, 25a DP",
+        "Folha de S.Paulo / Folha de Londrina - 'Homem dilacerado desafia a medicina', outubro de 1988"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_2300_pesquisador_escritor_caso-guarapiranga-1988.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / SOBRENATURAL / 20261130_2300_pesquisa_caso-guarapiranga-1988.md",
+      "observacao": "Tema novo detectado na varredura de dominios (sobrenatural-documentado). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (origem das mutilacoes nunca esclarecida), fontes oficiais reais (laudo IML 645/88, inquerito 25a DP, processo sumido dos arquivos da Justica), potencial de 3 capitulos, tom sombrio intrinseco (mutilacao humana, corpo manipulado ainda vivo, silencio institucional). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Conexao com Operacao Prato via arquivo sem conclusao oficial. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -901,6 +921,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-11-30T19:45:00-02:00",
+  "ultima_atualizacao": "2026-11-30T23:00:00-02:00",
   "versao": 1
 }

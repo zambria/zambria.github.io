@@ -1125,10 +1125,40 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_2215_pesquisador_escritor_corpos-do-pantano-tollund-man.md). Relatorio bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261130_2215_pesquisa_corpos-do-pantano-tollund-man.md. Quatro fontes reais confirmadas (Museu Silkeborg, Wikipedia EN Tollund Man, British Museum Lindow Man, Science History Institute Lindow Mysteries). Padroes: Eco Temporal (ritual repetido por séculos - Elling Woman, Grauballe Man, Lindow Man), Silêncio Oficial (cultura pré-alfabética sem registro do motivo). Conexão com série Operação Prato via arquivo sem conclusão oficial e silêncio institucional. Aguardando escrita. Não repetir pesquisa."
+    },
+    {
+      "slug": "expedicao-franklin",
+      "titulo": "Expedição Franklin - HMS Erebus e HMS Terror",
+      "categoria": "Fenomenos Inexplicaveis / Arqueologia Maritima",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_2245_pesquisador_escritor_expedicao-franklin.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / arqueologia maritima). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Expedicao de 1845 com 129 homens, todos pereceram; navios encontrados em 2014 e 2016; causa da morte nao resolvida oficialmente. Pauta entregue ao Escritor em 2026-11-30 (20261130_2245_pesquisador_escritor_expedicao-franklin.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_2245_pesquisa_expedicao-franklin.md. Quatro fontes reais confirmadas (Parks Canada/Canada.ca, National Geographic PT, Smithsonian Magazine). Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal. Conexao com Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "caso-guarapiranga-1988",
+      "titulo": "Caso Guarapiranga - Mutilacao Humana na Represa Billings, Sao Paulo",
+      "categoria": "Sobrenatural Documentado",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_2300_pesquisador_escritor_caso-guarapiranga-1988.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_2300_pesquisador_escritor_caso-guarapiranga-1988.md). Relatorio bruto em SUGESTOES DE TEMA / SOBRENATURAL / 20261130_2300_pesquisa_caso-guarapiranga-1988.md. Fontes: laudo necroscopico 645/88 do IML/SP (legistas Jorge Pereira de Oliveira e Claudio Roberto Zabeu), laudo 01.072/88 da 25a DP, Revista UFO edicao 25 (1993), inquerito desarquivado pelo promotor Jose Roberto Cuenca, cobertura da Folha de S.Paulo de outubro de 1988. Corpo de Joaquim Sebastiao Goncalves, 53 anos, encontrado em 29/09/1988 na Represa Billings (bairro Bororo, Grajau, Zona Sul de SP); mutilacoes em partes moles e orificios naturais por aspiracao, agente mecanico cortante, reacao vital (vivo ao ser mutilado); causa: hemorragia aguda e multiplos traumatismos. Inquerito concluiu urubus/ratos; laudo IML contradiz; processo sumiu dos arquivos; IML confirma casos semelhantes nunca publicados. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Conexao com Operacao Prato via arquivo sem conclusao oficial. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-11-30T22:00:00-02:00",
+  "ultima_atualizacao": "2026-11-30T23:00:00-02:00",
   "versao": 1
 }

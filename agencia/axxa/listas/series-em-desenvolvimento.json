@@ -1220,12 +1220,40 @@
       "data_inicio": "2026-11-30",
       "ultima_atualizacao": "2026-11-30",
       "observacao": "Serie nova em arqueologia-proibida. Tollund Man, enforcado entre 405-384 a.C., corpo preservado no pântano de Bjældskovdal, descoberto em 08/05/1950, laço de couro no pescoço, motivo da morte nunca esclarecido (sacrifício ritual ou execução). Pauta entregue ao Escritor em 2026-11-30 (20261130_2215_pesquisador_escritor_corpos-do-pantano-tollund-man.md). Relatorio bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA. Padroes: Eco Temporal, Silêncio Oficial. Aguardando escrita do capítulo 1."
+    },
+    {
+      "slug": "expedicao-franklin",
+      "titulo": "Expedição Franklin - HMS Erebus e HMS Terror",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-11-30",
+      "ultima_atualizacao": "2026-11-30",
+      "observacao": "Serie nova em fenomenos-inexplicaveis / arqueologia-maritima. Expedicao Franklin de 1845 com 129 homens, todos pereceram no Artico; navios HMS Erebus e HMS Terror encontrados em 2014 e 2016 pela Parks Canada; causa da morte nunca resolvida oficialmente; depoimentos inuit confirmam canibalismo. Pauta entregue ao Escritor em 2026-11-30 (20261130_2245_pesquisador_escritor_expedicao-franklin.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS. Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal. Conexao com Operacao Prato via silencio institucional e arquivo sem conclusao. Aguardando escrita do capítulo 1."
+    },
+    {
+      "slug": "caso-guarapiranga-1988",
+      "titulo": "Caso Guarapiranga - Mutilacao Humana na Represa Billings",
+      "categoria": "Sobrenatural Documentado",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-11-30",
+      "ultima_atualizacao": "2026-11-30",
+      "observacao": "Serie nova em sobrenatural-documentado. Pauta entregue ao Escritor em 2026-11-30 (20261130_2300_pesquisador_escritor_caso-guarapiranga-1988.md). Relatorio bruto em SUGESTOES DE TEMA / SOBRENATURAL / 20261130_2300_pesquisa_caso-guarapiranga-1988.md. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Aguardando escrita do capitulo 1."
     }
   ],
   "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-11-30T21:00:00-02:00",
+  "ultima_atualizacao": "2026-11-30T23:00:00-02:00",
   "versao": 1
 }
