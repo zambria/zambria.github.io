@@ -1417,6 +1417,28 @@
       "pauta_entregue": "20261201_1815_pesquisador_escritor_mapa-piri-reis.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261201_1815_pesquisa_mapa-piri-reis.md",
       "observacao": "Tema novo detectado na varredura de dominios (arqueologia-proibida). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido (mapa-fonte de Colombo desaparecido, dois tercos do mapa perdidos, secao sul jamais explicada oficialmente), fontes reais verificaveis (SciELO, UNESCO, Wikipedia), potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-01. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: arquivo institucional sem conclusao oficial e fonte central desaparecida). Nao repetir pesquisa."
+    },
+    {
+      "slug": "ufos-washington-1952",
+      "titulo": "UFOs sobre Washington, Julho de 1952",
+      "categoria": "Ufologia Internacional / Conspiracoes Historicas",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Arquivo Nacional dos EUA - Project Blue Book, registros de OVNIs (microfilm T-1206, NARA)",
+        "Pentagono - coletiva de imprensa do Maj. Gen. John A. Samford, 29/07/1952, sala 3E-869",
+        "Depoimentos de controladores do ARTC/Aeroporto Nacional de Washington (Edward Nugent, Harry Barnes) e piloto S.C. Pierman (Capital Airlines voo 807)",
+        "Relatorio de Edward Ruppelt, The Report on Unidentified Flying Objects (1956) - casos de Washington como desconhecidos",
+        "Relatorio AARO Historical Record, Volume 1 (2024) - nao reexamina o caso Washington 1952",
+        "OverClassified / UAP Globe / UAP Trail - documentacao do Washington flap de julho de 1952",
+        "James E. McDonald - analise de gradientes de refraca, inversao de julho de 1952 (1968-1970)"
+      ],
+      "capitulos_estimados": 4,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_2115_pesquisador_escritor_ufos-washington-1952.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / UFOLOGIA / 20261201_2115_pesquisa_ufos-washington-1952.md",
+      "observacao": "Tema novo detectado na varredura de dominios de 01/12/2026. Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (alvos solidos em tres radares independentes, confirmacao visual simultanea, explicacao oficial descartada pelos proprios arquivos militares), fontes reais verificaveis (Arquivo Nacional/Project Blue Book, coletiva do Pentagono 29/07/1952, relatorios Ruppelt 1956 e AARO 2024), potencial de 4 capitulos, tom sombrio intrinseco. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato). Pauta entregue ao Escritor em 2026-12-01T21:15:00-02:00. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
