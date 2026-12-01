@@ -988,8 +988,7 @@
         "Mary D'Imperio - NSA, 'The Voynich Manuscript: An Elegant Enigma' (1978)"
       ],
       "observacao": "Serie nova em arte-antiga-anomala. Codigo medieval de pergaminho nunca decifrado; pergaminho datado de 1404-1438; cerca de 240 paginas sobrevivem de 272 estimadas; 14 folhas faltantes. Pauta entregue ao Escritor em 2026-11-30 (20261130_1030_pesquisador_escritor_manuscrito-voynich.md). Relatorio bruto em SUGESTOES DE TEMA / ARTE-ANTIGA-ANOMALA. Padroes: Silencio Oficial, Eco Temporal, Artefato Anomalo. Conexao com Operacao Prato via silencio institucional. Aguardando escrita do capitulo 1."
-    }
-,
+    },
     {
       "slug": "valentich-bass-strait",
       "titulo": "Frederick Valentich - Estreito de Bass (1978)",
@@ -1428,12 +1427,31 @@
       "iniciado_em": "2026-12-01",
       "ultima_atualizacao": "2026-12-01",
       "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_0630_pesquisador_escritor_crop-circles.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0630_pesquisa_crop-circles.md. Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "ettore-majorana-desaparecimento",
+      "titulo": "Ettore Majorana - O Fisico que Desapareceu",
+      "categoria": "Conspiracos Historicas",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-01",
+      "ultima_atualizacao": "2026-12-01",
+      "fontes_principais": [
+        "Wikipedia EN - Ettore Majorana",
+        "Recami, E. - Il caso Majorana (Di Renzo / World Scientific)",
+        "ANSA - 4/2/2015 - Majorana vivo na Venezuela 1955-1959",
+        "Corriere della Sera - 4/2/2015 - Procura de Roma, arquivo arquivado",
+        "Esposito - Physics World 08/2006 - carta de Fermi a Mussolini"
+      ],
+      "observacao": "Serie nova em conspiracos-historicas. Pauta entregue ao Escritor em 2026-12-01. Aguardando escrita do capitulo 1."
     }
   ],
   "series_planejadas_proximas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-01T06:30:00-02:00",
+  "ultima_atualizacao": "2026-12-01T07:00:00-02:00",
   "versao": 1
 }
