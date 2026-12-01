@@ -1709,10 +1709,40 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-01 (20261201_1630_pesquisador_escritor_kecksburg-1965.md). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261201_1630_pesquisa_kecksburg-1965.md. Cinco fontes reais confirmadas (Penn State, OverClassified, Sky Glitch, Relatable History, Milky Way News). Fogo-brilhante em 09/12/1965 sobre seis estados dos EUA e Ontario; objeto em formato de caramujo com marcas tipo hieróglifos; exercito isola a regiao e remove algo sob lona; versao oficial de meteoro sem confirmacao. Processo Leslie Kean vs NASA (2003); NASA 2005 identifica fragmentos como satelite sovietico mas registros perdidos nos anos 1980. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Conexao com a serie Operacao Prato via arquivo institucional sem conclusao oficial e silencio institucional. Nao repetir pesquisa."
+    },
+    {
+      "slug": "eldorado-dos-carajas",
+      "titulo": "Massacre de Eldorado dos Carajas - Curva do S (1996)",
+      "categoria": "Conspiracos Historicas",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1700_pesquisador_escritor_eldorado-dos-carajas.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-01 (20261201_1700_pesquisador_escritor_eldorado-dos-carajas.md, thread_id pesquisa-eldorado-dos-carajas-20261201). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261201_1700_pesquisa_eldorado-dos-carajas.md. Seis fontes reais confirmadas (Senado Federal, Wikipedia PT, Folha de S.Paulo, CPT, Senado/Suplicy, Human Rights Watch). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: ambos no Para, silencio institucional, arquivo nunca concluido). Massacre de 17/04/1996: 21 sem-terra mortos pela PM do Para, 155 PMs indiciados, apenas 2 condenados, mandantes nao processados. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "allagash-1976",
+      "titulo": "Abducoes de Allagash - Natureza de Maine, EUA (1976)",
+      "categoria": "Ufologia Internacional",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1715_pesquisador_escritor_allagash-1976.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional / abducoes). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (perda de tempo de 3-4 horas; quatro depoimentos consistentes sob hipnose com um deles retirado em 2016), fontes reais verificaveis (livro de Raymond Fowler 1993, The County 2016, UAP Codex, The UFO Library, Unsolved Mysteries), potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao. Conexao com a serie Operacao Prato via arquivo sem conclusao oficial e testemunha central que se retira. Pauta entregue ao Escritor em 2026-12-01 (20261201_1715_pesquisador_escritor_allagash-1976.md). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261201_1715_pesquisa_allagash-1976.md. Cinco fontes reais confirmadas. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T15:15:00-02:00",
+  "ultima_atualizacao": "2026-12-01T17:15:00-02:00",
   "versao": 1
 }

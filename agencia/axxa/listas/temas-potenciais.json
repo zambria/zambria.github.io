@@ -1340,6 +1340,47 @@
       "pauta_entregue": "20261201_1515_pesquisador_escritor_disco-de-festo.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261201_1515_pesquisa_disco-de-festo.md",
       "observacao": "Tema novo detectado na varredura de dominios (arqueologia-antiga). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (escrita nunca decifrada, idioma desconhecido, nenhuma Pedra de Roseta minoica), fontes reais verificaveis, potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-01 (20261201_1515_pesquisador_escritor_disco-de-festo.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Manuscrito Voynich e Operacao Prato: arquivo institucional sem conclusao oficial). Nao repetir pesquisa."
+    },
+    {
+      "slug": "eldorado-dos-carajas",
+      "titulo": "Massacre de Eldorado dos Carajas - Curva do S (1996)",
+      "categoria": "Conspiracos Historicas",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Senado Federal - Conexao Senado, 17/04/2026",
+        "Wikipedia PT - Massacre de Eldorado do Carajas",
+        "Folha de S.Paulo - 26/11/2026 (legista Massini)",
+        "Comissao Pastoral da Terra (CPT) - Curva do S 17/04/1996",
+        "Senado Federal - Pronunciamento Eduardo Suplicy 24/04/1996",
+        "Human Rights Watch - World Report 2003 / 1997"
+      ],
+      "capitulos_estimados": 4,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1700_pesquisador_escritor_eldorado-dos-carajas.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / CONPIRACOES / 20261201_1700_pesquisa_eldorado-dos-carajas.md",
+      "observacao": "Tema novo detectado na varredura de dominios (conspiracos-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pauta entregue ao Escritor em 2026-12-01. Nao repetir pesquisa."
+    },
+    {
+      "slug": "allagash-1976",
+      "titulo": "Abducoes de Allagash - Allagash Wilderness Waterway, Maine, EUA (1976)",
+      "categoria": "Ufologia Internacional",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Raymond E. Fowler - \"The Allagash Abductions\" (livro, 1993)",
+        "The County / Houlton Pioneer Times (2016) - retratacao de Chuck Rak",
+        "UAP Codex - caso allagash-1976 - https://uapcodex.org/cases/allagash-1976/",
+        "The UFO Library - Allagash Wilderness Abductions - https://www.theufolibrary.com/incidents/allagash-1976",
+        "Unsolved Mysteries - Allagash Abductees - https://unsolved.com/gallery/allagash-abductees/"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1715_pesquisador_escritor_allagash-1976.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / UFOLOGIA / 20261201_1715_pesquisa_allagash-1976.md",
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional / abducoes). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (perda de tempo de 3-4 horas sem explicacao convencional; fogueira reduziu a brasas em minutos), fontes reais verificaveis, potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao. Conexao com a serie Operacao Prato via testemunha central que se retira e arquivo nunca fechado oficialmente. Pauta entregue ao Escritor em 2026-12-01 (20261201_1715_pesquisador_escritor_allagash-1976.md). Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1354,6 +1395,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-01T15:15:00-02:00",
+  "ultima_atualizacao": "2026-12-01T17:15:00-02:00",
   "versao": 1
 }
