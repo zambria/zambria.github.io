@@ -868,6 +868,25 @@
       "data_pesquisa": "2026-11-30",
       "pauta_entregue": "20261130_2230_pesquisador_escritor_phoenix-lights-1997.md",
       "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 95/100: misterio nao resolvido (primeira fase - formação V - sem explicacao oficial), fontes oficiais reais, potencial de 3 capitulos, tom sombrio intrinseco (milhares de testemunhas, governador em exercicio, arquivo sem conclusao). Pauta entregue ao Escritor em 2026-11-30 (20261130_2230_pesquisador_escritor_phoenix-lights-1997.md). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261130_2230_pesquisa_phoenix-lights-1997.md. Padroes: Silencio Oficial, Eco Temporal (conexao com Operacao Prato e Noite dos Discos Voadores). Nao repetir pesquisa."
+    },
+    {
+      "slug": "corpos-do-pantano-tollund-man",
+      "titulo": "Corpos do Pantano - Tollund Man e os Sacrifícios Enterrados",
+      "categoria": "Arqueologia Proibida",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Museum Silkeborg - Tollund Man and Elling Woman, descoberta 08/05/1950 em Bjaeldskovdal",
+        "Wikipedia EN - Tollund Man, datacao 405-384 a.C., enforcamento, Glob/Aarhus",
+        "British Museum - Lindow Man (bog body), 2 a.C.-119 d.C., morte violenta, possivel sacrifício ritual",
+        "Science History Institute - Bodies in the Bog: The Lindow Mysteries, tripla morte, pollen de visco"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_2215_pesquisador_escritor_corpos-do-pantano-tollund-man.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261130_2215_pesquisa_corpos-do-pantano-tollund-man.md",
+      "observacao": "Tema novo detectado na varredura de dominios (arqueologia-proibida). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (por que Tollund Man foi morto), fontes reais verificaveis (Museu Silkeborg, Museu Nacional da Dinamarca, British Museum), potencial de 3 capitulos, tom sombrio intrinseco (corpo preservado por 2.400 anos com laço de couro no pescoço, deuses sem nome). Padroes: Eco Temporal (mesmo ritual repetido por séculos - Elling Woman, Grauballe Man, Lindow Man), Silêncio Oficial (cultura pré-alfabética sem registro do motivo). Conexão com serie Operação Prato via arquivo sem conclusão oficial e silêncio institucional. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
