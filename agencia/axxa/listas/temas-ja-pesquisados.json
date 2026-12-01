@@ -1230,10 +1230,25 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (ufologia-internacional / fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Trecho do deserto de Chihuahua no Bolson de Mapimi (Durango, Chihuahua, Coahuila) onde, desde os anos 1930, sinais de radio falham, busolas se alteram e luzes nao identificadas aparecem; em 11/07/1970 um foguete Athena RTV da Forca Aerea dos EUA caiu na regiao com cobalto-57 e o desvio nunca foi oficialmente explicado; a Reserva da Biosfera Mapimi (CONANP) fechou o acesso ao publico. Fontes: Ciencia UNAM, Wikipedia EN (Mapimi Silent Zone), Atlas Obscura, durango.com.mx, The Sun. Padroes: Silencio Oficial, Local Proibido, Eco Temporal. Conexao com Operacao Prato via sigilo militar, arquivo sem conclusao oficial e objetos nao identificados no ceu. Pauta entregue ao Escritor em 2026-12-01 (20261201_0115_pesquisador_escritor_zona-do-silencio-mapimi.md). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA. Nao repetir pesquisa."
+    },
+    {
+      "slug": "menino-da-caixa",
+      "titulo": "Menino da Caixa - Homem Nunca Encontrado, Filadelfia (1957)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0145_pesquisador_escritor_menino-da-caixa.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-01 (20261201_0145_pesquisador_escritor_menino-da-caixa.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0145_pesquisa_menino-da-caixa.md. Menino de quatro anos encontrado espancado dentro de uma caixa de papelao em Fox Chase, Filadelfia, 25/02/1957; conhecido como Boy in the Box / America's Unknown Child durante 65 anos; identificado em 08/12/2022 como Joseph Augustus Zarelli via DNA e genealogia genetica; assassino nunca localizado; investigacao de homicidio ainda aberta na Philadelphia Police Department (inquerito desde 26/02/1957). Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao. Conexao com Operacao Prato via arquivo policial sem conclusao oficial. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T00:45:00-02:00",
+  "ultima_atualizacao": "2026-12-01T01:45:00-03:00",
   "versao": 1
 }
