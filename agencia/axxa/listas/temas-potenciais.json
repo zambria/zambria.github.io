@@ -1020,6 +1020,20 @@
       "pauta_entregue": "20261201_0330_pesquisador_escritor_chupacabra-porto-rico-1995.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / CRIPTOZOOLOGIA / 20261201_0330_pesquisa_chupacabra-porto-rico-1995.md",
       "observacao": "Tema novo detectado na varredura de dominios (criptozoologia). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 94/100: primeiro ataque associado ao fenômeno em março de 1995 (oito ovelhas, ferimentos perfurantes, exsanguinação alegada em Orocovis), descrição definidora de Madelyne Tolentino em Canóvanas na segunda semana de agosto de 1995 (~150 animais mortos, caçadas armadas), corpo nunca encontrado, laudos inconclusos (Dr. David Morales, Depto. de Agricultura de PR: 300 vítimas analisadas, não exsangüinadas), teoria de Radford ligando a descrição ao filme Species (1995). Padroes: Silêncio Oficial, Testemunha Desaparecida, Eco Temporal, Artefato Anomalo. Conexão com Operação Prato via arquivo sem conclusão oficial e silêncio institucional. Pauta entregue ao Escritor em 2026-12-01. Nao repetir pesquisa."
+    },
+    {
+      "tema": "onda-belga-ovnis",
+      "dominio": "ufologia",
+      "descricao": "Onda Belga de OVNIs 1989-1990 - objetos triangulares, radar militar, interceptacao F-16",
+      "pontuacao": 93,
+      "fontes_confirmadas": 5,
+      "potencial_series": 3,
+      "status": "aguardando_escritor",
+      "data_adicao": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0345_pesquisador_escritor_onda-belga-ovnis.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / UFOLOGIA / 20261201_0345_pesquisa_onda-belga-ovnis.md",
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 93/100: misterio nao resolvido, fontes reais verificaveis (Wikipedia EN/PT, UAP Codex, ufouap.net, ENIGMA ATLAS), potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-01 (20261201_0345_pesquisador_escritor_onda-belga-ovnis.md). Padroes: Silencio Oficial, Eco Temporal. Conexao com Operacao Prato via arquivo militar sem conclusao oficial. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
