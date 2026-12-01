@@ -1589,10 +1589,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (conteudo dos 14 livros cifrados nunca decodificado por completo, paradeiro durante 4 meses e meio nao explicado, significacao dos simbolos na parede desconhecida), fontes reais verificaveis (G1 Jornal Hoje 05/04/2017, Folha de S.Paulo 04/04/2017, G1 AC 03/04/2017, Wikipedia pt - Menino do Acre, BBC News Brasil 2019), potencial de 3 capitulos, tom sombrio intrinseco. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida. Conexao com Operacao Prato via arquivo institucional sem conclusao oficial e silencio sobre a testemunha central (o proprio desaparecido). Pauta entregue ao Escritor em 2026-12-01. Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1230_pesquisa_bruno-borges-quarto-cifrado.md. Nao repetir pesquisa."
+    },
+    {
+      "slug": "axeman-nova-orleans-1918",
+      "titulo": "Axeman de Nova Orleans (1918-1919)",
+      "categoria": "Fenomenos Inexplicaveis / Conspiracoes Historicas",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1345_pesquisador_escritor_axeman-nova-orleans-1918.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios de 2026-12-01 (fenomenos-inexplicaveis / conspiracoes-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json como pendente. Serial killer nunca identificado ativo em Nova Orleans de 22-23/05/1918 a 27/10/1919; metodo consistente (painel chisela na porta dos fundos, machado da propria casa, nada roubado, vitimas dormindo, mulheres primeiro), maioria de imigrantes italianos/merceeiros; carta publicada 13/03/1919 no Times-Picayune prometendo poupar casas com jazz a 0h15 de 19/03/1919 (noite em que a cidade tocou jazz e nao houve mortos); ataque de Gretna 10/03/1919 com bebe Mary Cortimiglia morta; dois inocentes processados (Besemer absolvido em 10 minutos, Jordanos condenados e soltos por retratacao); nunca identificado. Fontes: Wikipedia EN, Times-Picayune 13/03/1919, Smithsonian Magazine (Miriam C. Davis, fev/2018), The Historic New Orleans Collection. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: silencio institucional, arquivo sem conclusao oficial). Pauta entregue ao Escritor em 2026-12-01 (20261201_1345_pesquisador_escritor_axeman-nova-orleans-1918.md). Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T12:30:00-02:00",
+  "ultima_atualizacao": "2026-12-01T13:00:00-02:00",
   "versao": 1
 }

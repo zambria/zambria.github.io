@@ -1245,6 +1245,44 @@
       "pauta_entregue": "20261201_1030_pesquisador_escritor_flautista-de-hamelin-1284.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1030_pesquisa_flautista-de-hamelin-1284.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: mistério nao resolvido (130 crianças, nenhum corpo, nenhuma explicação oficial fechada), fontes reais verificaveis, potencial de 3 capitulos, tom sombrio intrínseco, não reaproveitado. Pauta entregue ao Escritor em 2026-12-01. Padroes: Silencio Oficial, Eco Temporal, Arquivo Sem Conclusão, Testemunha Desaparecida. Conexão com Operação Prato via arquivo institucional sem conclusão oficial e silêncio sobre o destino das vítimas. Ligação com casos de crianças desaparecidos já pesquisados (Sodder, Bennington, Yuba City Five, Missing 411). Aguardando escrita. Não repetir pesquisa."
+    },
+    {
+      "slug": "arquivo-nacional-ovnis-2024",
+      "titulo": "Arquivo Nacional: 26 Casos de OVNIs Relatados em 2024 e o Silencio da FAB",
+      "categoria": "Ufologia Brasileira",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Arquivo Nacional do Brasil - Fundo BR DFANBSB ARX - Objeto Voador Nao Identificado (colecao 1952-presente, SIAN)",
+        "O Globo - 26 relatos divulgados em 13/06/2025",
+        "CNN Brasil - 26 casos envolvendo OVNIs e avioes em 2024",
+        "Portal Vigilia - fichas SIAN dos relatos de 2024 (BR DFANBSB ARX.0.0.889, Cascavel; UZ21; Cuiaba)",
+        "Folha de S.Paulo - 70 anos de investigacao militar, 777 casos oficiais de 1954 ao presente"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1300_pesquisador_escritor_arquivo-nacional-ovnis-2024.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261201_1300_pesquisa_arquivo-nacional-ovnis-2024.md",
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia brasileira / fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (26 casos de 2024 nunca avaliados; objetos em rotas comerciais sem identificacao), fontes oficiais reais (Arquivo Nacional, FAB, O Globo, CNN Brasil, Folha de S.Paulo), potencial de 3 capitulos, tom sombrio intrinseco. Padroes: Silencio Oficial, Eco Temporal (conexao com Operacao Prato: mesmos arquivos militares, mesmo silencio institucional, objetos no ceu brasileiro sem explicacao). Pauta entregue ao Escritor em 2026-12-01. Nao repetir pesquisa."
+    },
+    {
+      "slug": "axeman-nova-orleans-1918",
+      "titulo": "Axeman de Nova Orleans (1918-1919)",
+      "categoria": "Fenomenos Inexplicaveis / Conspiracoes Historicas",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia EN - Axeman of New Orleans (periodo, metodo, vitimas, carta, nunca solucionado)",
+        "New Orleans Times-Picayune, 13/03/1919 (carta do Axeman e cobertura contemporanea)",
+        "Smithsonian Magazine - Miriam C. Davis, 'The Axeman of New Orleans Preyed on Italian Immigrants', fev/2018",
+        "The Historic New Orleans Collection - 'The Mysterious Axman's Jazz' (noite de 19/03/1919)"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1345_pesquisador_escritor_axeman-nova-orleans-1918.md",
+      "observacao": "Tema novo detectado na varredura de dominios de 2026-12-01 (fenomenos-inexplicaveis / conspiracoes-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json como pendente. Serial killer nunca identificado ativo em Nova Orleans de 22-23/05/1918 a 27/10/1919; metodo consistente (painel chisela na porta dos fundos, machado da propria casa, nada roubado, vitimas dormindo, mulheres primeiro), maioria de imigrantes italianos/merceeiros; carta publicada 13/03/1919 no Times-Picayune prometendo poupar casas com jazz a 0h15 de 19/03/1919 (noite em que a cidade tocou jazz e nao houve mortos); ataque de Gretna 10/03/1919 com bebe Mary Cortimiglia morta; dois inocentes processados (Besemer absolvido em 10 minutos, Jordanos condenados e soltos por retratacao); nunca identificado. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: silencio institucional, arquivo sem conclusao oficial). Pauta entregue ao Escritor em 2026-12-01 (20261201_1345_pesquisador_escritor_axeman-nova-orleans-1918.md). Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1259,6 +1297,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-01T10:30:00-02:00",
+  "ultima_atualizacao": "2026-12-01T13:00:00-02:00",
   "versao": 1
 }
