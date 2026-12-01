@@ -907,6 +907,20 @@
       "pauta_entregue": "20261130_2300_pesquisador_escritor_caso-guarapiranga-1988.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / SOBRENATURAL / 20261130_2300_pesquisa_caso-guarapiranga-1988.md",
       "observacao": "Tema novo detectado na varredura de dominios (sobrenatural-documentado). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (origem das mutilacoes nunca esclarecida), fontes oficiais reais (laudo IML 645/88, inquerito 25a DP, processo sumido dos arquivos da Justica), potencial de 3 capitulos, tom sombrio intrinseco (mutilacao humana, corpo manipulado ainda vivo, silencio institucional). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Conexao com Operacao Prato via arquivo sem conclusao oficial. Nao repetir pesquisa."
+    },
+    {
+      "tema": "wych-elm-bella",
+      "dominio": "fenomenos-inexplicaveis",
+      "descricao": "Bella na Arvore de Wych Elm - esqueleto feminino nao identificado em olmo oco, Hagley Wood, Worcestershire, Inglaterra (18/04/1943)",
+      "pontuacao": 100,
+      "fontes_confirmadas": 6,
+      "potencial_series": 3,
+      "status": "aguardando_escritor",
+      "data_adicao": "2026-11-30",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_2345_pesquisador_escritor_wych-elm-bella.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_2345_pesquisa_wych-elm-bella.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (esqueleto feminino na arvore, mao decepada separadamente, identidade desconhecida, laudo e restos perdidos), fontes reais verificaveis (Wikipedia EN/PT, Aventuras na Historia, CrimeReads, The History Press, BBC 2023), potencial de 3 capitulos, tom sombrio intrinseco (bruxaria, espiao, ossos em arvore). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal, Artefato Anomalo. Conexao com Operacao Prato via arquivo sem conclusao oficial e silencio institucional. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
