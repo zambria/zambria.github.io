@@ -1305,6 +1305,21 @@
       "capitulos_planejados": 5,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: mistério nao resolvido, arquivo oficial aberto (Case #1978-21, carta do Xerife-Coroner Wendell Anderson, 10/2020), potencial de 5 capitulos, tom sombrio intrinseco. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com Operacao Prato via arquivo policial sem conclusao e silencio institucional). Pauta entregue ao Escritor em 2026-12-01. Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0400_pesquisa_yuba-city-five.md. Nao repetir pesquisa."
+    },
+    {
+      "slug": "floresta-hoia-baciu",
+      "titulo": "Floresta Hoia-Baciu - o Triangulo das Bermudas da Transilvania",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_0415_pesquisador_escritor_floresta-hoia-baciu.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 94/100: misterio nao resolvido, fontes reais verificaveis, potencial de 4 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-01 (20261201_0415_pesquisador_escritor_floresta-hoia-baciu.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0415_pesquisa_floresta-hoia-baciu.md. Sete fontes reais confirmadas (Wikipedia EN, Correio Braziliense 2026-05, O Antagonista, TopMysteriesLegends, The UFO Library, Ghostwatch, SPECTRAL). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via arquivo que desapareceu (Sift / Hollanda) e arquivo militar sem conclusao oficial. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
