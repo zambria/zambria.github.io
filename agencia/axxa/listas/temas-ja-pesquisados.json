@@ -1634,10 +1634,40 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-01 (20261201_1445_pesquisador_escritor_caso-loan-danilo-pena.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1445_pesquisa_caso-loan-danilo-pena.md. Quatro fontes reais confirmadas (Argentina.gob.ar ficha oficial de pessoa desaparecida; LA NACION 23/07/2026 sobre pacto de silencio e julgamento federal; C5N cronologia e imputados; TN cobertura do caso). Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via arquivo federal sem resposta oficial e silencio institucional. Nao repetir pesquisa."
+    },
+    {
+      "slug": "madeleine-mccann-praia-da-luz",
+      "titulo": "Madeleine McCann - Desaparecimento na Praia da Luz, Portugal (2007)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1500_pesquisador_escritor_madeleine-mccann-praia-da-luz.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-01 (20261201_1500_pesquisador_escritor_madeleine-mccann-praia-da-luz.md). Desaparecimento de Madeleine Beth McCann, 3 anos, em 03/05/2007 no apartamento 5A do Ocean Club, Praia da Luz, Lagos, Portugal; corpo nunca localizado, sem acusacao formal, inquerito portugues arquivado em 2008 por falta de provas, Operation Grange ainda ativa em 2026. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Nao repetir pesquisa."
+    },
+    {
+      "slug": "disco-de-festo",
+      "titulo": "Disco de Festo (Phaistos Disk), Creta (1908)",
+      "categoria": "Arqueologia Proibida",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1515_pesquisador_escritor_disco-de-festo.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (arqueologia-antiga). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (escrita nunca decifrada, idioma desconhecido, nenhuma Pedra de Roseta minoica), fontes reais verificaveis, potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-01 (20261201_1515_pesquisador_escritor_disco-de-festo.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261201_1515_pesquisa_disco-de-festo.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Manuscrito Voynich e Operacao Prato: arquivo institucional sem conclusao oficial). Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T14:45:00-02:00",
+  "ultima_atualizacao": "2026-12-01T15:15:00-02:00",
   "versao": 1
 }

@@ -1321,6 +1321,25 @@
       "pauta_entregue": "20261201_1445_pesquisador_escritor_caso-loan-danilo-pena.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1445_pesquisa_caso-loan-danilo-pena.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao estimada 97/100: misterio nao resolvido (corpo nunca localizado, destino oficial desconhecido), fontes oficiais reais (Argentina.gob.ar, LA NACION, C5N, TN), potencial de 3 capitulos, tom sombrio intrinseco (desaparecimento de crianca de 5 anos, pacto de silencio entre acusados, suspeita policial e familiar). Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo federal sem resposta oficial e silencio institucional). Pauta entregue ao Escritor em 2026-12-01. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "disco-de-festo",
+      "titulo": "Disco de Festo (Phaistos Disk), Creta (1908)",
+      "categoria": "Arqueologia Proibida",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia EN - Phaistos Disc (descoberta 3/07/1908, Luigi Pernier, 242 signos / 45 distintos, Museu Arqueologico de Heracliao)",
+        "Wikipedia PT - Disco de Festo (proposito e significado disputados)",
+        "National Geographic Portugal - Disco de Phaistos: por decifrar (significado desconhecido apos mais de cem anos)",
+        "TVI - alegacao de decifracao parcial de Gareth Owens (2021)"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1515_pesquisador_escritor_disco-de-festo.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261201_1515_pesquisa_disco-de-festo.md",
+      "observacao": "Tema novo detectado na varredura de dominios (arqueologia-antiga). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (escrita nunca decifrada, idioma desconhecido, nenhuma Pedra de Roseta minoica), fontes reais verificaveis, potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-01 (20261201_1515_pesquisador_escritor_disco-de-festo.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Manuscrito Voynich e Operacao Prato: arquivo institucional sem conclusao oficial). Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1335,6 +1354,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-01T14:45:00-02:00",
+  "ultima_atualizacao": "2026-12-01T15:15:00-02:00",
   "versao": 1
 }
