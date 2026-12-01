@@ -101,15 +101,15 @@
         "Oficios SNI, CENDOC, Casa Civil, Min. Defesa"
       ],
       "capitulos_estimados": 8,
-            "status": "aguardando_escritor",
-            "adicionado_em": "2026-11-24",
-            "data_pesquisa": "2026-11-30",
-            "pauta_entregue": "20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md",
-            "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_0530_pesquisa_operacao-prato-documentos-fab.md",
-            "observacao": "CONTINUACAO DIRETA da serie Operacao Prato (caps 7-13). Pauta entregue ao Escritor em 2026-11-30 (20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. 5 fontes reais confirmadas (ARX.0.0.184, Revista UFO 1997, DOW-UAP-D172, Diario do Para 20/11/2026, UAP Codex). Padroes: Silencio Oficial, Eco Temporal, Testemunha Desaparecida. Conexao com serie Operacao Prato existente. Nao repetir pesquisa."
-          },
-          {
-            "slug": "continentes-perdidos-evidencias",
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-11-24",
+      "data_pesquisa": "2026-11-30",
+      "pauta_entregue": "20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md",
+      "relatorio_bruto": "SUGESTOES DE TEMA / UFOLOGIA / 20261130_0530_pesquisa_operacao-prato-documentos-fab.md",
+      "observacao": "CONTINUACAO DIRETA da serie Operacao Prato (caps 7-13). Pauta entregue ao Escritor em 2026-11-30 (20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. 5 fontes reais confirmadas (ARX.0.0.184, Revista UFO 1997, DOW-UAP-D172, Diario do Para 20/11/2026, UAP Codex). Padroes: Silencio Oficial, Eco Temporal, Testemunha Desaparecida. Conexao com serie Operacao Prato existente. Nao repetir pesquisa."
+    },
+    {
+      "slug": "continentes-perdidos-evidencias",
       "titulo": "Continentes Perdidos - Evidencias Geologicas e Mitologicas",
       "categoria": "Arqueologia Proibida",
       "prioridade": "MEDIA",
@@ -608,8 +608,7 @@
       "pauta_entregue": "20261130_1030_pesquisador_escritor_caso-db-cooper.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261130_1030_pesquisa_caso-db-cooper.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido, fontes oficiais reais, potencial de 3 capitulos, tom sombrio intrinseco (homem que salta na noite e desaparece; FBI encerra caso sem resposta). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com Operacao Prato e Noite dos Discos Voadores). Pauta entregue ao Escritor em 2026-11-30. Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Aguardando escrita. Nao repetir pesquisa."
-    }
-,
+    },
     {
       "tema": "frederick-valentich",
       "dominio": "fenomenos-inexplicaveis",
@@ -1227,6 +1226,25 @@
       "pauta_entregue": "20261201_0930_pesquisador_escritor_zodiac-killer.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_0930_pesquisa_zodiac-killer.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido, fontes reais verificaveis, potencial de 4 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-01. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Nao repetir pesquisa."
+    },
+    {
+      "slug": "flautista-de-hamelin-1284",
+      "titulo": "Flautista de Hamelin - Desaparecimento de 130 Crianças, Hamelin (1284)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia EN/PT - O Flautista de Hamelin, 26/06/1284, 130 crianças",
+        "BBC Travel - 'The grim truth behind the Pied Piper', 02/09/2020",
+        "Historical Mysteries - análise das fontes sobreviventes (Lüneburg note c. 1430-50)",
+        "Wikipedia EN - Zimmerische Chronik c. 1559-66, Johann Weyer De praestigiis daemonum 1563"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1030_pesquisador_escritor_flautista-de-hamelin-1284.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1030_pesquisa_flautista-de-hamelin-1284.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: mistério nao resolvido (130 crianças, nenhum corpo, nenhuma explicação oficial fechada), fontes reais verificaveis, potencial de 3 capitulos, tom sombrio intrínseco, não reaproveitado. Pauta entregue ao Escritor em 2026-12-01. Padroes: Silencio Oficial, Eco Temporal, Arquivo Sem Conclusão, Testemunha Desaparecida. Conexão com Operação Prato via arquivo institucional sem conclusão oficial e silêncio sobre o destino das vítimas. Ligação com casos de crianças desaparecidos já pesquisados (Sodder, Bennington, Yuba City Five, Missing 411). Aguardando escrita. Não repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1241,6 +1259,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-01T09:30:00-02:00",
+  "ultima_atualizacao": "2026-12-01T10:30:00-02:00",
   "versao": 1
 }
