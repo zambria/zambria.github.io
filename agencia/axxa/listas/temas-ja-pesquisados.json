@@ -1544,10 +1544,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (arqueologia-proibida / local proibido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (camara nunca aberta, conteudo nunca registrado), fontes reais verificaveis (Supremo Tribunal da India, inventario 2011-2012, sentenca de 2020), potencial de 3 capitulos, tom sombrio intrinseco (porta selada, Naga Bandham, mortes associadas, silencio judicial). Padroes: Silencio Oficial, Local Proibido, Arquivo Sem Conclusao. Conexao com Operacao Prato via arquivo estatal sem conclusao oficial e silencio institucional. Pauta entregue ao Escritor em 2026-12-01. Relatorio bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261201_1100_pesquisa_camara-b-padmanabhaswamy.md. Nao repetir pesquisa."
+    },
+    {
+      "slug": "carroll-a-deering",
+      "titulo": "Carroll A. Deering - Navio Fantasma de Diamond Shoals (1921)",
+      "categoria": "Fenomenos Inexplicaveis / Arqueologia Maritima",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1115_pesquisador_escritor_carroll-a-deering.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / arqueologia-maritima). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Em 31/01/1921, a escuna de cinco mastros Carroll A. Deering foi encontrada abandonada e encalhada nos Diamond Shoals, ao largo de Cape Hatteras, Carolina do Norte; tripulação de 11 homens desaparecida, botes, livro de bordo e instrumentos de navegacao sumidos, jantar ainda no fogao. FBI, Servico Secreto e Departamento de Comercio investigaram sem resultado; nenhum corpo ou sinal da tripulação jamais foi encontrado. Pauta entregue ao Escritor em 2026-12-01 (20261201_1115_pesquisador_escritor_carroll-a-deering.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_1115_pesquisa_carroll-a-deering.md. Quatro fontes reais confirmadas (NPS Cape Hatteras, DNCR Carolina do Norte, Guarda Costeira dos EUA, Island Free Press). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Expedicao Franklin e Operacao Prato: arquivo federal sem conclusao oficial). Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T11:00:00-02:00",
+  "ultima_atualizacao": "2026-12-01T11:15:00-02:00",
   "versao": 1
 }
