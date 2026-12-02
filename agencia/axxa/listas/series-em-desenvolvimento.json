@@ -2000,12 +2000,54 @@
         "Revista Galileu - propósito das linhas de Nazca"
       ],
       "observacao": "Serie nova em arqueologia-proibida. Pauta entregue ao Escritor em 2026-12-02 (20261202_0215_pesquisador_escritor_linhas-de-nazca.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA. Geoglifos da cultura Nasca (500 a.C.-500 d.C.) no deserto de Sechura, Peru; propósito nunca definido oficialmente; figuras só compreendidas do alto. Padroes: Silencio Oficial, Artefato Anomala, Eco Temporal (conexao com Operacao Prato via arquivo institucional sem conclusao oficial). Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "kokomo-hum",
+      "titulo": "Kokomo Hum",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-12-02",
+      "ultima_atualizacao": "2026-12-02",
+      "fontes_principais": [
+        "Wikipedia - The Hum (Kokomo)",
+        "ABC News - Kokomo Hum (2002)",
+        "NBC News - Mysterious hum (estudo municipal 2003)",
+        "Vanity Fair - Kokomo sintomas de saude",
+        "Atlas Obscura - Kokomo Hum",
+        "Acentech - The Kokomo Hum Investigation (Cowan, 2003)"
+      ],
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-02 (20261202_0330_pesquisador_escritor_kokomo-hum.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_0330_pesquisa_kokomo-hum.md. Zumbido de baixa frequencia sem origem confirmada desde 1999 em Kokomo, Indiana; estudo Acentech de 2003 identificou tons industriais mas nao encerrou o caso; sintomas (dor de cabeça, insônia, sangramento nasal, diarreia). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo municipal sem conclusao oficial). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    },
+    {
+      "slug": "khamar-daban",
+      "titulo": "Incidente Khamar-Daban",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-12-02",
+      "ultima_atualizacao": "2026-12-02",
+      "fontes_principais": [
+        "Wikipedia EN - Khamar-Daban incident",
+        "Anomaly Registry AR-0050 - Khamar-Daban Incident",
+        "Historic Mysteries - Khamar Daban Incident",
+        "Autopsia oficial, Ulan-Ude, 1993"
+      ],
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-02 (20261202_0400_pesquisador_escritor_khamar-daban.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_0400_pesquisa_khamar-daban.md. Seis excursionistas mortos na Sibéria em 5/08/1993, unica sobrevivente Valentina Utochenko, causa oficial contraditada pelos sintomas. Conhecido como o 'Dyatlov da Buriacia'. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com passo-dyatlov). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
     }
   ],
   "series_planejadas_proximadas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-02T01:45:00-02:00",
+  "ultima_atualizacao": "2026-12-02T04:00:00-02:00",
   "versao": 1
 }

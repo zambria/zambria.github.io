@@ -1518,6 +1518,44 @@
       "pauta_entregue": "20261201_2345_pesquisador_escritor_the-watcher-657-boulevard.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_2345_pesquisa_the-watcher-657-boulevard.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / stalker anonimo nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (autor nunca identificado, DNA nao bateu, nenhuma acusacao), fontes reais verificaveis (Wikipedia, The Cut 2018, The Cut 2022, TODAY), potencial de 3 capitulos, tom sombrio intrinseco (ser observado na propria casa, filhos chamados de 'sangue novo', nunca identificado). Pauta entregue ao Escritor em 2026-12-01 (20261201_2345_pesquisador_escritor_the-watcher-657-boulevard.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_2345_pesquisa_the-watcher-657-boulevard.md. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Local Proibido. Conexao com Operacao Prato via arquivo policial sem conclusao oficial e silencio institucional. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "kokomo-hum",
+      "titulo": "Kokomo Hum - O Zumbido Sem Origem, Indiana, EUA (1999-presente)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia EN - The Hum (Kokomo: 36 Hz DaimlerChrysler, 10 Hz Haynes International, relatorio Acentech 2003 de James P. Cowan)",
+        "ABC News - 'Complaints Surround Mysterious Kokomo Hum' (2002)",
+        "NBC News - 'Mysterious hum driving people crazy around the world'",
+        "Vanity Fair - 'The Real Story Behind the Havana Embassy Mystery' (Kokomo sintomas de saude)",
+        "Atlas Obscura - 'The Persistent Mystery of the Kokomo Hum'",
+        "Skeptoid ep.90 - 'Can You Hear the Hum?' (investigacao Acentech)",
+        "Governing - 'Wishing They Were Tone Deaf'"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-02",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_0330_pesquisador_escritor_kokomo-hum.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_0330_pesquisa_kokomo-hum.md",
+      "observacao": "Tema novo detectado na varredura de dominios de 2026-12-02 (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem como entrada propria em temas-potenciais.json. Zumbido de baixa frequencia sem origem confirmada desde 1999 em Kokomo/IN; estudo municipal de 2003 encontrou duas fontes industriais mas o zumbido persistiu; efeitos na saude documentados. Pontuacao alta: mistério nao resolvido, fontes reais verificaveis, potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-02. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato). Nao repetir pesquisa."
+    },
+    {
+      "slug": "khamar-daban",
+      "titulo": "Incidente Khamar-Daban - Seis Mortos na Sibéria, Um Sobrevivente (1993)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "dominio": "fenomenos-inexplicaveis",
+      "descricao": "Seis excursionistas do clube Azimut de Petropavlovsk (Cazaquistao) mortos na cordillera Khamar-Daban, Buriacia, Russia, em 5 de agosto de 1993; unica sobrevivente Valentina Utochenko (17); sintomas nao explicados (sangramento de olhos e ouvidos, espuma, convulsoes, vomito de sangue); causa oficial (hipotermina) contraditada pelos sintomas; conhecido como o 'Dyatlov da Buriacia'.",
+      "pontuacao": 98,
+      "fontes_confirmadas": 4,
+      "potencial_series": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-02",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_0400_pesquisador_escritor_khamar-daban.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_0400_pesquisa_khamar-daban.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Seis excursionistas mortos na Siberia em 5/08/1993; unica sobrevivente Valentina Utochenko relatou sangramento de olhos e ouvidos, espuma na boca e convulsoes; autopsia em Ulan-Ude atribuiu hipotermina a cinco e ataque cardíaco a lider Lyudmila Korovina; busca oficial iniciada so em 24/08; teorias de infrasom, agente nervoso (Novichok) e experimento militar nunca confirmadas. Conhecido como o 'Dyatlov da Buriacia'. Pontuacao 98/100: misterio nao resolvido, fontes reais verificaveis (Wikipedia, Anomaly Registry AR-0050, Historic Mysteries, Gazeta.ru/Komsomolskaya Pravda 2018), potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com passo-dyatlov). Pauta entregue ao Escritor em 2026-12-02. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1532,6 +1570,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-01T23:45:00-02:00",
+  "ultima_atualizacao": "2026-12-02T04:00:00-02:00",
   "versao": 1
 }
