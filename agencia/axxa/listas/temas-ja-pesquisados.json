@@ -2234,10 +2234,25 @@
       "capitulos_planejados": 5,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (conspiracos-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json como entrada propria (aparece apenas como referencia cruzada na pauta do Projeto Montauk; o MKUltra em si e fato documentado). Pauta entregue ao Escritor em 2026-12-02 (20261202_0830_pesquisador_escritor_mkultra-cia-experimentos-secretos.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261202_0830_pesquisa_mkultra-cia-experimentos-secretos.md. Quatro fontes reais confirmadas (Wikipedia MKUltra, National Security Archive GWU - depoimento de Sidney Gottlieb ao Comite Church em 15/10/1975, The Octopus Files - documentos desclassificados da CIA, Rumor & Record - audiencia do Senado de 1977). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via mesmos documentos AAWSAP/DOW-UAP que contem o estudo sobre Colares, 1977-2003, 514 vitimas, no lote desclassificado de 20/11/2026). Regra de fronteiras: nao usar alegacoes nao comprovadas (Montauk, Bielek, Swerdlow) como prova; citar apenas documentos oficiais, relatorios do Senado e arquivos desclassificados da CIA. Divergencia de datas (obito de Olson: 27 vs 28/11/1953) reportada na pauta em vez de escolhida. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "satelite-black-knight",
+      "titulo": "Satelite Black Knight",
+      "categoria": "Ufologia Internacional",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_0900_pesquisador_escritor_satelite-black-knight.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 5,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia-internacional / fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Lenda agregada a partir de cinco episódios documentados: sinais de rádio de Tesla em Colorado Springs (julho de 1899), ecos de rádio de longa duração na Noruega (anos 1920, analisados por Duncan Lunan em Spaceflight, abril de 1973, com posterior retratacao), objeto escuro detectado pela Marinha dos EUA em 1960 e identificado pelo DoD/Time Magazine (07/03/1960) como restos do Discoverer 8, notícia da Aviation Week (23/08/1954) sobre satélite desconhecido pré-Sputnik, e a fotografia NASA STS088-724-66 da missão STS-88 (11/12/1998, 20:17:04 GMT, 396 km acima do Atlântico Sul) catalogada no Gateway to Astronaut Photography of Earth como \"SPACE DEBRIS\" sem identificação da peça (catálogo 025570, reentrada dias depois; versão do astronauta Jerry Ross: cobertor térmico perdido em EVA). Cinco fontes reais confirmadas (NASA Gateway, Time Magazine 07/03/1960, Spaceflight/BIS via duncanlunan.com, Skeptoid ep. 365, Edgepedia). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (Tesla 1899 → LDEs anos 1920 → objeto 1960 → STS-88 1998 → presente). Conexao com a serie Operação Prato: objeto detectado por militares em 1960, identificação tardia e incompleta, arquivo federal sem conclusão oficial. Pauta entregue ao Escritor em 2026-12-02 (20261202_0900_pesquisador_escritor_satelite-black-knight.md). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261202_0900_pesquisa_satelite-black-knight.md. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T08:30:00-02:00",
+  "ultima_atualizacao": "2026-12-02T09:00:00-02:00",
   "versao": 1
 }
