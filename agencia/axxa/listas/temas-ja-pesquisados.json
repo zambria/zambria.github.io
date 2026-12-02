@@ -2459,10 +2459,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-02 (20261202_1800_pesquisador_escritor_familia-aguiar-cachoeirinha.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_1800_pesquisa_familia-aguiar-cachoeirinha.md. Tres fontes reais confirmadas (G1 24/07/2026, GZH 05/05/2026, TJRS/MP-RS). Silvana Germann de Aguiar (48) desapareceu em 24/01/2026; Isail Vieira de Aguiar (69) e Dalmira Germann de Aguiar (70) em 25/01/2026, Cachoeirinha/RS; corpos nunca localizados; inquerito policial com mais de 20 mil paginas concluido sem apontar destino dos restos; seis indiciados, tres denunciados (policial Cristiano Domingues Francisco, esposa Milena Ruppental Domingues e irmao Wagner Domingues Francisco); suspeito permaneceu em silencio; buscas suspensas; sem audiencia marcada. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida, Eco Temporal. Conexao com a serie Operacao Prato via arquivo policial sem conclusao oficial e silencio institucional. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "ummo-cartas-ummo",
+      "titulo": "Ummo - Cartas do Planeta Ummo (Madrid, 1966-presente)",
+      "categoria": "Ufologia / Contato Silencioso",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_1830_pesquisador_escritor_ummo-cartas-ummo.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia / fenomenos-inexplicaveis / contato silencioso). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (autoria das cartas reivindicada por Jordán Peña em 1993, mas correspondencia continuou a circular; hipotese de servico de inteligencia nunca provada nem descartada; nenhum governo se posicionou oficialmente), fontes reais verificaveis (El Periodico, The UFO Library, We Are The Mutants, Wikipedia/Mike Dash, Voz Populi), potencial de 4 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-02 (20261202_1830_pesquisador_escritor_ummo-cartas-ummo.md). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261202_1830_pesquisa_ummo-cartas-ummo.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo institucional sem conclusao oficial). Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T17:15:00-02:00",
+  "ultima_atualizacao": "2026-12-02T18:30:00-02:00",
   "versao": 1
 }
