@@ -2151,12 +2151,46 @@
       "data_inicio": "2026-12-02",
       "ultima_atualizacao": "2026-12-02",
       "observacao": "Serie nova em conspiracos-historicas. Pauta entregue ao Escritor em 2026-12-02 (20261202_1030_pesquisador_escritor_projeto-stargate-visao-remota.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261202_1030_pesquisa_projeto-stargate-visao-remota.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao. Possivel conexao com a serie mkultra-cia (mesma fonte institucional: CIA e arquivos sigilosos) a ser avaliada pelo Escritor. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    },
+    {
+      "slug": "familia-jamison-oklahoma",
+      "titulo": "Desaparecimento Familia Jamison - Oklahoma 2009",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-12-02",
+      "ultima_atualizacao": "2026-12-02",
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-02 (20261202_1015_pesquisador_escritor_familia-jamison-oklahoma.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_1015_pesquisa_familia-jamison-oklahoma.md. Desaparecimento e mortes nao esclarecidas de tres membros de uma mesma familia em Oklahoma, 2009-2013; causa da morte nunca determinada; arquivo policial aberto. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao. Conexao com casos de desaparecimento nao resolvido ja pesquisados (Sodder, Bennington, Menino da Caixa). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    },
+    {
+      "slug": "rosenheim-poltergeist",
+      "titulo": "Poltergeist de Rosenheim - Escritório de Advocacia sob Ataque, Baviera (1967)",
+      "categoria": "Sobrenatural Documentado",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-12-02",
+      "ultima_atualizacao": "2026-12-02",
+      "fontes_principais": [
+        "Wikipedia - Rosenheim poltergeist claim",
+        "Zeitschrift für Parapsychologie und Grenzgebiete der Psychologie, vol. 11 (1968) - Bender, pp. 104-112; Karger & Zicha, pp. 113-131 (Freiburg University Library)",
+        "Die Zeit - Alexander Adrion, \"Geister oder Nylon?\", 10/04/1970",
+        "Enigma Atlas / Odd Seam - relatos consolidados com fontes primárias"
+      ],
+      "observacao": "Serie nova em sobrenatural-documentado. Pauta entregue ao Escritor em 2026-12-02 (20261202_1100_pesquisador_escritor_rosenheim-poltergeist.md). Relatório bruto em SUGESTÕES DE TEMA / SOBRENATURAL / 20261202_1100_pesquisa_rosenheim-poltergeist.md. Escritório do Dr. Sigmund Adam, Königstraße 13, Rosenheim, Alta Baviera, outono de 1967; distúrbios elétricos e físicos sem causa aparente; medições de Karger e Zicha (Max Planck) em 6-8/12/1967 concluíram energia desconhecida; caso nunca oficialmente fechado. Padroes: Silêncio Oficial, Arquivo Sem Conclusão, Eco Temporal (conexão com Operação Prato). Aguardando escrita do capítulo 1. Não repetir pesquisa."
     }
   ],
   "series_planejadas_proximadas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-02T08:30:00-02:00",
+  "ultima_atualizacao": "2026-12-02T11:00:00-02:00",
   "versao": 1
 }
