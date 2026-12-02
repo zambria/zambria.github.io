@@ -1499,6 +1499,25 @@
       "pauta_entregue": "20261201_2245_pesquisador_escritor_enfield-poltergeist.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / SOBRENATURAL / 20261201_2245_pesquisa_enfield-poltergeist.md",
       "observacao": "Tema novo detectado na varredura de dominios de 01/12/2026 (sobrenatural-documentado). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (fraude vs fenômeno nunca provado), fontes reais verificaveis (Wikipedia, SPR, livro de Playfair 1980, fitas de Willin 2019), potencial de 4 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-01. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal, Testemunha Oficial (policial). Conexao com Operacao Prato via arquivo institucional sem conclusao oficial."
+    },
+    {
+      "slug": "the-watcher-657-boulevard",
+      "titulo": "The Watcher - 657 Boulevard, Westfield",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia - The Watcher of Westfield, New Jersey",
+        "The Cut / New York Magazine - Reeves Wiedeman, 'The Watcher: The True Story of the Haunting of 657 Boulevard', 11/10/2022",
+        "The Cut / New York Magazine - Reeves Wiedeman, 'What We Know About The Watcher Case Four Years Later', 11/10/2022",
+        "TODAY - 'The Watcher Letters: Read The Creepy Messages Sent To Broaddus Family'"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-01",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_2345_pesquisador_escritor_the-watcher-657-boulevard.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_2345_pesquisa_the-watcher-657-boulevard.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / stalker anonimo nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (autor nunca identificado, DNA nao bateu, nenhuma acusacao), fontes reais verificaveis (Wikipedia, The Cut 2018, The Cut 2022, TODAY), potencial de 3 capitulos, tom sombrio intrinseco (ser observado na propria casa, filhos chamados de 'sangue novo', nunca identificado). Pauta entregue ao Escritor em 2026-12-01 (20261201_2345_pesquisador_escritor_the-watcher-657-boulevard.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_2345_pesquisa_the-watcher-657-boulevard.md. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Local Proibido. Conexao com Operacao Prato via arquivo policial sem conclusao oficial e silencio institucional. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1513,6 +1532,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-01T22:45:00-02:00",
+  "ultima_atualizacao": "2026-12-01T23:45:00-02:00",
   "versao": 1
 }
