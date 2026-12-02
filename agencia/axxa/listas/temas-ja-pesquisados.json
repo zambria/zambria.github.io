@@ -1964,6 +1964,21 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (criptozoologia). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (nenhuma evidencia fisica verificada; onda de 1909 impulsionada por jornais e incluiu farsa confessada de Norman Jeffries, mas relatos anteriores e posteriores permanecem sem explicacao oficial), fontes reais verificaveis, potencial de 4 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-02 (20261202_0030_pesquisador_escritor_jersey-devil-pine-barrens.md). Relatorio bruto em SUGESTOES DE TEMA / CRIPTOZOOLOGIA / 20261202_0030_pesquisa_jersey-devil-pine-barrens.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo institucional sem conclusao oficial, silencio sobre o que foi visto nos Pines e farsa usada para encerrar o caso). Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "monstro-florenca",
+      "titulo": "Monstro de Florenca - Serial Killer Nunca Identificado (1968-1985)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_0100_pesquisador_escritor_monstro-florenca.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-02. Serial killer nao identificado ativo na Toscana entre 1968 e 1985. Oito duplos homicidios, 16 vitimas, arma Beretta .22 nunca recuperada, arquivo nao encerrado (ultima investigacao arquivada em 2020, reabertura possivel). Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
