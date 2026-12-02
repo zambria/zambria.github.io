@@ -2429,10 +2429,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-02 (20261202_1400_pesquisador_escritor_maura-murray.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_1400_pesquisa_maura-murray.md. Cinco fontes reais confirmadas (New Hampshire Department of Justice Cold Case Unit, FBI ViCAP Missing Persons, Wikipedia, NH DOJ comunicado de busca 13/07/2022, NH DOJ vigésimo aniversario 08/02/2024). Desaparecimento em 09/02/2004, Route 112 / Wild Ammonoosuc Road, Haverhill, New Hampshire, EUA; veículo trancado e vazio ao chegar a polícia; nunca mais vista. Caso tratado como suspeito / potencial homicídio pela Unidade de Casos Frios de Nova Hampshire. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao. Conexao com a serie Operacao Prato via arquivo estatal sem conclusao oficial e silencio institucional. Nao repetir pesquisa."
+    },
+    {
+      "slug": "forte-itaipu-praia-grande-1957",
+      "titulo": "Caso Forte de Itaipu - Soldados Queimados por OVNI, Praia Grande (SP), 1957",
+      "categoria": "Ufologia Brasileira",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_1715_pesquisador_escritor_caso-forte-itaipu-praia-grande-1957.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios de 02/12/2026 (ufologia brasileira). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido (origem do objeto nunca estabelecida, nenhum inquerito militar aberto, ferimentos sem explicacao oficial), fontes reais verificaveis (Diario do Litoral 2023/2025/2026, The APRO Bulletin set/1959 via Olavo Teixeira Fontes, decisao CMRI gov.br sobre arquivo de OVNIs da FAB), potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-02. Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261202_1715_pesquisa_caso-forte-itaipu-praia-grande-1957.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato e Caso Ubatuba 1957: oficiais queimados, silencio institucional, arquivo nunca concluido). Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T14:00:00-02:00",
+  "ultima_atualizacao": "2026-12-02T17:15:00-02:00",
   "versao": 1
 }
