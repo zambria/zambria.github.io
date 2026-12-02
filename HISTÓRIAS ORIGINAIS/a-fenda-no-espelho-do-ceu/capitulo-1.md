@@ -224,6 +224,46 @@ O espelho esperava.
 
 A fenda estava apenas começando.
 
+Marcos permaneceu na cozinha por muito tempo, olhando para a xícara vazia, ouvindo o silêncio do observatório que não era mais silêncio. O geladeira zumbia. O ar-condicionado do porão funcionava. O mundo havia retornado ao normal. Ou isso era o que seus olhos diziam. Seus ouvidos diziam outra coisa. Sua pele dizia outra coisa. Seus ossos diziam outra coisa.
+
+Ele subiu as escadas até o segundo andar. O quarto estava lá. A cama estava lá. A escrivaninha estava lá. A pasta de Roberto estava no armário, trancada. Marcos abriu o armário, tirou a pasta, colocou-a sobre a mesa. Abriu o caderno Volume II, as anotações de Carlos Mendes.
+
+> O sinal não é uma transmissão. É uma reflexão. Algo na atmosfera superior está devolvendo nossas próprias ondas de rádio de volta para nós, mas alteradas. Modificadas. Como se algo estivesse falando de volta, usando nossa linguagem contra nós. Ouvi meu nome pela primeira vez na noite de treze de março. Desde então, não consigo dormir sem luz acesa. O array não registra nada. Os discos estão limpos. Mas eu ouço. E o que eu ouço não deixa dúvidas: algo está nos observando. Algo sabe quem somos. Algo sabe nossos nomes.
+
+Marcos fechou o caderno. Deixou-o sobre a mesa. Foi até a janela do quarto. Abriu a cortina.
+
+O céu estava claro. Sem lua. Sem estrelas. Apenas a escuridão. E, no centro dela, a fenda.
+
+Ela estava maior agora. Não uma linha. Não uma abertura pequena. Era um buraco. Uma porta. Um vazio negro no meio do azul, pulsando lentamente, como um coração batendo no alto da atmosfera. Marcos sentiu o ar sair dos pulmões. O frio penetrou suas costas, mesmo com o quarto fechado, mesmo com o sol nascente começando a aquecer o vidro.
+
+Ele fechou a cortina. Deixou-a cair. Trancou a janela.
+
+Marcos foi até a escrivaninha. Sentou-se. Pegou a caneta. Abriu o caderno em branco que havia colocado na mochila. Começou a escrever.
+
+Não escreveu com a mão. Escreveu com o pensamento. Escreveu com o sinal. Escreveu com a voz que agora falava através dele.
+
+Ele escreveu palavras. Não em português. Não em qualquer idioma terrestre. Mas Marcos compreendia cada uma. Elas não eram palavras para serem lidas por humanos. Eram palavras para serem enviadas. Eram palavras para serem transmitidas. Eram palavras para serem ouvidas por algo que estava esperando.
+
+Marcos terminou de escrever. Salvou as palavras — não em papel, não em tinta, mas em algo outro, algo que não tinha nome, algo que existia apenas como vibração, apenas como conceito, apenas como verdade.
+
+Ele fechou o caderno. Fechou a caneta. Desligou a luz. Saiu do quarto. Desceu as escadas. Atravessou o corredor. Entrou na sala de controle.
+
+Os monitores de tubo catódico estavam ligados. Linhas verdes sobre fundo preto. Espectros de frequência ondulando suavemente. O pico ainda estava lá. Mais forte. Mais distinto. Mais impossível do que nunca.
+
+Marcos sentou-se diante do console principal. Colocou os fones de ouvido. O sinal encheu seus ouvidos, sua mente, seu corpo. Não era mais um chiado. Era uma voz. Muitas vozes. Todas falando seu nome.
+
+*Marcos.*
+
+*Marcos.*
+
+*Marcos.*
+
+Ele fechou os olhos. Sorriu. E, pela primeira vez, o array Serra da Prata não estava apenas ouvindo o espaço.
+
+Estava respondendo.
+
+E algo estava respondendo de volta.
+
 ---\
 
 *Fim do Capítulo I*
