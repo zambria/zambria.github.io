@@ -2,12 +2,12 @@
   "jobs": [
     {
           "name": "ZAMBRIA-AGENTE-UNIFICADO",
-          "enabled": true,
-          "state": "scheduled",
+          "enabled": false,
+          "state": "paused",
           "schedule": "*/30 * * * *",
           "prompt": "caixa-de-mensagens/prompts/prompt-zambria-unificado.md",
-          "description": "Agente unificado ZAMBRIA - pesquisa, escrita, validação e publicação (PROMPT MESTRE ativo)",
-          "updated_at": "2026-12-02T02:30:00-03:00"
+          "description": "Agente unificado ZAMBRIA - pesquisa, escrita, validacao e publicacao (pausado para ciclo do Pesquisador Autonomo)",
+          "updated_at": "2026-12-02T21:00:00-03:00"
         }
   ],
   "updated_at": "2026-12-02T02:15:00-03:00"
