@@ -1626,6 +1626,26 @@
       "pauta_entregue": "20261202_0530_pesquisador_escritor_voo-varig-967.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_0530_pesquisa_voo-varig-967.md",
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / aviacao comercial). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Desaparecimento em 30/01/1979 apos decolagem de Narita, Tokyo; aeronave, seis tripulantes e carga nunca encontrados; causa oficialmente desconhecida pelo CENIPA. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Nao repetir pesquisa."
+    },
+    {
+      "slug": "pedra-da-gavea",
+      "titulo": "Pedra da Gávea - Inscrição e Rosto",
+      "categoria": "Arqueologia Proibida / Arte Antiga Anomala",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia PT - Interesse arqueológico sobre a Pedra da Gávea (IHGB 1839, Bernardo de Azevedo da Silva Ramos, laudo Ministério da Educação e Saúde anos 1950)",
+        "pedradagavea.rio.br - Pedra da Gávea e Inscrições Fenícias (IPHAN processo 869-T-73, 08/08/1973, Inscrição nº 57; tese USP 2025)",
+        "ipatrimônio.org - Rio de Janeiro – Pedra da Gávea (Livro do Tombo Arqueológico n° 57, 08/08/1973)",
+        "Wikipedia EN - Archaeological interest of Pedra da Gávea (Paul Herrmann, Conquests by Man, erosão/pareidolia)",
+        "Aventuras na História - Pedra da Gávea: Os fenícios realmente estiveram no Brasil? (Peter Lund, 3.000 anos)"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-02",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_1200_pesquisador_escritor_pedra-da-gavea.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261202_1200_pesquisa_pedra-da-gavea.md",
+      "observacao": "Tema novo detectado na varredura de domínios de 02/12/2026 (arqueologia-proibida / arte-antiga-anomala). Não constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuação alta: mistério não resolvido (inscrição não identificada, laudo oficial de erosão sem autor do sulco), fontes oficiais reais (IPHAN, IHGB 1839, Ministério da Educação e Saúde), potencial de 3 capítulos, tom sombrio intrínseco. Pauta entregue ao Escritor em 2026-12-02. Não repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1640,6 +1660,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-02T07:30:00-02:00",
+  "ultima_atualizacao": "2026-12-02T12:00:00-02:00",
   "versao": 1
 }
