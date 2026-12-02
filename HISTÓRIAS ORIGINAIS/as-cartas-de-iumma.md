@@ -90,7 +90,7 @@ Peguei a folha. Estava datilografada, em Courier doze pontos, a mesma fonte. Diz
 
 "Porta aberta. Espelho. Você está do lado de fora."
 
-Não havia assinatura. Não havia data. Havia, no canto inferior direito, uma mancha escura que pareii de olhar depois de um tempo porque comecei a enxergar nela uma forma — não uma nave, não um disco, não um ponto de luz — mas uma janela, vista de fora, com uma figura de costas, olhando para dentro. Minha janela. Meu quarto. Eu de costas.
+Não havia assinatura. Não havia data. Havia, no canto inferior direito, uma mancha escura que parei de olhar depois de um tempo porque comecei a enxergar nela uma forma — não uma nave, não um disco, não um ponto de luz — mas uma janela, vista de fora, com uma figura de costas, olhando para dentro. Minha janela. Meu quarto. Eu de costas.
 
 Esse foi o momento em que entendi que não estava mais sozinho na cabeça.
 
