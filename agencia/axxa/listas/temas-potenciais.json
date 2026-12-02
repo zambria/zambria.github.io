@@ -1588,6 +1588,44 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / sobrenatural documentado). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Score 93/100: misterio nao resolvido (volume de suicídios sem explicacao oficial; corpos nunca recuperados; silenciamento oficial dos numeros apos 2003-2004), fontes reais verificaveis (Japan Times 26/06/2011, National Geographic 23/02/2017, Seattle Times 2018, Wikipedia, EBSCO), potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal, Testemunha Desaparecida. Conexao com a serie Operacao Prato via arquivo estatal sem conclusao oficial e silencio institucional. Pauta entregue ao Escritor em 2026-12-02. Nao repetir pesquisa."
+    },
+    {
+      "slug": "elizabeth-short",
+      "titulo": "Dalia Negra - Caso Elizabeth Short (Los Angeles, 1947)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "FBI.gov - Black Dahlia (caso nao solucionado, assassinato 15/01/1947)",
+        "Wikipedia EN - Black Dahlia (local, corte ao meio, drenagem de sangue, 750 investigadores)",
+        "Dark American History - cronologia (autopsia Frederick Newbarr, carta ao Examiner 24/01/1947, grande juri outubro de 1949)"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-02",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_0730_pesquisador_escritor_dalia-negra-elizabeth-short.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_0730_pesquisa_dalia-negra-elizabeth-short.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / crime nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 98/100: misterio nao resolvido (assassino nunca identificado, local do crime desconhecido, arquivo nunca encerrado), fontes reais verificaveis (FBI.gov, Wikipedia, imprensa da epoca, grande juri de 1949), potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal, Testemunha Desaparecida. Nao repetir pesquisa."
+    },
+    {
+      "slug": "voo-varig-967",
+      "titulo": "Voo Varig 967 - Desaparecimento sobre o Pacifico (1979)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia PT - Voo Varig 967",
+        "G1 - sumicao de 45 anos (16/03/2024)",
+        "Estadao - carga e quadros de Manabu Mabe",
+        "O Antagonista - ultimo contato 20h45",
+        "UOL - coluna Todos a Bordo"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-02",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_0530_pesquisador_escritor_voo-varig-967.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_0530_pesquisa_voo-varig-967.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / aviacao comercial). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Desaparecimento em 30/01/1979 apos decolagem de Narita, Tokyo; aeronave, seis tripulantes e carga nunca encontrados; causa oficialmente desconhecida pelo CENIPA. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1602,6 +1640,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-02T05:00:00-02:00",
+  "ultima_atualizacao": "2026-12-02T07:30:00-02:00",
   "versao": 1
 }
