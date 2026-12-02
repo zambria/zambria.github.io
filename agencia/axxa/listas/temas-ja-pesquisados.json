@@ -2249,10 +2249,40 @@
       "capitulos_planejados": 5,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (ufologia-internacional / fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Lenda agregada a partir de cinco episódios documentados: sinais de rádio de Tesla em Colorado Springs (julho de 1899), ecos de rádio de longa duração na Noruega (anos 1920, analisados por Duncan Lunan em Spaceflight, abril de 1973, com posterior retratacao), objeto escuro detectado pela Marinha dos EUA em 1960 e identificado pelo DoD/Time Magazine (07/03/1960) como restos do Discoverer 8, notícia da Aviation Week (23/08/1954) sobre satélite desconhecido pré-Sputnik, e a fotografia NASA STS088-724-66 da missão STS-88 (11/12/1998, 20:17:04 GMT, 396 km acima do Atlântico Sul) catalogada no Gateway to Astronaut Photography of Earth como \"SPACE DEBRIS\" sem identificação da peça (catálogo 025570, reentrada dias depois; versão do astronauta Jerry Ross: cobertor térmico perdido em EVA). Cinco fontes reais confirmadas (NASA Gateway, Time Magazine 07/03/1960, Spaceflight/BIS via duncanlunan.com, Skeptoid ep. 365, Edgepedia). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (Tesla 1899 → LDEs anos 1920 → objeto 1960 → STS-88 1998 → presente). Conexao com a serie Operação Prato: objeto detectado por militares em 1960, identificação tardia e incompleta, arquivo federal sem conclusão oficial. Pauta entregue ao Escritor em 2026-12-02 (20261202_0900_pesquisador_escritor_satelite-black-knight.md). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261202_0900_pesquisa_satelite-black-knight.md. Nao repetir pesquisa."
+    },
+    {
+      "slug": "cidade-subterranea-derinkuyu",
+      "titulo": "Cidade Subterranea de Derinkuyu, Capadocia (Turquia)",
+      "categoria": "Arqueologia Proibida / Local Proibido",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_0915_pesquisador_escritor_cidade-subterranea-derinkuyu.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (arqueologia-proibida / local-proibido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Cidade subterranea de pelo menos 18 niveis ate aproximadamente 60 m de profundidade, Capadocia, Turquia; redescoberta acidentalmente em 1963 por um morador que derrubou uma parede de sua casa; construtor original e propósito nunca estabelecidos oficialmente; niveis inferiores bloqueados ou inexplorados; alegacao de tunel ligando Derinkuyu a Kaymakli nunca comprovada arqueologicamente. Fontes: UNESCO (Patrimonio Mundial, ref. 357), Ministerio da Cultura e Turismo da Turquia, National Geographic. Pauta entregue ao Escritor em 2026-12-02 (20261202_0915_pesquisador_escritor_cidade-subterranea-derinkuyu.md). Relatorio bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261202_0915_pesquisa_cidade-subterranea-derinkuyu.md. Padroes: Silencio Oficial, Local Proibido, Arquivo Sem Conclusao. Conexao com Operacao Prato via refúgio contra ameaca nunca nomeada e silencio institucional. Nao repetir pesquisa."
+    },
+    {
+      "slug": "foo-fighters-segunda-guerra",
+      "titulo": "Foo Fighters - Luzes Nao Identificadas, Segunda Guerra Mundial (1944-1945)",
+      "categoria": "Ufologia Internacional / Fenomenos Aereos Nao Identificados",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_1000_pesquisador_escritor_foo-fighters-segunda-guerra.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 5,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia-internacional / fenomenos-aereos-nao-identificados). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Entre novembro de 1944 e abril de 1945, tripulações do 415º Esquadrão de Caça Noturno do USAAF relataram luzes nao identificadas sobre o Vale do Reno; nunca apareceram no radar; memorando DDI2 do Air Ministry (13/03/1945) sugeriu foguetes de antiaérea mas admitiu ausencia de explicacao definitiva; o esquadrao contesto. Fontes: Smithsonian Air & Space, NARA RG331 via decur.org, UAPRAD, Anomaly Index, Wikipedia. Pauta entregue ao Escritor em 2026-12-02 (20261202_1000_pesquisador_escritor_foo-fighters-segunda-guerra.md). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261202_1000_pesquisa_foo-fighters-segunda-guerra.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato e Noite dos Discos Voadores). Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T09:00:00-02:00",
+  "ultima_atualizacao": "2026-12-02T10:00:00-02:00",
   "versao": 1
 }
