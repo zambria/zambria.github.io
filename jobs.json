@@ -2,14 +2,12 @@
   "jobs": [
     {
           "name": "ZAMBRIA-AGENTE-UNIFICADO",
-          "enabled": false,
-          "state": "paused",
+          "enabled": true,
+          "state": "scheduled",
           "schedule": "*/30 * * * *",
           "prompt": "caixa-de-mensagens/prompts/prompt-zambria-unificado.md",
-          "description": "Agente unificado ZAMBRIA - pesquisa, escrita, validação e publicação (PAUSADO durante entrega de pauta Linhas de Nazca)",
-          "updated_at": "2026-12-02T02:15:00-03:00",
-          "paused_at": "2026-12-02T02:15:00-03:00",
-          "paused_reason": "Pesquisador entregando pauta Linhas de Nazca e atualizando listas de controle"
+          "description": "Agente unificado ZAMBRIA - pesquisa, escrita, validação e publicação (PROMPT MESTRE ativo)",
+          "updated_at": "2026-12-02T02:30:00-03:00"
         }
   ],
   "updated_at": "2026-12-02T02:15:00-03:00"
