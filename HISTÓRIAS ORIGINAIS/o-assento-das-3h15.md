@@ -34,6 +34,30 @@ Isso não é uma história de fantasma. Não há fantasma. Não há monstro sob 
 
 Comecei a checar os arquivos. Noites anteriores, plantões anteriores. Traga os assentos dos últimos seis meses. Comparei a hora de emissão de cada um com o horário oficial do óbito no hospital. Dezessete casos. Dezessente óbitos. Em todos, o assento tinha sido impresso às 03:15 — ou dentro de dois minutos antes ou depois — antes de qualquer médico assinar a declaração, antes de qualquer família ser avisada, antes de o coração parar. O sistema estava prevendo. Não, não estava prevendo. O sistema estava decidindo.
 
+Fui ao arquivo do fundo. A porta estava trancada com um cadeado de latão verde de oxidação, e a chave ficava em uma caixa de metal na escrivaninha do tabelião, junto com um punhado de canetas secas e um relógio de ponto parado. Abri. O ar que saiu foi pesado, cheiro de mofo e de papel velho, de naftalina e de algo doce que não consegui nomear — caramelo queimado, talvez, ou sangue seco aquecido pelo sol. Doze prateleiras de madeira, do chão ao teto, carregadas de livros de assento encadernados em couro, lombadas rachadas, nomes gravados a ouro que o tempo tinha apagado até ficar quase ilegível. Eu subi na escada de ferro, os degraus rangendo como costelas, e puxei o livro de dois mil e quatorze. O couro farfalhou. O pó subiu em nuvens finas que entraram no meu nariz e na minha garganta, e eu tossi, coberto de cinza cinzenta.
+
+Li página por página. Assentos de nascimento, de casamento, de óbito. Cada linha um nome, cada nome uma vida encerrada ou começada por um carimbo. Até que, no verso da página duzentos e quarenta e um, encontrei a letra do meu antecessor. Não era a letra impressa do sistema. Era a letra dele, à mão, a tinta azul desbotada, escrita em cima do assento de um homem chamado Sebastião Ribeiro, óbito por afogamento no rio Preto em doze de março de dois mil e quatorze, hora: 03:15. O antecessor tinha escrito: "Não pare de digitar. Se parar, piora." Abaixo, em outra cor, vermelha: "Ele já está morto no papel antes de morrer na água."
+
+Fui embora do arquivo com as mãos tremendo e os pulmões cheios de pó. Desci a escada, os degraus rangiam, a chave do cadeado ficou na minha mão, quente de latão. Tratei de devolvê-la, mas a caixa de metal estava fechada, o tabelião não estava, e eu deixei a chave em cima da escrivaninha, ao lado das canetas secas.
+
+No sábado, fui à Fazenda Boa Vista. Queria ver Teodoro Alves com os meus próprios olhos. Queria provar que ele estava vivo, que o assento era um erro, que eu não tinha matado ninguém. A estrada de terra subia uma colina de terra vermelha, o carro soltando poeira que se grudava no para-brisa, o ar-condicionado do carro não funcionando mais, o calor entrando pelas janelas abertas, o cheiro de capim seco e de gado. Quando cheguei, Teodoro estava na varanda, em uma cadeira de balanço de madeira, fumando um cigarro de palha, uma xícara de café na mão. Ele olhou para mim, sorriu, acenou. Tinha a pele rugada como casca de laranja velha, os dedos amarelos de nicotina, o olhar calmo de quem não sabe que já morreu.
+
+— O senhor é do cartório? perguntou.
+
+— Sou o escrivão, Gilberto. Venho falar sobre o assento de óbito.
+
+— Que assento? Minha esposa morreu há dois anos. Eu estou vivo. Está vendo? Estou aqui.
+
+Ele mostrou a mão. A mão tremia um pouco. O café esfriava na xícara.
+
+— O sistema emitiu um assento em nome do senhor. Ontem à noite. Hora 03:15.
+
+— Então o sistema errou, disse ele, e deu uma risada seca. Errou antes. Errou com o inventário da minha mulher. Errou com a luz da fazenda. Erra sempre.
+
+— E se não for erro? Perguntei. E se o sistema não erra?
+
+Teodoro olhou para o horizonte, onde o céu se encontrava com a plantação de milho. Não respondeu. Acendeu outro cigarro. A fumaça subiu, fina, e se perdeu no ar quente. Eu fiquei ali, de pé, sentindo o calor no pescoço, o cheiro de tabaco e de terra molhada, a certeza crescente de que não havia como desfazer o que tinha feito. Voltei para o carro, dirigi de volta à cidade, e às 03:15 da manhã seguinte Teodoro Alves morreu de insuficiência cardíaca na Fazenda Boa Vista. O médico confirmou. O corpo saiu às sete. Eu já tinha o assento arquivado desde terça.
+
 Na sexta-feira à noite, decidi ficar acordado.
 
 Apaguei as luzes da sala da frente. Deixei apenas o brilho azul do monitor e o vermelho do indicador da impressora. Sentei na cadeira de escritório, a mesma de couro sintético rachado que gruda nas costas no verão, e olhei para o relógio de parede. O ponteiro dos minutos caminhava para as três. Meu pulso batia nos ouvidos. Não havia razão para medo. Apenas o trabalho. O trabalho é sempre o mesmo.
@@ -118,7 +142,9 @@ Fiquei esperando.
 
 Não havia acidente. Não havia rodovia. Não havia corpo. Havia apenas o assento, saindo da impressora matricial com aquele cheiro de tinta úmida, comigo assistindo, com o relógio marcando 23:52. Dezessete minutos antes da morte. Ou antes da coisa que a morte vai se tornar.
 
-Eu digitei o segundo. Nome: uma criança, sete anos, sem sobrenome, encontrada no rio. Causa: afogamento. Hora: 03:15. O terceiro. Uma mulher, grávida, encontrada no quarto fundo de uma casa abandonada. Causa: hemorragia. Hora: 03:15. O quarto. Um homem, idoso, em uma cadeira de balanço. Causa: sono. Hora: 03:15.
+Eu digitei o segundo. Nome: uma criança, sete anos, sem sobrenome, encontrada no rio. Causa: afogamento. Hora: 03:15. O terceiro. Uma mulher, grávida, encontrada no quarto fundo de uma casa abandonada. Causa: hemorragia. Hora: 03:15. O quarto. Um homem, idoso, em uma cadeira de balanço. Causa: sono. Hora: 03:15. O quinto. Um cachorro, sem raça definida, atropelado na BR-364. Causa: traumatismo. Hora: 03:15. O sexto. Um nome que não existe, uma combinação de letras que não forma palavra. Causa: indeterminada. Hora: 03:15. O sétimo. Uma pessoa sem documento, deitada nas calçadas da rodoviária. Causa: exposição. Hora: 03:15.
+
+Cada um saía da impressora. Cada um eu carimbava. Cada um eu assinava. O relógio do computador não avançava para além das 03:14. O relógio de parede, que eu havia adiantado três minutos, marcava 03:12 quando a noite acabou e o dia começou, e eu ainda estava lá, digitando, o uísque ainda fechado, as costas doendo na cadeira rachada, o gosto de cobre cada vez mais forte na boca, como se eu tivesse engolido uma moeda velha. As teclas do teclado estavam grudentas de suor. A tela do monitor deixava um rastro azul refletido nos meus óculos. Eu não piscava. Não havia necessidade de piscar. O cheiro de fita entintada tinha se misturado ao de mofo do arquivo, e eu sentia os dois no fundo da garganta, um atrás do outro, como se o cartório estivesse transbordando para dentro de mim.
 
 Cada um saía da impressora. Cada um eu carimbava. Cada um eu assinava. O relógio do computador não avançava para além das 03:14. O relógio de parede, que eu havia adiantado três minutos, marcava 03:12 quando a noite acabou e o dia começou, e eu ainda estava lá, digitando, o uísque ainda fechado, as costas doendo na cadeira rachada, o gosto de cobre cada vez mais forte na boca, como se eu tivesse engolido uma moeda velha.
 

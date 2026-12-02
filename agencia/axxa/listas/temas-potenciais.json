@@ -1684,6 +1684,28 @@
       "pauta_entregue": "20261202_1800_pesquisador_escritor_familia-aguiar-cachoeirinha.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_1800_pesquisa_familia-aguiar-cachoeirinha.md",
       "observacao": "Tema novo detectado na varredura de dominios de 02/12/2026 (fenomenos-inexplicaveis / crime nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: mistério nao resolvido (corpos nunca localizados, busca suspensa pela Policia Civil, inquerito de mais de 20 mil paginas sem destino dos corpos), fontes reais verificaveis (G1, GZH, TJRS/MP-RS), potencial de 3 capitulos, tom sombrio intrinseco (familia inteira apagada, ocultacao de cadaver, luto impossivel), nao reaproveitado. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida, Eco Temporal. Conexao com a serie Operacao Prato via arquivo policial sem conclusao oficial e silencio institucional. Pauta entregue ao Escritor em 2026-12-02. Nao repetir pesquisa."
+    },
+    {
+      "slug": "vampiro-highgate",
+      "titulo": "Vampiro do Cemiterio de Highgate - Londres (1969-1970)",
+      "categoria": "Sobrenatural Documentado",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia - Highgate Vampire (eventos 1969-1970, Farrant, Manchester)",
+        "Bill Ellis, Folklore 104 (1993) - The Highgate Cemetery Vampire Hunt",
+        "Hampstead & Highgate Express, 06/02/1970 - carta de Farrant",
+        "Seán Manchester - The Highgate Vampire (1985)",
+        "David Farrant - Beyond the Highgate Vampire (1991)",
+        "The Times, 18/07/1974 - condenação de Farrant",
+        "Vice, 05/02/2020 - The Decades-Long Rivalry of London's Two Vampire Hunters"
+      ],
+      "capitulos_estimados": 5,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-02",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_2015_pesquisador_escritor_vampiro-highgate.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / SOBRENATURAL / 20261202_2015_pesquisa_vampiro-highgate.md",
+      "observacao": "Tema novo detectado na varredura de dominios de 02/12/2026 (sobrenatural-documentado). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao estimada 95/100: misterio nao resolvido, fontes reais verificaveis, potencial de 5 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-02. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusão, Eco Temporal (conexao com Operacao Prato). Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
