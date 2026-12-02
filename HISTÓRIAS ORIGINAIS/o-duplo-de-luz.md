@@ -8,9 +8,11 @@
 
 Ivo Marins não lembrava quando havia decidido que o arquivo era mais importante que o mundo de fora. Tinha quarenta e dois anos, morava sozinho num apartamento de um quarto em Santo Inácio — cidade de interior que aparece nos mapas como um ponto entre duas rodovias — e trabalhava como arquivista voluntário no Museu do Insólito, uma sala térrea de paredes amareladas onde caixas de papelão guardavam fichas de avistamento, recortes de jornal, negativos em papel sulfite e fitas cassete sem rótulo.
 
+As paredes amareladas eram amareladas pelo tempo e pela fumaça de cigarros que ninguém fumava mais ali. O arquivo ocupava um cômodo que, anos atrás, tivera uma função diferente — ninguém lembrava qual — e mantinha o cheiro daquela função: algo entre porão e sala de espera.
+
 O cheiro era a primeira coisa que se notava: papel velho, toner aquecido, poeira de gesso, e por baixo de tudo um cheiro leve de mofo que nunca saía dos cantos. Ivo gostava desse cheiro. Significava que nada ali havia sido lido recentemente.
 
-Sua rotina começava às oito da manhã. Abria a persiana de metal com a chave de fenda — a fechadura travava, exigia uma pancada de ombro —, ligava o scanner, preparava a mesa de luz. As fichas chegavam em pacotes amarrados com barbante: nome do testemunho, data, hora, município, descritivo, desenho à caneta esferográfica. Ivo as escaneava uma a uma, nomeava os arquivos com o código da ficha, guardava o original numa caixa de arquivo morto.
+Sua rotina começava às oito da manhã. Abria a persiana de metal com a chave de fenda — a fechadura travava, exigia uma pancada de ombro —, ligava o scanner, preparava a mesa de luz. As fichas chegavam em pacotes amarrados com barbante: nome do testemunho, data, hora, município, descritivo, desenho à caneta esferográfica. Ivo as escaneava uma a uma, nomeava os arquivos com o código da ficha, guardava o original numa caixa de arquivo morto. O scanner emitia um barulho de grilo mecânico quando a barra de luz passava sobre o papel; Ivo acompanhava o movimento com os olhos, como se estivesse esperando que a imagem, no momento de ser copiada, mudasse alguma coisa.
 
 Ficha 012. Ficha 019. Ficha 031.
 
@@ -58,7 +60,9 @@ Ivo conhecia aquela cicatriz. Não do próprio rosto — ele não tinha cicatriz
 
 Procurou na gaveta de documentos pessoais. Carteira de identidade, CPF, título de eleitor, certidão de nascimento. A foto do RG: Ivo aos trinta e sete anos, cabelo escuro, camisa branca, fundo cinza. Nada de cicatriz.
 
-Guardou a Ficha 414 na gaveta de aço, trancada. Levou a chave para casa no bolso do casaco.
+Tirou do fundo da gaveta um envelope amarelado com fotografias antigas: ele aos oito anos, de calção, na frente da estação de Santo Inácio; o pai ao lado, de bigode, segurando uma lanterna. Ivo passou o dedo sobre o próprio rosto na fotografia. A testa, o nariz, a sobrancelha esquerda — nada de cicatriz. O pai, na foto, olhava para cima, em direção a algo que a câmera não tinha registrado.
+
+Guardou a Ficha 414 na gaveta de aço, trancada. Levou a chave para casa no bolso do casaco. Caminhou de volta para a rua com o passo pesado, o metal da chave pressionando a coxa a cada passo.
 
 Na terça-feira seguinte, às 3h17 da manhã, Ivo acordou com o som da fechadura girando.
 
@@ -74,7 +78,7 @@ Não ligou a luz. Não saiu do quarto. Às 4h12, adormeceu novamente, ou desmaio
 
 Na quarta-feira, Ivo comprou uma câmera velha numa loja de usados no centro. Analógica, filme 35 mm, flash externo. Não confiava em digitais: arquivos podiam ser alterados, sombras podiam ser apagadas. O negativo era testemunha. O negativo não mentia.
 
-Instalou a câmera no quarto, em cima da cômoda, apontada para a cama e para a porta. Carregou um filme novo. Apertou o disparador antes de dormir: uma foto do quarto vazio, para marcar o ponto zero.
+Instalou a câmera no quarto, em cima da cômoda, apontada para a cama e para a porta. Carregou um filme novo. Apertou o disparador antes de dormir: uma foto do quarto vazio, para marcar o ponto zero. O filme rolou no mecanismo com um estalo seco, como um osso quebrando.
 
 Deixou o celular fora do quarto. Tirava o relógio. Deixava a chave da gaveta de aço em cima da mesinha de cabeceira.
 
@@ -84,9 +88,9 @@ Não havia som. Não havia luz. O quarto estava escuro, exceto pelo display do r
 
 Levantou. Frio no chão de cerâmica. Caminhou até a cômoda. A câmera estava lá. O filme havia avançado três quadros. Três fotos tiradas durante a noite. Ele não as tirara.
 
-Não revelou imediatamente. Esperou até sexta, quando a loja abria. Enquanto isso, verificou seus sapatos. Na sola do sapato esquerdo, terra seca, escura, com cheiro de folha em decomposição. Terra de um lugar onde não estivera. Seu apartamento tinha piso de cerâmica e carpete no quarto. Não havia terra em nenhum canto.
+Não revelou imediatamente. Esperou até sexta, quando a loja abria. Enquanto isso, verificou seus sapatos. Na sola do sapato esquerdo, terra seca, escura, com cheiro de folha em decomposição. Terra de um lugar onde não estivera. Ele cheirou o sapato: terra de milharal, poeira de estrada, algo doce e podre que não lembrava de lugar nenhum de Santo Inácio. Seu apartamento tinha piso de cerâmica e carpete no quarto. Não havia terra em nenhum canto.
 
-Na sexta-feira, o revelado veio em três impressões 10x15 e um envelope de negativos.
+Na sexta-feira, o revelado veio em três impressões 10x15 e um envelope de negativos. Ivo segurou os negativos contra a luz da lâmpada de cozinha. Cada quadro era um espelho escuro do quarto, da cama, da porta. Não havia nada neles que não estivesse ali quando ele se deitou — exceto os três quadros avançados, exceto a terra, exceto a folha seca no tornozelo esquerdo de um homem que não existia.
 
 Foto 1: o quarto vazio, ponto zero. Cômoda, cama, porta fechada. Nada anômalo.
 
@@ -102,11 +106,15 @@ Ivo colocou as fotos sobre a mesa. Foi ao banheiro. Olhou no espelho. O rosto qu
 
 Ivo retirou a mão do espelho. A reflexão segurou o lugar por um segundo a mais.
 
+Ele ficou olhando para o próprio rosto no vidro, esperando que a respiração voltasse a coincidir. Não coincidiu. A reflexão respirava devagar, sozinha, enquanto o ar não entrava nem saía de seus pulmões. Ivo saiu do banheiro sem apagar a luz.
+
 ---
 
 ## IV
 
 No sábado, Ivo pegou o ônibus para Barra do Manso. Sete horas de viagem, estrada de terra nos últimos oitenta quilômetros. Levou a Ficha 414 na pasta de couro, o negativo da foto 2 no bolso da camisa.
+
+O ônibus era velho, os bancos de vinil rachados, o ar-condicionado ligado o tempo todo no frio exagerado. Ivo fechou o casaco. Do lado de fora, a paisagem passava — plantações de eucalipto, gado branco pastando, cidades de uma rua só com igrejas de fachada descascada. A cada parada, alguém subia com uma sacola de plástico, cheirava a leite coalhado e a terra molhada. Ivo olhava para o próprio reflexo na janela: um homem escuro, cansado, com o olhar fixo em algo fora do vidro.
 
 Barra do Manso era uma cidade de rua única, casas com telhas vermelhas, poeira branca no ar. Não havia sinal de celular. No mercado, Ivo perguntou por Antônio Ribeiro, lavrador. Um homem idoso atrás do balcão olhou para ele e disse:
 
@@ -134,7 +142,7 @@ Abrindo os olhos, viu que alguém havia deixado algo na cerca: um caderno de cap
 14/11/2003 — homem na janela de um apartamento
 08/06/2010 — homem parado na porta de um quarto
 
-Datas que se aproximavam do presente. Locais que ele não conhecia. E o último desenho: um homem parado na porta de um quarto — o quarto dele, com a cômoda, a câmera, a porta aberta para o corredor sem fim.
+Datas que se aproximavam do presente. Locais que ele não conhecia. Ele passou as páginas do caderno devagar, sentindo o papel grudar nos dedos pela umidade. Não havia mais nada escrito além daquelas cinco datas e daqueles cinco desenhos. O caderno parava no último desenho: o homem parado na porta de um quarto. E o último desenho: um homem parado na porta de um quarto — o quarto dele, com a cômoda, a câmera, a porta aberta para o corredor sem fim.
 
 Ivo fechou o caderno. Ouviu um passo atrás de si. Virou-se.
 
@@ -146,15 +154,17 @@ ELE NÃO VIAJA. ELE É VISTO.
 
 Ivo guardou o caderno na pasta. Não voltou para o ônibus imediatamente. Caminhou até a ponte, olhou para o rio baixo, sujo, lento. Pensou em voltar para Santo Inácio, trancar o arquivo, nunca mais olhar uma ficha. Pensou em ligar para a polícia.
 
-Não ligou. Não voltou ao ônibus naquele dia. Caminhou de volta para a cidade, pés doendo, terra nos sapatos, e alugou um quarto na pensão da esquina. Não tirava os olhos da porta.
+Não ligou. Não voltou ao ônibus naquele dia. Caminhou de volta para a cidade, pés doendo, terra nos sapatos, e alugou um quarto na pensão da esquina. Não tirava os olhos da porta. No quarto da pensão, a Ficha 414 ficava sobre o travesseiro, o desenho virado para cima, a figura apontando para o teto.
 
 ---
 
 ## V
 
-No domingo, Ivo retornou a Santo Inácio. O apartamento estava como deixara — ou assim parecia. A câmera em cima da cômoda. A chave da gaveta de aço sobre a mesinha. O relógio de pulso no criado-mudo, parado às 3:17.
+No domingo, Ivo retornou a Santo Inácio. O apartamento estava como deixara — ou assim parecia. A câmera em cima da cômoda. A chave da gaveta de aço sobre a mesinha. O relógio de pulso no criado-mudo, parado às 3:17. O tempo parara para ele, mas não para o que estava no apartamento.
 
 Ivo parou na porta do banheiro. Dois escovões de dente no copo.
+
+O copo era de vidro grosso, o mesmo que usara há anos. O escovão branco tinha as cerdas amassadas de uso, como se alguém escovasse os dentes com força. Ivo não escovava os dentes com força.
 
 Seu escovão, cerdas amarelas, cabo de plástico azul. E outro: cerdas brancas, cabo branco, levemente usado, úmido.
 
@@ -164,7 +174,7 @@ Ele foi à cozinha. Duas xícaras na pia. Uma com resíduos de café, outra com 
 
 Ele abriu a gaveta de documentos. Passaporte, RG, certidão de nascimento, contracheques. Tudo no lugar. Exceto: sobre a mesa de jantar, uma segunda carteira de identidade, idêntica à dele — mesma foto, mesmo nome, mesmo número de CPF — mas com a data de emissão diferente. A dele: 2019. A da mesa: 2026. Três meses atrás. E no campo "filiação", o nome da mãe estava escrito com um erro de digitação — "Maria da Glória" em vez de "Maria da Glória e Silva" — um erro que Ivo nunca cometera porque nunca preenchera aquele formulário.
 
-Ivo pegou a segunda identidade. O papel era igual. A laminação, igual. A foto, igual. Ele olhou para a própria foto na carteira do bolso. Mesmo homem. Mesmo olhar.
+Ivo pegou a segunda identidade. O papel era igual. A laminação, igual. A foto, igual. Ele olhou para a própria foto na carteira do bolso. Mesmo homem. Mesmo olhar. Guardou a segunda identidade no bolso, sobre a primeira. Agora tinha duas carteiras, dois nomes, dois rostos iguais.
 
 Foi ao espelho do quarto. Ficou parado. A respiração lenta. Espiou a própria imagem.
 
@@ -178,7 +188,7 @@ A postura do desenho da Ficha 414.
 
 Ivo deu um passo para trás. A reflexão não recuou. Ficou no lugar, olhando para o espaço onde Ivo estivera.
 
-Ele saiu do quarto. Fechou a porta. Do outro lado da porta, ouviu o espelho quebrar? Não. Ouviu o som de passos dentro do banheiro. Pisos de cerâmica. Algo andando devagar, descalço, dentro do banheiro sem ninguém.
+Ele saiu do quarto. Fechou a porta. Girou a chave duas vezes. Do outro lado da porta, ouviu o espelho quebrar? Não. Ouviu o som de passos dentro do banheiro. Pisos de cerâmica. Algo andando devagar, descalço, dentro do banheiro sem ninguém.
 
 Ivo desceu as escadas do prédio. Saiu na rua. O sol estava baixo, laranja, ofuscante. Caminhou até o museu. O arquivo estava fechado, mas a porta de serviço não trancara direito — ele mesmo deixara aberta na sexta, na pressa de sair.
 
@@ -214,7 +224,9 @@ Ivo aproximou-se da gaveta. Aberta. Vazia. As fichas sumiram novamente — todas
 
 A impressora, no canto, ligou sozinha. O barulho do mecanismo, o papel saindo, quente. Uma folha. Depois outra. Depois dez.
 
-Ivo pegou as folhas. Todas eram fichas. Todas com seu nome: Ivo Marins, 42 anos. Datas que vinham: 16 de novembro, 23 de novembro, 5 de dezembro. Horários: sempre 3h17. Descritivos variados: "Luz sobre o armário. Uma pessoa dormindo na cama. Não acordou quando chamada." "Luz na rua, abaixo do prédio. Uma pessoa entrando no prédio. Não usou a chave." "Luz no espelho. Uma pessoa saindo do espelho. Não havia ninguém dentro."
+Ivo pegou as folhas. Todas eram fichas. Todas com seu nome: Ivo Marins, 42 anos. Datas que vinham: 16 de novembro, 23 de novembro, 5 de dezembro. Horários: sempre 3h17. Descritivos variados: "Luz sobre o armário. Uma pessoa dormindo na cama. Não acordou quando chamada." "Luz na rua, abaixo do prédio. Uma pessoa entrando no prédio. Não usou a chave." "Luz no espelho. Uma pessoa saindo do espelho. Não havia ninguém dentro." "Luz na mesa. Uma pessoa escrevendo. Não parou de escrever."
+
+Ivo passou o dedo sobre as impressões. O papel estava quente, como se tivesse saído recentemente de uma impressora que ninguém havia ligado.
 
 A última ficha não tinha data. Tinha apenas:
 
@@ -224,19 +236,21 @@ Ivo olhou para o saco de lixo na mão. O martelo. O isqueiro.
 
 Não destruiu nada. Deixou o saco cair no chão. O martelo rolou, bateu na perna da mesa, fez um barulho seco.
 
-Ele se sentou na cadeira de plástico frente ao scanner. A cadeira estalou. O arquivo estava completo. Não havia mais nada para escanear, porque o arquivo não guardava o passado — guardava o futuro, e o futuro já havia sido escrito em duplicata.
+Ele se sentou na cadeira de plástico frente ao scanner. A cadeira estalou sob seu peso, como se já conhecesse a forma de quem nela se sentaria em seguida. O arquivo estava completo. Não havia mais nada para escanear, porque o arquivo não guardava o passado — guardava o futuro, e o futuro já havia sido escrito em duplicata.
 
 Ele fechou os olhos. Ouviu o som da impressora terminando o último papel. Ouviu, vindo de algum lugar atrás de si, o som de passos descalços no piso de cerâmica. Não se virou.
 
-Sabeia quem estava lá.
+Sabia quem estava lá.
 
-Sabeia que não poderia impedi-lo.
+Sabia que não poderia impedi-lo.
 
-Sabeia que, quando se virasse, veria a si mesmo — ou veria o vazio onde ele estivera, e entenderia, tarde demais, que a luz não viera do espaço para levá-lo. Ela viera para copiá-lo. E a cópia já estava lendo as fichas, escrevendo as próximas, esperando o momento certo para se sentar na cadeira de plástico, aguardar o próximo original.
+Sabia que, quando se virasse, veria a si mesmo — ou veria o vazio onde ele estivera, e entenderia, tarde demais, que a luz não viera do espaço para levá-lo. Ela viera para copiá-lo. E a cópia já estava lendo as fichas, escrevendo as próximas, esperando o momento certo para se sentar na cadeira de plástico, aguardar o próximo original.
 
 Ivo abriu os olhos. Não estava sozinho no arquivo.
 
 Não havia ninguém. Mas havia a presença. O peso no ar. A segunda respiração, ligeiramente fora de sincronia com a dele.
+
+Ele tentou segurar a respiração. A outra respiração continuou. O cheiro de toner impregnava suas roupas, seus cabelos, as páginas que segurara.
 
 Ele se levantou. Caminhou até a porta. Na fechadura, a chave estava do lado de dentro. Ele a girou. Trancou. Deixou a chave na fechadura.
 
@@ -286,7 +300,7 @@ Não imediatamente. Não na primeira vez. Mas eventualmente.
 
 E quando a luz descesse, quando a respiração saísse de sincronia, quando a identidade na gaveta fosse a segunda e não a primeira, essa pessoa entenderia — tarde demais — que o contato de quinta fase não era uma visita do espaço. Era uma cópia. Era o arquivo lendo você, copiando você, arquivando você. Era você assinando a própria ficha sem saber que estava escolhendo ser apagado.
 
-E quando a luz se apagasse, e o escuro permanecesse, essa pessoa — ou o que restasse dela — sentaria na cadeira de plástico, colocaria a chave na fechadura, trancaria a porta de dentro, e esperaria.
+E quando a luz se apagasse, e o escuro permanecesse, essa pessoa — ou o que restasse dela — sentaria na cadeira de plástico, colocaria a chave na fechadura, trancaria a porta de dentro, e esperaria. Não haveria diferença entre esperar e ser esperado. Não haveria diferença entre ler a ficha e assiná-la.
 
 Esperaria a próxima ficha.
 
@@ -294,7 +308,13 @@ Esperaria a próxima noite.
 
 Esperaria o próximo original.
 
-Porque o arquivo nunca termina. Ele apenas recomeça, com um novo corpo, um novo nome, uma nova memória para ser reescrita.
+Porque o arquivo nunca termina. Ele apenas recomeça, com um novo corpo, um novo nome, uma nova memória para ser reescrita. Cada ficha é um convite. Cada convite, uma cópia. Cada cópia, um original que já não sabe que foi apagado.
+
+O cadeado da gaveta, de fora, ainda estava trancado.
+
+A cadeira de plástico, vazia, esperava. Sobre a mesa de luz, a folha em branco ainda tinha a ponta da caneta úmida, como se alguém tivesse acabado de se levantar. Era a mesma cadeira dos desenhos de Barra do Manso. A mesma cadeira da foto 3, se é que aquela foto alguma vez existiu.
+
+O scanner continuava ligado. O grilo mecânico ainda varria a folha em branco, como se esperasse que algo aparecesse nela.
 
 O céu, acima de Santo Inácio, está sempre observando.
 
