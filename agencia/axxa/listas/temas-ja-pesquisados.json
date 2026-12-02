@@ -2129,10 +2129,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / ufologia internacional). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pulso de radio de 30 janskys, menos de 5 ms, registrado pelo radiotelescopio de Parkes em 24/07/2001 (dados de arquivo) e redescoberto por Duncan Lorimer e David Narkevic em 2007; publicado na Science em 27/09/2007 (doi:10.1126/science.1147532, arXiv:0709.4301). Origem extragalactica, fenomeno inteiramente novo. FRB 121102 (Arecibo 2012) repete-se; repetidores excluem cenarios catastroficos. Hipotese de origem artificial de Loeb e Lingam (Harvard CfA, 03/09/2017, ApJ Letters) nunca confirmada nem descartada. Fontes: Lorimer et al. Science 2007; CfA comunicado 03/09/2017; CHIME/FRB. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: sinal nao identificado, arquivo institucional sem conclusao oficial). Pauta entregue ao Escritor em 2026-12-02. Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_0430_pesquisa_sinal-radio-rapido-lorimer.md. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "baleia-52-hertz",
+      "titulo": "Baleia de 52 Hertz - O Chamado Sem Resposta",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_0445_pesquisador_escritor_baleia-52-hertz.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (especie nunca identificada, nunca avistada, chamada sem resposta), fontes reais verificaveis (WHOI, NYT/Revkin 21/12/2004, DTIC ADA429410, Deep-Sea Research I 2004), potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial (rede SOSUS classificada por décadas), Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo militar sem conclusao oficial e silencio institucional). Pauta entregue ao Escritor em 2026-12-02 (20261202_0445_pesquisador_escritor_baleia-52-hertz.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_0445_pesquisa_baleia-52-hertz.md. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T04:15:00-02:00",
+  "ultima_atualizacao": "2026-12-02T04:45:00-02:00",
   "versao": 1
 }
