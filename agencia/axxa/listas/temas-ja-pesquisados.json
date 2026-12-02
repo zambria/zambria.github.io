@@ -2074,15 +2074,15 @@
       "slug": "kokomo-hum",
       "titulo": "Kokomo Hum - O Zumbido Sem Origem, Indiana, EUA (1999-presente)",
       "categoria": "Fenomenos Inexplicaveis",
-      "capitulos_publicados": 0,
-      "ultimo_capitulo": null,
-      "data_ultima_publicacao": null,
-      "status": "aguardando_escritor",
+      "capitulos_publicados": 1,
+      "ultimo_capitulo": 1,
+      "data_ultima_publicacao": "2026-12-02",
+      "status": "em_execucao",
       "data_pesquisa": "2026-12-02",
       "pauta_entregue": "20261202_0330_pesquisador_escritor_kokomo-hum.md",
       "escritor_responsavel": "escritor",
       "capitulos_planejados": 3,
-      "capitulos_entregues": 0,
+      "capitulos_entregues": 1,
       "observacao": "Pauta entregue ao Escritor em 2026-12-02 (20261202_0330_pesquisador_escritor_kokomo-hum.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_0330_pesquisa_kokomo-hum.md. Queixas desde final de 1999 em Kokomo, Indiana; zumbido de baixa frequencia ouvido por minoria; estudo municipal de 2003 (Acentech/James P. Cowan) identificou tons de 36 Hz (DaimlerChrysler) e 10 Hz (Haynes International) mas, apos correcoes, o zumbido persistiu; sintomas documentados (dor de cabeça, insônia, sangramento nasal, diarreia, fadiga). Origem nunca estabelecida oficialmente. Fontes: Wikipedia (The Hum), ABC News (2002), NBC News, Vanity Fair, Atlas Obscura, Skeptoid ep.90, Governing. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo municipal sem conclusao oficial e silencio institucional). Nao repetir pesquisa."
     },
     {
@@ -2099,10 +2099,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Seis excursionistas mortos na Siberia em 5/08/1993; unica sobrevivente Valentina Utochenko (17) relatou sangramento de olhos e ouvidos, espuma na boca e convulsoes; autopsia em Ulan-Ude atribuiu hipotermina a cinco e ataque cardíaco a lider Lyudmila Korovina; busca oficial iniciada so em 24/08; teorias de infrasom, agente nervoso (Novichok) e experimento militar nunca confirmadas. Conhecido como o 'Dyatlov da Buriacia'. Pontuacao 98/100. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com passo-dyatlov). Pauta entregue ao Escritor em 2026-12-02 (20261202_0400_pesquisador_escritor_khamar-daban.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_0400_pesquisa_khamar-daban.md. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "austin-yogurt-shop-1991",
+      "titulo": "Austin Yogurt Shop - Quatro Adolescentes Assassinadas (1991)",
+      "categoria": "Fenomenos Inexplicaveis / Crime Nao Resolvido",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_0415_pesquisador_escritor_austin-yogurt-shop-1991.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / crime nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Na noite de 6/12/1991, quatro adolescentes (Amy Ayers 13, Sarah Harbison 15, Jennifer Harbison 17, Eliza Thomas 17) foram encontradas mortas na loja I Can't Believe It's Yogurt!, 2949 West Anderson Lane, Austin, Texas; nuas, amarradas, amordaçadas e tiro na cabeça; local incendiado. Suspeito Robert Eugene Brashers identificado via DNA em 2025, suicida em 1999, nunca julgado; quatro acusados exonerados em 19/02/2026. Fontes: APD (comunicado 29/09/2025), AP News, CBS News, Austin American-Statesman, Wikipedia. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: arquivo policial aberto por decadas, suspeito identificado postumamente, nenhuma condenacao). Pauta entregue ao Escritor em 2026-12-02. Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T04:00:00-02:00",
+  "ultima_atualizacao": "2026-12-02T04:15:00-02:00",
   "versao": 1
 }
