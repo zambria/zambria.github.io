@@ -2213,12 +2213,33 @@
       "data_inicio": "2026-12-02",
       "ultima_atualizacao": "2026-12-02",
       "observacao": "Serie nova em arqueologia-antiga / arte-antiga-anomala. Pauta entregue ao Escritor em 2026-12-02 (20261202_1200_pesquisador_escritor_pedra-da-gavea.md). Relatório bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261202_1200_pesquisa_pedra-da-gavea.md. Monólito de 842 m na Floresta da Tijuca, Rio de Janeiro-RJ, com suposta inscrição fenícia e relevo de rosto humano; laudo do Ministério da Educação e Saúde (anos 1950) atribui os sinais à erosão; IPHAN tombou a pedra em 08/08/1973 (processo 869-T-73) sem reconhecer a escrita. Fontes: Wikipedia PT/EN, pedradagavea.rio.br, ipatrimônio.org, Aventuras na História. Padrões: Silencio Oficial, Arquivo Sem Conclusão, Eco Temporal (conexão com Operação Prato: laudo oficial que encerra o caso sem identificar a origem dos sulcos). Aguardando escrita do capítulo 1. Não repetir pesquisa."
+    },
+    {
+      "slug": "yuba-city-five",
+      "titulo": "Yuba City Five",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-12-02",
+      "ultima_atualizacao": "2026-12-02",
+      "fontes_principales": [
+        "Wikipedia - Yuba County Five",
+        "Washington Post - Cynthia Gorney, 06/07/1978",
+        "Sacramento Bee - cobertura do caso Missing Five",
+        "Anomaly Registry AR-0051 - arquivos xerifes Butte e Yuba",
+        "Charley Project - Gary Dale Mathias"
+      ],
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-02 (20261202_1315_pesquisador_escritor_yuba-city-five.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_1315_pesquisa_yuba-city-five.md. Cinco jovens desaparecidos em 24/02/1978 na Plumas National Forest, California; quatro corpos encontrados em junho de 1978, Weiher em trailer do Servico Florestal com suprimentos intactos; Gary Mathias nunca localizado. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Local Proibido, Eco Temporal (conexao com passo-dyatlov). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
     }
   ],
   "series_planejadas_proximadas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-02T11:00:00-02:00",
+  "ultima_atualizacao": "2026-12-02T13:15:00-02:00",
   "versao": 1
 }
