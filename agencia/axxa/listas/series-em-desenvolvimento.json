@@ -1963,12 +1963,49 @@
       "data_inicio": "2026-12-02",
       "ultima_atualizacao": "2026-12-02",
       "observacao": "Serie nova em arqueologia-proibida. Pauta entregue ao Escritor em 2026-12-02 (20261202_0115_pesquisador_escritor_luzia-lapa-vermelha.md, thread_id pesquisa-luzia-lapa-vermelha-20261202). Relatorio bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261202_0115_pesquisa_luzia-lapa-vermelha.md. Descoberta do fóssil humano mais antigo das Américas em 1975 (Lapa Vermelha, Pedro Leopoldo/MG); incêndio do Museu Nacional em 2/9/2018; recuperação de 80% do crânio em 19/10/2018; teoria de Walter Neves sobre povoamento não mongoloide jamais fechada oficialmente. Cinco fontes reais (Wikipedia, G1, Museu Nacional/UFRJ, Conexão UFRJ, Pesquisa FAPESP). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo estatal sem conclusao oficial e evidencia fisica queimada). Aguardando escrita do capítulo 1. Nao repetir pesquisa."
+    },
+    {
+      "slug": "fenomeno-celestial-nuremberg-1561",
+      "titulo": "Fenomeno Celestial de Nuremberg 1561",
+      "categoria": "Arte Antiga Anomala / Ufologia",
+      "capitulos_planejados": 4,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-02",
+      "ultima_atualizacao": "2026-12-02",
+      "fontes_principais": [
+        "Hans Glaser - Broadside/flugblatt, abril de 1561 (Zentralbibliothek Zurich)",
+        "Wikipedia EN - 1561 celestial phenomenon over Nuremberg",
+        "UAP Codex - Nuremberg 1561 case",
+        "Public Domain Review - Celestial Phenomenon Over Nuremberg"
+      ],
+      "observacao": "Serie nova em arte-antiga-anomala / ufologia. Pauta entregue ao Escritor em 2026-12-02 (20261202_0145_pesquisador_escritor_fenomeno-celestial-nuremberg-1561.md). Relatorio bruto em SUGESTOES DE TEMA / ARTE-ANTIGA-ANOMALA / 20261202_0145_pesquisa_fenomeno-celestial-nuremberg-1561.md. Evento de 14/04/1561 com batalha aerea sobre o sol, objetos caindo fumegantes e lança negra; unico documento sobrevivente (panfleto de Hans Glaser, Zurique); sem explicacao oficial. Padroes: Silencio Oficial, Artefato Anomala, Eco Temporal (conexao com batalha celestial de Basileia 1566). Aguardando escrita do capitulo 1."
+    },
+    {
+      "slug": "linhas-de-nazca",
+      "titulo": "Linhas de Nazca",
+      "categoria": "Arqueologia Proibida",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-02",
+      "ultima_atualizacao": "2026-12-02",
+      "fontes_principais": [
+        "UNESCO - Patrimônio Mundial Ref. 700 (1994)",
+        "BBC News Brasil - geoglifos de Nazca",
+        "Revista Galileu - propósito das linhas de Nazca"
+      ],
+      "observacao": "Serie nova em arqueologia-proibida. Pauta entregue ao Escritor em 2026-12-02 (20261202_0215_pesquisador_escritor_linhas-de-nazca.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA. Geoglifos da cultura Nasca (500 a.C.-500 d.C.) no deserto de Sechura, Peru; propósito nunca definido oficialmente; figuras só compreendidas do alto. Padroes: Silencio Oficial, Artefato Anomala, Eco Temporal (conexao com Operacao Prato via arquivo institucional sem conclusao oficial). Aguardando escrita do capitulo 1."
     }
   ],
   "series_planejadas_proximadas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-02T01:15:00-02:00",
+  "ultima_atualizacao": "2026-12-02T01:45:00-02:00",
   "versao": 1
 }
