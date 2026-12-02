@@ -1934,10 +1934,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / stalker anonimo nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 100/100: misterio nao resolvido (autor nunca identificado, DNA nao bateu, nenhuma acusacao), fontes reais verificaveis (Wikipedia, The Cut 2018, The Cut 2022, TODAY), potencial de 3 capitulos, tom sombrio intrinseco (ser observado na propria casa, filhos chamados de 'sangue novo', nunca identificado). Pauta entregue ao Escritor em 2026-12-01 (20261201_2345_pesquisador_escritor_the-watcher-657-boulevard.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_2345_pesquisa_the-watcher-657-boulevard.md. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Local Proibido. Conexao com Operacao Prato via arquivo policial sem conclusao oficial e silencio institucional. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "jonbenet-ramsey",
+      "titulo": "JonBenet Ramsey - Assassinato nao Resolvido, Boulder, Colorado (1996)",
+      "categoria": "Fenomenos Inexplicaveis / Crime nao Resolvido",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_2305_pesquisador_escritor_jonbenet-ramsey.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / crime nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 98/100: misterio nao resolvido apos 30 anos, fontes oficiais reais (Boulder PD, FBI, CBI, grande jurado do Condado de Boulder, DNA no CODIS), potencial de 4 capitulos, tom sombrio intrinseco (assinato de crianca de 6 anos, nota de resgate escrita em casa, grande jurado votou indiciamento que o DA nao assinou, DNA masculino desconhecido na roupa da vitima, caso segue aberto). Pauta entregue ao Escritor em 2026-12-01 (20261201_2305_pesquisador_escritor_jonbenet-ramsey.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_2305_pesquisa_jonbenet-ramsey.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Menino da Caixa, Somerton Man e Zodiac Killer: arquivo policial sem conclusao oficial, vitima sem justica). Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T23:45:00-02:00",
+  "ultima_atualizacao": "2026-12-01T23:05:00-03:00",
   "versao": 1
 }
