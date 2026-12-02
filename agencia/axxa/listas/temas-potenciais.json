@@ -1646,6 +1646,26 @@
       "pauta_entregue": "20261202_1200_pesquisador_escritor_pedra-da-gavea.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261202_1200_pesquisa_pedra-da-gavea.md",
       "observacao": "Tema novo detectado na varredura de domínios de 02/12/2026 (arqueologia-proibida / arte-antiga-anomala). Não constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuação alta: mistério não resolvido (inscrição não identificada, laudo oficial de erosão sem autor do sulco), fontes oficiais reais (IPHAN, IHGB 1839, Ministério da Educação e Saúde), potencial de 3 capítulos, tom sombrio intrínseco. Pauta entregue ao Escritor em 2026-12-02. Não repetir pesquisa."
+    },
+    {
+      "slug": "priscila-belfort",
+      "titulo": "Priscila Belfort - Desaparecimento nao resolvido (Rio de Janeiro, 2004)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia PT - Desaparecimento de Priscila Belfort",
+        "UOL - 'Onde esta Priscila Belfort? Mae busca filha desaparecida ha quase 20 anos', 24/03/2023",
+        "O Globo - Blog do Acervo, outubro 2024",
+        "Metropoles - 'Relembre o caso de Priscila Belfort, que desapareceu ha 21 anos', 2025",
+        "O Dia - 'Caso Priscila Belfort continua sem solucao', 2024"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-02",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_1545_pesquisador_escritor_priscila-belfort.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_1545_pesquisa_priscila-belfort.md",
+      "observacao": "Tema novo detectado na varredura de dominios de 02/12/2026 (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Priscila Vieira Belfort, 29 anos, desapareceu em 09/01/2004 apos sair do trabalho para almoçar no Centro do Rio de Janeiro; nunca mais vista, nenhum corpo localizado, ninguem preso. Caso arquivado pelo MP e reaberto apos documentario Volta Priscila (Disney+, 25/09/2024). Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com Sodder, Bennington, Yuba City Five, Missing 411, Marco Aurelio). Pauta entregue ao Escritor em 2026-12-02. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
