@@ -1949,10 +1949,25 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / crime nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 98/100: misterio nao resolvido apos 30 anos, fontes oficiais reais (Boulder PD, FBI, CBI, grande jurado do Condado de Boulder, DNA no CODIS), potencial de 4 capitulos, tom sombrio intrinseco (assinato de crianca de 6 anos, nota de resgate escrita em casa, grande jurado votou indiciamento que o DA nao assinou, DNA masculino desconhecido na roupa da vitima, caso segue aberto). Pauta entregue ao Escritor em 2026-12-01 (20261201_2305_pesquisador_escritor_jonbenet-ramsey.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261201_2305_pesquisa_jonbenet-ramsey.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Menino da Caixa, Somerton Man e Zodiac Killer: arquivo policial sem conclusao oficial, vitima sem justica). Nao repetir pesquisa."
+    },
+    {
+      "slug": "jersey-devil-pine-barrens",
+      "titulo": "Jersey Devil - Pine Barrens, Nova Jersey (1909)",
+      "categoria": "Criptozoologia",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_0030_pesquisador_escritor_jersey-devil-pine-barrens.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (criptozoologia). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (nenhuma evidencia fisica verificada; onda de 1909 impulsionada por jornais e incluiu farsa confessada de Norman Jeffries, mas relatos anteriores e posteriores permanecem sem explicacao oficial), fontes reais verificaveis, potencial de 4 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-02 (20261202_0030_pesquisador_escritor_jersey-devil-pine-barrens.md). Relatorio bruto em SUGESTOES DE TEMA / CRIPTOZOOLOGIA / 20261202_0030_pesquisa_jersey-devil-pine-barrens.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo institucional sem conclusao oficial, silencio sobre o que foi visto nos Pines e farsa usada para encerrar o caso). Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-01T23:05:00-03:00",
+  "ultima_atualizacao": "2026-12-02T00:30:00-02:00",
   "versao": 1
 }
