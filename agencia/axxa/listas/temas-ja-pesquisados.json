@@ -2399,10 +2399,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-02 (20261202_1230_pesquisador_escritor_ponto-frio-cmb.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_1230_pesquisa_ponto-frio-cmb.md. Em 2004, o WMAP (NASA) detectou na direcao de Eridanus uma regiao do CMB anormalmente grande e fria (~70 uK abaixo da media, ~10 graus); apenas ~0,2% de ceus simulados a reproduzem. Confirmado pelo Planck/ESA em 2013 como real, nao artefato. Supervazio insuficiente (Mackenzie et al. 2017). Hipotese de colisao com outro universo (Mersini-Houghton) sem confirmacao. Misterio em aberto. Fontes: Cruz et al. 2004 (arXiv:astro-ph/0405341), ESA Planck 21/03/2013, Wikipedia CMB cold spot, Rudnick et al. 2007, Mackenzie et al. 2017. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Conexao com Operacao Prato via arquivo estatal sem conclusao oficial. Tema novo detectado na varredura de dominios de 02/12/2026; nao constava em listas. Nao repetir pesquisa."
+    },
+    {
+      "slug": "cerro-rico-potosi",
+      "titulo": "Cerro Rico de Potosi - A Montanha que Come Homens",
+      "categoria": "Conspiracoes Historicas / Mineração Colonial",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_1345_pesquisador_escritor_cerro-rico-potosi.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (conspiracos-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: mistério nao resolvido (numero real de mortos nunca divulgado; corpos soterrados em desmoronamentos nunca recuperados; COMIBOL/estado se isenta de responsabilidade por acidentes na montanha), fontes reais verificaveis (BBC, Guardian, Rapoport Center/UT Austin, France24/AFP, Mongabay, UNESCO), potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-02. Relatorio bruto em SUGESTÕES DE TEMA / CONPIRACOES / 20261202_1345_pesquisa_cerro-rico-potosi.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal, Local Proibido. Conexao com a serie Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T13:30:00-02:00",
+  "ultima_atualizacao": "2026-12-02T13:45:00-02:00",
   "versao": 1
 }
