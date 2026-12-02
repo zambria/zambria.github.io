@@ -2054,10 +2054,25 @@
       "capitulos_planejados": 5,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios de 02/12/2026 (ufologia-internacional / fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao estimada 95/100: misterio nao resolvido (Blue Book classificou como unknown; explicacao dos passaros nunca codificada; cientista anonimo de Ruppelt nunca revelado; fotos em limbo probatorio), fontes reais verificaveis (Wikipedia, UAP Trail, UAP Globe, UFO Decoder, Projeto Blue Book/NARA), potencial de 5 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-02 (20261202_0230_pesquisador_escritor_luzes-de-lubbock.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261202_0230_pesquisa_luzes-de-lubbock.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo militar sem conclusao oficial, mesmos arquivos Blue Book). Nao repetir pesquisa."
+    },
+    {
+      "slug": "caso-pedro-de-toledo",
+      "titulo": "Caso Pedro de Toledo - Caseiro Carbonizado, Causa Mortis Indeterminada",
+      "categoria": "Ufologia Brasileira",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-01",
+      "pauta_entregue": "20261201_1615_pesquisador_escritor_caso-pedro-de-toledo.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-01 (20261201_1615_pesquisador_escritor_caso-pedro-de-toledo.md, thread_id pesquisa-caso-pedro-de-toledo-20261201). Caseiro José Marlone de Souza, 30 anos, encontrado carbonizado em 22/02/1994 no sítio Vale do Entardecer, Pedro de Toledo/SP, casa de madeira trancada por dentro, sem sinais de arrombamento. Laudos periciais (Rafael Cássio D'Ambrósio e João Carlos de A. Augusto) concluíram por causa mortis indeterminada; inquérito policial arquivado sem conclusão; inexistente certidão de óbito no cartório de Pedro de Toledo; atestado do IML de Praia Grande (23/02/1994) preenchido incorretamente (sexo trocado, nomes ilegíveis); delegado reportou envio do corpo a Campinas, não constado em laudo. OVNIs avistados no litoral sul paulista (Guarujá, Santos, Bertioga, Praia Grande, Mongaguá) no mesmo período. Fontes: Revista UFO (edições 147 e 164, ufo.com.br), livro Estranha Colheita de Carlos Alberto Machado, MMUFO / Arquivo X Brasileiro, inquérito policial / delegado José Augusto Veloso Sampaio. Padrões: Silêncio Oficial, Arquivo Sem Conclusão, Eco Temporal (conexão com Operação Prato). Aguardando escrita. Não repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T02:30:00-02:00",
+  "ultima_atualizacao": "2026-12-02T02:45:00-02:00",
   "versao": 1
 }
