@@ -2219,10 +2219,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-02 (20261202_0530_pesquisador_escritor_voo-varig-967.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_0530_pesquisa_voo-varig-967.md. Voo Varig 967 (PP-VLU) desaparecido em 30/01/1979 apos decolagem de Narita, Tokyo; seis tripulantes, carga e quadros de Manabu Mabe nunca encontrados; causa oficialmente desconhecida pelo CENIPA. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Nao repetir pesquisa."
+    },
+    {
+      "slug": "mkultra-cia",
+      "titulo": "MKUltra - Experimentos Secretos da CIA",
+      "categoria": "Conspiracos Historicas",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_0830_pesquisador_escritor_mkultra-cia-experimentos-secretos.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 5,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (conspiracos-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json como entrada propria (aparece apenas como referencia cruzada na pauta do Projeto Montauk; o MKUltra em si e fato documentado). Pauta entregue ao Escritor em 2026-12-02 (20261202_0830_pesquisador_escritor_mkultra-cia-experimentos-secretos.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261202_0830_pesquisa_mkultra-cia-experimentos-secretos.md. Quatro fontes reais confirmadas (Wikipedia MKUltra, National Security Archive GWU - depoimento de Sidney Gottlieb ao Comite Church em 15/10/1975, The Octopus Files - documentos desclassificados da CIA, Rumor & Record - audiencia do Senado de 1977). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via mesmos documentos AAWSAP/DOW-UAP que contem o estudo sobre Colares, 1977-2003, 514 vitimas, no lote desclassificado de 20/11/2026). Regra de fronteiras: nao usar alegacoes nao comprovadas (Montauk, Bielek, Swerdlow) como prova; citar apenas documentos oficiais, relatorios do Senado e arquivos desclassificados da CIA. Divergencia de datas (obito de Olson: 27 vs 28/11/1953) reportada na pauta em vez de escolhida. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T07:30:00-02:00",
+  "ultima_atualizacao": "2026-12-02T08:30:00-02:00",
   "versao": 1
 }
