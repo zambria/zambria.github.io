@@ -2144,10 +2144,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (especie nunca identificada, nunca avistada, chamada sem resposta), fontes reais verificaveis (WHOI, NYT/Revkin 21/12/2004, DTIC ADA429410, Deep-Sea Research I 2004), potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial (rede SOSUS classificada por décadas), Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo militar sem conclusao oficial e silencio institucional). Pauta entregue ao Escritor em 2026-12-02 (20261202_0445_pesquisador_escritor_baleia-52-hertz.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_0445_pesquisa_baleia-52-hertz.md. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "aokigahara-mar-de-arvores",
+      "titulo": "Aokigahara - Mar de Arvores, Jao",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_0500_pesquisador_escritor_aokigahara-mar-de-arvores.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / sobrenatural documentado). Nao constava em temas-ja-pesquisados.json nem em temas-potencias.json. Score 93/100. Floresta dos suicídios ao pé do Monte Fuji; buscas de corpos desde 1970; 105 corpos em 2003; 108 obitos em 2004 apos os quais as autoridades pararam de divulgar numeros; geologo Azusa Hayano localizou mais de 100 corpos em duas decadas; corpos nunca recuperados; arquivo sem conclusao oficial. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal, Testemunha Desaparecida. Conexao com a serie Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Pauta entregue ao Escritor em 2026-12-02 (20261202_0500_pesquisador_escritor_aokigahara-mar-de-arvores.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_0500_pesquisa_aokigahara-mar-de-arvores.md. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T04:45:00-02:00",
+  "ultima_atualizacao": "2026-12-02T05:00:00-02:00",
   "versao": 1
 }
