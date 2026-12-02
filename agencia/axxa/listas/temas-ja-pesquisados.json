@@ -1979,10 +1979,25 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-02. Serial killer nao identificado ativo na Toscana entre 1968 e 1985. Oito duplos homicidios, 16 vitimas, arma Beretta .22 nunca recuperada, arquivo nao encerrado (ultima investigacao arquivada em 2020, reabertura possivel). Nao repetir pesquisa."
+    },
+    {
+      "slug": "luzia-lapa-vermelha",
+      "titulo": "Luzia - Lapa Vermelha, Lagoa Santa (MG)",
+      "categoria": "Arqueologia Proibida",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_0115_pesquisador_escritor_luzia-lapa-vermelha.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-02 (20261202_0115_pesquisador_escritor_luzia-lapa-vermelha.md, thread_id pesquisa-luzia-lapa-vermelha-20261202). Relatorio bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261202_0115_pesquisa_luzia-lapa-vermelha.md. Descoberta do fóssil humano mais antigo das Américas em 1975 (Lapa Vermelha, Pedro Leopoldo/MG, Annette Laming-Emperaire); incêndio do Museu Nacional em 2/9/2018; recuperação de 80% do crânio anunciada em 19/10/2018 (Kellner e Cláudia Carvalho); teoria de Walter Neves sobre povoamento não mongoloide jamais fechada oficialmente. Cinco fontes reais confirmadas (Wikipedia, G1, Museu Nacional/UFRJ, Conexão UFRJ, Pesquisa FAPESP). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: silencio institucional, arquivo sem conclusão, evidência física queimada). Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T00:30:00-02:00",
+  "ultima_atualizacao": "2026-12-02T01:15:00-02:00",
   "versao": 1
 }
