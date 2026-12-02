@@ -274,16 +274,16 @@
       "slug": "cash-landrum-1980",
       "titulo": "Caso Cash-Landrum - Encontro de 29 de dezembro de 1980, Texas, EUA",
       "categoria": "Ufologia Internacional",
-      "capitulos_publicados": 0,
-      "ultimo_capitulo": null,
-      "data_ultima_publicacao": null,
-      "status": "aguardando_escritor",
+      "capitulos_publicados": 1,
+      "ultimo_capitulo": 1,
+      "data_ultima_publicacao": "2026-12-02",
+      "status": "em_execucao",
       "data_pesquisa": "2026-11-29",
       "pauta_entregue": "20261129_2200_pesquisador_escritor_cash-landrum-1980.md",
       "escritor_responsavel": "escritor",
       "capitulos_planejados": 4,
-      "capitulos_entregues": 0,
-      "observacao": "Pauta entregue ao Escritor em 2026-11-29 (20261129_2200_pesquisador_escritor_cash-landrum-1980.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261129_2200_pesquisa_cash-landrum-1980.md. Cinco fontes reais (NICAP relatorio do caso, Wikipedia, OverClassified registros medicos, UAP Codex entrevista Bergstrom AFB, Weight of Evidence entrevistas e declaracoes militares). Encontro em 29/12/1980 na FM 1485 entre New Caney e Huffman, perto de Dayton, Texas; objeto diamante de fogo seguido por helicopteros CH-47; sintomas graves e internacao de Betty Cash; processo Cash et al. v. United States H-84-348 arquivado em 21/08/1986. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com serie Operacao Prato). Nao repetir pesquisa."
+      "capitulos_entregues": 1,
+      "observacao": "Capitulo 1 entregue pelo Escritor em 2026-12-02 (HISTORIAS ORIGINAIS/cash-landrum/capitulo-1.md, ~31.100 chars, thread_id cash-landrum-cap-1-20261202). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261129_2200_pesquisa_cash-landrum-1980.md. Cinco fontes reais (NICAP relatorio do caso, Wikipedia, OverClassified registros medicos, UAP Codex entrevista Bergstrom AFB, Weight of Evidence entrevistas e declaracoes militares). Encontro em 29/12/1980 na FM 1485 entre New Caney e Huffman, perto de Dayton, Texas; objeto diamante de fogo seguido por helicopteros CH-47; sintomas graves e internacao de Betty Cash; processo Cash et al. v. United States H-84-348 arquivado em 21/08/1986. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal (conexao com serie Operacao Prato). Capitulos 2-4 pendentes. Nao repetir pesquisa."
     },
     {
       "slug": "ariel-school-ruwa",
@@ -2414,10 +2414,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (conspiracos-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: mistério nao resolvido (numero real de mortos nunca divulgado; corpos soterrados em desmoronamentos nunca recuperados; COMIBOL/estado se isenta de responsabilidade por acidentes na montanha), fontes reais verificaveis (BBC, Guardian, Rapoport Center/UT Austin, France24/AFP, Mongabay, UNESCO), potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-02. Relatorio bruto em SUGESTÕES DE TEMA / CONPIRACOES / 20261202_1345_pesquisa_cerro-rico-potosi.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal, Local Proibido. Conexao com a serie Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Nao repetir pesquisa."
+    },
+    {
+      "slug": "maura-murray",
+      "titulo": "Desaparecimento de Maura Murray - Route 112, Haverhill, NH",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_1400_pesquisador_escritor_maura-murray.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-02 (20261202_1400_pesquisador_escritor_maura-murray.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_1400_pesquisa_maura-murray.md. Cinco fontes reais confirmadas (New Hampshire Department of Justice Cold Case Unit, FBI ViCAP Missing Persons, Wikipedia, NH DOJ comunicado de busca 13/07/2022, NH DOJ vigésimo aniversario 08/02/2024). Desaparecimento em 09/02/2004, Route 112 / Wild Ammonoosuc Road, Haverhill, New Hampshire, EUA; veículo trancado e vazio ao chegar a polícia; nunca mais vista. Caso tratado como suspeito / potencial homicídio pela Unidade de Casos Frios de Nova Hampshire. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao. Conexao com a serie Operacao Prato via arquivo estatal sem conclusao oficial e silencio institucional. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T13:45:00-02:00",
+  "ultima_atualizacao": "2026-12-02T14:00:00-02:00",
   "versao": 1
 }

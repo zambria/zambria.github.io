@@ -430,11 +430,11 @@
       "titulo": "Caso Cash-Landrum",
       "categoria": "Ufologia Internacional",
       "capitulos_planejados": 4,
-      "capitulos_publicados": 0,
-      "proximo_capitulo": 1,
+      "capitulos_publicados": 1,
+      "proximo_capitulo": 2,
       "status": "ativa",
       "iniciado_em": "2026-11-29",
-      "ultima_atualizacao": "2026-11-29",
+      "ultima_atualizacao": "2026-12-02",
       "fontes_principais": [
         "NICAP - relatorio do caso Huffman, Texas, 29/12/1980",
         "Wikipedia - Cash-Landrum incident",
@@ -442,7 +442,7 @@
         "UAP Codex - entrevista Bergstrom AFB, 17/08/1981, radiologista Peter Rank",
         "Weight of Evidence - entrevista e declaracoes do exercito e Forca Aerea"
       ],
-      "observacao": "Serie nova em ufologia internacional. Pauta entregue ao Escritor em 2026-11-29 (20261129_2200_pesquisador_escritor_cash-landrum-1980.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261129_2200_pesquisa_cash-landrum-1980.md. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Conexao com serie Operacao Prato (helicopteros militares, objeto nao identificado, silencio institucional). Aguardando escrita do capitulo 1."
+      "observacao": "Serie nova em ufologia internacional. Capitulo 1 entregue pelo Escritor em 2026-12-02 (HISTORIAS ORIGINAIS/cash-landrum/capitulo-1.md, ~31.100 chars, thread_id cash-landrum-cap-1-20261202). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261129_2200_pesquisa_cash-landrum-1980.md. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal. Conexao com serie Operacao Prato (helicopteros militares, objeto nao identificado, silencio institucional). Capitulos 2-4 pendentes. Nao repetir pesquisa."
     },
     {
       "slug": "ariel-school-ruwa",
@@ -2269,12 +2269,24 @@
       "data_inicio": "2026-12-02",
       "ultima_atualizacao": "2026-12-02",
       "observacao": "Serie nova em conspiracos-historicas. Pauta entregue ao Escritor em 2026-12-02 (20261202_1345_pesquisador_escritor_cerro-rico-potosi.md, thread_id pesquisa-cerro-rico-potosi-20261202). Relatorio bruto em SUGESTÕES DE TEMA / CONPIRACOES / 20261202_1345_pesquisa_cerro-rico-potosi.md. Cerro Rico, Potosí, Bolívia: mineração de prata desde 1545, mais de oito milhões de mortos estimados no período colonial, montanha ativa com cooperativas em condições precárias, número real de mortos nunca divulgado, estado se isenta de responsabilidade por acidentes, risco de colapso do cume (UNESCO em Perigo desde 2014). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal, Local Proibido. Conexao com a serie Operacao Prato via silencio institucional. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    },
+    {
+      "slug": "maura-murray",
+      "titulo": "Desaparecimento de Maura Murray",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-02",
+      "ultima_atualizacao": "2026-12-02",
+      "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-02 (20261202_1400_pesquisador_escritor_maura-murray.md, thread_id pesquisa-maura-murray-20261202). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_1400_pesquisa_maura-murray.md. Desaparecimento de Maura Murray em 09/02/2004 na Route 112, Haverhill, New Hampshire, EUA; veículo encontrado vazio pela polícia; nunca mais vista. Caso suspeito, sem corpo nem suspeito, arquivo aberto. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao. Conexao com Operacao Prato. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
     }
   ],
   "series_planejadas_proximadas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-02T13:45:00-02:00",
+  "ultima_atualizacao": "2026-12-02T14:00:00-02:00",
   "versao": 1
 }
