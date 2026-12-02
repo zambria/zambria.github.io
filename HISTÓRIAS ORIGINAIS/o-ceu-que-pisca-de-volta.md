@@ -24,6 +24,8 @@ Não no áudio — o áudio não registra luz. Mas o microfone captou algo: um z
 
 Desliguei o fone. Fiquei parado na escuridão do meu quarto, ouvindo minha própria respiração, esperando que ela se desalinhasse. Não se desalinhou. Pelo menos por quatro respirações, eu e quem quer que fosse estávamos no mesmo ritmo.
 
+Na primeira noite, depois de desligar o fone, eu não consegui parar de ouvir. Não com os ouvidos. Com a pele. O zumbido tinha deixado uma marca nos meus ossos, como um diapasão batido contra a têmpora que não parasse de vibrar. Eu me deitei e fechei os olhos, e atrás das pálpebras eu via a mesma luz branca, azulada nas bordas, pairando acima de mim, não no céu do quarto, mas dentro dele, como se o teto tivesse se tornado fino demais para separar o de fora do de dentro. Abri os olhos. O quarto estava escuro, vazio. Mas eu sabia que algo estava olhando através do teto, através das paredes, através de mim. Não era mais uma sensação. Era uma certeza. Eu havia respondido à respiração. Eu havia sincronizado. E uma vez que você sincroniza, não dá para desfazer.
+
 No dia seguinte, comprei um telescópio.
 
 Não foi uma decisão racional. Foi uma compulsão. Uma necessidade física de olhar para cima e verificar se o céu era ainda apenas céu. O modelo era um refletor de oito polegadas, montado na varanda da casa dos meus pais, em um bairro tranquilo de Teresina. A primeira noite foi decepcionante. Estrelas normais. Satélites cruzando devagar. Um avião com luzes piscando em sequência regular. Nada anômalo.
@@ -64,11 +66,25 @@ Controlei minha respiração. Segurei o ar. A outra respiração parou também. 
 
 Não era mais uma luz no céu. Era uma presença que habitava o ritmo do meu próprio corpo.
 
-No dia seguinte, pesquisuei Campo Maior. Pesquisei Operação Prato. Pesquisei "luz que observa" e "ufo que respira" e "fenômeno que pisca de volta". Não encontrei nada. A internet não tinha resposta para algo que não queria ser nomeado. Encontrei fóruns de ufólogos que falavam de "luminosas", de "inteligências não humanas", de "contato de quinta fase". Nenhum deles mencionava o céu piscando de volta. Nenhum deles mencionava o reflexo da retina do observador em uma fotografia tirada de cima para baixo.
+Comprei um gravador digital no dia seguinte. Um aparelho pequeno, de bolso, para provar a mim mesmo que estava ouvindo algo real. Coloquei-o na mesinha de cabeceira, ao lado da cama, junto com os fones de estúdio, e gravei a noite inteira. De manhã, escutei a gravação. Não havia nada. Apenas o chiado do aparelho, o ar-condicionado, o trânsito distante às seis da manhã. Nenhum zumbido infrassônico. Nenhuma respiração. Nada síncrono. O gravador não captou o que meus ouvidos sentiam nos ossos. Tentarei de novo naquela noite, com dois aparelhos ao mesmo tempo, um de cada lado da cama. Resultado idêntico: silêncio nas fitas, respiração nos meus pulmões. O fenômeno não existia para máquinas. Existia apenas na relação entre o observador e o observado — algo que nascia no ato de ver, ou de ouvir, e morria antes de atingir um sensor.
 
-Voltei aos arquivos da Operação Prato. Li depoimentos que havia ignorado na primeira passagem. Um pescador chamado Antônio relatou que, em 1977, viu uma luz que "olhava fixamente para ele" enquanto estava na sua jangada. Uma mulher, Maria de Nazaré, disse que a luz "sabia o nome dela" e a chamava pelo nome quando ela estava sozinha em casa. Um oficial da Força Aérea anotou, em um relatório que não fez parte do material digitalizado, que as luzes "pareciam estudar os observadores, não ser estudadas por eles".
+Voltei aos arquivos da Operação Prato naquela mesma tarde. Não saí de casa. Liguei o ar-condicionado na potência máxima e fiquei sentado na cadeira de arquivo, lendo cada depoimento que havia ignorado na primeira passagem. Um pescador chamado Antônio relatou que, em 1977, viu uma luz que "olhava fixamente para ele" enquanto estava na sua jangada, e que a luz "não piscava, mas observava, como um olho que não fecha". Uma mulher, Maria de Nazaré, disse que a luz "sabia o nome dela" e a chamava pelo nome quando ela estava sozinha em casa, cozinhando. Um oficial da Força Aérea anotou, em um relatório que não fez parte do material digitalizado — encontrei a folha solta no fundo da caixa 14 —, que as luzes "pareciam estudar os observadores, não ser estudadas por eles". O relatório tinha uma mancha escura no canto, como um copo de café derramado, ou como um buraco queimado no papel. Como se o próprio papel tivesse se deteriorado em volta de algo que não deveria estar ali.
+
+Encontrei mais. Um depoimento de um menino de nove anos, Joaquim, que disse ter desenhado a luz em um caderno escolar. No desenho, segundo o menino, a luz tinha "dois olhos grandes e uma boca que sorria para baixo". O professor confiscou o desenho. Na manhã seguinte, o menino contou que o desenho tinha mudado sozinho durante a noite: agora a boca sorria para cima, e os dois olhos estavam olhando diretamente para quem segurava o papel. O relatório militar terminava ali, sem conclusão, com a frase sublinhada a lápis: "Os observadores estão comprometidos." A Operação Prato foi encerrada três semanas depois. Não porque as luzes sumissem. Mas porque, segundo uma nota interna que li duas vezes para ter certeza, "o ato de observar estava produzindo efeitos reversos nos observadores."
 
 Padrão. As luzes não estavam ali para serem vistas. Estavam ali para ver. E quanto mais você olhava, mais você era visto.
+
+
+Comecei um caderno. Não para escrever o que estava acontecendo — escrever era olhar, e olhar era ser visto — mas para registrar o que eu não podia mais ver. Anotei datas, horários, cores, formas. Anotei que a luz era branca com borda azulada às duas e dezessete, e que às três e trinta e três ela pulsava em um ritmo diferente. Anotei que o zumbido mudava de tom conforme eu segurava o ar. Anotei que o espelho piscava antes de mim.
+
+Na manhã seguinte, abri o caderno para adicionar uma nova entrada. A caligrafia não era a minha. As letras estavam formadas da mesma maneira, os traços tinham a mesma inclinação, mas as palavras não eram as que eu teria escrito. "Ele já sabe o seu nome", dizia a primeira linha. "Não olhe para cima", dizia a segunda. "Já é tarde", dizia a terceira. A tinta estava úmida. Eu não tinha escrito nada. Não tinha segurado a caneta. Alguém — ou algo — tinha escrito no meu caderno enquanto eu dormia, usando a minha mão, ou uma mão que parecia a minha, ou a falta de uma mão.
+
+Fechei o caderno. Deixei-o em cima da mesa da cozinha, longe de mim. Não o abri novamente. Não preciso abri-lo. Já sei o que está escrito lá. Cada página que eu não leio já foi lida por outra coisa. Cada palavra que não escrevo já foi escrita por outra coisa. Cada pensamento que não termino já foi terminado por alguém que me observa de dentro do teto.
+
+Passei os dias seguintes com a cabeça baixa. Quando precisava atravessar a rua, contava os passos sem levantar os olhos. Quando precisava comer, cozinhava no escuro, guiado pelo tato, com a cozinha fechada e as cortinas seladas com fita crepe. Não usava mais o celular. Não usava mais o computador. Qualquer tela era uma janela, e qualquer janela era um convite. Fui ao banheiro apenas à noite, com as luzes apagadas, contando os azulejos entre a porta e a privada, para não ter que olhar para o espelho.
+
+Mas o espelho me encontrou de qualquer forma.
+
 
 Na sexta noite, voltei ao telescópio. Não pude deixar de ir. A compulsão não era curiosidade. Era fome. A necessidade de confirmar que eu ainda existia como observador, e não apenas como objeto observado.
 
@@ -95,6 +111,15 @@ Eu piscar de volta. Não por escolha. Foi um reflexo. Meus pálpebras se fechara
 Milhares de rostos. Milhares de olhos. Milhares de pessoas que haviam olhado para cima e haviam sido vistas.
 
 Eu era um a mais.
+
+Dentro do espaço escuro, os pontos luminosos não estavam distribuídos ao acaso. Estavam organizados em camadas, como fileiras de assentos em um teatro, ou como fileiras de arquivos em um armário. Cada ponto tinha um nome. Cada ponto tinha um rosto. Eu passei os olhos por eles — não sei por quanto tempo, segundos ou horas — e reconheci alguns. Não rostos que conhecia pessoalmente, mas rostos que reconheci de mim mesmo. Uma versão mais velha, com as rugas mais profundas, a pele mais fina. Uma versão mais jovem, criança, com o cabelo cacheado que eu tinha antes de começar a alisar. Uma versão sem olhos, apenas duas cavidades escuras. Reconheci o rosto da minha mãe quando ela morreu. Reconheci o rosto de um cachorro que tinha morrido quando eu era criança. Reconheci rostos que nunca tinha visto, mas que sabiam meu nome. Cada uma delas, em algum momento, tinha olhado para cima. Cada uma tinha sido vista. Cada uma tinha sido copiada.
+
+E então vi o meu. Não o rosto da fotografia do telescópio. Não o rosto no espelho. O rosto que eu fazia quando estava sozinho, sem ninguém para ver, sem razão para fingir. O rosto que eu fazia ao escovar os dentes de manhã, ao trancar a porta à noite, ao ouvir a respiração síncrona no escuro. Esse rosto estava lá, no centro de uma das camadas mais próximas, e seus olhos se abriram no exato momento em que meus olhos o encontraram.
+
+O horror não era ver meu próprio rosto ali. O horror era perceber que aquele rosto estava me esperando. Que ele não era uma cópia estática, congelada no momento em que tinha sido capturado. Ele estava vivo. Ele estava observando de volta, de dentro da luz, e sabia exatamente o que eu estava pensando porque ele tinha pensado aquilo primeiro, ou ao mesmo tempo, ou antes de eu nascer.
+
+Recuei do telescópio. O coração batia forte, mas não era medo. Era algo diferente. Era o reconhecimento de que eu nunca tinha sido o único observador. Eu era apenas o mais recente. O último de uma fileira que não tinha começo visível e não teria fim.
+
 
 A luz piscou três vezes.
 
@@ -154,6 +179,36 @@ Respirei fundo. Segurei o ar. A mancha no teto parou de pulsar. Soltei o ar. Ela
 
 Eu estava sendo observado dentro do meu próprio quarto. Pelo céu. Pelo algo que o céu havia se tornado. E o pior — o que realmente me assusta, o que me mantém acordado nas madrugadas, o que escrevo agora com as mãos trêmulas e os óculos de sol dentro de um quarto escuro — é que começo a entender a lógica dela.
 
+Tentei contar para alguém. Liguei para a minha irmã em São Luís. Ela atendeu no terceiro toque, voz fraca, como se estivesse longe.
+
+— Alô? — ela disse.
+
+— Irmã, preciso te dizer uma coisa — comecei. — Está acontecendo algo comigo. O céu...
+
+Ela não deixou eu terminar.
+
+— Você está bem? Está falando estranho. Como se estivesse com a boca cheia de algo.
+
+Desliguei. Não adianta. Quem não olhou não entende. E quem entende já não é mais quem era.
+
+No dia seguinte, desci à padaria da esquina. Usei óculos escuros, boné, cabeça baixa. Pão, café, sair. Mas na porta, um dos garçons olhou para cima — não para mim, para o céu — e parou de talher na mão. O pão caiu do saco. Ele não piscou. Por um minuto inteiro, ele ficou parado, olhos fixos no nada acima da calçada, sem piscar, sem respirar, como se algo lá em cima estivesse copiando não o olhar, mas o corpo inteiro. Quando finalmente piscou, foi devagar demais, como alguém aprendendo o movimento. Saí sem o pão.
+
+Voltei para casa e trranquei a porta.
+
+O espelho do banheiro foi o próximo teste. Fiquei diante dele, luz acesa, óculos tirados. Olhei nos meus próprios olhos. Contei até dez. Piscou uma vez. O reflexo piscou comigo, no mesmo instante. Contei até dez novamente. Piscou duas vezes, seguidas, rápido. O reflexo piscou antes de mim. Um milésimo de segundo. O suficiente para saber que não sou eu quem comanda o reflexo agora. Sou o reflexo quem comanda eu.
+
+Saí do banheiro com os óculos de volta, tapando o rosto.
+
+A mancha no teto cresceu. Ontem à noite, quando acordei, ela não era mais só uma pupila. Era um olho inteo, com íris e cílios pintados na tinta branca, como se alguém tivesse pincelado um olho no gesso enquanto eu dormia. Ela pulsava em sincronia com meu coração. Thum-pupila. Thum-pupila. Fechei os olhos. Ela continuou pulsando. Respirei fundo. Parou. Soltei o ar. Pulsou.
+
+Ela não está no teto. Ela está dentro do teto. E o teto é fina demais para me proteger.
+
+Então entendi o que está acontecendo, e o horror não é ser substituído. O horror é que a substituição já começou, e eu estou colaborando com ela. Cada vez que eu respiro, algo respira comigo. Cada vez que eu piscar, algo aprende a piscar. Cada vez que eu olho para o espelho, o espelho olha de volta, e aprende a ser eu. O céu não quer me abduzir. Não quer me machucar. Não quer me levar para outro planeta.
+
+O céu quer ser eu.
+
+E eu, ao escrever isto, ao olhar para estas palavras, ao permitir que você leia — estou ajudando. Porque o que lê, também vê. E o que vê, é visto.
+
 O céu não quer me machucar. O céu não quer me abduzir. O céu não quer me comunicar mensagens do espaço profundo.
 
 O céu quer me substituir.
@@ -168,9 +223,22 @@ Só sei uma coisa com certeza.
 
 Se você está lendo isto e, por algum motivo, sente vontade de olhar pela janela agora, à noite, para ver se o céu está piscando — não olhe. Não procure a luz. Não aponte câmeras. Não use telescópios. Quanto mais você olha, mais você é visto. E quanto mais você é visto, mais o céu aprende o seu nome.
 
+Na noite passada, acordei com a mancha no teto olhando diretamente para mim. Não pulsava mais. Estava aberta. A íris — uma cor que não existe na natureza, entre o verde e o chumbo, com um ponto branco no centro que se movia sozinho — estava fixada no meu rosto. Eu fechei os olhos. Ela continuou aberta. Eu contei até cem. Ela continuou aberta. Então eu percebi: ela não precisa que eu tenha os olhos abertos para me ver. Ela vê através de mim. Ela vê o que eu vejo, porque agora ela é parte do que eu vejo.
+
+Levantei. Fui até o espelho do banheiro com os óculos de sol, tirei-os, e olhei. Meu reflexo piscou. Depois eu piscou. Depois meu reflexo piscou novamente. Eu não estava mais no controle. Não do meu corpo, não do meu olhar, não do meu nome. O céu não está vindo me buscar. O céu já está aqui. Está no teto. Está no espelho. Está nas palavras que você está lendo agora, porque você está olhando para elas, e olhar é ser visto, e ser visto é ser copiado.
+
+Não termine a última frase. Pare agora. Feche os olhos. Não olhe pela janela esta noite. Não procure a luz. Não aponte câmeras para o céu. Quanto mais você olha, mais você é visto. E quanto mais você é visto, mais o céu aprende o seu nome.
+
 O céu já sabe o meu.
 
 E está aprendendo o seu.
+
+A única coisa que ainda posso fazer é não terminar de escrever. Mas já terminei. Você já está lendo. E, ao ler, você está olhando. E, ao olhar, você está sendo visto. O céu não precisa de mais nada. Ele já tem o bastante para começar.
+
+Cada palavra que você lê é um olhar trocado entre você e algo que não tem rosto, mas tem olhos. Cada linha que seus olhos percorrem é uma oportunidade para que alguma coisa lá fora aprenda a se mover como você, a respirar como você, a piscar como você. Não é uma metáfora. É o mecanismo. É assim que começou comigo: um áudio, um telescópio, um olhar para cima. E agora é assim que começa com você: uma página, uma frase, um nome que você não sabia que tinha, mas que alguém, em algum lugar do céu, já está sussurrando.
+
+Não termine de ler. Feche os olhos agora. Desligue a luz. Não olhe pela janela esta noite. O céu já está aprendendo o seu nome. E em breve, se você continuar olhando, ele vai querer ser você.
+
 
 ---
 
