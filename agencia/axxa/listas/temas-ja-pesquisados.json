@@ -2489,40 +2489,10 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios de 02/12/2026 (conspiracao historica / crime nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json nem em review/ficcoes/. Pontuacao 100/100: misterio nao resolvido (identidade nunca estabelecida, caso nunca oficialmente encerrado), fontes reais verificaveis (Arquivos Nacionais do Reino Unido MEPO 3/141 e MEPO 3/142, perfil do FBI/NCAVC de 06/07/1988 por SSA John E. Douglas, Britannica/History.com com datas dos cinco assassinatos), potencial de 4 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-02 (20261202_2030_pesquisador_escritor_estripador-de-whitechapel.md, thread_id pesquisa-estripador-de-whitechapel-20261202). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261202_2030_pesquisa_estripador-de-whitechapel.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Conexao com a serie Operacao Prato via arquivo institucional sem conclusao oficial e silencio institucional. Aguardando escrita. Nao repetir pesquisa."
-    },
-    {
-      "slug": "villisca-assassinatos-do-chao",
-      "titulo": "Villisca - Assassinatos do Machado (1912)",
-      "categoria": "Fenomenos Inexplicaveis / Crime Nao Resolvido",
-      "capitulos_publicados": 0,
-      "ultimo_capitulo": null,
-      "data_ultima_publicacao": null,
-      "status": "aguardando_escritor",
-      "data_pesquisa": "2026-12-02",
-      "pauta_entregue": "20261202_2115_pesquisador_escritor_villisca-assassinatos-do-chao.md",
-      "escritor_responsavel": "escritor",
-      "capitulos_planejados": 3,
-      "capitulos_entregues": 0,
-      "observacao": "Tema novo detectado na varredura de dominios de 02/12/2026 (fenomenos-inexplicaveis / crime nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json nem em review/ficcoes/. Pontuacao 93/100: misterio nao resolvido (oito vitimas, seis criancas, assassinato a machado na noite de 9-10/06/1912, assassino nunca identificado nem condenado, caso segue aberto apos mais de 110 anos), fontes reais verificaveis (publicacao oficial do estado de Iowa legis.iowa.gov, Wikipedia EN, Dark History Atlas, newspapers.com, Iowa Unsolved Murders), potencial de 3 capitulos, tom sombrio intrinseco (criancas mortas no sono, casa jamais limpa do crime, arquivo policial aberto). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida, Eco Temporal (conexao com Sodder, Bennington, Menino da Caixa, Yuba City Five). Pauta entregue ao Escritor em 2026-12-02. Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_2115_pesquisa_villisca-assassinatos-do-chao.md. Nao repetir pesquisa."
-    },
-    {
-      "slug": "el-dorado-manoa",
-      "titulo": "El Dorado - Manoa e o Lago Guatavita",
-      "categoria": "Arqueologia Proibida",
-      "capitulos_publicados": 0,
-      "ultimo_capitulo": null,
-      "data_ultima_publicacao": null,
-      "status": "aguardando_escritor",
-      "data_pesquisa": "2026-12-02",
-      "pauta_entregue": "20261202_2130_pesquisador_escritor_el-dorado-manoa.md",
-      "escritor_responsavel": "escritor",
-      "capitulos_planejados": 4,
-      "capitulos_entregues": 0,
-      "observacao": "Pauta entregue ao Escritor em 2026-12-02 (20261202_2130_pesquisador_escritor_el-dorado-manoa.md). Relatorio bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261202_2130_pesquisa_el-dorado-manoa.md. Cinco fontes reais confirmadas (Wikipedia PT/EN, Museu do Ouro de Bogota, relatorio de drenagem do Lago Guatavita de 1911, arquivo da Company for the Exploration of the Lake of Guatavitá). Padroes: Silencio Oficial, Local Proibido, Eco Temporal, Artefato Anomala. Conexao com Operacao Prato via arquivo estatal sem conclusao oficial e proibicao de escavacoes desde 1965. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T21:15:00-03:00",
+  "ultima_atualizacao": "2026-12-02T18:30:00-02:00",
   "versao": 1
 }
