@@ -172,6 +172,12 @@
         <li><a href="capitulo-1-caso-pedro-de-toledo.html">Capítulo 1</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-caso-vilas-boas-1957" role="button" tabindex="0" aria-expanded="false">Série Caso Vilas-Boas 1957</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-caso-vilas-boas-1957" style="display: none">
+        <li><a href="capitulo-1-caso-vilas-boas-1957.html">Capítulo 1</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 <!-- Categoria: O Arquiteto do Medo -->
@@ -903,6 +909,17 @@
     function fecharSeriecasopedrodetoledo() { const ultimo = serieItenscasopedrodetoledo.length - 1; serieItenscasopedrodetoledo.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacasopedrodetoledo.style.display = 'none'; serieListacasopedrodetoledo.style.visibility = 'hidden'; serieItenscasopedrodetoledo.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncasopedrodetoledo.setAttribute('aria-expanded', 'false'); }
     serieBtncasopedrodetoledo.addEventListener('click', () => { const aberto = serieListacasopedrodetoledo.style.display === 'block'; if (aberto) { fecharSeriecasopedrodetoledo(); } else { abrirSeriecasopedrodetoledo(); } });
     serieBtncasopedrodetoledo.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncasopedrodetoledo.click(); } });
+  }
+
+  /* Handler da série caso-vilas-boas-1957 */
+  const serieBtncasovilasboas1957 = document.getElementById('serie-caso-vilas-boas-1957');
+  const serieListacasovilasboas1957 = document.getElementById('capitulos-caso-vilas-boas-1957');
+  if (serieBtncasovilasboas1957 && serieListacasovilasboas1957) {
+    const serieItenscasovilasboas1957 = Array.from(serieListacasovilasboas1957.querySelectorAll('li'));
+    function abrirSeriecasovilasboas1957() { serieListacasovilasboas1957.style.display = 'block'; serieListacasovilasboas1957.style.visibility = 'visible'; void serieListacasovilasboas1957.offsetHeight; serieItenscasovilasboas1957.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncasovilasboas1957.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecasovilasboas1957() { const ultimo = serieItenscasovilasboas1957.length - 1; serieItenscasovilasboas1957.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacasovilasboas1957.style.display = 'none'; serieListacasovilasboas1957.style.visibility = 'hidden'; serieItenscasovilasboas1957.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncasovilasboas1957.setAttribute('aria-expanded', 'false'); }
+    serieBtncasovilasboas1957.addEventListener('click', () => { const aberto = serieListacasovilasboas1957.style.display === 'block'; if (aberto) { fecharSeriecasovilasboas1957(); } else { abrirSeriecasovilasboas1957(); } });
+    serieBtncasovilasboas1957.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncasovilasboas1957.click(); } });
   }
 
   /* Botão Voltar */

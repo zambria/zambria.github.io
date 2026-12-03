@@ -299,6 +299,15 @@ SERIES_CONFIG = {
         "other_series": "operacao-prato",
         "validator_slug": "caso-pedro-de-toledo",
     },
+    "caso-vilas-boas-1957": {
+        "title": "Caso Vilas-Boas 1957",
+        "category": "Ufologia (Brasil)",
+        "chapters": 1,
+        "folder": "caso-vilas-boas-1957",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "caso-vilas-boas-1957",
+    },
 }
 
 # Map filename slug to series key and validator_slug
@@ -339,6 +348,7 @@ ALL_SERIES_HANDLERS = [
     ("mascaras-de-chumbo", "capitulos-mascaras-de-chumbo", "mascaras-de-chumbo"),
     ("ubatuba-1957", "capitulos-o-fragmento-de-ubatuba", "o-fragmento-de-ubatuba"),
     ("caso-pedro-de-toledo", "capitulos-caso-pedro-de-toledo", "caso-pedro-de-toledo"),
+    ("caso-vilas-boas-1957", "capitulos-caso-vilas-boas-1957", "caso-vilas-boas-1957"),
 ]
 
 def make_handler(validator_slug, list_id):
@@ -481,6 +491,7 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
             ("Máscaras de Chumbo", "mascaras-de-chumbo"),
             ("O Fragmento de Ubatuba", "o-fragmento-de-ubatuba"),
             ("Caso Pedro de Toledo", "caso-pedro-de-toledo"),
+            ("Caso Vilas-Boas 1957", "caso-vilas-boas-1957"),
         ]),
         ("O Arquiteto do Medo", "arquiteto-do-medo", [
             ("O Algoritmo da Memória", "o-algoritmo-da-memoria"),
