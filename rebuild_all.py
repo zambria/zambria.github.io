@@ -364,9 +364,10 @@ def extract_sources(md_text):
                 break
     return sources
 
-def build_sidebar_html(current_validator_slug=None):
+def build_sidebar_html(current_validator_slug=None, for_index=False):
     """Build sidebar HTML with validator_slug as series button IDs."""
     html_parts = []
+    prefix = "posts/" if for_index else ""
     
     categories = [
         ("Operação Prato", "operacao-prato", [
@@ -416,8 +417,7 @@ def build_sidebar_html(current_validator_slug=None):
         html_parts.append(f'  <ul class="lista-topicos" id="lista-{cat_id}" style="display: none">')
         
         for series_title, series_validator_slug in series_list:
-            config = SERIES_CONFIG.get(series_validator_slug.replace('-', '-'))  # lookup by key
-            # Find actual config
+            config = SERIES_CONFIG.get(series_validator_slug.replace('-', '-'))
             actual_config = None
             for k, v in SERIES_CONFIG.items():
                 if v["validator_slug"] == series_validator_slug:
@@ -435,7 +435,7 @@ def build_sidebar_html(current_validator_slug=None):
             for ch in range(1, chapters + 1):
                 active = ' class="ativo"' if (current_validator_slug == series_validator_slug) else ''
                 chapter_title = actual_config.get("chapter_titles", {}).get(ch, f"Capítulo {ch}")
-                html_parts.append(f'        <li><a href="capitulo-{ch}-{slugify(actual_config["title"])}.html"{active}>{chapter_title}</a></li>')
+                html_parts.append(f'        <li><a href="{prefix}capitulo-{ch}-{slugify(actual_config["title"])}.html"{active}>{chapter_title}</a></li>')
             
             html_parts.append(f'      </ul>')
             html_parts.append(f'    </li>')
@@ -648,8 +648,8 @@ def build_all():
 
 def rebuild_index():
     """Rebuild index.html completely with correct sidebar and handlers."""
-    # Build sidebar HTML
-    sidebar_html = build_sidebar_html()
+    # Build sidebar HTML with posts/ prefix for index.html
+    sidebar_html = build_sidebar_html(for_index=True)
     
     # Build handlers for index.html (only category level, not series level in head)
     handlers = []
