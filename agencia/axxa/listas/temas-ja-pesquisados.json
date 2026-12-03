@@ -3257,10 +3257,25 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (conspiracos-historicas / operacoes-militares-secretas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json nem em review/ficcoes/. Rede stay-behind da OTAN/CIA/MI6 criada no inicio da Guerra Fria para resistencia secreta na Italia contra eventual invasao sovietica; revelada oficialmente em 24/10/1990 pelo premier Giulio Andreotti (estrutura de informacao, resposta e salvaguarda; lista de 622 civis; 127 depositos de armas desmantelados). Vinculada ao massacre de Peteano (31/05/1972, 3 carabinieri mortos), investigado pelo juiz Felice Casson, que encontrou explosivos C4 de deposito Gladio/Nasco e o depoimento de Vincenzo Vinciguerra (1984) sobre estrutura oculta dentro do estado. Resolucao do Parlamento Europeu (Dez/1990) condenou as redes clandestinas. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal, Local Proibido. Fontes: pt.wikipedia Operacao Gladio; en.wikipedia Vincenzo Vinciguerra; it.wikipedia Organizacao Gladio; EUR-Lex CELEX 51990IP2021 (Resolucao PE); Daniele Ganser, NATO's Secret Armies (2005). Pauta entregue ao Escritor em 2026-12-03. Relatorio bruto em SUGESTÕES DE TEMA / CONPIRACOES / 20261203_1930_pesquisa_operacao-gladio.md. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "amelia-earhart",
+      "titulo": "Amelia Earhart - Desaparecimento sobre o Pacifico (1937)",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_1945_pesquisador_escritor_amelia-earhart.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido / aviacao). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json nem em review/ficcoes/. Em 2 de julho de 1937, Amelia Earhart e Fred Noonan decolaram de Lae, Nova Guine, com destino a Howland Island; a aeronave nunca foi localizada, ultimo contato registrado as 8h43 pelo USCGC Itasca. Fontes reais: National Archives (Records Relating to Amelia Earhart; Radio Log of the Last Communications, NAID 6210268), Naval History and Heritage Command (Records Regarding the Loss of Amelia Earhart, 1937, RG 45/RG 26) e Correio Braziliense. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida, Eco Temporal (conexao com Operacao Prato via busca militar, arquivo estatal sem conclusao oficial e silencio institucional sobre o destino dos desaparecidos). Pauta entregue ao Escritor em 2026-12-03 (20261203_1945_pesquisador_escritor_amelia-earhart.md, thread_id pesquisa-amelia-earhart-20261203, prazo 2026-12-04T21:45:00-03:00). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_1945_pesquisa_amelia-earhart.md. Quatro fontes reais confirmadas. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T18:30:00-02:00",
+  "ultima_atualizacao": "2026-12-03T19:45:00-02:00",
   "versao": 1
 }
