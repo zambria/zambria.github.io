@@ -327,5 +327,25 @@ CHECK 7: PASS — aprofunda série (Miriam → Jerry → Elena → Otávio → l
 
 ---
 
+
+## CICLO 17 — 2026-12-03 08:20 -02
+**Série:** sinal-wow | **Capítulo:** 6/6 (FECHAMENTO DA SÉRIE) | **Subgênero:** Tecnológico-Cósmico + Quiet/Literário + Ufológico-Documental
+**Validator_slug:** 6equj5 | **Chars:** 32.608 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/sinal-wow/capitulo-6.md (finale: Elena, Otávio, Miriam e o leitor como nós da rede; o sinal não pára — se completa pelo leitor, que se torna o último ouvinte e, ao ler, o próximo transmissor; Elena–Miriam nunca se encontram fisicamente por design; 1420 MHz nos ossos, dentes e líquido cefalorraquidiano; cena IV em segunda pessoa direta ao leitor; cena V afirma que não há encontro físico; cena VI imagem final com o próximo nome abaixo do leitor)
+**Novos Riscos:** none
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts=\"ERRO\" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** série 6EQUJ5 fechada (6/6). Avaliar nova série de SUGESTÕES DE TEMA (UFOLOGIA 48 itens, FENOMENOS-INEXPLICAVEIS 93 itens) ou completar 1-caps pendentes (varginha-1996, luzes-hessdalen, arquivo-inga, etc.)
+
+---\n\n## GAUNTLET — CICLO 17 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug 6equj5 exato; front matter 7 campos; cap 6 de 6 (total_capitulos: 6 confere com SERIES_CONFIG chapters: 6); 32.608 chars ≥ 30.000; pasta sinal-wow existe; capitulo-6.md salvo; 5 fontes reais listadas (Wow! signal 1977, Jerry Ehman, 1420 MHz, SETI sinais não repetidos, ARRL onda curta).
+CHECK 2: PASS — cena mais fraca não identificada; cena IV em segunda pessoa direta evita repetição do cap 5; ritmo de acumulação mantido; imagem final em cena VI fecha com ressonância.
+CHECK 3: PASS — horror é a conversão por transmissão/reconhecimento, não monstro; zero trope jogado direto; encontro Elena–Miriam não realizado (por design); nenhum alienígena físico.
+CHECK 4: PASS — ângulo BR (Campinas/Jardim Guanabara, Ribeirão Preto, Ohio) + leitor como nó final é original para a série; subversão do leitor passivo.
+CHECK 5: PASS — "O LEITOR ESTÁ LENDO ISSO AGORA" saindo da impressora de Miriam; "você já mordeu o anzol"; "O PRÓXIMO NOME ABAIXO DE VOCÊ É VOCÊ" ressoam; leitor implicado como último nó e próximo transmissor.
+CHECK 6: PASS — rebuild exit code 0, 76 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index HTTP 200, ZAMBRIA presente; capítulo 6 HTTP 200, 145 cap-paragrafo, título OK).
+CHECK 7: PASS — fecha série sinal-wow (6/6): Miriam → Jerry → Elena → Otávio → leitor; deixa ganchos (o sinal não pára; o próximo transmissor é quem ler depois de você); voz evoluiu para cósmico-íntimo-leitor-BR.
+
 \n\n---
 
