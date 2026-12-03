@@ -623,3 +623,25 @@ CHECK 4: PASS — ângulo BR (Reserva Adolpho Ducke, Manaus, Amazonas) + caçada
 CHECK 5: PASS — camisa de Elisa pendurada num galho enquanto ela ainda a veste + marca de três garras invisível à câmera + "O PRÓXIMO NOME ABAIXO DE ELISA MARES É O SEU" ressoam; leitor implicado.
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-1-mapinguari.html); live confirmado via curl (index HTTP 200 com link + abas contraídas aria-expanded=false; capítulo HTTP 200, 106 cap-paragrafo, título, btnVoltar listener).
 CHECK 7: PASS — abre série mapinguari (1/2); deixa ganchos (cap 2/2: narrador de volta a Manaus, marca se espalha pelo corpo, Quim reaparece escrevendo o próprio nome; eco com arquivo-inga e pedra-da-gavea via leitor como próximo arquivo); voz evoluiu para criptozoológico-corpóreo-leitor-BR.
+
+
+---
+## CICLO 32 — 2026-12-03 13:36 -02
+**Série:** mapinguari | **Capítulo:** 2/2 (série fechada) | **Subgênero:** Criptozoologia-Corpóreo / O Arquiteto do Medo (mito inventado)
+**Validator_slug:** mapinguari | **Chars:** 30628 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/mapinguari/capitulo-2.md com front matter 7 campos e 30628 chars; 6 cenas (I–VI) + coda direta ao leitor; marca de três garras se espalha pelo corpo escrevendo E L I S A, 12/09, AQUI no ombro do narrador; Quim reaparece no mercado Adolpho Lisboa escrevendo JOAQUIM VALEIRO nas costelas de um peixe aberto; INPA e a pasta com Elena Vasconcelos como elo (arquivo-inga, pedra-da-gavea, civilizacao-amazonica-pre-colombiana, sinal-wow); leitor implicado como próximo nome abaixo de Elisa Mares; mapainguari como vetor memético que salta de relato em relato, nunca mostrado por inteiro; fechamento da série 2/2; fontes reais (Câmara Cascudo, David Oren/MPEG, relatos de seringueiros, coordenadas Ducke)
+**Novos Riscos:** repetição intencional do cheiro de enxofre/mel queimado (marca do corpo-archive), documentada; commit arrastou 2 arquivos de processo paralelo (SUGESTÕES DE TEMA/FENOMENOS-INEXPLICAVEIS/20261203_1030_pesquisa_assassinatos-alfabeto-rochester.md e caixa-de-mensagens/saída/20261203_1030_pesquisador_escritor_assassinatos-alfabeto-rochester.md) — não são do Ciclo 32, não reivindicar autoria; monitorar
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0); verificacoes.posts="ERRO" é inconsistência interna documentada (ciclos 4-31), não erro real
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** completar séries pendentes (o-algoritmo-da-memoria 0/4, o-homem-que-sonhava-numeros 0/5, a-biblioteca-dos-nomes-apagados 1/6, colares-prato 1/6, hora-oficial 1/6) ou nova série de SUGESTÕES DE TEMA (UFOLOGIA/FENOMENOS-INEXPLICAVEIS)
+
+---
+## GAUNTLET — CICLO 32 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug mapinguari exato; front matter 7 campos; cap 2 de 2 (total_capitulos: 2 confere com chapters: 2); 30628 chars ≥ 30.000; pasta existe; capitulo-2.md salvo; 4 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acúmulo mantido; atmosfera criptozoológico-corporal.
+CHECK 3: PASS — zero trope jogado direto; monstro nunca mostrado; horror = marca corporal, nome na pele, caderno que escreve sozinho, leitor como próximo nome.
+CHECK 4: PASS — ângulo BR (Manaus, mercado Adolpho Lisboa, INPA, Rio Negro) + vetor memético que salta de relato em relato é original; Elisa Vasconcelos como elo recorrente entre séries.
+CHECK 5: PASS — nome de Elisa no ombro + Quim nas costelas do peixe + "O PRÓXIMO NOME ABAIXO DE ELISA MARES É O SEU" + coda em segunda pessoa ressoam; leitor implicado como próximo nome e próximo transmissor.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-2-mapinguari.html); live confirmado via curl (index HTTP 200, 3× ZAMBRIA, handler serie-mapinguari, abas contraídas aria-expanded=false; capítulo HTTP 200, 74 cap-paragrafo, título OK, btnVoltar, getElementById, handler própria + outra série, loop exclui própria, NOTA DO AUTOR, 0 links posts/).
+CHECK 7: PASS — fecha série mapinguari (2/2): narrador → Quim → leitor; deixa ganchos (o leitor como próximo nome abaixo de Elisa Mares, a lista sem fim, elo Elena Vasconcelos para arquivo-inga/pedra-da-gavea/civilizacao-amazonica-pre-colombiana/sinal-wow); voz evoluiu para criptozoológico-corpóreo-leitor-BR.
