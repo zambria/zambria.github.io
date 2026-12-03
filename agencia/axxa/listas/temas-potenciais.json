@@ -1851,6 +1851,25 @@
     "capitulos_planejados": 3,
     "capitulos_entregues": 0,
     "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido (origem do fogo debatida: lixao de 27/05/1962 vs Bast Colliery 1932 vs combustao espontanea), fontes oficiais reais (PA.gov DEP, Congresso dos EUA, Censo 2020, AP), potencial de 3 capitulos, tom sombrio intrinseco (cidade consumida pelo fogo, menino caiu em cratera de 46 m, dominio eminent, ultimos moradores esperando a morte). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo estatal sem conclusao e silencio institucional). Pauta entregue ao Escritor em 2026-12-03 (20261203_0530_pesquisador_escritor_centralia-incendio-minero.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS. Nao repetir pesquisa."
+  },
+  {
+    "slug": "anomalia-do-atlantico-sul",
+    "titulo": "Anomalia do Atlantico Sul - Dente no Campo Magnetico",
+    "categoria": "Fenomenos Inexplicaveis",
+    "dominio": "fenomenos-inexplicaveis",
+    "descricao": "Regiao sobre o Atlantico Sul e o Brasil onde o cinto de radiacao de Van Allen chega a cerca de 200 km da superficie, expondo satelites, a ISS e astronautas a radiacao ionizante elevada; falhas de computador, flashes de luz (fosfenos) nao explicados, anomalia em expansao e possivel divisao em duas celulas.",
+    "pontuacao": 94,
+    "fontes_confirmadas": 5,
+    "potencial_series": 4,
+    "status": "aguardando_escritor",
+    "adicionado_em": "2026-12-03",
+    "data_pesquisa": "2026-12-03",
+    "pauta_entregue": "20261203_0600_pesquisador_escritor_anomalia-do-atlantico-sul.md",
+    "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_0600_pesquisa_anomalia-do-atlantico-sul.md",
+    "escritor_responsavel": "escritor",
+    "capitulos_planejados": 4,
+    "capitulos_entregues": 0,
+    "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / geofisica). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (mecanismo dos flashes de astronautas nunca explicado; reverse flux patches hipotese nao confirmada; possivel reversicao dos polos), fontes oficiais reais (NASA, ESA, Wikipedia, BBC Future), potencial de 4 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial, Eco Temporal, Arquivo Sem Conclusao. Conexao com o Brasil (anomalia incide sobre o territorio brasileiro). Pauta entregue ao Escritor em 2026-12-03. Nao repetir pesquisa."
   }
   ],
   "categorias_cobertas": [
@@ -1865,6 +1884,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-03T04:00:00-02:00",
+  "ultima_atualizacao": "2026-12-03T05:30:00-03:00",
   "versao": 1
 }
