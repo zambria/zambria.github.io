@@ -279,5 +279,26 @@ CHECK 5: PASS — "ELENA VASCONCELOS ESTÁ LENDO ISSO AGORA" + "você já mordeu
 CHECK 6: PASS — rebuild gerou 76 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; live confirmado via curl (index HTTP 200; capítulo 3 HTTP 200, 397 cap-paragrafo, título OK, ELENA VASCONCELOS 13×).
 CHECK 7: PASS — aprofunda série (Miriam → Jerry → Elena → leitor); deixa ganchos (Elena em Campinas, leitor como sexto nome, arquivo manila 20 anos depois); voz evoluiu para cósmico-íntimo-arquivístico.
 
+## CICLO 15 — 2026-12-03 07:55 -02
+**Série:** sinal-wow | **Capítulo:** 4/6 | **Subgênero:** Cósmico + Quiet/Literário + Ufológico-Documental
+**Validator_slug:** 6equj5 | **Chars:** 30.632 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/sinal-wow/capitulo-4.md (Elena Vasconcelos em Campinas, Jardim Guanabara, 03h17 espelhando o 03h17 de Miriam; frequência 1420 MHz nos dentes e ossos; linha fixa invadida pelo sinal sem origem identificável; caderno que escreve sozinho; interpelação direta \"VOCÊ CONHECE ELENA VASCONCELOS?\" e \"ENTÃO VOCÊ VAI CONHECER\"; leitor como sexto nome da lista de pesca)
+**Novos Riscos:** none
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts=\"ERRO\" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~55 min
+**Próximo Alvo Sugerido:** sinal-wow cap 5/6 (continuidade: o próximo nome se formando abaixo de \"você\"; conexão Elena-Miriam nunca realizada fisicamente)
+
+---\n\n---
+
+## GAUNTLET — CICLO 15 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug 6equj5 exato; front matter 7 campos; cap 4 de 6; 30.632 chars ≥ 30.000; pasta existe; capitulo-4.md salvo; 5 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acumulação mantido; atmosfera cósmico-quiet-arquivístico.
+CHECK 3: PASS — horror é a conversão por leitura/recognitio, não monstro; zero trope jogado direto; Elena não conhece Miriam fisicamente (por design).
+CHECK 4: PASS — ângulo BR (Campinas, Jardim Guanabara — mesma rua do casamento de Miriam e Rafael) + linha fixa como vetor é original para a série.
+CHECK 5: PASS — \"VOCÊ CONHECE ELENA VASCONCELOS?\" + \"ENTÃO VOCÊ VAI CONHECER\" ressoam; leitor implicado como sexto nome.
+CHECK 6: PASS — rebuild gerou 76 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; live confirmado via curl (index HTTP 200; capítulo 4 HTTP 200, 209 cap-paragrafo, título OK).
+CHECK 7: PASS — aprofunda série (Miriam → Jerry → Elena → leitor); deixa ganchos (o próximo nome abaixo de \"você\"; caderno que escreve sozinho; Elena-Miriam nunca se encontram); voz evoluiu para cósmico-íntimo-arquivístico-BR.
+
 \n\n---
 
