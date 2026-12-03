@@ -2348,12 +2348,32 @@
       "iniciado_em": "2026-12-02",
       "ultima_atualizacao": "2026-12-02",
       "observacao": "Serie nova em fenomenos-inexplicaveis. Pauta entregue ao Escritor em 2026-12-02 (20261202_2245_pesquisador_escritor_cartas-de-circleville.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_2245_pesquisa_cartas-de-circleville.md. Cartas anonimas de 1976, morte de Ron Gillispie (19/08/1977) classificada como acidente, armadilha de 07/02/1983, condenacao de Paul Freshour (24/10/1983) com cartas continuando na cadeia; escritor nunca identificado, caso fechado pelo Xerife do Condado de Pickaway. Padroes: Silencio Oficial, Arquivo Sem Conclusao. Conexao com a serie Operacao Prato via silencio institucional e arquivo sem conclusao oficial. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    },
+    {
+      "slug": "otzi-homem-do-gelo",
+      "titulo": "Otzi - O Homem do Gelo e a Maldicao dos Alpes",
+      "categoria": "Sobrenatural Documentado / Arqueologia Proibida",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-03",
+      "ultima_atualizacao": "2026-12-03",
+      "fontes_principais": [
+        "South Tyrol Museum of Archaeology (Bolzano) - descoberta 19/09/1991, Tisenjoch, 3.210 m",
+        "Radiologista Paul Gostner - ponta de flecha de sílex no ombro esquerdo, 2001",
+        "The Independent / LA Times / ABC Science (Reuters) - DNA de sangue de quatro pessoas, 13-14/08/2003",
+        "DW / BBC / NZ Herald - sete mortes ligadas ao caso (Henn, Fritz, Hoelzl, Spindler, Simon, Warnecke, Loy)"
+      ],
+      "observacao": "Serie nova em sobrenatural-documentado. Pauta entregue ao Escritor em 2026-12-03 (20261203_0145_pesquisador_escritor_otzi-homem-do-gelo.md, thread_id pesquisa-otzi-homem-do-gelo-20261203). Relatorio bruto em SUGESTOES DE TEMA / SOBRENATURAL / 20261203_0145_pesquisa_otzi-homem-do-gelo.md. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
     }
   ],
   "series_planejadas_proximadas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-02T22:45:00-02:00",
+  "ultima_atualizacao": "2026-12-03T01:45:00-02:00",
   "versao": 1
 }

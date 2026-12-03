@@ -2564,10 +2564,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério não resolvido (idosa desaparece em santuário lotado, sem corpo, sem câmeras, inquérito arquivado), fontes reais verificáveis (Revista Pazes, Folha de S.Paulo, SSP-SP/DHPP), potencial de 3 capítulos, tom sombrio intrínseco. Relatório bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_0030_pesquisa_beatriz-aparecida.md. Padrões: Silêncio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusão, Eco Temporal (conexão com desaparecimentos não resolvidos já mapeados: Sodder, Bennington, Yuba City Five, Missing 411, Marco Aurélio, Priscila Belfort). Conexão com a série Operação Prato via arquivo policial sem conclusão oficial e silêncio institucional. Pauta entregue ao Escritor em 2026-12-03 (20261203_0030_pesquisador_escritor_beatriz-aparecida.md). Aguardando escrita. Não repetir pesquisa."
+    },
+    {
+      "slug": "otzi-homem-do-gelo",
+      "titulo": "Otzi - O Homem do Gelo e a Maldicao dos Alpes",
+      "categoria": "Sobrenatural Documentado / Arqueologia Proibida",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0145_pesquisador_escritor_otzi-homem-do-gelo.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Serie nova em sobrenatural-documentado. Pauta entregue ao Escritor em 2026-12-03 (20261203_0145_pesquisador_escritor_otzi-homem-do-gelo.md, thread_id pesquisa-otzi-homem-do-gelo-20261203). Relatorio bruto em SUGESTÕES DE TEMA / SOBRENATURAL / 20261203_0145_pesquisa_otzi-homem-do-gelo.md. Homem da Idade do Cobre (~5.300 anos) encontrado em 19/09/1991 nos Alpes de Otztal; morto por flecha no ombro esquerdo (perfuro da artéria subclavia); carregava sangue de quatro pessoas diferentes em roupas e armas; ferimentos defensivos nas mãos. Sete pessoas ligadas ao descobrimento e pesquisa morreram em circunstancias estranhas (Henn acidente de carro 1992, Fritz avalanche, Hoelzl tumor cerebral, Simon congelado perto do mesmo local em 2004, Warnecke ataque cardíaco no funeral de Simon, Spindler 2005, Loy inquérito inconclusivo 2003). Fonte central nunca totalmente divulgada pelo museu. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T00:30:00-02:00",
+  "ultima_atualizacao": "2026-12-03T01:45:00-02:00",
   "versao": 1
 }
