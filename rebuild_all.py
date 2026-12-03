@@ -272,6 +272,15 @@ SERIES_CONFIG = {
         "other_series": "operacao-prato",
         "validator_slug": "uap-itaborai",
     },
+    "mascaras-de-chumbo": {
+        "title": "Máscaras de Chumbo",
+        "category": "Ufologia (Brasil)",
+        "chapters": 1,
+        "folder": "mascaras-de-chumbo",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "mascaras-de-chumbo",
+    },
 }
 
 # Map filename slug to series key and validator_slug
@@ -309,6 +318,7 @@ ALL_SERIES_HANDLERS = [
     ("ilha-da-trindade", "capitulos-ilha-da-trindade", "ilha-da-trindade"),
     ("pedra-da-gavea", "capitulos-pedra-da-gavea", "pedra-da-gavea"),
     ("uap-itaborai-rj", "capitulos-uap-itaborai", "uap-itaborai"),
+    ("mascaras-de-chumbo", "capitulos-mascaras-de-chumbo", "mascaras-de-chumbo"),
 ]
 
 def make_handler(validator_slug, list_id):
@@ -448,6 +458,7 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
             ("Forte Itaipu 1957", "forte-itaipu-1957"),
             ("Ilha da Trindade", "ilha-da-trindade"),
             ("UAP Itaboraí", "uap-itaborai"),
+            ("Máscaras de Chumbo", "mascaras-de-chumbo"),
         ]),
         ("O Arquiteto do Medo", "arquiteto-do-medo", [
             ("O Algoritmo da Memória", "o-algoritmo-da-memoria"),

@@ -2,7 +2,7 @@
 titulo: "Máscaras de Chumbo - Capítulo 1: Proteger Metais, Aguardar Sinal"
 serie: "mascaras-de-chumbo"
 capitulo: 1
-total_capitulos: 4
+total_capitulos: 1
 data: 2026-11-30
 local: "Morro do Vintem, Niterói, Rio de Janeiro, Brasil"
 fontes:
