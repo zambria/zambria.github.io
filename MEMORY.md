@@ -776,3 +776,24 @@ CHECK 4: PASS — ângulo BR (Observatório Nacional São Cristóvão, São Paul
 CHECK 5: PASS — "Leia de volta. Seja lido de volta." + "O sexto pip é você" ressoam; leitor implicado como último transmissor.
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-6-a-hora-oficial.html = 02e9a470...); live confirmado via curl (index HTTP 200, ZAMBRIA presente; capítulo 6 HTTP 200, título "O Sexto Pip" presente).
 CHECK 7: PASS — fecha série hora-oficial (6/6): Marcelo eco definitivo → Adriana transmissora perpétua → leitor último transmissor; deixa ganchos (o sinal não pára; o próximo transmissor é quem lê; elo Elena Vasconcelos mantido); voz evoluiu para tecnológico-cósmico-leitor-BR.
+
+
+## CICLO 42 — 2026-12-03 16:33 -02
+**Série:** colares-prato | **Capítulo:** 2/6 (série aberta, 1/6 previamente concluído) | **Subgênero:** Ufológico-Documental + Folk horror brasileiro + Tecnológico-Cósmico / O Arquiteto do Medo (mito inventado)
+**Validator_slug:** colares-1977 | **Chars:** 32075 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/colares-prato/capitulo-2.md com front matter 7 campos e 32075 chars; 6 cenas (I–VI) + NOTA DO AUTOR; Dr. Elias Moraes agora escolhido/marcado; esfera oferece barganha invertida (preenchimento em vez de extração) — "O que é que ficou?"; Raim fala com voz da esfera (criança vazio-preenchida, não monstro clássico); relatório Uirapurdão (FAB, 34 casos, 5 fatais por parada cardíaca sem lesão); Hollanda como intermediário burocrático/cúmplice, não vilão clássico; esfera nomeia um "próximo" ainda inteiro — Elias percebe que ele mesmo é o próximo; expansão sensorial (cheiro de enxofre, pele fria, luz alaranjada, zumbido nos dentes, relógio desacelerado); fontes reais listadas (Operação Prato FAB 1977, Major Uyrangê Hollanda, testemunhos chupa-chupa Colares/Pará, documentos desclassificados FAB Ilha de Marajó, depoimentos moradores)
+**Novos Riscos:** voz da esfera intencionalmente compreensível (ênfase na barganha, não na ambiguidade alucinação-vs-real — monitorar se enfraquece o dread); repetição da estrutura "Elias fecha os olhos / a pedra em água doce" entre caps 1-2 (marca intencional, documentada)
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts=\"ERRO\" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** colares-prato cap 3/6 (quem é o próximo concretamente? o que a luz deixou em Elias? conexão Uirapurdão completo) ou completar séries pendentes (a-biblioteca-dos-nomes-apagados 2-6, o-homem-que-sonhava-numeros 0-5, a-ultima-estacao 0-3)
+
+## GAUNTLET — CICLO 42 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug colares-1977 exato (bate com key colares-prato / folder colares-prato / arquivo capitulo-2-colares-1977.html); front matter 7 campos; cap 2 de 6; 32075 chars ≥ 30.000; pasta colares-prato existe; capitulo-2.md salvo; 5 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acúmulo mantido (clínica → esfera → documento → paciente → troca → próximo); atmosfera ufológico-documental-cósmica-quiet; sensorial expandido em todas as 6 cenas.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; horror = extração imaterial (memória, medo, desejo) + barganha simbólica; "menino creepy" subvertido (Raim vazio-preenchido, descreve perda afetiva, não sobrenaturalidade vazia); luz não é monstro clássico.
+CHECK 4: PASS — ângulo BR (Ilha de Marajó, Colares/Pará, Operação Prato 1977, chupa-chupa, FAB) + extração imaterial em vez de sondas anais + tradutor como próximo alvo é original para a série e para o site.
+CHECK 5: PASS — fechamento circular ("as luzes já estavam aqui" + "o tradutor também está sendo escolhido") + Raim "só me lemhora de depois. só me lemhora de estar vazio. e de estar preenchido" ressoam; leitor implicado como cúmplice/próximo.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-2-colares-1977.html = 9d532b0c...); live confirmado via curl (index HTTP 200, 3× ZAMBRIA; capítulo 2 HTTP 200, 174 cap-paragrafo, título OK, handler serie-colares-1977 presente, bg-attachment scroll, 39× aria-expanded="false", 0 links posts/).
+CHECK 7: PASS — aprofunda série colares-prato (Elias marcado, Hollanda intermediário, esfera como inteligência, Uirapurdão como documento institucional); deixa ganchos (quem é o próximo concretamente? o que a luz deixou em Elias — clareza fria/fome imaterial? relatório Uirapurdão completo? conexão com elo Elena Vasconcelos de hora-oficial?); voz evoluiu para ufológico-documental-cósmico-BR.
+
