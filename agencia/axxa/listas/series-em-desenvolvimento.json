@@ -2569,7 +2569,7 @@
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-03T07:15:00-02:00",
+  "ultima_atualizacao": "2026-12-03T11:02:47-02:00",
   "versao": 1,
   "operacao-paperclip": {
     "serie": "operacao-paperclip",
@@ -2639,5 +2639,18 @@
     "data_inicio": "2026-12-03",
     "ultima_atualizacao": "2026-12-03",
     "observacao": "Serie nova em sobrenatural-documentado. Pauta entregue ao Escritor em 2026-12-03 (20261203_0900_pesquisador_escritor_exorcismo-roland-doe-1949.md, thread_id pesquisa-exorcismo-roland-doe-1949-20261203). Relatorio bruto em SUGESTÕES DE TEMA / SOBRENATURAL / 20261203_0900_pesquisa_exorcismo-roland-doe-1949.md. Caso de possessao e exorcismo de 1949 em St. Louis/Missouri (menino conhecido como Roland Doe / Robbie Mannheim, identificado em dezembro de 2021 como Ronald Edwin Hunkeler, 1935-2020); exorcismos em Georgetown University Hospital e Alexian Brothers Hospital, diario do padre Raymond J. Bishop (26 paginas), identidade do menino mantida em sigilo por 52 anos, nunca revelou sua versao, arquivos da Igreja nunca liberados. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo institucional sem conclusao oficial e silencio institucional). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+  },
+  "grutas-longyou": {
+    "serie": "grutas-longyou",
+    "categoria": "arqueologia-proibida",
+    "total_capitulos_estimados": 4,
+    "capitulos_publicados": 0,
+    "capitulos_em_escrita": 0,
+    "ultimo_capitulo": null,
+    "proximo_capitulo_previsto": 1,
+    "status": "ativa",
+    "data_inicio": "2026-12-03",
+    "ultima_atualizacao": "2026-12-03",
+    "observacao": "Serie nova em arqueologia-proibida. Pauta entregue ao Escritor em 2026-12-03 (20261203_1102_pesquisador_escritor_grutas-longyou.md, thread_id pesquisa-grutas-longyou-20261203). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261203_1102_pesquisa_grutas-longyou.md. Vinte e quatro cavernas artificiais de arenito, mais de 2.000 anos, sem nenhum registro historico de construcao. Padroes: Silencio Oficial, Eco Temporal, Local Proibido, Artefato Anomalo. Conexao com a serie Operacao Prato via arquivo institucional sem conclusao oficial. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
   }
 }
