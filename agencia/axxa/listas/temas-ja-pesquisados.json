@@ -2687,21 +2687,21 @@
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios de 03/12/2026 (ufologia-internacional / aviacao-militar). Nao constava como entrada propria em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (aeronave de reconhecimento eletronico da USAF acompanhada por objeto nao identificado por mais de 1.100 km e 90 minutos, com detecao simultanea em tres canais independentes: visual da tripulacao, equipamento ECM a bordo e radar de solo em Duncanville, Texas), fontes reais verificaveis (The UFO Library, The Black Vault, analises de James E. McDonald sobre o Caso 5 do Relatorio Condon, Universidade do Colorado 1969), potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-03 (20261203_0400_pesquisador_escritor_rb-47-costa-do-golfo-1957.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261203_0400_pesquisa_rb-47-costa-do-golfo-1957.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: arquivo militar sem conclusao oficial, objetos rastreados por radar, silencio institucional). Nao repetir pesquisa."
     },
-  {
-    "slug": "caso-celso-daniel",
-    "titulo": "Caso Celso Daniel - assassinato do prefeito de Santo André",
-    "categoria": "Conspiracoes Historicas / Acobertamento",
-    "capitulos_publicados": 0,
-    "ultimo_capitulo": null,
-    "data_ultima_publicacao": null,
-    "status": "aguardando_escritor",
-    "data_pesquisa": "2026-12-03",
-    "pauta_entregue": "20261203_0430_pesquisador_escritor_caso-celso-daniel.md",
-    "relatorio_bruto": "SUGESTÕES DE TEMA / CONPIRACOES / 20261203_0430_pesquisa_caso-celso-daniel.md",
-    "escritor_responsavel": "escritor",
-    "capitulos_planejados": 3,
-    "capitulos_entregues": 0,
-    "observacao": "Tema novo detectado na varredura de dominios (conspiracos-historicas / acobertamento). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Prefeito petista de Santo André sequestrado na noite de 18/01/2002 apos jantar com o empresario Sergio Gomes da Silva; corpo encontrado em 20/01/2002 em Juquitiba SP, com 11 tiros e marcas de tortura. MP sustenta crime politico ligado a esquema de corrupcao e extorcao do transporte; Policia Civil encerrou como crime comum (inqueritos de 2002 e 2006); CPI dos Bingos 2005 nao sugere medidas sobre o caso; Sergio Gomes da Silva apontado como mandante, morto antes do julgamento, extinguindo a investigacao do mandante. Mortes de testemunhas e pessoas envolvidas adicionam suspeita de acobertamento; caso permanece sem solucao definitiva duas decadas depois. Fontes: Wikipedia pt Assassinato de Celso Daniel; Estadao documentario mais de 50 entrevistas pergunta central nao respondida; Senado Federal cruzamento de informacoes e depoimento do promotor Amaro Thome; G1 longe de solucao MP crime politico vs Policia Civil crime comum; Folha de S.Paulo 21/10/2022 O que se sabe CPI nao sugere medidas. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Pauta entregue ao Escritor em 2026-12-03. Aguardando escrita. Nao repetir pesquisa."
+    {
+      "slug": "caso-celso-daniel",
+      "titulo": "Caso Celso Daniel - assassinato do prefeito de Santo André",
+      "categoria": "Conspiracoes Historicas / Acobertamento",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0430_pesquisador_escritor_caso-celso-daniel.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / CONPIRACOES / 20261203_0430_pesquisa_caso-celso-daniel.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (conspiracos-historicas / acobertamento). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Prefeito petista de Santo André sequestrado na noite de 18/01/2002 apos jantar com o empresario Sergio Gomes da Silva; corpo encontrado em 20/01/2002 em Juquitiba SP, com 11 tiros e marcas de tortura. MP sustenta crime politico ligado a esquema de corrupcao e extorcao do transporte; Policia Civil encerrou como crime comum (inqueritos de 2002 e 2006); CPI dos Bingos 2005 nao sugere medidas sobre o caso; Sergio Gomes da Silva apontado como mandante, morto antes do julgamento, extinguindo a investigacao do mandante. Mortes de testemunhas e pessoas envolvidas adicionam suspeita de acobertamento; caso permanece sem solucao definitiva duas decadas depois. Fontes: Wikipedia pt Assassinato de Celso Daniel; Estadao documentario mais de 50 entrevistas pergunta central nao respondida; Senado Federal cruzamento de informacoes e depoimento do promotor Amaro Thome; G1 longe de solucao MP crime politico vs Policia Civil crime comum; Folha de S.Paulo 21/10/2022 O que se sabe CPI nao sugere medidas. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Pauta entregue ao Escritor em 2026-12-03. Aguardando escrita. Nao repetir pesquisa."
     },
     {
       "slug": "ilha-north-sentinel",
@@ -2792,6 +2792,21 @@
       "capitulos_planejados": 5,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-03 (20261203_0615_pesquisador_escritor_senhora-toxica-gloria-ramirez.md, thread_id pesquisa-senhora-toxica-gloria-ramirez-20261203). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_0615_pesquisa_senhora-toxica-gloria-ramirez.md. Seis fontes reais confirmadas (Wikipedia, Los Angeles Times 21/04/1994, New York Times 25/02/1994, Forensic Science International 1997 - Grant et al., NEJM 1994 - Osorio e Waller, Discover Magazine 31/03/1995). Padroes: Silencio Oficial, Arquivo Sem Conclusao. Tema novo detectado na varredura de dominios de 03/12/2026; nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "operacao-paperclip",
+      "titulo": "Operacao Paperclip - Cientistas Nazistas Abrigados pelos EUA",
+      "categoria": "Conspiracoes Historicas / Operacoes Militares Secretas",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0630_pesquisador_escritor_operacao-paperclip.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-03 (20261203_0630_pesquisador_escritor_operacao-paperclip.md, thread_id pesquisa-operacao-paperclip-20261203). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261203_0630_pesquisa_operacao-paperclip.md. Cinco fontes reais confirmadas (State Dept FRUS 1946 Vol V doc d448; Arquivo Nacional RG 330 Foreign Scientist Case Files; FBI FOIA File Paperclip 1945-1966; JIOA Dossier Falsification Record / IWG relatorio ao Congresso 2007; livro Annie Jacobsen). Fato central: programa secreto EUA (1945-1959) que trouxe mais de 1.600 cientistas alemães, muitos ex-nazistas/acusados de crimes de guerra, sob custodia militar; dossiês falsificados (IWG 2007); insercao em Lockheed, Martin Marietta, North American Aviation e base da NASA. Padroes: Silencio Oficial, Eco Temporal, Testemunha Desaparecida. Conexao com series existentes (Montauk, MKUltra, Northwoods, Azorial) via silencio institucional e arquivo reservado. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
