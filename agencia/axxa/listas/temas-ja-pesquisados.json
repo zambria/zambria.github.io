@@ -3137,10 +3137,25 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios de 03/12/2026 (fenomenos-inexplicaveis / operacao naval). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (causa da perda nunca confirmada oficialmente; som hidroacustico sem origem identificada; corpos nunca recuperados; inquérito sem conclusao definitiva), fontes reais verificaveis (DW 23/11/2017, UOL 23/11/2017, comunicado CTBTO via imprensa, Wikipedia PT ARA San Juan S-42), potencial de 4 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-03 (20261203_1616_pesquisador_escritor_submarino-ara-san-juan-2017.md, thread_id pesquisa-submarino-ara-san-juan-2017-20261203). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_1616_pesquisa_submarino-ara-san-juan-2017.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida, Eco Temporal (conexao com Operacao Prato: arquivo militar sem conclusao oficial e silencio institucional). Submarino S-42, 44 tripulantes, ultimo contato 15/11/2017 na rota Ushuaia-Mar del Plata; casco localizado em 17/11/2018 a 907 m pelo Ocean Infinity. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "lansa-voo-508-juliane-koepcke",
+      "titulo": "LANSA Voo 508 - A Queda de Juliane Koepcke",
+      "categoria": "Fenomenos Inexplicaveis / Aviacao",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_1645_pesquisador_escritor_lansa-voo-508-juliane-koepcke.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / aviacao). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_1645_pesquisa_lansa-voo-508-juliane-koepcke.md. Voo LANSA 508 (OB-R-941) caiu em 24/12/1971 sobre Puerto Inca, Peru, apos raio e ruptura estrutural em voo; 91 mortos, unica sobrevivente Juliane Koepcke (17), queda de 3.000 m presa a um assento e 11 dias sozinha na selva amazônica ate o resgate. Até 14 outros passageiros sobreviveram ao impacto inicial e morreram aguardando resgate, incluindo sua madre; destino deles nunca documentado. Inquérito peruano citou voo intencional em clima perigoso, mas arquivo nao totalmente divulgado e causa exata da ruptura nunca esclarecida publicamente. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via silencio institucional e arquivo sem conclusao oficial). Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T16:16:00-02:00",
+  "ultima_atualizacao": "2026-12-03T16:45:00-02:00",
   "versao": 1
 }
