@@ -300,5 +300,32 @@ CHECK 5: PASS — \"VOCÊ CONHECE ELENA VASCONCELOS?\" + \"ENTÃO VOCÊ VAI CONH
 CHECK 6: PASS — rebuild gerou 76 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; live confirmado via curl (index HTTP 200; capítulo 4 HTTP 200, 209 cap-paragrafo, título OK).
 CHECK 7: PASS — aprofunda série (Miriam → Jerry → Elena → leitor); deixa ganchos (o próximo nome abaixo de \"você\"; caderno que escreve sozinho; Elena-Miriam nunca se encontram); voz evoluiu para cósmico-íntimo-arquivístico-BR.
 
+
+---
+
+## CICLO 16 — 2026-12-03 08:07 -02
+**Série:** sinal-wow | **Capítulo:** 5/6 | **Subgênero:** Tecnológico-Cósmico + Quiet/Literário + Ufológico-Documental
+**Validator_slug:** 6equj5 | **Chars:** 37.962 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/sinal-wow/capitulo-5.md (Elena Vasconcelos transmite o sinal via rádio de onda curta a partir de Campinas/Jardim Guanabara; Otávio Medeiros, em Ribeirão Preto, capta e entra na rede, tornando-se o "próximo nome abaixo de você" com corpo e endereço; Elena e Miriam cruzam-se no ar via impressora de Ohio mas nunca se encontram fisicamente; interpelação direta ao leitor mantida em cada cena; 1420 MHz nos ossos, dentes e líquido cefalorraquidiano)
+**Novos Riscos:** none
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~70 min
+**Próximo Alvo Sugerido:** sinal-wow cap 6/6 (fechamento da série: decidir se o sinal para, se expande ou se o leitor se torna o último ouvinte; encontro Elena–Miriam permanece não realizado por design)
+
+---
+
+## GAUNTLET — CICLO 16 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug 6equj5 exato; front matter 7 campos; cap 5 de 6; 37.962 chars ≥ 30.000; pasta existe; capitulo-5.md salvo; 6 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca não identificada; novo vetor de transmissão (rádio) evita repetição do cap 4; ritmo de acumulação mantido.
+CHECK 3: PASS — horror é a conversão por transmissão/reconhecimento, não monstro; zero trope jogado direto; encontro Elena–Miriam não realizado (por design).
+CHECK 4: PASS — ângulo BR (Campinas, Jardim Guanabara, Ribeirão Preto, interior de SP) + transmissão em onda curta como vetor é original para a série.
+CHECK 5: PASS — "OTÁVIO MEDEIROS ESTÁ OUVINDO" atravessando celular/caderno/impressora ressoa; leitor como último nó da corrente.
+CHECK 6: PASS — rebuild exit code 0, 76 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index HTTP 200, ZAMBRIA presente; capítulo 5 HTTP 200, 122 cap-paragrafo, título OK).
+CHECK 7: PASS — aprofunda série (Miriam → Jerry → Elena → Otávio → leitor); deixa ganchos para o cap 6/6 (fechamento: sinal para ou expande; leitor como último ouvinte; caderno de Elena ou receptor de Otávio encontrados anos depois); voz evoluiu para cósmico-íntimo-transmissão-BR.
+
+
+---
+
 \n\n---
 
