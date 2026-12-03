@@ -211,3 +211,26 @@
 || Data | Tema | Domínio | Score | Fontes | Status | Pauta Entregue | Série |
 ||------|------|---------|-------|--------|--------|----------------|-------|
 || 2026-12-03 | amelia-earhart | fenomenos-inexplicaveis | ~106 | 4 | aguardando_escritor | 20261203_1945_pesquisador_escritor_amelia-earhart.md | amelia-earhart |
+
+## CICLO 8 — EXECUTADO (Cron 2026-12-03)
+**Data/Hora:** 2026-12-03 21:00 -02:00
+**Dominio Vencedor:** ufologia
+**Tema Escolhido:** arquivos-pentagono-uap-2023
+**Score:** 94/100 | **Fontes:** 5 | **Padrões:** Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal, Testemunha sob Risco | **Conexões:** Operacao Prato (mesmos arquivos AAWSAP/DOW-UAP; silencio institucional; objetos nao identificados sobre o solo brasileiro e americano)
+**Checks Falharam:** nenhum
+**Fixes Aplicados:** nenhum (entrega completa na primeira passagem)
+**Tempo Total:** ciclo cron unico
+**Proximo Alvo Sugerido:** retomar varredura de dominios; fila de potenciais esgotada (todos aguardando_escritor)
+
+### GAUNTLET PRIME — 5 CHECKS (escrito em MEMORY_RESEARCHER.md)
+CHECK 1: FIDELIDADE FONTES — PASS — Evidência: total_fontes=5 (The New York Times 16/12/2017; congress.gov audiência Câmara 26/07/2023; ODNI relatório preliminar 06/2021; The Black Vault / war.gov/ufo documentos DOW-UAP DIA; UAP Ledger desclassificação PURSUE 22/05/2026). Tema ausente de temas-ja-pesquisados.json antes da inserção (verificado). Ausente de review/ficcoes/. Categoria ufologia corresponde à pasta SUGESTÕES DE TEMA/UFOLOGIA/ existente.
+CHECK 2: PROFUNDIDADE INVESTIGATIVA — PASS — Evidência: lacuna genuína (origem dos UAPs nunca estabelecida oficialmente; arquivos parcialmente censurados; destino dos materiais Bigelow Aerospace não divulgado). Documento oficial: relatório preliminar ODNI (06/2021, 144 casos/1 identificado), NDAA FY2022 (criação AARO), relatório histórico AARO (03/2024). Testemunho: Luis Elizondo (ex-diretor AATIP), David Grusch (denunciante sob juramento 26/07/2023), David Fravor e Ryan Graves (pilotos da Marinha). Data exata: 16/12/2017 e 26/07/2023. Local exato: Pentágono/Washington DC e Câmara dos EUA. Código/classificação: AATIP/AAWSAP/AARO/DOW-UAP.
+CHECK 3: VIABILIDADE SÉRIE — PASS — Evidência: 4 capítulos distintos (Cap 1 revelação NYT, Cap 2 depoimentos sob juramento, Cap 3 arquivos retidos, Cap 4 sem conclusão); estrutura gancho/desenvolvimento/clímax definida; tom sombrio intrínseco (cobertupo governamental, denunciante, arquivos censurados). Série nova: arquivos-pentagono-uap-2023 não consta em SERIES_CONFIG (rebuild_all.py); slug ASCII kebab-case único.
+CHECK 4: CONEXÃO & PADRÕES — PASS — Evidência: padrões Silêncio Oficial, Arquivo Sem Conclusão, Eco Temporal, Testemunha sob Risco. Conexão com série Zambria existente: Operação Prato (mesmos arquivos AAWSAP/DOW-UAP; silêncio institucional; objetos não identificados sobre solo brasileiro e americano). Observações do Pesquisador registram essas conexões: sim.
+CHECK 5: ENTREGA COMPLETA — PASS — Evidência: relatório bruto em SUGESTÕES DE TEMA/UFOLOGIA/20261203_2100_pesquisa_arquivos-pentagono-uap-2023.md; pauta em caixa-de-mensagens/saida/20261203_2100_pesquisador_escritor_arquivos-pentagono-uap-2023.md; nomes no padrão YYYYMMDD_HHMM; frontmatters YAML completos em ambos; temas-ja-pesquisados.json atualizado (status aguardando_escritor); series-em-desenvolvimento.json atualizado (série ativa); temas-potenciais.json: tema não constava da fila (nenhuma remoção necessária).
+
+## HISTÓRICO DE CICLOS (apêndice)
+|| 2026-12-03 | arquivos-pentagono-uap-2023 | ufologia | 94 | 5 | aguardando_escritor | 20261203_2100_pesquisador_escritor_arquivos-pentagono-uap-2023.md | arquivos-pentagono-uap-2023 |
+
+---
+FIM DO CICLO 8. AGENTE CRON RESEARCHER PRIME PRONTO PARA PRÓXIMO CICLO.
