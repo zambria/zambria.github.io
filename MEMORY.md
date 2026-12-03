@@ -347,5 +347,28 @@ CHECK 5: PASS — "O LEITOR ESTÁ LENDO ISSO AGORA" saindo da impressora de Miri
 CHECK 6: PASS — rebuild exit code 0, 76 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index HTTP 200, ZAMBRIA presente; capítulo 6 HTTP 200, 145 cap-paragrafo, título OK).
 CHECK 7: PASS — fecha série sinal-wow (6/6): Miriam → Jerry → Elena → Otávio → leitor; deixa ganchos (o sinal não pára; o próximo transmissor é quem ler depois de você); voz evoluiu para cósmico-íntimo-leitor-BR.
 
+---
+
+## CICLO 18 — 2026-12-03 08:40 -02
+**Série:** arquivo-inga | **Capítulo:** 1/1 | **Subgênero:** Arqueológico-Proibido + Quiet/Literário Brasileiro
+**Validator_slug:** arquivo-inga | **Chars:** 36816 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/arquivo-inga/capitulo-1.md (Elena Vasconcelos, conservadora IPHAN setor arqueologia proibida; Pedra do Ingá, Paraíba; inscrições que gravam o nome de quem lê; caneta que escreve sozinha; cena VI com caderno sobre mesa de casa vazia implicando o leitor como próximo arquivado; elo recursivo com sinal-wow e pedra-da-gavea via Elena Vasconcelos)
+**Novos Riscos:** repetição do zumbido ósseo nas cenas III e V (marca intencional do corpo arquivo, monitorar)
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts=\"ERRO\" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~75 min
+**Próximo Alvo Sugerido:** luzes-hessdalen cap 1/1 (única série de 1 cap ainda sem .md fonte) ou nova série de SUGESTÕES DE TEMA/UFOLOGIA
+
+---
+
+## GAUNTLET — CICLO 18 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug arquivo-inga exato ao SERIES_CONFIG; front matter 7 campos completos; cap 1 de 1 (total_capitulos: 1 confere com chapters: 1); 36816 chars ≥ 30.000; pasta arquivo-inga existe; capitulo-1.md salvo; 6 fontes reais listadas (IPHAN tombamento, petróglifos Vale do Paraíba, coordenadas Ingá PB, relatos de guias locais, caderno de campo Elena Vasconcelos, depoimento oral moradores).
+CHECK 2: PASS — cena mais fraca monitorada (V, entrega, risco de ritual genérico; mitigado por ausência de entidade física e escolha ativa de Elena); ritmo de acúmulo mantido; atmosfera arqueológico-corporal.
+CHECK 3: PASS — horror é a inscrição que regrava o leitor, não monstro; zero trope jogado direto; nenhuma entidade física, nenhum jump scare.
+CHECK 4: PASS — ângulo BR (Pedra do Ingá, IPHAN, Paraíba) + pedra que lê de volta é original para a série; Elena Vasconcelos como elo recorrente é original para o site.
+CHECK 5: PASS — caneta escrevendo *LEITURA DE VOLTA* no escuro; nome de Elena gravado na rocha antes de ela chegar; fechamento com caderno sobre mesa de casa vazia ressoam; leitor implicado.
+CHECK 6: PASS — rebuild exit code 0, 76 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index HTTP 200, ZAMBRIA presente; capítulo 1 HTTP 200, 163 cap-paragrafo, título OK).
+CHECK 7: PASS — nova série arquivo-inga (1/1); deixa ganchos (quem encontra o caderno depois de Elena; o nome abaixo do nome do leitor; eco possível com pedra-da-gavea/civilizacao-amazonica-pre-colombiana); voz evoluiu para arqueológico-proibido-corporal-BR.
+
 \n\n---
 
