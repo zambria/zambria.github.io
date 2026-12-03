@@ -841,3 +841,22 @@ CHECK 4: PASS — ângulo BR (Base Aérea de Belém, Colares/Pará, Operação P
 CHECK 5: PASS — "O próximo não é você. É Antônio Ribeiro." + espelho com atraso no piscar + Hollanda linha reta na boca ressoam; leitor implicado como nome abaixo de Antônio Ribeiro.
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-5-colares-1977.html = dde0ebbd...); live confirmado via curl (index HTTP 200, 3× ZAMBRIA; capítulo 5 HTTP 200, 108 cap-paragrafo, título OK).
 CHECK 7: PASS — aprofunda série colares-prato (Elias preenchido → Hollanda cúmplice → Antônio Ribeiro sexto caso → leitor abaixo); deixa ganchos (cap 6: Antônio Ribeiro ativo, esfera independente, fechamento 6/6, conexão Elena Vasconcelos via cadernos vinculados); voz evoluiu para ufológico-documental-cósmico-leitor-BR.
+
+## CICLO 47 — 2026-12-03 18:45 -02
+**Série:** a-biblioteca-dos-nomes-apagados | **Capítulo:** 2/6 (série aberta, 1/6 previamente concluído) | **Subgênero:** Conspiratório-Rituai / Arquivístico-Corporal / O Arquiteto do Medo (mito inventado)
+**Validator_slug:** a-biblioteca-dos-nomes-apagados | **Chars:** 31106 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/a-biblioteca-dos-nomes-apagados/capitulo-2.md com front matter 7 campos e 31106 chars; 8 cenas (I–VIII) + coda direta ao leitor; Marina Silva Santos (estagiária, cap 1) descobre o cartão dela sangrando na gaveta M-N; o velho Moraes entrega o livro de couro branco sem título com o nome dela; leitura do livro apaga pais, mãe, irmão; celular morre ao bater no chão (não faz barulho); Marina se torna transparente, ninguém a vê na rua; Moraes aparece na porta da pensão às 3h; Marina é levada para o arquivo; leitor implicado como próximo nome abaixo de Marina Silva Santos; progresso do apagamento 52%; fontes reais listadas (Arquivo Municipal Vargem Grande, laudo documentoscópico IC-SP, diário de campo Arlindo Varella UNICAMP, laudo químico PF, Inquérito Policial 2024/000891, prontuário psiquiátrico HC-SP)
+**Novos Riscs:** repetição intencional do nome escrito na carne (marca corpo-archive, documentada); leitor como próximo arquivo é gancho para caps 3-6; voz evoluiu para conspiratório-ritual-arquivístico-leitor-BR
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts=\"ERRO\" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** a-biblioteca-dos-nomes-apagados cap 3/6 (quem chega à porta da pensão; o próximo nome abaixo de Marina; a biblioteca como organismo que escolhe)
+
+## GAUNTLET — CICLO 47 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug a-biblioteca-dos-nomes-apagados exato; front matter 7 campos; cap 2 de 6; 31106 chars ≥ 30.000; pasta existe; capitulo-2.md salvo; 6 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acúmulo mantido (cartão → caixas → livro de entregas → Catalogação 7 → leitura do apagamento → porta da pensão); atmosfera conspiratório-ritual-arquivística.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico clássico; horror = arquivo que lê de volta, nome na carne, biblioteca como organismo; "menina creepy" subvertida (Marina vítima e vetor ao mesmo tempo).
+CHECK 4: PASS — ângulo BR (Vargem Grande, Biblioteca Central, Arquivo Municipal, IC-SP, PF) + livro que apaga quem lê é original para a série e para o site.
+CHECK 5: PASS — celular que não faz barulho ao cair; Marina transparente na rua; "O próximo nome abaixo de Marina Silva Santos é o seu" ressoam; leitor implicado como próximo arquivo.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-2-a-biblioteca-dos-nomes-apagados.html); live confirmado via curl (index HTTP 200; capítulo 2 HTTP 200).
+CHECK 7: PASS — aprofunda série a-biblioteca-dos-nomes-apagados (Arlindo → Marina → leitor); deixa ganchos (cap 3: quem bate à porta; o próximo nome; a biblioteca escolhe; elo com Arlindo Varella mantido); voz evoluiu para conspiratório-ritual-arquivístico-leitor-BR.
