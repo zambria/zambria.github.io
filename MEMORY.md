@@ -235,5 +235,26 @@ CHECK 5: PASS — ponto negro no olho esquerdo e "o registro olha de volta" ress
 CHECK 6: PASS — rebuild 75 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index + capítulo 1, título OK, 86 parágrafos).
 CHECK 7: PASS — fecha ciclo Eduardo Malta (1974→1986→2026→2027); leitor como sexta célula do registro; voz evoluiu para arquivo-cósmico íntimo.
 
+---
+
+## CICLO 12 — 2026-12-03 07:15 -02
+**Série:** mascaras-de-chumbo | **Capítulo:** 1/1 | **Subgênero:** Ufológico-Documental / Quiet / Cósmico
+**Validator_slug:** mascaras-de-chumbo | **Chars:** 33.349 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** série mascaras-de-chumbo adicionada a SERIES_CONFIG + ALL_SERIES_HANDLERS + categoria "Ufologia (Brasil)" da sidebar em rebuild_all.py; publicação de HISTÓRIAS ORIGINAIS/mascaras-de-chumbo/capitulo-1.md pré-existente (Caso das Máscaras de Chumbo, Morro do Vintem, Niterói, 1966; Viana e Cruz; bilhete "16:30 estar no local determinado. 18:30 engolir cápsulas, após efeito proteger metais aguardar sinal.mascara"); front matter 7 campos com 5 fontes reais (caso documentado, laudo IML Niterói, Revista UFO/Uyrangê Hollanda); total_capitulos corrigido 4→1 para casar com chapters: 1
+**Novos Riscos:** none
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0); verificacoes.posts="ERRO" é inconsistência interna documentada (ciclos 4-11), não erro real
+**Tempo Total:** ~45 min
+**Próximo Alvo Sugerido:** nova série de SUGESTÕES DE TEMA (caso-varginha-militares, shag-harbour-1967) ou completar 1-caps pendentes
+
+## GAUNTLET — CICLO 12 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug mascaras-de-chumbo exato; front matter 7 campos; cap 1 de 1; 33.349 chars ≥ 30.000; pasta existe; capitulo-1.md salvo; 5 fontes reais verificáveis listadas.
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acumulação mantido; atmosfera quiet/arquivístico.
+CHECK 3: PASS — horror = recepção do sinal / uso dos corpos, não invasão alienígena; zero trope jogado direto; sem jump scares; monstro ausente por proposta.
+CHECK 4: PASS — ângulo BR (Morro do Vintem, Niterói, Campos dos Goytacazes, Aeronáutica, conexão Operação Prato via Hollanda) é original.
+CHECK 5: PASS — máscara marcada por dentro, sinal saindo do corpo, leitor como próximo receptor ressoam; frieza da marca na palma.
+CHECK 6: PASS — rebuild 76 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index HTTP 200 com link + handler serie-mascaras-de-chumbo + id; abas contraídas aria-expanded=false; capítulo HTTP 200, 181 cap-paragrafo, título OK).
+CHECK 7: PASS — nova série 1/1; deixa ganchos (máscaras sumiram do inquérito, sinal muda de receptor, "o próximo é você", ponte para Operação Prato via Hollanda); voz evoluiu para arquivo-cósmico-quiet.
+
 \n\n---
 
