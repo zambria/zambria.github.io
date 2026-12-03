@@ -2579,10 +2579,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Serie nova em sobrenatural-documentado. Pauta entregue ao Escritor em 2026-12-03 (20261203_0145_pesquisador_escritor_otzi-homem-do-gelo.md, thread_id pesquisa-otzi-homem-do-gelo-20261203). Relatorio bruto em SUGESTÕES DE TEMA / SOBRENATURAL / 20261203_0145_pesquisa_otzi-homem-do-gelo.md. Homem da Idade do Cobre (~5.300 anos) encontrado em 19/09/1991 nos Alpes de Otztal; morto por flecha no ombro esquerdo (perfuro da artéria subclavia); carregava sangue de quatro pessoas diferentes em roupas e armas; ferimentos defensivos nas mãos. Sete pessoas ligadas ao descobrimento e pesquisa morreram em circunstancias estranhas (Henn acidente de carro 1992, Fritz avalanche, Hoelzl tumor cerebral, Simon congelado perto do mesmo local em 2004, Warnecke ataque cardíaco no funeral de Simon, Spindler 2005, Loy inquérito inconclusivo 2003). Fonte central nunca totalmente divulgada pelo museu. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    },
+    {
+      "slug": "lagoa-misteriosa",
+      "titulo": "Lagoa Misteriosa - Fundo Nunca Encontrado, Jardim/MS",
+      "categoria": "Fenomenos Inexplicaveis / Local Proibido",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0200_pesquisador_escritor_lagoa-misteriosa.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / local-proibido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Caverna inundada de geneses freatica no fundo de uma dolina de 75 m, em Jardim/MS, Recanto Ecologico Rio da Prata, cerca de 50 km de Bonito. Aguas cristalinas com visibilidade de ate 50 m. Ninguem jamais encontrou o fundo; registro de profundidade maxima de 220 metros, pelo mergulhador Gilberto Menezes de Oliveira em junho de 1998 (mergulho de 8 horas, 8 misturas respiratorias), sem alcançar o fundo nem localizar os canais subterraneos. Apontada como 7a caverna inundada mais profunda do Brasil (Sociedade Brasileira de Espeleologia). Fontes: WBUR/NPR (02/12/2026), G1 (11/10/2026, biologo Douglas Alves Lopes, UEMS), site oficial Lagoa Misteriosa, Sectur Bonito-MS. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Conexao com a serie Operacao Prato via arquivo institucional sem conclusao oficial e silencio sobre o que fica no fundo. Pauta entregue ao Escritor em 2026-12-03. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T01:45:00-02:00",
+  "ultima_atualizacao": "2026-12-03T02:00:00-02:00",
   "versao": 1
 }
