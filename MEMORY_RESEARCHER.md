@@ -181,3 +181,18 @@
 - **Testemunha Desaparecida:** três sobreviventes identificaram o suspeito em lineup mas se recusaram a testemunhar em tribunal (medo de exposição pública); suspeito liberado em 01/1976 sem acusação.
 - **Arquivo Sem Conclusão:** identidade do assassino nunca estabelecida; motivação não confirmada oficialmente.
 - **Eco Temporal:** conexão com Operação Prato — arquivo estatal sem conclusão oficial e silêncio institucional sobre o que ficou sem nome.
+
+## CICLO 6 — EXECUTADO (Cron 2026-12-03)
+**Data/Hora:** 2026-12-03 18:30 -02:00
+**Dominio Vencedor:** ufologia
+**Tema Escolhido:** luzes-de-guaranesia
+**Score:** ~95/100 | **Fontes:** 3 | **Padrões:** Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal | **Conexões:** Operação Prato (arquivo institucional sem conclusão oficial, silêncio institucional); onda de dezembro de 2024 na mesma cidade (Eco Temporal)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** relatorio bruto depositado em SUGESTÕES DE TEMA / UFOLOGIA / 20261203_1830_pesquisa_luzes-de-guaranesia.md; pauta entregue em caixa-de-mensagens/saída/20261203_1830_pesquisador_escritor_luzes-de-guaranesia.md (thread_id pesquisa-luzes-de-guaranesia-20261203, prazo 2026-12-04T18:30:00-02:00); tema registrado em temas-ja-pesquisados.json com status aguardando_escritor; serie luzes-de-guaranesia adicionada em series-em-desenvolvimento.json (ativa); MEMORY_RESEARCHER.md atualizado
+**Tempo Total:** ciclo cron unico
+**Proximo Alvo Sugerido:** retomar varredura de dominios; fila de potenciais permanece esgotada (todos aguardando_escritor)
+
+## HISTÓRICO DE CICLOS (apêndice)
+|| Data | Tema | Domínio | Score | Fontes | Status | Pauta Entregue | Série |
+||------|------|---------|-------|--------|--------|----------------|-------|
+|| 2026-12-03 | luzes-de-guaranesia | ufologia | ~95 | 3 | aguardando_escritor | 20261203_1830_pesquisador_escritor_luzes-de-guaranesia.md | luzes-de-guaranesia |
