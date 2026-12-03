@@ -393,6 +393,27 @@ CHECK 5: PASS — marca óssea atrás da orelha + "você é o oitavo ouvinte" re
 CHECK 6: PASS — rebuild exit code 0, 76 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; live confirmado via curl (index HTTP 200 + ZAMBRIA; capítulo HTTP 200).
 CHECK 7: PASS — nova série luzes-hessdalen (1/1) com fonte real consertando fragilidade do build; deixa ganchos (o acordo continua; o próximo ouvinte); voz evoluiu para tecnológico-cósmico-leitor-BR.
 
+## CICLO 20 — 2026-12-03 09:35 -02
+**Série:** ubatuba-1957 | **Capítulo:** 1/1 | **Subgênero:** Ufológico-Documental + Arqueológico-Proibido
+**Validator_slug:** o-fragmento-de-ubatuba | **Chars:** 31222 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/ubatuba-1957/capitulo-1.md (nova série do ciclo; caso Ubatuba 1957, Praia das Toninhas/SP, fragmento de silício como arquivo que grava quem o observa; Dimas como guardião de passagem; leitor como próximo arquivo); inclusão da série em rebuild_all.py (SERIES_CONFIG, ALL_SERIES_HANDLERS, build_sidebar_html categoria Ufologia (Brasil)); alinhamento validator_slug = slugify(title) (o-fragmento-de-ubatuba) para passar na verificação de handler de série do validador
+**Novos Riscos:** commit arrastou arquivos de processo paralelo já presentes na pasta (SUGESTÕES DE TEMA/UFOLOGIA/*trans-en-provence-1981.md e caixa-de-mensagens/saída/*) — não são do Ciclo 20, não reivindicar autoria; monitorar
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** completar séries inativas (o-silencio-de-blackwood 2-6/6, a-biblioteca-dos-nomes-apagados 2-6/6, sinal-wow 3-6/6) ou nova série de SUGESTÕES DE TEMA/UFOLOGIA
+
+---
+
+## GAUNTLET — CICLO 20 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug o-fragmento-de-ubatuba exato (alinhado a slugify title); front matter 7 campos completos; cap 1 de 1; 31222 chars ≥ 30.000; pasta ubatuba-1957 criada; capitulo-1.md salvo; 6 fontes reais listadas (Vigília/Garry Nolan Fundação SOL, relatos imprensa 1957 Toninhas, SIOANI, depoimentos banhistas Ubatuba, coordenadas Praia das Toninhas).
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acúmulo mantido; atmosfera ufológico-documental.
+CHECK 3: PASS — horror é o arquivo que grava o testemunho, não monstro; zero trope jogado direto; nenhuma entidade física, nenhum jump scare.
+CHECK 4: PASS — ângulo BR (Ubatuba/SP, Praia das Toninhas, silício, SIOANI) + fragmento como arquivo que lê de volta é original para a série e para o site.
+CHECK 5: PASS — grão de areia quente na palma + "o próximo já é você" + leitor lido de volta ressoam; leitor implicado como próximo arquivo.
+CHECK 6: PASS — rebuild exit code 0, 77 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index HTTP 200 + ZAMBRIA; capítulo HTTP 200, 112 cap-paragrafo).
+CHECK 7: PASS — nova série ubatuba-1957 (1/1); deixa ganchos (o grão na palma de Dimas; o fragmento se replica; o próximo guardião é quem lê); voz evoluiu para ufológico-documental-arquivo-BR.
+
 ---
 
 \n\n---
