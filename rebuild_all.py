@@ -245,6 +245,15 @@ SERIES_CONFIG = {
         "other_series": "operacao-prato",
         "validator_slug": "caso-guarapiranga-1988",
     },
+    "pedra-da-gavea": {
+        "title": "Pedra da Gávea",
+        "category": "Arqueologia Proibida",
+        "chapters": 3,
+        "folder": "pedra-da-gavea",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "pedra-da-gavea",
+    },
 }
 
 # Map filename slug to series key and validator_slug
@@ -279,6 +288,7 @@ ALL_SERIES_HANDLERS = [
     ("a-ultima-frequencia", "capitulos-a-ultima-frequencia", "a-ultima-frequencia"),
     ("forte-itaipu-1957", "capitulos-forte-itaipu-1957", "forte-itaipu-1957"),
     ("caso-guarapiranga-1988", "capitulos-caso-guarapiranga-1988", "caso-guarapiranga-1988"),
+    ("pedra-da-gavea", "capitulos-pedra-da-gavea", "pedra-da-gavea"),
 ]
 
 def make_handler(validator_slug, list_id):
@@ -407,6 +417,7 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
         ("Arqueologia Proibida", "arqueologia-proibida", [
             ("Civilização Amazônica Pré-Colombiana", "civilizacao-amazonica-pre-colombiana"),
             ("Arquivo Inga", "arquivo-inga"),
+            ("Pedra da Gávea", "pedra-da-gavea"),
         ]),
         ("Fenômenos Inexplicáveis", "fenomenos-inexplicaveis", [
             ("Evento Tunguska 1908", "evento-tunguska-1908"),

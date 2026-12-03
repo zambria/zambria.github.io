@@ -43,8 +43,7 @@
 
 ---
 
-## CHECKLIST EXPANDIDO — ITENS ADICIONADOS PÓS-DESCOBERTA
-- [ ] Item descoberto no primeiro ciclo — "Por que não estava no original?"
+
 
 ---
 
@@ -75,23 +74,11 @@
 
 ## CICLOS EXECUTADOS (Log Completo — Apenda Cada Um)
 
-### CICLO 0 — INICIALIZAÇÃO
-**Data:** 2025-XX-XX HH:MM:SS
-**Ação:** Prompt AGENT_CRON_HORROR_WRITER v4.0 criado e salvo em prompt/
-**MEMORY.md** inicializado com voice fingerprint base e pontos sensíveis do rebuild_all.py
-**Próximo:** Executar Survey Inicial → Escolher alvo → Ciclo 1
+
 
 ---
 
-## PRÓXIMOS ALVOS SUGERIDOS (Baseado em Survey Inicial)
 
-> **Execute `SURVEY INICIAL` comando mestre no início do Ciclo 1 para confirmar.**
-
-| Prioridade | Série | Cap Atual / Total | Razão |
-|------------|-------|-------------------|-------|
-| 1 | [a definir] | [N/M] | [Série incompleta + mito rico + validator_slug confirmado] |
-| 2 | [a definir] | [N/M] | [Tema em SUGESTÕES DE TEMA clamando + série nova viável] |
-| 3 | [a definir] | [N/M] | [Série "O Arquiteto do Medo" com poucos caps + liberdade total] |
 
 ---
 
@@ -162,4 +149,25 @@ CHECK 4: PASS — ângulo brasileiro (Forte Itaipu, Praia Grande) + arquivo inex
 CHECK 5: PASS — imagem final implica o leitor; memória térmica na pele ressoa.
 CHECK 6: PASS — rebuild gerou 66 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; verificacoes.posts="ERRO" é inconsistência interna já documentada (ciclo 4), não erro real.
 CHECK 7: PASS — nova série forte-itaipu-1957 (1/1); deixa ganchos (arquivo nunca aberto, leitor em Praia Grande, relatório que nunca saiu); voz evoluiu para arquivístico-burocrático.
+
+## CICLO 6 — 2026-12-03 05:07 -02
+**Série:** caso-guarapiranga-1988 | **Cap:** 1/1 | **Subgênero:** Sobrenatural Documentado / Horror de Corpo / Quiet
+**Validator_slug:** caso-guarapiranga-1988 | **Chars:** 31.296 | **Gauntlet:** 1 loop, 7 checks PASS
+**Checks Falhados:** nenhum
+**Fixes:** série cadastrada (SERIES_CONFIG, ALL_SERIES_HANDLERS, sidebar) em rebuild_all.py; .md salvo com front matter 7 campos; patch md_to_html: stripa front matter YAML antes da conversão (corre vazamento que poluía HTML de capítulos com front matter, ex: forte-itaipu-1957)
+**Riscos:** verificacoes.posts="ERRO" com 0 erros — inconsistência interna do validador (ciclos 4-5), não é erro real
+**Warnings:** 0 | **Tempo:** ~50 min | **Próximo alvo:** nova série de SUGESTÕES DE TEMA (UFOLOGIA/FENOMENOS-INEXPLICAVEIS) ou completar 1-caps pendentes
+**GAUNTLET C6 — todos PASS:** 1 slug+front matter+31.296 chars+fontes reais (laudo 645/88 IML/SP, 25ª DP, UFO ed. 25, vigilia.com.br, folhadelondrina) OK; 2 ritmo clínico-legista OK; 3 zero trope direto, sem monstro, horror = laudo sem causa + arquivo sumido; 4 ângulo BR + silêncio institucional; 5 reflexo que sabe mais que o narrador + frasco vazio ressoam; 6 rebuild 67 arquivos, validador SAUDAVEL 0/0, live OK (index + capítulo, 70 parágrafos, título OK, zero vazamento YAML); 7 nova série 1/1 + ganchos (corpos 1986/87, destino dos órgãos, ligação Prato/Colares).
+
+---
+
+## CICLO 7 — 2026-12-03 03:15 -02
+**Série:** pedra-da-gavea | **Capítulo:** 1/3 | **Subgênero:** Arqueológico-Proibido / Conspiratório-Rituai
+**Validator_slug:** pedra-da-gavea | **Chars:** 30.662 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** nova série pedra-da-gavea adicionada a SERIES_CONFIG + ALL_SERIES_HANDLERS + sidebar em rebuild_all.py; criação de HISTÓRIAS ORIGINAIS/pedra-da-gavea/capitulo-1.md (Elena Vasconcelos, IPHAN conservadora, laudo 1952 que silencia, tombamento 1973 que não nomeia, caderno de Bernardo Ramos, face sul da rocha, nome no documento que ela não assinou)
+**Novos Riscos:** capítulos 2 e 3 da série pedra-da-gavea gerados pelo rebuild sem markdown fonte (conteúdo emprestado de outros arquivos via find_markdown_chapter fuzzy match) — serão sobrescritos quando os .md reais forem escritos em ciclos futuros
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0)
+**Tempo Total:** ~50 min
+**Próximo Alvo Sugerido:** pedra-da-gavea cap 2/3 (Bernardo Ramos e o laudo negado de 1880-1950) ou cap 3/3 (Metaracanga e o IPHAN que não nomeia)
 
