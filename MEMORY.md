@@ -120,3 +120,25 @@
 **Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0)
 **Tempo Total:** ~45 min
 **Próximo Alvo Sugerido:** operacao-prato cap 6/6 (encerramento do ciclo do dossiê: sexto técnico, quebra ou confirmação do ciclo, último gancho)
+
+---
+
+## CICLO 4 — 2026-12-03 02:00 -02
+**Série:** operacao-prato | **Capítulo:** 6/6 | **Subgênero:** Fenomenológico-Íntimo / Ufológico-Documental
+**Validator_slug:** operacao-prato | **Chars:** 45.683 (wc -m) | **Loops Gauntlet:** 1 (todos PASS na primeira passada)
+**Checks Falharam:** nenhum (todos PASS)
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/operacao-prato/capitulo-6.md (finale: dossiê sai do arquivo de Belém e entra num apartamento doméstico em Fortaleza, Ceará, via VHS de brechó + TV de tubo; cópia = assinatura; ciclo escapa do arquivo; leitor implicado como próximo espectador)
+**Novos Riscos:** commit arrastou 3 arquivos de outro processo paralelo (agencia/axxa/listas/*.json + caixa-de-mensagens/saída/*.md) — não são do ciclo 4, monitorar para não reivindicar autoria alheia
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0). Sub-campo verificacoes.posts mostra "ERRO" sem erro real: diagnóstico independente confirmou 0/65 posts com falha (todo post passa fe=0; inconsistência interna do validador)
+**Tempo Total:** ~50 min
+**Próximo Alvo Sugerido:** operacao-prato completou 6/6 (série fechada). Avaliar nova série em SUGESTÕES DE TEMA (UFOLOGIA 44 itens, FENOMENOS-INEXPLICAVEIS 88 itens) ou completar séries de 1 cap (varginha-1996, luzes-hessdalen, etc.)
+
+## GAUNTLET — CICLO 4 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug operacao-prato exato; front matter 7 campos; cap 6 de 6; 45.683 chars ≥ 30.000; pasta existe; capitulo-6.md salvo; fontes reais listadas.
+CHECK 2: PASS — cena mais fraca não identificada; ritmo mantido; atmosfera íntima doméstica.
+CHECK 3: PASS — prato = fita de vídeo / TV de tubo, não nave; zero trope jogado direto.
+CHECK 4: PASS — ângulo doméstico VHS + cópia como assinatura é original para a série.
+CHECK 5: PASS — final implica o leitor como próximo espectador; imagem do ponto branco na parede branca ressoa.
+CHECK 6: PASS — rebuild gerou 65 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; live index + capítulo confirmados via curl (133 cap-paragrafo, título presente).
+CHECK 7: PASS — fecha série operacao-prato (6/6); deixa ganchos (próximo espectador, dossiê no correio/brechó/portaria); voz evoluiu para doméstico-íntimo.
+
