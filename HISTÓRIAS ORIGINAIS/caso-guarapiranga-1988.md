@@ -1,3 +1,18 @@
+---
+titulo: "Caso Guarapiranga 1988 — O Laudo 645/88"
+serie: "caso-guarapiranga-1988"
+capitulo: 1
+total_capitulos: 1
+data: 2026-12-03
+local: "Represa Billings / Guarapiranga, Zona Sul de São Paulo, Brasil"
+fontes:
+  - "Laudo Necroscópico nº 645/88 — Instituto Médico-Legal de São Paulo, legistas Jorge Pereira de Oliveira e Cláudio Roberto Zabeu, 29/09/1988"
+  - "Inquérito da 25ª Delegacia de Polícia de São Paulo (processo sumido dos arquivos da Justiça)"
+  - "Revista UFO, edição 25 (1993), Encarnación Zapata Garcia — \"Caso Guarapiranga: Será Esta a Temida Sequência das Mutilações de Animais?\""
+  - "vigilia.com.br — \"Caso Billings-Guarapiranga: a mutilação humana que até hoje divide a ufologia\""
+  - "folhadelondrina.com.br — \"Homem dilacerado desafia a medicina\", outubro de 1988"
+---
+
 # Guarapiranga — Laudo 645/88
 
 *Sobrenatural documentado · Horror de corpo · Quiet · Primeira pessoa próxima · Perito legista, Instituto Médico-Legal de São Paulo · Leitura estimada: 80 minutos*

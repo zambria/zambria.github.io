@@ -250,6 +250,12 @@
         <li><a href="capitulo-1-a-ultima-frequencia.html">Capítulo 1</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-caso-guarapiranga-1988" role="button" tabindex="0" aria-expanded="false">Série Caso Guarapiranga 1988</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-caso-guarapiranga-1988" style="display: none">
+        <li><a href="capitulo-1-caso-guarapiranga-1988.html">Capítulo 1</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 </aside>
@@ -259,19 +265,6 @@
 <h1>Forte Itaipu 1957 — Capítulo 1</h1>
 <h2>Capítulo 1</h2>
 <div class="texto">
-<div class="cap-paragrafo">---
-titulo: "Forte Itaipu 1957 — A Noite em que o Forte Queimou"
-serie: "forte-itaipu-1957"
-capitulo: 1
-total_capitulos: 1
-data: 2026-12-03
-local: "Forte de Itaipu, Praia Grande (distrito de São Vicente na época), litoral sul de São Paulo, Brasil"
-fontes:
-  - "Diario do Litoral — \"Aparição de OVNI que deixou soldados queimados no litoral de SP completa 69 anos, e nem os EUA ainda conseguiram dar uma explicação oficial do caso\" — confirma data (4/11/1957), local (Forte de Itaipu, Praia Grande/SP), formato do disco (~30 m), queimaduras de primeiro e segundo graus nas duas sentinelas e o silêncio oficial da FAB e do Exército."
-  - "Diario do Litoral — \"Soldados são queimados por luzes misteriosas em noite de pânico em Praia Grande\" (Jeferson Marques, maio de 2023) — relato detalhado da ocorrência na madrugada de 4 de novembro de 1957."
-  - "The APRO Bulletin — setembro de 1959 — Olavo Teixeira Fontes (médico e ufólogo brasileiro) — primeiro registro público do caso, aproximação do objeto, onda de calor e ferimentos; classificado como contato de segundo grau com evidências físicas."
-  - "Comissão Mista de Reavaliação de Informações (CMRI/Presidência da República, gov.br, 2025) — confirma que registros ufológicos da FAB (1952-2023) foram transferidos ao Arquivo Nacional e que não há posicionamento formal da Aeronáutica sobre episódios como este; nenhum arquivo militar sobre o Forte de Itaipu foi divulgado."
----</div>
 <h1>Forte Itaipu 1957 — A Noite em que o Forte Queimou</h1>
 <h2>I. O Posto de Observação</h2>
 <div class="cap-paragrafo">O relógio de pulso do soldado Eduardo Carneiro marcava 2h12 quando a luz alaranjada rasgou o horizonte sobre o Forte de Itaipu. Não foi um relâmpago. Relâmpago não tem cor de brasa, não paira, não avança em silêncio sobre o litoral sul de São Paulo. Carneiro esfregou os olhos, bateu as pálpebras, olhou de novo. A luz estava ali, acima da fortaleza, um disco de cerca de trinta metros de diâmetro suspenso a poucos metros do solo, emitindo uma onda de calor que queimava a pele antes mesmo de tocar o chão.</div>
@@ -682,6 +675,17 @@ fontes:
     function fecharSerieforteitaipu1957() { const ultimo = serieItensforteitaipu1957.length - 1; serieItensforteitaipu1957.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaforteitaipu1957.style.display = 'none'; serieListaforteitaipu1957.style.visibility = 'hidden'; serieItensforteitaipu1957.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnforteitaipu1957.setAttribute('aria-expanded', 'false'); }
     serieBtnforteitaipu1957.addEventListener('click', () => { const aberto = serieListaforteitaipu1957.style.display === 'block'; if (aberto) { fecharSerieforteitaipu1957(); } else { abrirSerieforteitaipu1957(); } });
     serieBtnforteitaipu1957.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnforteitaipu1957.click(); } });
+  }
+
+  /* Handler da série caso-guarapiranga-1988 */
+  const serieBtncasoguarapiranga1988 = document.getElementById('serie-caso-guarapiranga-1988');
+  const serieListacasoguarapiranga1988 = document.getElementById('capitulos-caso-guarapiranga-1988');
+  if (serieBtncasoguarapiranga1988 && serieListacasoguarapiranga1988) {
+    const serieItenscasoguarapiranga1988 = Array.from(serieListacasoguarapiranga1988.querySelectorAll('li'));
+    function abrirSeriecasoguarapiranga1988() { serieListacasoguarapiranga1988.style.display = 'block'; serieListacasoguarapiranga1988.style.visibility = 'visible'; void serieListacasoguarapiranga1988.offsetHeight; serieItenscasoguarapiranga1988.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncasoguarapiranga1988.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecasoguarapiranga1988() { const ultimo = serieItenscasoguarapiranga1988.length - 1; serieItenscasoguarapiranga1988.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacasoguarapiranga1988.style.display = 'none'; serieListacasoguarapiranga1988.style.visibility = 'hidden'; serieItenscasoguarapiranga1988.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncasoguarapiranga1988.setAttribute('aria-expanded', 'false'); }
+    serieBtncasoguarapiranga1988.addEventListener('click', () => { const aberto = serieListacasoguarapiranga1988.style.display === 'block'; if (aberto) { fecharSeriecasoguarapiranga1988(); } else { abrirSeriecasoguarapiranga1988(); } });
+    serieBtncasoguarapiranga1988.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncasoguarapiranga1988.click(); } });
   }
 
   /* Botão Voltar */

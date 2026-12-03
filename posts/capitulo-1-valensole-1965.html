@@ -250,6 +250,12 @@
         <li><a href="capitulo-1-a-ultima-frequencia.html">Capítulo 1</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-caso-guarapiranga-1988" role="button" tabindex="0" aria-expanded="false">Série Caso Guarapiranga 1988</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-caso-guarapiranga-1988" style="display: none">
+        <li><a href="capitulo-1-caso-guarapiranga-1988.html">Capítulo 1</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 </aside>
@@ -259,18 +265,6 @@
 <h1>Valensole 1965 — Capítulo 1</h1>
 <h2>Capítulo 1</h2>
 <div class="texto">
-<div class="cap-paragrafo">---
-titulo: "Valensole — Capítulo 1: O Cheiro que Desceu"
-serie: "valensole-1965"
-capitulo: 1
-total_capitulos: 6
-data: 2026-11-30
-local: "Valensole, Planalto de Valensole, Provença, França — 18 de julho de 1965"
-fontes:
-  - "Caso Valensole, avistamento de Maurice Masse, 18 de julho de 1965, Valensole, Alpes-de-Haute-Provence, França"
-  - "Relatório do GEPAN / SEPRA sobre o pouso em Valensole"
-  - "Depoimento de Maurice Masse, lavicultor, à imprensa e a ufólogos franceses"
----</div>
 <h1>Valensole — Capítulo 1: O Cheiro que Desceu</h1>
 <h2>I. O campo antes do sol nascer</h2>
 <div class="cap-paragrafo">O universo, na minha experiência, não fala francês. Também não fala provençal, a língua áspera dos meus avós, nem o silêncio que costuma reinar entre as fileiras de lavanda quando o sol ainda não rompeu a linha dos montes. O universo fala em cheiro. Ou melhor: o universo se deixa sentir pelo cheiro, e quem passa a vida entre plantas aprende a ler esse alfabeto sutil antes de ler qualquer outra coisa.</div>
@@ -803,6 +797,17 @@ fontes:
     function fecharSerieforteitaipu1957() { const ultimo = serieItensforteitaipu1957.length - 1; serieItensforteitaipu1957.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaforteitaipu1957.style.display = 'none'; serieListaforteitaipu1957.style.visibility = 'hidden'; serieItensforteitaipu1957.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnforteitaipu1957.setAttribute('aria-expanded', 'false'); }
     serieBtnforteitaipu1957.addEventListener('click', () => { const aberto = serieListaforteitaipu1957.style.display === 'block'; if (aberto) { fecharSerieforteitaipu1957(); } else { abrirSerieforteitaipu1957(); } });
     serieBtnforteitaipu1957.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnforteitaipu1957.click(); } });
+  }
+
+  /* Handler da série caso-guarapiranga-1988 */
+  const serieBtncasoguarapiranga1988 = document.getElementById('serie-caso-guarapiranga-1988');
+  const serieListacasoguarapiranga1988 = document.getElementById('capitulos-caso-guarapiranga-1988');
+  if (serieBtncasoguarapiranga1988 && serieListacasoguarapiranga1988) {
+    const serieItenscasoguarapiranga1988 = Array.from(serieListacasoguarapiranga1988.querySelectorAll('li'));
+    function abrirSeriecasoguarapiranga1988() { serieListacasoguarapiranga1988.style.display = 'block'; serieListacasoguarapiranga1988.style.visibility = 'visible'; void serieListacasoguarapiranga1988.offsetHeight; serieItenscasoguarapiranga1988.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncasoguarapiranga1988.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecasoguarapiranga1988() { const ultimo = serieItenscasoguarapiranga1988.length - 1; serieItenscasoguarapiranga1988.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacasoguarapiranga1988.style.display = 'none'; serieListacasoguarapiranga1988.style.visibility = 'hidden'; serieItenscasoguarapiranga1988.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncasoguarapiranga1988.setAttribute('aria-expanded', 'false'); }
+    serieBtncasoguarapiranga1988.addEventListener('click', () => { const aberto = serieListacasoguarapiranga1988.style.display === 'block'; if (aberto) { fecharSeriecasoguarapiranga1988(); } else { abrirSeriecasoguarapiranga1988(); } });
+    serieBtncasoguarapiranga1988.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncasoguarapiranga1988.click(); } });
   }
 
   /* Botão Voltar */

@@ -250,6 +250,12 @@
         <li><a href="capitulo-1-a-ultima-frequencia.html" class="ativo">Capítulo 1</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-caso-guarapiranga-1988" role="button" tabindex="0" aria-expanded="false">Série Caso Guarapiranga 1988</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-caso-guarapiranga-1988" style="display: none">
+        <li><a href="capitulo-1-caso-guarapiranga-1988.html">Capítulo 1</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 </aside>
@@ -259,18 +265,6 @@
 <h1>A Última Frequência — Capítulo 1</h1>
 <h2>Capítulo 1</h2>
 <div class="texto">
-<div class="cap-paragrafo">---
-titulo: "A Última Frequência — Estação Rádio Ondas Curtas do Araguaia"
-serie: a-ultima-frequencia
-capitulo: 1
-total_capitulos: 3
-data: 2026-11-30
-local: "Estação Rádio Ondas Curtas do Araguaia, divisa Mato Grosso/Pará, Brasil"
-fontes:
-  - "Laudo de desativação, ANATEL, 2024"
-  - "Caderno de campo, Elias Moraes, técnico de radiofrequência"
-  - "Registro de transmissão, frequência 6.925 MHz, horário não especificado"
----</div>
 <h1>A Última Frequência — Capítulo 1</h1>
 <div class="cap-paragrafo">O homem que viria a ouvir a própria voz prever sua morte nunca acreditou em futuro. Elias acreditava em hertz, em decibel, em antena dipolada, em isolador de cerâmica e em gerador a diesel. Isso foi o que levou a Agência Nacional de Telecomunicações a contratá-lo, em 2024, para desativar a Estação Rádio Ondas Curtas do Araguaia: um conjunto de antenas abandonadas na divisa de Mato Grosso e Pará, a noventa quilômetros da estrada mais próxima, onde o celular não entra e o relógio de pulso atrasa dois minutos por dia.</div>
 <div class="cap-paragrafo">Ele chegou na quinta-feira. O caminhão da prefeitura deixou ele e suas caixas de ferramenta em frente ao portão de ferro enferrujado, deu a ré, e sumiu na poeira vermelha sem olhar para trás. Elias carregou as malas até a guarita — um cubículo de concreto com janelas cegadas por tábuas — e encontrou dentro dela apenas uma cadeira de plástico branco, quebrada, e um cheiro que não conseguiu nomear. Não era mofo. Não era animal morto. Era algo como o cheiro de um rádio velho que liga sozinho no meio da noite: ozônio quente, poeira queimada, algo que havia estado ligado por muito tempo e finalmente desligou.</div>
@@ -791,6 +785,17 @@ FITA 05 — 08/11/1977 — 03:30 — CONTATO</div>
     function fecharSerieforteitaipu1957() { const ultimo = serieItensforteitaipu1957.length - 1; serieItensforteitaipu1957.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaforteitaipu1957.style.display = 'none'; serieListaforteitaipu1957.style.visibility = 'hidden'; serieItensforteitaipu1957.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnforteitaipu1957.setAttribute('aria-expanded', 'false'); }
     serieBtnforteitaipu1957.addEventListener('click', () => { const aberto = serieListaforteitaipu1957.style.display === 'block'; if (aberto) { fecharSerieforteitaipu1957(); } else { abrirSerieforteitaipu1957(); } });
     serieBtnforteitaipu1957.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnforteitaipu1957.click(); } });
+  }
+
+  /* Handler da série caso-guarapiranga-1988 */
+  const serieBtncasoguarapiranga1988 = document.getElementById('serie-caso-guarapiranga-1988');
+  const serieListacasoguarapiranga1988 = document.getElementById('capitulos-caso-guarapiranga-1988');
+  if (serieBtncasoguarapiranga1988 && serieListacasoguarapiranga1988) {
+    const serieItenscasoguarapiranga1988 = Array.from(serieListacasoguarapiranga1988.querySelectorAll('li'));
+    function abrirSeriecasoguarapiranga1988() { serieListacasoguarapiranga1988.style.display = 'block'; serieListacasoguarapiranga1988.style.visibility = 'visible'; void serieListacasoguarapiranga1988.offsetHeight; serieItenscasoguarapiranga1988.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncasoguarapiranga1988.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecasoguarapiranga1988() { const ultimo = serieItenscasoguarapiranga1988.length - 1; serieItenscasoguarapiranga1988.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacasoguarapiranga1988.style.display = 'none'; serieListacasoguarapiranga1988.style.visibility = 'hidden'; serieItenscasoguarapiranga1988.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncasoguarapiranga1988.setAttribute('aria-expanded', 'false'); }
+    serieBtncasoguarapiranga1988.addEventListener('click', () => { const aberto = serieListacasoguarapiranga1988.style.display === 'block'; if (aberto) { fecharSeriecasoguarapiranga1988(); } else { abrirSeriecasoguarapiranga1988(); } });
+    serieBtncasoguarapiranga1988.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncasoguarapiranga1988.click(); } });
   }
 
   /* Botão Voltar */

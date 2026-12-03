@@ -236,6 +236,15 @@ SERIES_CONFIG = {
         "other_series": "operacao-prato",
         "validator_slug": "forte-itaipu-1957",
     },
+    "caso-guarapiranga-1988": {
+        "title": "Caso Guarapiranga 1988",
+        "category": "Sobrenatural Documentado",
+        "chapters": 1,
+        "folder": "caso-guarapiranga-1988",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "caso-guarapiranga-1988",
+    },
 }
 
 # Map filename slug to series key and validator_slug
@@ -269,6 +278,7 @@ ALL_SERIES_HANDLERS = [
     ("noite-dos-discos-voadores", "capitulos-noite-dos-discos-voadores", "noite-dos-discos-voadores"),
     ("a-ultima-frequencia", "capitulos-a-ultima-frequencia", "a-ultima-frequencia"),
     ("forte-itaipu-1957", "capitulos-forte-itaipu-1957", "forte-itaipu-1957"),
+    ("caso-guarapiranga-1988", "capitulos-caso-guarapiranga-1988", "caso-guarapiranga-1988"),
 ]
 
 def make_handler(validator_slug, list_id):
@@ -299,6 +309,8 @@ def slugify(text):
 
 def md_to_html(md_text):
     html = md_text
+    # Remove front matter YAML (delimiters --- no topo) para não vazar ao corpo HTML
+    html = re.sub(r'^---\s*\n.*?\n---\s*\n', '', html, flags=re.DOTALL | re.MULTILINE)
     html = re.sub(r'^### (.*?)$', r'<h3>\1</h3>', html, flags=re.MULTILINE)
     html = re.sub(r'^## (.*?)$', r'<h2>\1</h2>', html, flags=re.MULTILINE)
     html = re.sub(r'^# (.*?)$', r'<h1>\1</h1>', html, flags=re.MULTILINE)
@@ -418,6 +430,7 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
             ("Valensole 1965", "valensole-1965"),
             ("Noite dos Discos Voadores", "noite-dos-discos-voadores"),
             ("A Última Frequência", "a-ultima-frequencia"),
+            ("Caso Guarapiranga 1988", "caso-guarapiranga-1988"),
         ]),
     ]
     
