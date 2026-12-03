@@ -522,3 +522,24 @@ CHECK 4: PASS — ângulo BR (geoglifos do Acre, Assis Brasil, terra preta, IPHA
 CHECK 5: PASS — leitor como segundo nome do laudo e nome entre colchetes ressoa; imagem da sombra a 32 graus permanece.
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index 3× ZAMBRIA; capítulo 70 cap-paragrafo, título Civilização Amazônica Pré-Colombiana).
 CHECK 7: PASS — nova série 1/1 fechada; deixa ganchos (segunda página do catálogo, nome do leitor entre colchetes, eco com arquivo-inga/pedra-da-gavea via inscrição que regrava); voz evoluiu para arqueológico-proibido-arquivístico-BR.
+
+---
+
+## CICLO 26 — 2026-12-03 11:50 -02
+**Série:** projeto-blue-book-eua | **Capítulo:** 1/1 (série nova, fechada) | **Subgênero:** Ufológico-Documental / Quiet / Arquivístico
+**Validator_slug:** projeto-blue-book-eua | **Chars:** 31419 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/projeto-blue-book-eua/capitulo-1.md (front matter 7 campos, 8 cenas I–VIII + coda em segunda pessoa; série já cadastrada em SERIES_CONFIG + ALL_SERIES_HANDLERS + sidebar, sem alteração em rebuild_all.py); leitor implicado como próximo arquivista; série fechada 1/1; commits 0b06e89 (fonte + MEMORY) e d2f8ec0 (posts) pushados para origin main
+**Novos Riscos:** verificacoes.posts=\"ERRO\" é inconsistência interna documentada (ciclos 4-25), não erro real
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** o-algoritmo-da-memoria (4 caps, pasta não criada) ou nova série de SUGESTÕES DE TEMA/UFOLOGIA
+
+## GAUNTLET — CICLO 26 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug projeto-blue-book-eua exato; front matter 7 campos; cap 1 de 1; 31419 chars ≥ 30.000; pasta existe; capitulo-1.md salvo; 6 fontes reais listadas (Projeto Blue Book USAF 1952–1969/National Archives RG 341, onda Washington 1952, Operação Prato FAB 1977, Hynek 1972, memorando Seamans 17/12/1969, linha de hidrogênio 1420 MHz).
+CHECK 2: PASS — cena mais fraca: cena III (ficha preenchida) mais expositiva, mitigada pela sensorial do papel/frio; ritmo de acúmulo mantido.
+CHECK 3: PASS — zero trope jogado direto; nenhuma entidade física, nenhum OVNI descrito, horror = arquivo que lê de volta e assina o leitor; clichê do "arquivo amaldiçoado" subvertido (o arquivo é burocrático, não sobrenatural).
+CHECK 4: PASS — ângulo BR (tenente da FAB em ligação com Blue Book, Dayton; cruzamento com Operação Prato/Colares) + arquivo que assina o leitor é original para a série e para o site.
+CHECK 5: PASS — coda em segunda pessoa ("O PRÓXIMO ARQUIVISTA É VOCÊ", nome do leitor escrito na parede) ressoa; leitor implicado como próximo arquivista; imagem da linha preta na margem permanece.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado em status-site.json; live confirmado via curl (index 3× ZAMBRIA; capítulo 70 cap-paragrafo, título OK, handler serie-projeto-blue-book-eua).
+CHECK 7: PASS — nova série 1/1 fechada; deixa ganchos (o próximo arquivista é o leitor, o nome que o leitor não sabe que tem, eco com arquivo-inga e biblioteca-dos-nomes-apagados via inscrição que regrava); voz evoluiu para ufológico-documental-arquivístico-leitor-BR.
