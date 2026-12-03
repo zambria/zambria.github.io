@@ -562,4 +562,23 @@ CHECK 3: PASS — zero trope jogado direto; nenhuma entidade física, nenhum mon
 CHECK 4: PASS — ângulo BR (IPHAN, Cosme Velho, Rio de Janeiro, geoglifos do Acre 11° 15' S, 68° 30' W) + continente "recolhido" em vez de afundado é original para a série e para o site; Elena Vasconcelos como elo recorrente é original para o site.
 CHECK 5: PASS — "O PRÓXIMO NOME ABAIXO DE ELENA VASCONCELOS É O LEITOR" + coda em segunda pessoa ressoam; leitor implicado como próximo nome do arquivo; imagem das folhas na mesa no escuro permanece.
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado em status-site.json; live confirmado via curl (index 3× ZAMBRIA; capítulo HTTP 200, 70 cap-paragrafo, título OK, handlers de série presentes).
-CHECK 7: PASS — abre série continentes-perdidos (1/3); deixa ganchos (cap 2: Lemúria, cap 3: conexões Atlântida/Lemúria, o próximo nome abaixo do leitor, eco com arquivo-inga/pedra-da-gavea/civilizacao-amazonica-pre-colombiana via Elena Vasconcelos); voz evoluiu para arqueológico-proibido-arquivístico-BR.
+CHECK 7: PASS — abre série continentes-perdidos (1/3); deixa ganchos (cap 2: Lemúria, cap 3: conexões Atlântida/Lemúria, o próximo nome abaixo do leitor, eco com arquivo-inga/pedra-da-gavea/civilizacao-amazonica-pre-colombiana via Elena Vasconcelos); voz evoluiu para arqueológico-proibido-arquivístico-BR."
+
+## CICLO 28 — 2026-12-03 12:20 -02
+**Série:** continentes-perdidos | **Capítulo:** 2/3 | **Subgênero:** Arqueológico-Proibido / Quiet / Arquivístico / Batimétrico
+**Validator_slug:** continentes-perdidos | **Chars:** 37.670 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/continentes-perdidos/capitulo-2.md com front matter 7 campos e 37.670 chars; título fixo do SERIES_CONFIG respeitado exatamente ("Lemúria — Origem, Localização, Evidências e Teorias do Continente Hipotético do Índico"); Elena Vasconcelos como elo recorrente (Atlântida cap 1 → Lemúria cap 2 → conexão cap 3); fontes reais listadas (Sclater 1864, Haeckel 1868, Blavatsky 1888, Wallace 1876, Torsvik et al. 2013 Nature Geoscience, ODP Leg 120); série aberta 2/3; commit b0ecdc6 pushado para origin main
+**Novos Riscos:** cap 3/3 de continentes-perdidos ainda sem .md real (conteúdo via fuzzy match do build — será sobrescrito quando o .md real for escrito); repetição intencional da água/copo entre cenas (marca do corpo-archive), monitorar
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0); verificacoes.posts="ERRO" é inconsistência interna documentada (ciclos 4-27), não erro real
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** continentes-perdidos cap 3/3 (título fixo: conexões Atlântida/Lemúria) para fechar a série
+
+## GAUNTLET — CICLO 28 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug continentes-perdidos exato; front matter 7 campos; cap 2 de 3; 37.670 chars ≥ 30.000; pasta existe; capitulo-2.md salvo; título fixo do config respeitado; 6 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca: V (Mauritia/zircões) mais expositiva, mitigada pela sensorial da água e do gosto do cloro; ritmo de acúmulo mantido.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro, nenhuma entidade física, nenhum jump scare; trope do "continente perdido" subvertido (erro zoogeográfico que acerta microcontinente real + arquivo que lê de volta).
+CHECK 4: PASS — ângulo BR (IPHAN, Cosme Velho, Rio de Janeiro) + batimetria que lê o leitor é original para a série e para o site; Elena Vasconcelos como elo recorrente é original para o site.
+CHECK 5: PASS — "O PRÓXIMO NOME ABAIXO DE ELENA VASCONCELOS É O LEITOR" + "A crosta sob o Índico também lê quem a sonda" ressoam; leitor implicado; imagem da pilha de folhas se movendo sozinha permanece.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index 3× ZAMBRIA; capítulo 2 HTTP 200, 72 cap-paragrafo, título fixo OK).
+CHECK 7: PASS — aprofunda série Continentes Perdidos (1→2 de 3); deixa ganchos (cap 3: conexão Atlântida/Lemúria, o terceiro nome abaixo do leitor, o continente recolhido vs o que nunca existiu; eco com arquivo-inga e pedra-da-gavea via Elena Vasconcelos); voz evoluiu para batimétrico-arquivístico-BR.
