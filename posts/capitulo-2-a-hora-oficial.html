@@ -127,6 +127,12 @@
         <li><a href="capitulo-1-luzes-de-hessdalen.html">Capítulo 1</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-bruno-borges-quarto-cifrado" role="button" tabindex="0" aria-expanded="false">Série Bruno Borges — Quarto Cifrado</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-bruno-borges-quarto-cifrado" style="display: none">
+        <li><a href="capitulo-1-bruno-borges-quarto-cifrado.html">Capítulo 1</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 <!-- Categoria: Ufologia Internacional -->
@@ -899,6 +905,17 @@
     function fecharSeriecasovilasboas1957() { const ultimo = serieItenscasovilasboas1957.length - 1; serieItenscasovilasboas1957.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacasovilasboas1957.style.display = 'none'; serieListacasovilasboas1957.style.visibility = 'hidden'; serieItenscasovilasboas1957.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncasovilasboas1957.setAttribute('aria-expanded', 'false'); }
     serieBtncasovilasboas1957.addEventListener('click', () => { const aberto = serieListacasovilasboas1957.style.display === 'block'; if (aberto) { fecharSeriecasovilasboas1957(); } else { abrirSeriecasovilasboas1957(); } });
     serieBtncasovilasboas1957.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncasovilasboas1957.click(); } });
+  }
+
+  /* Handler da série bruno-borges-quarto-cifrado */
+  const serieBtnbrunoborgesquartocifrado = document.getElementById('serie-bruno-borges-quarto-cifrado');
+  const serieListabrunoborgesquartocifrado = document.getElementById('capitulos-bruno-borges-quarto-cifrado');
+  if (serieBtnbrunoborgesquartocifrado && serieListabrunoborgesquartocifrado) {
+    const serieItensbrunoborgesquartocifrado = Array.from(serieListabrunoborgesquartocifrado.querySelectorAll('li'));
+    function abrirSeriebrunoborgesquartocifrado() { serieListabrunoborgesquartocifrado.style.display = 'block'; serieListabrunoborgesquartocifrado.style.visibility = 'visible'; void serieListabrunoborgesquartocifrado.offsetHeight; serieItensbrunoborgesquartocifrado.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnbrunoborgesquartocifrado.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriebrunoborgesquartocifrado() { const ultimo = serieItensbrunoborgesquartocifrado.length - 1; serieItensbrunoborgesquartocifrado.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListabrunoborgesquartocifrado.style.display = 'none'; serieListabrunoborgesquartocifrado.style.visibility = 'hidden'; serieItensbrunoborgesquartocifrado.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnbrunoborgesquartocifrado.setAttribute('aria-expanded', 'false'); }
+    serieBtnbrunoborgesquartocifrado.addEventListener('click', () => { const aberto = serieListabrunoborgesquartocifrado.style.display === 'block'; if (aberto) { fecharSeriebrunoborgesquartocifrado(); } else { abrirSeriebrunoborgesquartocifrado(); } });
+    serieBtnbrunoborgesquartocifrado.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnbrunoborgesquartocifrado.click(); } });
   }
 
   /* Botão Voltar */

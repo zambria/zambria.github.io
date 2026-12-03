@@ -317,6 +317,15 @@ SERIES_CONFIG = {
         "other_series": "operacao-prato",
         "validator_slug": "caso-vilas-boas-1957",
     },
+    "bruno-borges-quarto-cifrado": {
+        "title": "Bruno Borges — Quarto Cifrado",
+        "category": "Fenômenos Inexplicáveis",
+        "chapters": 1,
+        "folder": "bruno-borges-quarto-cifrado",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "bruno-borges-quarto-cifrado",
+    },
 }
 
 # Map filename slug to series key and validator_slug
@@ -359,6 +368,7 @@ ALL_SERIES_HANDLERS = [
     ("ubatuba-1957", "capitulos-o-fragmento-de-ubatuba", "o-fragmento-de-ubatuba"),
     ("caso-pedro-de-toledo", "capitulos-caso-pedro-de-toledo", "caso-pedro-de-toledo"),
     ("caso-vilas-boas-1957", "capitulos-caso-vilas-boas-1957", "caso-vilas-boas-1957"),
+    ("bruno-borges-quarto-cifrado", "capitulos-bruno-borges-quarto-cifrado", "bruno-borges-quarto-cifrado"),
 ]
 
 def make_handler(validator_slug, list_id):
@@ -493,6 +503,7 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
         ("Fenômenos Inexplicáveis", "fenomenos-inexplicaveis", [
             ("Evento Tunguska 1908", "evento-tunguska-1908"),
             ("Luzes de Hessdalen", "luzes-de-hessdalen"),
+            ("Bruno Borges — Quarto Cifrado", "bruno-borges-quarto-cifrado"),
         ]),
         ("Ufologia Internacional", "ufologia-internacional", [
             ("Projeto Blue Book EUA", "projeto-blue-book-eua"),
