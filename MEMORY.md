@@ -258,5 +258,26 @@ CHECK 5: PASS — máscara marcada por dentro, sinal saindo do corpo, leitor com
 CHECK 6: PASS — rebuild 76 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index HTTP 200 com link + handler serie-mascaras-de-chumbo + id; abas contraídas aria-expanded=false; capítulo HTTP 200, 181 cap-paragrafo, título OK).
 CHECK 7: PASS — nova série 1/1; deixa ganchos (máscaras sumiram do inquérito, sinal muda de receptor, "o próximo é você", ponte para Operação Prato via Hollanda); voz evoluiu para arquivo-cósmico-quiet.
 
+---
+
+## CICLO 14 — 2026-12-03 05:37 -02
+**Série:** sinal-wow | **Capítulo:** 3/6 | **Subgênero:** Cósmico + Quiet/Literário + Ufológico-Documental
+**Validator_slug:** 6equj5 | **Chars:** 50.061 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/sinal-wow/capitulo-3.md (Elena Vasconcelos como leitora simultânea — arquivo de 1977 lê o presente que lê o passado; interpelação direta do leitor com "E VOCÊ TAMBÉM"; reversão do olhar com "VOCÊ CONHECE ELENA VASCONCELOS?")
+**Novos Riscos:** none
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~50 min
+**Próximo Alvo Sugerido:** sinal-wow cap 4/6 (continuidade: o leitor como sexto nome; Elena em Campinas; conexão BR com Miriam)
+
+## GAUNTLET — CICLO 14 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug 6equj5 exato; front matter 7 campos; cap 3 de 6; 50.061 chars ≥ 30.000; pasta existe; capitulo-3.md salvo; 5 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acumulação mantido; atmosfera cósmico-quiet-arquivístico.
+CHECK 3: PASS — horror é a conversão por leitura, não monstro; zero trope jogado direto; Jerry não volta (conversão irreversível).
+CHECK 4: PASS — ângulo BR (Elena Vasconcelos, Campinas) + pesca memética via leitura é original para a série.
+CHECK 5: PASS — "ELENA VASCONCELOS ESTÁ LENDO ISSO AGORA" + "você já mordeu o anzol" ressoam; leitor implicado.
+CHECK 6: PASS — rebuild gerou 76 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; live confirmado via curl (index HTTP 200; capítulo 3 HTTP 200, 397 cap-paragrafo, título OK, ELENA VASCONCELOS 13×).
+CHECK 7: PASS — aprofunda série (Miriam → Jerry → Elena → leitor); deixa ganchos (Elena em Campinas, leitor como sexto nome, arquivo manila 20 anos depois); voz evoluiu para cósmico-íntimo-arquivístico.
+
 \n\n---
 
