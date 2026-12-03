@@ -2549,10 +2549,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios de 03/12/2026 (ufologia internacional / aviacao comercial). Nao constava em listas de controle. Pontuacao alta: misterio nao resolvido (causa nunca determinada; buraco nas nuvens sem explicacao oficial), fontes reais verificaveis (Wikipedia, WTTW Chicago Mysteries, Global UFO Archive/ufouap.net), potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-03. Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261203_0015_pesquisa_incidente-ohare-2006.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato). Nao repetir pesquisa."
+    },
+    {
+      "slug": "beatriz-aparecida",
+      "titulo": "Beatriz - Desaparecimento em Aparecida (SP)",
+      "categoria": "Fenomenos Inexplicaveis / Desaparecimento Nao Resolvido",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0030_pesquisador_escritor_beatriz-aparecida.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério não resolvido (idosa desaparece em santuário lotado, sem corpo, sem câmeras, inquérito arquivado), fontes reais verificáveis (Revista Pazes, Folha de S.Paulo, SSP-SP/DHPP), potencial de 3 capítulos, tom sombrio intrínseco. Relatório bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_0030_pesquisa_beatriz-aparecida.md. Padrões: Silêncio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusão, Eco Temporal (conexão com desaparecimentos não resolvidos já mapeados: Sodder, Bennington, Yuba City Five, Missing 411, Marco Aurélio, Priscila Belfort). Conexão com a série Operação Prato via arquivo policial sem conclusão oficial e silêncio institucional. Pauta entregue ao Escritor em 2026-12-03 (20261203_0030_pesquisador_escritor_beatriz-aparecida.md). Aguardando escrita. Não repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T00:15:00-02:00",
+  "ultima_atualizacao": "2026-12-03T00:30:00-02:00",
   "versao": 1
 }
