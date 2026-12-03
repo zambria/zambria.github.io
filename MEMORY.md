@@ -582,3 +582,21 @@ CHECK 4: PASS — ângulo BR (IPHAN, Cosme Velho, Rio de Janeiro) + batimetria q
 CHECK 5: PASS — "O PRÓXIMO NOME ABAIXO DE ELENA VASCONCELOS É O LEITOR" + "A crosta sob o Índico também lê quem a sonda" ressoam; leitor implicado; imagem da pilha de folhas se movendo sozinha permanece.
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index 3× ZAMBRIA; capítulo 2 HTTP 200, 72 cap-paragrafo, título fixo OK).
 CHECK 7: PASS — aprofunda série Continentes Perdidos (1→2 de 3); deixa ganchos (cap 3: conexão Atlântida/Lemúria, o terceiro nome abaixo do leitor, o continente recolhido vs o que nunca existiu; eco com arquivo-inga e pedra-da-gavea via Elena Vasconcelos); voz evoluiu para batimétrico-arquivístico-BR.
+## CICLO 29 — 2026-12-03 12:34 -02
+**Série:** continentes-perdidos | **Capítulo:** 3/3 (série fechada) | **Subgênero:** Arqueológico-Proibido / Quiet / Arquivístico / Batimétrico
+**Validator_slug:** continentes-perdidos | **Chars:** 30732 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/continentes-perdidos/capitulo-3.md com front matter 7 campos e 30732 chars; título fixo do SERIES_CONFIG respeitado exatamente ("Conexões, Comparações e Legado — Atlântida e Lemúria, o que Une e Separa os Dois Mitos"); total_capitulos: 3 confere com chapters: 3; fecha a série 3/3; Elena Vasconcelos como elo recorrente (arquivo-inga → pedra-da-gavea → civilizacao-amazonica-pre-colombiana → continentes-perdidos); leitor implicado como terceiro nome abaixo de Elena no ledger e destinatário do envelope/coda em segunda pessoa; zero entidade física, zero monstro, zero jump scare; clichê do "continente perdido" subvertido para erro zoogeográfico que acerta microcontinente real (Mauritia/zircões, Torsvik 2013); commits pushados para origin main
+**Novos Riscos:** repetição intencional da água/copo/cloro entre cenas II e V (marca do corpo-archive), mantida e documentada
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0); verificacoes.posts="ERRO" é inconsistência interna documentada (ciclos 4-28), não erro real
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** nova série de SUGESTÕES DE TEMA (UFOLOGIA/FENOMENOS-INEXPLICAVEIS) ou completar 1-caps pendentes
+
+## GAUNTLET — CICLO 29 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug continentes-perdidos exato; front matter 7 campos; cap 3 de 3; 30732 chars ≥ 30.000; pasta existe; capitulo-3.md salvo; título fixo do config respeitado; 8 fontes reais listadas (Platão Timeu/Crítias, Donnelly 1882, Sclater 1864, Haeckel 1866-1868, Wallace 1876, Torsvik et al. 2013 Nature Geoscience, ODP Leg 120, caderno de campo Elena Vasconcelos).
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acúmulo mantido (arquivo → batimetria → comparação → ledger → recolhimento → linha final); atmosfera arqueológico-arquivística-quiet.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro, nenhuma entidade física, nenhum jump scare; clichê do "continente perdido" subvertido (erro que acerta + arquivo que lê de volta).
+CHECK 4: PASS — ângulo BR (IPHAN, Cosme Velho, Rio de Janeiro, geoglifos do Acre) + continente "recolhido" em vez de afundado é original; Elena Vasconcelos como elo recorrente é original para o site.
+CHECK 5: PASS — "O terceiro nome abaixo de Elena Vasconcelos é o seu" + envelope branco + coda em segunda pessoa ressoam; leitor implicado como próximo arquivista; imagem da linha preta na margem permanece.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado em status-site.json (capitulo-3-continentes-perdidos.html).
+CHECK 7: PASS — fecha série Continentes Perdidos (3/3); deixa ganchos (envelope branco que escapa do arquivo, nome ilegível da segunda linha do ledger, possível série futura sobre o ledger do IPHAN, conexão Atlântida/Lemúria como espelho); voz evoluiu para batimétrico-arquivístico-leitor-BR.
