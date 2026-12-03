@@ -4,11 +4,11 @@ serie: "colares-prato"
 capitulo: 4
 total_capitulos: 6
 data: 2026-12-03
-local: "Base Aérea de Belém, Pará, Brasil / Colares, Ilha de Marajó, Pará, Brasil"
+local: "Base Aérea de Belém, Pará, Brasil / Colares, Ilha de Marajó, Pará, Brasil / São Cristóvão, Rio de Janeiro, Brasil"
 fontes:
-  - "Operação Prato, Força Aérea Brasileira, 1977"
+  - "Operação Prato, Força Aérea Brasileira, 1977 — relatórios de avistamentos e marcas corporais em Colares"
   - "Relatório do Uirapurdão, Major Uyrangê Hollanda, FAB — fenômenos luminosos, Ilha de Marajó, 1977"
-  - "Testemunhos de Colares, fenômeno chupa-chupa, agosto de 1977"
+  - "Testemunhos de moradores de Colares, fenômeno chupa-chupa, agosto de 1977"
   - "Documentos desclassificados da FAB sobre a Operação Prato, arquivo da Base Aérea de Belém"
   - "Sinal de tempo em onda curta (10 MHz), pips de 1 Hz — Hora Oficial do Brasil, Observatório Nacional"
   - "Definição do segundo: transição hiperfina do césio-133, 9.192.631.770 Hz — Observatório Nacional"
@@ -26,13 +26,13 @@ Elias não foi embora. Veio para Belém porque o arquivo físico do Uirapurdão 
 
 Quando a porta se abriu, o sargento entregou a pasta sem olhar para ele. Não disse nada. Assinou um recibo num caderno de couro rasgado. Elias abriu a pasta ainda no corredor, de pé, debaixo de uma luz fluorescente piscando, e leu a primeira frase:
 
-> *Observação principal: nenhum dos trinta e quatro casos apresentava lesão física compatível com projeção térmica, impacto ou queimadura. Os cinco óbitos ocorreram por parada cardíaca sem lesão prévia detectável.*
+> Observação principal: nenhum dos trinta e quatro casos apresentava lesão física compatível com projeção térmica, impacto ou queimadura. Os cinco óbitos ocorreram por parada cardíaca sem lesão prévia detectável.
 
 Elias fechou os olhos. Parada cardíaca sem lesão. Nenhum corpo queimado. Nenhuma marca de sonda. Nenhuma cicatriz de extração. A luz não tirou nada dos cinco. A luz deixou alguma coisa.
 
 Ele voltou a ler, devagar, passando os dedos pelas linhas impressas em papel termossensível que já desbotava nas bordas. O Uirapurdão listava os trinta e quatro avistamentos com data, hora, coordenadas aproximadas e tipo de fenômeno. E, no final, numa folha solta que não pertencia ao corpo do relatório, uma lista manuscrita a caneta azul. Cinco nomes. Abaixo de cada um, uma data. Abaixo de cada data, uma única palavra, repetida cinco vezes:
 
-*preenchido.*
+preenchido.
 
 O quinto nome estava escrito com a caneta pressionando o papel, como se quem escreveu quisesse atravessar a página. O quinto nome era o de Elias Moraes.
 
@@ -142,7 +142,7 @@ Ele abriu o caderno. Nas primeiras páginas, anotações sobre Colares: datas, c
 
 O nome estava escrito a caneta azul. O nome de Elias Moraes. Com a data de hoje. E abaixo, uma palavra:
 
-*preenchido.*
+preenchido.
 
 Elias não lembrava de ter escrito aquilo. Não lembrava de ter pegado a caneta. Não lembrava de ter aberto o caderno nesta página. Mas a letra era a dele. A pressão da caneta era a dele. A data era a dele. O nome era o dele.
 
