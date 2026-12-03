@@ -108,3 +108,24 @@
 ---
 
 **FIM DA INICIALIZAÇÃO. AGENTE CRON RESEARCHER PRIME PRONTO PARA CICLO 1.**
+
+## CICLO 1 — EXECUTADO (Cron 2026-12-03)
+**Data/Hora:** 2026-12-03 02:45 -03:00
+**Domínio Vencedor:** fenomenos-inexplicaveis
+**Tema Escolhido:** desaparecimento-vacaria-rs
+**Score:** ~90/100 | **Fontes:** 5 | **Padrões:** Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal | **Conexões:** Caso Sodder, Bennington Triangulo, Marco Aurelio, Priscila Belfort, Missing 411
+**Checks Falharam:** nenhum
+**Fixes Aplicados:** registro em temas-ja-pesquisados.json via script Python (patch multi-linha bloqueado por quebra CRLF do arquivo)
+**Tempo Total:** ciclo executado em única sessão cron
+**Próximo Alvo Sugerido:** retomar varredura de domínios; fila de potenciais esgotada (todos aguardando_escritor)
+
+### HISTÓRICO DE CICLOS (apêndice)
+| Data | Tema | Domínio | Score | Fontes | Status | Pauta Entregue | Série |
+|------|------|---------|-------|--------|--------|----------------|-------|
+| 2026-12-03 | desaparecimento-vacaria-rs | fenomenos-inexplicaveis | ~90 | 5 | aguardando_escritor | 20261203_0245_pesquisador_escritor_desaparecimento-vacaria-rs.md | desaparecimento-vacaria-rs |
+
+### PADRÕES DETECTADOS ESTE CICLO
+- **Silêncio Oficial:** Desaparecimento Vacaria/RS — inquérito de 600+ páginas arquivado pelo MP e Justiça sem indiciamento; nenhuma resposta oficial sobre o destino das três vítimas.
+- **Testemunha Desaparecida:** três vítimas (Eleandro Moraes, 40; Nelson Jair Soares, 44; Alexsandro Corrêa, 22), corpos nunca localizados.
+- **Local Proibido:** acesso único pela porteira da fazenda da família Perotoni, em Capela do Caravaggio/Vacaria-RS.
+- **Eco Temporal:** conexão com Caso Sodder, Bennington Triangulo, Marco Aurelio (Pico dos Marins), Priscila Belfort e Missing 411 — desaparecimentos sem corpo e arquivo sem conclusão oficial.
