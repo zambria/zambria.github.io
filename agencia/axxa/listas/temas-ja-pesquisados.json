@@ -2897,10 +2897,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / operacoes-militares-secretas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Perda do submarino nuclear em 22/05/1968 com 99 tripulantes, a 400 milhas nauticas a sudoeste dos Acores; causa nunca determinada oficialmente; tribunal de inquerito sem veredito definitivo; desclassificacao de documentos apenas em 1993. Pauta entregue ao Escritor em 2026-12-03 (20261203_0830_pesquisador_escritor_submarino-uss-scorpion-1968.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_0830_pesquisa_submarino-uss-scorpion-1968.md. Quatro fontes reais confirmadas (NHHC/Marinha dos EUA, Wikipedia, Naval History Memorial, Baltimore Sun 21/11/1993). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: silencio institucional, arquivo militar sem conclusao oficial, desaparecimento sem corpo). Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "exorcismo-roland-doe-1949",
+      "titulo": "Exorcismo Roland Doe - St. Louis, Missouri (1949)",
+      "categoria": "Sobrenatural Documentado",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0900_pesquisador_escritor_exorcismo-roland-doe-1949.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 5,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (sobrenatural-documentado). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Caso de possessao e exorcismo de um menino de 14 anos (pseudonymo 'Roland Doe' / 'Robbie Mannheim'), Cottage City, Maryland, e St. Louis, Missouri, entre março e abril de 1949; exorcismos conduzidos pelos padres William S. Bowdern, Raymond J. Bishop, Walter H. Halloran e William Van Roo, com diario de 26 paginas do padre Bishop; identidade do menino mantida em sigilo por 52 anos e revelada em dezembro de 2021 (Skeptical Inquirer) como Ronald Edwin Hunkeler (1935-2020), que viveu uma vida comum e nunca deu sua versao; nunca provado como possessao nem como fraude; arquivos da Arquidiocese de St. Louis e da Companhia de Jesus nunca liberados; inspirou o romance The Exorcist (William Peter Blatty, 1971) e o filme de 1973. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo institucional sem conclusao oficial e silencio institucional). Pauta entregue ao Escritor em 2026-12-03. Relatorio bruto em SUGESTÕES DE TEMA / SOBRENATURAL / 20261203_0900_pesquisa_exorcismo-roland-doe-1949.md. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T08:30:00-02:00",
+  "ultima_atualizacao": "2026-12-03T09:00:00-02:00",
   "versao": 1
 }
