@@ -2408,12 +2408,31 @@
         "The Silent Twins - Marjorie Wallace (Prentice Hall, 1986)"
       ],
       "observacao": "Serie nova em sobrenatural-documentado. Pauta entregue ao Escritor em 2026-12-03 (20261203_0219_pesquisador_escritor_gemeos-silenciosos-gibbons.md, thread_id pesquisa-gemeos-silenciosos-gibbons-20261203). Relatorio bruto em SUGESTÕES DE TEMA / SOBRENATURAL / 20261203_0219_pesquisa_gemeos-silenciosos-gibbons.md. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    },
+    {
+      "slug": "operacao-northwoods",
+      "titulo": "Operacao Northwoods - Plano de Falsa Bandeira dos EUA (1962)",
+      "categoria": "Conspiracoes Historicas",
+      "capitulos_planejados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo": 1,
+      "status": "ativa",
+      "iniciado_em": "2026-12-03",
+      "ultima_atualizacao": "2026-12-03",
+      "fontes_principais": [
+        "NSA/GWU - memorando JCS a McNamara, 13/03/1962, codigo Northwoods",
+        "ABC News - 01/05/2001, Body of Secrets, James Bamford",
+        "National Archives / ARRB - divulgacao 18/11/1997, registro 202-10002-10104"
+      ],
+      "observacao": "Serie nova em conspiracos-historicas. Pauta entregue ao Escritor em 2026-12-03 (20261203_0345_pesquisador_escritor_operacao-northwoods.md). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261203_0345_pesquisa_operacao-northwoods.md. Plano de falsa bandeira de 1962 jamais executado; arquivo revelado pela ARRB em 1997. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
     }
   ],
   "series_planejadas_proximadas": [
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-  "ultima_atualizacao": "2026-12-03T02:19:00-02:00",
+  "ultima_atualizacao": "2026-12-03T03:45:00-02:00",
   "versao": 1
 }

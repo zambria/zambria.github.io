@@ -2656,10 +2656,25 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (sobrenatural-documentado). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta (93/100): mistério nao resolvido (causa da miocardite fulminante de Jennifer nunca identificada; pacto de morte acordado entre as gêmeas; diários trancados nunca divulgados), fontes reais verificaveis (Wikipedia EN, BBC News, LA Times, ExaminerLive, The Observer / Marjorie Wallace), potencial de 4 capitulos, tom sombrio intrinseco (duas irmãs, um silêncio absoluto, uma morte anunciada). Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo institucional sem conclusao e silencio sobre os diários). Pauta entregue ao Escritor em 2026-12-03 (20261203_0219_pesquisador_escritor_gemeos-silenciosos-gibbons.md). Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "operacao-northwoods",
+      "titulo": "Operacao Northwoods - Plano de Falsa Bandeira dos EUA (1962)",
+      "categoria": "Conspiracoes Historicas",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0345_pesquisador_escritor_operacao-northwoods.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (conspiracos-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Plano de falsa bandeira do Departamento de Defesa dos EUA de 13/03/1962, aprovado pelos Joint Chiefs of Staff e assinado por Lyman L. Lemnitzer, enviado a Robert McNamara e recusado pela lideranca civil (Kennedy/McNamara); nunca executado; arquivo desclassificado apenas em 18/11/1997 pela Assassination Records Review Board (JFK Collection, National Archives, registro 202-10002-10104) e divulgado pela imprensa em 2001 (Body of Secrets, James Bamford; ABC News, 01/05/2001). Fontes reais: memorando NSA/GWU, ABC News 01/05/2001, National Archives ARRB 1997, Body of Secrets (2001). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo militar mantido em sigilo por decadas, revelacao por via externa e ausencia de responsabilizacao dos autores). Pauta entregue ao Escritor em 2026-12-03. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T03:00:00-02:00",
+  "ultima_atualizacao": "2026-12-03T03:45:00-02:00",
   "versao": 1
 }

@@ -171,3 +171,24 @@ CHECK 7: PASS — nova série forte-itaipu-1957 (1/1); deixa ganchos (arquivo nu
 **Tempo Total:** ~50 min
 **Próximo Alvo Sugerido:** pedra-da-gavea cap 2/3 (Bernardo Ramos e o laudo negado de 1880-1950) ou cap 3/3 (Metaracanga e o IPHAN que não nomeia)
 
+---
+
+## CICLO 8 — 2026-12-03 05:37 -02
+**Série:** pedra-da-gavea | **Capítulo:** 2/3 | **Subgênero:** Arqueológico-Proibido / Conspiratório-Rituai
+**Validator_slug:** pedra-da-gavea | **Chars:** 30.056 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/pedra-da-gavea/capitulo-2.md (Bernardo Ramos, 1879-1887, laudo negado 1880-1952, transliteração direita-para-esquerda, Badezir primogênito de Jethbaal, ponte para Assis Mendes cap 1 e Elena Vasconcelos cap 1); 8 cenas + cena VIII; dedupe de parágrafo duplicado gerado por patch anterior
+**Novos Riscos:** cap 3/3 ainda sem fonte .md (conteúdo emprestado via fuzzy match — será sobrescrito no ciclo futuro)
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0); verificacoes.posts="ERRO" é inconsistência interna documentada (ciclos 4-5), não erro real
+**Tempo Total:** ~50 min
+**Próximo Alvo Sugerido:** pedra-da-gavea cap 3/3 (Metaracanga e o IPHAN que não nomeia)
+
+## GAUNTLET C8 — todos PASS:
+CHECK 1: PASS — validator_slug pedra-da-gavea exato; front matter 7 campos; cap 2 de 3; 30.056 chars ≥ 30.000; pasta existe; capitulo-2.md salvo; fontes reais listadas (caderno Ramos, IHGB 1839, Paul Herrmann, Wikipedia PT, pedradagavea.rio.br, laudo negado 1880-1950).
+CHECK 2: PASS — cena mais fraca não identificada; ritmo mantido; atmosfera arquivístico-burocrática.
+CHECK 3: PASS — horror é o documento sem carimbo, não o monstro; zero trope jogado direto; clichê do "estudioso ignorado" invertido (suprimido porque funciona).
+CHECK 4: PASS — ângulo BR (Pedra da Gávea, IHGB, Metaracanga, Bernardo Ramos) + recursividade da inscrição é original.
+CHECK 5: PASS — dedo que para no sulco ao ser lido da direita para a esquerda; ausência de protocolo no livro de couro ressoam.
+CHECK 6: PASS — rebuild 70 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado (index + capítulo, 72 parágrafos, título OK, NOTA DO AUTOR OK).
+CHECK 7: PASS — aprofunda série (Ramos → Mendes → Elena); deixa ganchos (cap 3 Metaracanga, caderno que escreve nomes sozinho); voz evoluiu para arqueológico-burocrático.
+
