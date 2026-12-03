@@ -2678,5 +2678,18 @@
     "data_inicio": "2026-12-03",
     "ultima_atualizacao": "2026-12-03",
     "observacao": "Serie nova em arqueologia-proibida. Pauta entregue ao Escritor em 2026-12-03 (20261203_1445_pesquisador_escritor_gobekli-tepe.md, thread_id pesquisa-gobekli-tepe-20261203). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261203_1445_pesquisa_gobekli-tepe.md. Gobekli Tepe, Turquia, c. 9500 a.C., mais antiga arquitetura monumental conhecida, construida por caçadores-coletores pre-agricultura, deliberadamente enterrado c. 8000 a.C., arqueólogo Klaus Schmidt morreu em 2014 durante escavacoes. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal. Conexao com a serie Operacao Prato via arquivo institucional sem conclusao oficial. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+  },
+  "operacao-condor": {
+    "serie": "operacao-condor",
+    "categoria": "conspiracos",
+    "total_capitulos_estimados": 3,
+    "capitulos_publicados": 0,
+    "capitulos_em_escrita": 0,
+    "ultimo_capitulo": null,
+    "proximo_capitulo_previsto": 1,
+    "status": "ativa",
+    "data_inicio": "2026-12-03",
+    "ultima_atualizacao": "2026-12-03",
+    "observacao": "Serie nova em conspiracos. Tema novo detectado na varredura de dominios de 2026-12-03. Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Fontes reais: arquivo desclassificado Departamento de Estado/EUA (FRUS, telegrama 24/03/1977), CNV/Memorias Reveladas (documentos 1-5, reuniao Santiago outubro 1975), Arquivos do Terror (descobertos 22/12/1992 por Martin Almada e juiz Jose Agustin Fernandez), National Security Archive (documentos CIA/FBI, esquadrao Teseo, julgamento Plan Condor 2016). Pauta entregue ao Escritor em 2026-12-03 (20261203_1400_pesquisador_escritor_operacao-condor.md, thread_id pesquisa-operacao-condor-20261203). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261203_1400_pesquisa_operacao-condor.md. Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Arquivo Sem Conclusao. Conexao com a serie Operacao Prato via arquivo institucional sem conclusao oficial e silencio sobre os desaparecidos. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
   }
 }
