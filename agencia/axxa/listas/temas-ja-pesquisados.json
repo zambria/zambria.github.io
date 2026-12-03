@@ -2519,6 +2519,21 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / crime-nao-resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (autor das cartas nunca identificado; caso oficialmente fechado sem conclusao sobre as cartas), fontes reais verificaveis (Mental Floss, Unsolved.com, Cold Case Index, Citizen Banned, Morbid Index, CBS 48 Hours 2021), potencial de 3 capitulos, tom sombrio intrinseco (cartas anonimas com intimidade de vizinho, armadilha de fogo, morte classificada como acidente, escritor na cadeia e as cartas continuando). Pauta entregue ao Escritor em 2026-12-02 (20261202_2245_pesquisador_escritor_cartas-de-circleville.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_2245_pesquisa_cartas-de-circleville.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida, Eco Temporal (conexao com Operacao Prato via arquivo policial sem conclusao oficial e silencio institucional sobre o verdadeiro autor). Nao repetir pesquisa."
+    },
+    {
+      "slug": "geoglifo-cordilheira-tigre-mendoza",
+      "titulo": "Geoglifo Cordilheira do Tigre - Mendoza",
+      "categoria": "Arqueologia Proibida",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0000_pesquisador_escritor_geoglifo-cordilheira-tigre-mendoza.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (arqueologia-proibida). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Estrutura de pedra desconhecida na Cordilheira do Tigre, Mendoza, Argentina (~3.000m altitude), descoberta via Google Earth em maio de 2025 por Carlos Gobbi, verificada em 14/02/2026, expedicao arqueologica internacional prevista para dezembro de 2026. Idade, funcao e construtores nao identificados. Sem paralelos na regiao. Cinco fontes reais confirmadas (Olhar Digital, EL PAÍS, O Globo, Heritage Daily, Exame). Padroes: Silencio Oficial, Eco Temporal, Local Proibido. Pauta entregue ao Escritor em 2026-12-03 (20261203_0000_pesquisador_escritor_geoglifo-cordilheira-tigre-mendoza.md). Relatorio bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261203_0000_pesquisa_geoglifo-cordilheira-tigre-mendoza.md. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
