@@ -1063,3 +1063,24 @@ CHECK 4: PASS — ângulo BR (Vila Madalena, Perdizes, Rua Fradique Couture, DDD
 CHECK 5: PASS — leitor como oitavo nome, cadeia que não fecha, 03:17, próprio número tocando no próprio celular ressoam; leitor implicado como próximo transmissor.
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (71fe6db7...); live confirmado via curl (index HTTP 200, 3× ZAMBRIA; capítulo 5 HTTP 200, 72 cap-paragrafo).
 CHECK 7: PASS — fecha série o-homem-que-sonhava-numeros (5/5): Daniel → leitor (oitavo nó); deixa ganchos (espiral não para: 4455-6677, 7788-9900 ativos; papelaria da Rua Fradique Couture como ponto de troca; voz evoluiu para tecnológico-cósmico-leitor-BR).
+
+---
+
+## CICLO 59 — 2026-12-03 21:00 -02
+**Série:** caso-guarapiranga-1988 | **Capítulo:** 1/1 (série nova, fechada) | **Subgênero:** Sobrenatural Documentado / Horror de Corpo / Quiet / Ufológico-Documental
+**Validator_slug:** caso-guarapiranga-1988 | **Chars:** 30066 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** série caso-guarapiranga-1988 já existia em SERIES_CONFIG + ALL_SERIES_HANDLERS + sidebar (sem alteração em rebuild_all.py); criação de HISTÓRIAS ORIGINAIS/caso-guarapiranga-1988/capitulo-1.md com front matter 7 campos e 30066 chars; 12 cenas (I–XII) + coda direta ao leitor + NOTA DO AUTOR; corpo sem olhos, lesões circulares cauterizadas, laudo 645/88 sem assinatura, arquivo sumido da 25ª DP, nome R. Amin riscado na carne do morto, leitor implicado como próximo titular do processo; série fechada 1/1; commit 03f7f4b pushado para origin main; live confirmado via curl (index HTTP 200, 3× ZAMBRIA, handler serie-caso-guarapiranga-1988; capítulo HTTP 200, 129 cap-paragrafo, título OK)
+**Novos Riscos:** repetição intencional do cheiro de ozônio/mel queimado (marca corpo-archive, documentada); eco 03:17 cross-series (colares-prato, hora-oficial, biblioteca-dos-nomes-apagadas, a-ultima-estacao, o-homem-que-sonhava-numeros) documentado
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** nova série de SUGESTÕES DE TEMA/UFOLOGIA ou completar 1-caps pendentes
+
+## GAUNTLET — CICLO 59 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug caso-guarapiranga-1988 exato; front matter 7 campos; cap 1 de 1 (total_capitulos: 1 confere com chapters: 1); 30066 chars ≥ 30.000; pasta caso-guarapiranga-1988 existe; capitulo-1.md salvo; 6 fontes reais listadas (laudo 645/88 IML/SP, inquérito 25ª DP, Revista UFO ed. 25, vigilia.com.br, Folha de Londrina, coordenadas Guarapiranga).
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acúmulo mantido (corpo → autópsia → laudo → arquivo sumido → marca na carne → caderno → arquivo aberto → entrega → leitor); atmosfera quiet-corporal-arquivística.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; horror = laudo sem causa, arquivo que lê de volta, nome na carne.
+CHECK 4: PASS — ângulo BR (Reservatório Guarapiranga, zona sul SP, 25ª DP, IML/SP, Revista UFO) + corpo que lê de volta o próprio perito é original para a série e para o site.
+CHECK 5: PASS — três pontos em triângulo sobre o peito, nome R. Amin no antebraço esquerdo, "o próximo nome abaixo de Ricardo Amin é o seu", espelho com atraso na vitrine ressoam; leitor implicado como próximo titular do processo 645/88.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo (capitulo-1-caso-guarapiranga-1988.html hasheado); live confirmado via curl (index HTTP 200, capítulo HTTP 200, 129 cap-paragrafo, título OK).
+CHECK 7: PASS — fecha série caso-guarapiranga-1988 (1/1): laudo sem assinatura → arquivo sumido → nome na carne → leitor próximo titular; deixa ganchos (processo 645/88 continua sem assinatura, caderno de capa preta que escreve sozinho, espelho com atraso na vitrine, voz evoluiu para sobrenatural-documental-corporal-leitor-BR).
