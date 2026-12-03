@@ -3287,10 +3287,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (conspiracos / desaparecimento forcado por agentes do Estado). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json nem em review/ficcoes/. Em 14/07/2013 Amarildo Dias de Souza foi detido por PMs da UPP da Rocinha, torturado ate a morte e teve o corpo ocultado; nunca encontrado. Doze PMs condenados (sentenca 02/2016, juiza Daniela Alvarez Prado, 35a Vara Criminal TJ-RJ, processo 0271912-17.2013.8.19.0001). Inquerito do BOPE sobre ocultacao do corpo arquivado em 2019 sem resposta. Seis condenados ainda na PM (2023), ninguem preso. Padroes: Silencio Oficial, Testemunha Desaparecida. Pauta entregue ao Escritor em 2026-12-03 (20261203_2030_pesquisador_escritor_amarildo-de-souza.md, thread_id pesquisa-amarildo-de-souza-20261203, prazo 2026-12-04T20:30:00-02:00). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261203_2030_pesquisa_amarildo-de-souza.md. Seis fontes reais confirmadas. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "hudson-valley-ovnis",
+      "titulo": "Onda de OVNIs do Vale do Hudson (1982-1986)",
+      "categoria": "Ufologia",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_2045_pesquisador_escritor_hudson-valley-ovnis.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Ondas de avistamentos de 1982 a 1986 sobre o Vale do Hudson, Nova York, EUA, com mais de 5.000 relatos incluindo policiais, engenheiros da IBM, guardas da usina nuclear de Indian Point e militares. Objeto grande, silencioso, formato V/boomerang, baixa altitude; pico em 24/03/1983 com mais de 300 relatos em uma noite. Explicacao oficial (aeronaves leves de Stormville Airport em formacao) nunca confirmada por radar, material ou foto conclusiva; caso nunca encerrado. Padroes: Silencio Oficial, Local Proibido, Eco Temporal (conexao com Operacao Prato via arquivo sem conclusao e silencio institucional). Pauta entregue ao Escritor em 2026-12-03 (20261203_2045_pesquisador_escritor_hudson-valley-ovnis.md, thread_id pesquisa-hudson-valley-ovnis-20261203, prazo 2026-12-04T20:45:00-02:00). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261203_2045_pesquisa_hudson-valley-ovnis.md. Quatro fontes reais confirmadas (Times Union, UAPedia, Anomaly Desk, livro UFO: The Hudson Valley). Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T19:45:00-02:00",
+  "ultima_atualizacao": "2026-12-03T20:45:00-02:00",
   "versao": 1
 }
