@@ -3,255 +3,459 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Varginha 1996 — Capítulo 1 — A Creature da Madrugada</title>
+  <title>Varginha 1996 — Capítulo 1: Capítulo 1 — ZAMBRIA</title>
   <link rel="stylesheet" href="../style.css">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4937131805632227" crossorigin="anonymous"></script>
   <style>
-    /* === SEÇÕES COLAPSÍVEIS (ESTILO OBSIDIAN) === */
-    details.bloco-denso {
-      margin: 1.5rem 0;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      overflow: hidden;
-      background: rgba(0,0,0,0.15);
-    }
-    details.bloco-denso summary {
-      padding: 0.8rem 1rem;
-      font-weight: 700;
-      font-size: 0.95rem;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--text);
-      cursor: pointer;
-      background: rgba(0,0,0,0.3);
-      list-style: none;
-      transition: background 0.2s ease;
-      border-bottom: 1px solid var(--border);
-    }
-    details.bloco-denso summary:hover {
-      background: rgba(0,0,0,0.5);
-      color: var(--accent);
-    }
-    details.bloco-denso summary::-webkit-details-marker {
-      display: none;
-    }
-    details.bloco-denso summary::before {
-      content: '▸';
-      float: right;
-      color: var(--accent);
-      margin-top: 0.1rem;
-    }
-    details.bloco-denso[open] summary::before {
-      content: '▾';
-    }
-    details.bloco-denso[open] summary {
-      border-bottom-color: var(--accent);
-    }
-    details.bloco-denso > div {
-      padding: 1rem 1.2rem;
-      line-height: 1.7;
-    }
-    /* Fonte individual */
-    .fonte-item {
-      margin-bottom: 0.7rem;
-      padding-bottom: 0.7rem;
-      border-bottom: 1px solid rgba(255,255,255,0.05);
-      font-size: 0.85rem;
-    }
-    .fonte-item:last-child {
-      border-bottom: none;
-      margin-bottom: 0;
-      padding-bottom: 0;
-    }
-    .fonte-numero {
-      display: inline-block;
-      width: 1.6rem;
-      color: var(--accent);
-      font-weight: 700;
-    }
-    .fonte-titulo {
-      font-weight: 700;
-      margin-left: 0.5rem;
-    }
-    .fonte-url {
-      color: var(--muted-foreground);
-      font-size: 0.8rem;
-      word-break: break-all;
-    }
-    .fonte-nota {
-      font-style: italic;
-      font-size: 0.75rem;
-      color: var(--muted-foreground);
-    }
-    /* Citação */
-    .cite {
-      font-size: 0.75rem;
-      color: var(--muted-foreground);
-      font-style: italic;
-    }
+    .cite { font-size: 0.75rem; color: var(--muted-foreground); font-style: italic; }
+    .fontes-lista { font-size: 0.7rem; color: var(--muted-foreground); margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+    .fontes-lista h3 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem; }
+    .fontes-lista ul { list-style: none; padding: 0; }
+    .fontes-lista li { margin-bottom: 0.3rem; }
+    .btn-voltar { position: fixed; bottom: 2rem; left: 2rem; z-index: 100; background: var(--accent); color: var(--accent-foreground); border: none; padding: 0.75rem 1.25rem; border-radius: 0.5rem; font-weight: 600; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.3); transition: background-color 0.2s, transform 0.2s; }
+    .btn-voltar:hover { background-color: #e62e2e; transform: scale(1.05); }
+    .btn-voltar:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+    body { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('../bg-zambria.jpg') !important; background-size: cover !important; background-position: center !important; background-repeat: no-repeat !important; background-attachment: fixed !important; }
   </style>
 </head>
 <body class="bg-black text-white font-sans leading-relaxed min-h-screen">
+<div class="site-shell flex min-h-screen transition-all duration-300" id="site-shell">
+<button class="btn-toggle-sidebar" id="btnToggleSidebar" aria-label="Esconder barra lateral">☰</button>
+<aside class="sidebar" id="sidebar-zambria">
+<div class="sidebar-header"><div class="site-title">ZAMBRIA</div><div class="site-subtitle">O Insólito Presente</div></div>
+<!-- Categoria: Operação Prato -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-operacao-prato" role="button" tabindex="0" aria-expanded="false">Operação Prato</div>
+  <ul class="lista-topicos" id="lista-operacao-prato" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-operacao-prato" role="button" tabindex="0" aria-expanded="false">Série Operação Prato</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-operacao-prato" style="display: none">
+        <li><a href="capitulo-1-operacao-prato.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-operacao-prato.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-operacao-prato.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-operacao-prato.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-operacao-prato.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-operacao-prato.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Varginha 1996 -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-varginha-1996" role="button" tabindex="0" aria-expanded="false">Varginha 1996</div>
+  <ul class="lista-topicos" id="lista-varginha-1996" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-varginha-1996" role="button" tabindex="0" aria-expanded="false">Série Varginha 1996</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-varginha-1996" style="display: none">
+        <li><a href="capitulo-1-varginha-1996.html" class="ativo">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Continentes Perdidos -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Continentes Perdidos</div>
+  <ul class="lista-topicos" id="lista-continentes-perdidos" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Série Continentes Perdidos</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-continentes-perdidos" style="display: none">
+        <li><a href="capitulo-1-continentes-perdidos.html">Atlântida — O Continente que Platão Disse Ter Existido</a></li>
+        <li><a href="capitulo-2-continentes-perdidos.html">Lemúria — Origem, Localização, Evidências e Teorias do Continente Hipotético do Índico</a></li>
+        <li><a href="capitulo-3-continentes-perdidos.html">Conexões, Comparações e Legado — Atlântida e Lemúria, o que Une e Separa os Dois Mitos</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Criptozoologia -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-criptozoologia" role="button" tabindex="0" aria-expanded="false">Criptozoologia</div>
+  <ul class="lista-topicos" id="lista-criptozoologia" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-mapinguari" role="button" tabindex="0" aria-expanded="false">Série Mapinguari</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-mapinguari" style="display: none">
+        <li><a href="capitulo-1-mapinguari.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-mapinguari.html">Capítulo 2</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Arqueologia Proibida -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-arqueologia-proibida" role="button" tabindex="0" aria-expanded="false">Arqueologia Proibida</div>
+  <ul class="lista-topicos" id="lista-arqueologia-proibida" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-civilizacao-amazonica-pre-colombiana" role="button" tabindex="0" aria-expanded="false">Série Civilização Amazônica Pré-Colombiana</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-civilizacao-amazonica-pre-colombiana" style="display: none">
+        <li><a href="capitulo-1-civilizacao-amazonica-pre-colombiana.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-arquivo-inga" role="button" tabindex="0" aria-expanded="false">Série Arquivo Inga</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-arquivo-inga" style="display: none">
+        <li><a href="capitulo-1-arquivo-inga.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Fenômenos Inexplicáveis -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-fenomenos-inexplicaveis" role="button" tabindex="0" aria-expanded="false">Fenômenos Inexplicáveis</div>
+  <ul class="lista-topicos" id="lista-fenomenos-inexplicaveis" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-evento-tunguska-1908" role="button" tabindex="0" aria-expanded="false">Série Evento Tunguska 1908</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-evento-tunguska-1908" style="display: none">
+        <li><a href="capitulo-1-evento-tunguska-1908.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-luzes-de-hessdalen" role="button" tabindex="0" aria-expanded="false">Série Luzes de Hessdalen</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-luzes-de-hessdalen" style="display: none">
+        <li><a href="capitulo-1-luzes-de-hessdalen.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Ufologia Internacional -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-ufologia-internacional" role="button" tabindex="0" aria-expanded="false">Ufologia Internacional</div>
+  <ul class="lista-topicos" id="lista-ufologia-internacional" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-projeto-blue-book-eua" role="button" tabindex="0" aria-expanded="false">Série Projeto Blue Book EUA</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-projeto-blue-book-eua" style="display: none">
+        <li><a href="capitulo-1-projeto-blue-book-eua.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: O Arquiteto do Medo -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-arquiteto-do-medo" role="button" tabindex="0" aria-expanded="false">O Arquiteto do Medo</div>
+  <ul class="lista-topicos" id="lista-arquiteto-do-medo" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-algoritmo-da-memoria" role="button" tabindex="0" aria-expanded="false">Série O Algoritmo da Memória</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-algoritmo-da-memoria" style="display: none">
+        <li><a href="capitulo-1-o-algoritmo-da-memoria.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-o-algoritmo-da-memoria.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-o-algoritmo-da-memoria.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-o-algoritmo-da-memoria.html">Capítulo 4</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-ultima-estacao" role="button" tabindex="0" aria-expanded="false">Série A Última Estação</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-ultima-estacao" style="display: none">
+        <li><a href="capitulo-1-a-ultima-estacao.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-a-ultima-estacao.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-a-ultima-estacao.html">Capítulo 3</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-homem-que-sonhava-numeros" role="button" tabindex="0" aria-expanded="false">Série O Homem que Sonhava Números</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-homem-que-sonhava-numeros" style="display: none">
+        <li><a href="capitulo-1-o-homem-que-sonhava-numeros.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-o-homem-que-sonhava-numeros.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-o-homem-que-sonhava-numeros.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-o-homem-que-sonhava-numeros.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-o-homem-que-sonhava-numeros.html">Capítulo 5</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-silencio-de-blackwood" role="button" tabindex="0" aria-expanded="false">Série O Silêncio de Blackwood</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-silencio-de-blackwood" style="display: none">
+        <li><a href="capitulo-1-o-silencio-de-blackwood.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-o-silencio-de-blackwood.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-o-silencio-de-blackwood.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-o-silencio-de-blackwood.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-o-silencio-de-blackwood.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-o-silencio-de-blackwood.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-biblioteca-dos-nomes-apagados" role="button" tabindex="0" aria-expanded="false">Série A Biblioteca dos Nomes Apagados</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-biblioteca-dos-nomes-apagados" style="display: none">
+        <li><a href="capitulo-1-a-biblioteca-dos-nomes-apagados.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-a-biblioteca-dos-nomes-apagados.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-a-biblioteca-dos-nomes-apagados.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-a-biblioteca-dos-nomes-apagados.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-a-biblioteca-dos-nomes-apagados.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-a-biblioteca-dos-nomes-apagados.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-colares-1977" role="button" tabindex="0" aria-expanded="false">Série Colares 1977</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-colares-1977" style="display: none">
+        <li><a href="capitulo-1-colares-1977.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-colares-1977.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-colares-1977.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-colares-1977.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-colares-1977.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-colares-1977.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-hora-oficial" role="button" tabindex="0" aria-expanded="false">Série A Hora Oficial</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-hora-oficial" style="display: none">
+        <li><a href="capitulo-1-a-hora-oficial.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-a-hora-oficial.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-a-hora-oficial.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-a-hora-oficial.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-a-hora-oficial.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-a-hora-oficial.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-6equj5" role="button" tabindex="0" aria-expanded="false">Série 6EQUJ5</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-6equj5" style="display: none">
+        <li><a href="capitulo-1-6equj5.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-6equj5.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-6equj5.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-6equj5.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-6equj5.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-6equj5.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-luz-que-chama-pelo-nome" role="button" tabindex="0" aria-expanded="false">Série A Luz que Chama pelo Nome</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-luz-que-chama-pelo-nome" style="display: none">
+        <li><a href="capitulo-1-a-luz-que-chama-pelo-nome.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-cartorio-dos-vivos" role="button" tabindex="0" aria-expanded="false">Série O Cartório dos Vivos</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-cartorio-dos-vivos" style="display: none">
+        <li><a href="capitulo-1-o-cartorio-dos-vivos.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-valensole-1965" role="button" tabindex="0" aria-expanded="false">Série Valensole 1965</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-valensole-1965" style="display: none">
+        <li><a href="capitulo-1-valensole-1965.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-valensole-1965.html">Capítulo 2</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-noite-dos-discos-voadores" role="button" tabindex="0" aria-expanded="false">Série Noite dos Discos Voadores</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-noite-dos-discos-voadores" style="display: none">
+        <li><a href="capitulo-1-noite-dos-discos-voadores.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-ultima-frequencia" role="button" tabindex="0" aria-expanded="false">Série A Última Frequência</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-ultima-frequencia" style="display: none">
+        <li><a href="capitulo-1-a-ultima-frequencia.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+</aside>
+<main class="conteudo">
+<article class="post">
+<div class="post-meta"><span class="categoria">Ficção Original</span><span>Capítulo 1 de 1</span><span>2026-11-30</span></div>
+<h1>Varginha 1996 — Capítulo 1</h1>
+<h2>Capítulo 1</h2>
+<div class="texto">
+<div class="cap-paragrafo">---
+titulo: "Varginha 1996 - Capítulo 1: O Que Esperava na Escuridão"
+serie: "varginha-1996"
+capitulo: 1
+total_capitulos: 6
+data: 2026-11-30
+local: "Varginha, Minas Gerais, Brasil"
+fontes:
+  - "Contato em Varginha, janeiro de 1996, testemunhos de Vila São Crescente"
+  - "Hospital Humanitário de Varginha, registros de janeiro de 1996"
+  - "Presença do Exército na região, janeiro de 1996"
+---</div>
+<h1>Varginha 1996 - Capítulo 1: O Que Esperava na Escuridão</h1>
+<h2>A recepção da noite</h2>
+<div class="cap-paragrafo">Lourdes nunca tivera medo do escuro. Até janeiro de 1996.</div>
+<div class="cap-paragrafo">Tinha vinte e dois anos, trabalhava como recepcionista no pronto-socorro do Hospital Regional de Varginha, e o escuro de Varginha — interior de Minas Gerais, verão, calor que não dava trégua nem às duas da madrugada — era apenas o escuro de sempre: a ausência de luz, o silêncio entre os carros que passavam pela Avenida Antônio Carlos, o latido de algum cachorro no bairro de Vila São Crescente. Até a noite em que as três meninas chegaram correndo pelo corredor de emergência, ofegantes, cheirando a mato molhado e a algo que Lourdes não soube nomear — algo oleoso, como graxa queimada deixada ao sol, ou como pele deixada de molho em água suja por muitos dias.</div>
+<div class="cap-paragrafo">Elas se chamavam Tânia, Lúcia e Valquíria. Tinha entre catorze e vinte e um anos. Entraram pela porta da recepção às duas e dezessete da manhã de segunda-feira, 22 de janeiro — pelo menos foi o que o relógio de parede marcou, e Lourdes jamais teve certeza exata da data depois, o que já era parte do horror: as datas em Varginha se escorriam, como se o tempo tivesse aprendido a não deixar impressão.</div>
+<div class="cap-paragrafo">As meninas não falavam. Olhavam para Lourdes com os olhos muito abertos, muito brilhantes, como crianças que tivessem visto algo que não deveria existir e agora não soubessem se estavam autorizadas a dizer. Tânia, a mais velha, segurou no balcão de formica branca com as duas mãos, os nós dos dedos brancos, e disse:</div>
+<div class="cap-paragrafo">— Moça, a gente viu uma coisa.</div>
+<div class="cap-paragrafo">Lourdes apoiou o punho no balcão, largou a caneta esferográfica. — Que coisa?</div>
+<div class="cap-paragrafo">— No mato. Atrás do campo de futebol. Uma coisa.</div>
+<div class="cap-paragrafo">Valquíria coçava o braço esquerdo, a pele picando, e Lúcia respirava com dificuldade, como se tivesse corrido o caminho inteiro desde a Vila São Crescente.</div>
+<div class="cap-paragrafo">— Ela tinha olhos vermelhos, — disse Tânia. — E chifres. Três chifres. Não era gente. Não era cachorro.</div>
+<div class="cap-paragrafo">Lourdes olhou para as três. Não riu. Em Varginha, desde a semana passada, o assunto na cidade era outro: luzes no céu sobre o mato, objetos que paravam no ar sem fazer barulho, vizinhos que acordavam com o cheiro de enxofre nos quartos. O Comando Militar já estava na cidade — caminhões do Exército nas estradas, soldados fardados entrevistando moradores, ordens de silêncio que ninguém assinara mas todos sentiam no pescoço.</div>
+<div class="cap-paragrafo">— Vocês passaram mal? — perguntou Lourdes. — Querem que chame um médico?</div>
+<div class="cap-paragrafo">— Não, — disse Lúcia. — Ela estava lá. De pé no mato, olhando para a gente. E cheirava mal. Cheirava a podre e a ferro.</div>
+<div class="cap-paragrafo">Algo desceu no peito de Lourdes, mais lento que o medo, mais profundo — uma pedra em água doce, seria a melhor comparação que encontraria anos depois. Ela pegou o formulário de atendimento, escreveu <em>Observação: três pacientes, relato de avistamento, sintomas não especificados</em>. Guardou na pilha. Disse que as meninas podiam esperar, que um médico as veria em breve.</div>
+<div class="cap-paragrafo">As meninas saíram da recepção sem tocar em nada. Lourdes ouviu os passos delas se afastando pelo corredor, o som de borracha no linóleo, e então o silêncio. Ela ficou ali, o balcão à frente, o formulário na mão, e pela primeira vez naquela noite o escuro do hospital pareceu ter peso.</div>
+<div class="cap-paragrafo">---</div>
+<h2>O corpo na maca</h2>
+<div class="cap-paragrafo">Trinta e sete minutos depois, às duas e cinquenta e quatro, a porta de entrada do pronto-socorro se abriu com a pancada seca de um ombro — não de mãos, nunca de mãos — e entrou um homem fardado, seguido de dois outros, carregando uma maca de lona coberta por um lençol azul-claro que não cobria os pés. Os pés de fora eram descalços, longos, com dedos demasiados e demasiadamente longos, a pele brilhando como molhada sob a luz fluorescente do corredor.</div>
+<div class="cap-paragrafo">Lourdes ficou parada atrás do balcão. O homem fardado não a olhou. Dirigiu-se à sala de observação, ao fundo, e ali deixou a maca. O lençol cobria a cabeça e o tronco, mas o peito se movia — Lourdes viu, de longe, o lençol subindo e descendo num ritmo que não era o de um pulmão humano. Era mais lento. Mais úmido. Como se algo dentro daquele corpo respirasse com órgãos que ela não conhecia, com fôlego de lugar nenhum.</div>
+<div class="cap-paragrafo">Um dos soldados fechou a porta da sala. O outro ficou de guarda no corredor, fuzil no ombro, os olhos varrendo o vazio como se esperasse que as paredes se movessem. Lourdes não se moveu. Não respirou direito. O cheiro que as meninas traziam — graxa queimada, pele de molho — preenchera agora o corredor, misturado ao álcool em gel e ao lixívia do piso.</div>
+<div class="cap-paragrafo">Três minutos depois, um médico saiu da sala de observação. Não era o médico de plantão, o Dr. Carlos. Era um homem mais velho, fardado também, gravata apertada, que Lourdes nunca vira antes. Falou com o soldado de guarda, assinou algo num bloco, e então olhou para Lourdes, direto, por tempo demais.</div>
+<div class="cap-paragrafo">— Não viu nada, — disse ele. Não era pergunta.</div>
+<div class="cap-paragrafo">— Senhor? — disse Lourdes.</div>
+<div class="cap-paragrafo">— Não viu nada. Não ouviu nada. Não falará com ninguém sobre o que aconteceu aqui. Isso inclui sua família, suas amigas, qualquer pessoa. Entendeu?</div>
+<div class="cap-paragrafo">Lourdes abriu a boca. Fez. O homem fardado esperou. Ela acenou, uma vez, devagar.</div>
+<div class="cap-paragrafo">— Boa. — Ele virou as costas. Entrou na sala. A porta fechou com um clique seco de tranco.</div>
+<div class="cap-paragrafo">Lourdes ficou sozinha no corredor. A maca ainda estava ali, sob o lençol azul-claro, os pés longos e descalços à mostra, o peito subindo e descendo num ritmo que não existia na natureza. Ela não entrou na sala. Não olhou de novo. Pegou sua bolsa de couro, desligou a luz da recepção, e saiu pelo corredor de funcionários, onde o piso de madeira rangeia sob o peso. No portão de saída, o vigia nocturno, o Seu Antônio, perguntou se estava tudo bem.</div>
+<div class="cap-paragrafo">— Está, — disse Lourdes. — Foi só um caso difícil.</div>
+<div class="cap-paragrafo">Seu Antônio acenou, não perguntou mais nada. Lourdes caminhou até o ponto de ônibus, esperando o último coletivo para o bairro, e o escuro de Varginha, agora, lhe parecia diferente. Não era ausência de luz. Era presença. Algo estava ali, no escuro, e tinha a pele brilhante como molhada, e olhos vermelhos, e três chifres, e não era gente, não era cachorro, e não saíra do mato — ou, se saíra, agora estava dentro do hospital, dentro da cidade, dentro dela, de um jeito que ela ainda não soube nomear.</div>
+<div class="cap-paragrafo">---</div>
+<h2>A pegada no quintal</h2>
+<div class="cap-paragrafo">Passaram quatro dias. Ou cinco. Lourdes perdeu a conta.</div>
+<div class="cap-paragrafo">As meninas deram entrada no prontuário e nunca mais foram vistas no hospital. O prontuário desapareceu da pilha no dia seguinte. Lourdes procurou, virou papéis, perguntou à enfermeira de plantão, e a enfermeira olhou para ela com os mesmos olhos das três meninas — muito abertos, muito brilhantes — e disse:</div>
+<div class="cap-paragrafo">— Que prontuário, Lourdes?</div>
+<div class="cap-paragrafo">No domingo, 26 de janeiro, Lourdes foi até a casa da mãe, Dona Alzira, no bairro de Lourdes — ironia do nome, nunca lhe tinha parecido engraçada até então. O calor de Minas naquela semana parecia querer derreter o telhado, as noites cheiravam a eucalipto e a fumo de lenha, e o mato atrás da casa de Dona Alzira, o mesmo mato de Vila São Crescente onde as meninas viram a coisa, estava quieto demais. Sem cigarras. Sem sapos. Sem o barulho de grilos que costumava encher o escuro de Varginha.</div>
+<div class="cap-paragrafo">Lourdes sentou na varanda com Dona Alzira, tomando café preto de caneca de esmalte, e a mãe perguntou:</div>
+<div class="cap-paragrafo">— O pessoal do Exército esteve aqui hoje. Perguntaram por você.</div>
+<div class="cap-paragrafo">— Por mim? — Lourdes esfriou a caneca nas mãos. — Por que?</div>
+<div class="cap-paragrafo">— Queriam saber se você trabalha no hospital. Se viu alguma coisa. Se as meninas da Vila São Crescente procuraram você.</div>
+<div class="cap-paragrafo">Lourdes não respondeu. Bebeu o café, que estava frio, amargo, com gosto de enxofre. Quando saiu da casa da mãe, à beira da noite, foi ao quintal para ver as roupas no varal e viu a pegada.</div>
+<div class="cap-paragrafo">Estava na lama junto ao murete de pedras, perto do pé de laranja. Não era humana. Não era de cachorro, de gato, de gado. Tinha três dedos longos, demasiado finos, com marcas de garras rasas na ponta, e a distância entre os dedos era de uma mão adulta inteira. A pegada tinha uns vinte centímetros de comprimento, e o solo em volta estava seco, rachado pelo calor — como se quem a fizera pesasse pouco, ou como se a lama não quisesse segurar a marca.</div>
+<div class="cap-paragrafo">Lourdes ajoelhou. O joelho doeu no chão duro. Ela levou os dedos até a pegada, não tocou — parou a um centímetro — e sentiu o cheiro. Graxa queimada. Pele de molho. Ferro.</div>
+<div class="cap-paragrafo">Ela ficou ali, ajoelhada, até que Dona Alzira apareceu na porta da cozinha, chamou seu nome, e Lourdes se levantou, sacudiu a poeira das calças, e voltou para dentro sem dizer nada. Não contou à mãe. Não ligou para ninguém. Pegou uma folha de caderno, desenhou a pegada com caneta esferográfica, e guardou o desenho dentro de um livro, <em>O Albatroz</em>, de Jorge Amado, que nunca lesa. Fechou o livro. Deixou-o sobre a escrivaninha.</div>
+<div class="cap-paragrafo">Na segunda-feira, 27 de janeiro, voltou ao hospital. A sala de observação onde deixaram a maca estava vazia. O lençol azul-claro sumira. O cheiro de graxa queimada, no corredor, também — ou talvez Lourdes só não sentisse mais, porque o cheiro agora estava dentro dela, nas roupas, nos cabelos, na nuca, onde ela coçava sem parar durante o turno.</div>
+<div class="cap-paragrafo">Às três da manhã, a colega de plantão, Marília, foi chamada pelo chefe de enfermagem. Saiu do hospital com as coisas numa sacola plástica, não se despediu de ninguém, e Lourdes nunca mais soube o que houve com Marília. O turno noturno ficou só com Lourdes e o vigia, Seu Antônio, que agora fazia rondas mais frequentes, a lanterna acesa, o feixe de luz varrendo os corredores como se procurasse algo que pudesse se mover entre as paredes.</div>
+<div class="cap-paragrafo">Lourdes terminou o turno às sete da manhã. Caminhou para casa sob um sol que queimava a nuca, e o mundo parecia normal — o padeiro abrindo a padaria, o leiteiro com as garrafas de vidro, as crianças indo para a escola — e por baixo de tudo aquilo, como um ronco de máquina distante, estava o escuro de Varginha, esperando.</div>
+<div class="cap-paragrafo">---</div>
+<h2>A volta ao mato</h2>
+<div class="cap-paragrafo">Na quarta-feira, 29 de janeiro, Lourdes fez uma escolha.</div>
+<div class="cap-paragrafo">Não foi a escolha de quem quer descobrir a verdade. Foi a escolha de quem não aguenta mais não saber. Ela saiu de casa depois do jantar — feijão tropeiro, couve, farofa, feita por Dona Alzira, que não perguntou para onde ela ia — e caminhou até o mato atrás do campo de futebol de Vila São Crescente. Levou a lanterna pilha-de-nove, um caderno, a caneta. Não levou celular; o sinal em Varginha falhava desde a chegada do Exército, e Lourdes não queria ser localizada.</div>
+<div class="cap-paragrafo">O mato cheirava a terra molhada e a algo doce, algo podre, como fruta deixada ao sol até estourar — o mesmo cheiro da janela do consultório em Colares, pensou, e corrigiu a si mesma: não era Colares, era Varginha, era aqui, era agora. Ela entrou pela trilha estreita que levava ao brejo, o lugar onde as meninas disseram ter visto a coisa, e a cada passo o escuro ficava mais espesso, mais denso, como se as árvores — ipês, eucaliptos, someiros — se aproximassem umas das outras para esconder o caminho de volta.</div>
+<div class="cap-paragrafo">Ela andou vinte minutos, talvez trinta. A lanterna iluminava apenas o chão à frente, folhas secas, galhos, a lama cinzenta do brejo. Não havia barulho de animais. Não havia vento. Apenas o som dos próprios passos de Lourdes, arrastados, e a respiração dela, alta demais no ouvido.</div>
+<div class="cap-paragrafo">Então ela viu.</div>
+<div class="cap-paragrafo">A cerca de cinquenta metros, num clareiro pequeno onde a grama não crescia — um círculo de terra escura, de uns três metros de diâmetro, como se algo tivesse queimado o solo sem deixar cinzas — estava uma pé. Não um pé humano. Um pé de três dedos longos, finos, com marcas de garras, exatamente como o desenho no caderno, exatamente como a pegada no quintal da mãe. A pé estava apoiada na lama, e ao lado havia outra, e outra, formando uma linha que saía do clareiro e entrava no mato mais denso, na direção da colina.</div>
+<div class="cap-paragrafo">Lourdes parou. O coração não acelerou — não exatamente. Algo mais lento e mais profundo desceu em seu peito, a mesma pedra em água doce de antes. Ela não se moveu. Não acendeu a lanterna de novo — já estava acesa, apontada para o chão, e a luz não alcançava o clareiro inteiro.</div>
+<div class="cap-paragrafo">Ela ouviu.</div>
+<div class="cap-paragrafo">Do mato, à direita, veio um som. Não era um grito. Não era um uivo. Era uma vocalização grave, gutural, como se algo falasse com a garganta cheia de água, com a língua de outro tamanho, com órgãos que não existiam no corpo humano. O som subiu e desceu em tons que doíam nos ouvidos de Lourdes, e ela sentiu o peito se encolher, a nuca arrepiar, os dentes doírem como se estivessem sendo puxados pelas raízes.</div>
+<div class="cap-paragrafo">Ela não correu. Ficou parada, o caderno na mão, a lanterna no chão, e entendeu algo que não queria entender: não era uma só coisa. Havia mais. As pegadas saíam do clareiro e se perdiam no mato, e o som vinha de muitos lugares ao mesmo tempo, ou de um só lugar que se movia sem sair do lugar, e Lourdes sabia, com certeza absoluta, que estava sendo avaliada. Pesada. Medida.</div>
+<div class="cap-paragrafo">Ela virou as costas. Caminhou de volta devagar, sem correr, sem olhar para trás, e quando saiu do mato, na beira do campo de futebol, viu o carro do Exército parado na estrada, os faróis apagados, um soldado fardado de pé ao lado, olhando para o mato, não para ela. Lourdes passou perto do carro, os passos duros no asfalto, e o soldado não se moveu. Não falou. Apenas ficou ali, observando o escuro, como se o escuro observasse de volta.</div>
+<div class="cap-paragrafo">Lourdes chegou em casa às onze da noite. Dona Alzira estava dormindo. Lourdes trancou a porta com o ferrolho, algo que nunca fizera antes, e foi até o quarto. O desenho da pegada estava no livro sobre a escrivaninha, <em>O Albatroz</em>, onde ela o deixara. Ela abriu o livro. O desenho estava lá. Do lado, numa folha que não era a dela, havia outra pegada desenhada a lápis — três dedos longos, finos, garras rasas — e abaixo, escrito com letra trêmula que não reconheceu como sua, mas que estava ali, no papel dela, na tinta dela:</div>
+<div class="cap-paragrafo"><em>Ela sabe que você viu.</em></div>
+<div class="cap-paragrafo">Lourdes fechou o livro. Deixou-o sobre a escrivaninha. Tirou a roupa, deitou na cama, e não dormiu. Ouvia, do lado de fora, o mato. Ouvia o silêncio. Ouvia, às vezes, um passo na lama do quintal — não, não ouvia, apenas sentia — e o escuro do quarto, agora, tinha peso. Tinha cheiro. Tinha intenção.</div>
+<div class="cap-paragrafo">---</div>
+<h2>O cão no brejo</h2>
+<div class="cap-paragrafo">Na terça-feira, 28 de janeiro, Lourdes voltou ao mato.</div>
+<div class="cap-paragrafo">Não foi por coragem. Foi porque a marca ainda não existia — apareceria só depois, no ombro, em trinta e um de janeiro — e porque ela precisava ver, com os próprios olhos, se a pegada do quintal tinha sido sonho, ou loucura, ou algo que o calor fizera na lama. Ela saiu de casa ao anoitecer, levou a lanterna pilha-de-nove e o caderno, e caminhou pela trilha estreita até o brejo atrás do campo de futebol de Vila São Crescente. O celular ficou em casa; o sinal em Varginha falhava desde a chegada do Exército, e Lourdes não queria ser localizada.</div>
+<div class="cap-paragrafo">O brejo cheirava a terra molhada e a algo doce, algo podre, como fruta deixada ao sol até estourar. Ela entrou pela trilha, e a cada passo o escuro ficava mais espesso, mais denso, como se as árvores — ipês, eucaliptos, someiros — se aproximassem umas das outras para esconder o caminho de volta. Não havia barulho de animais. Não havia vento. Apenas o som dos próprios passos de Lourdes, arrastados, e a respiração dela, alta demais no ouvido.</div>
+<div class="cap-paragrafo">A cerca de cinquenta metros, num clareiro pequeno onde a grama não crescia — um círculo de terra escura, de uns três metros de diâmetro, como se algo tivesse queimado o solo sem deixar cinzas — estava uma pé. Não um pé humano. Um pé de três dedos longos, finos, com marcas de garras, exatamente como o desenho no caderno, exatamente como a pegada no quintal da mãe. A pé estava apoiada na lama, e ao lado havia outra, e outra, formando uma linha que saía do clareiro e entrava no mato mais denso, na direção da colina.</div>
+<div class="cap-paragrafo">Lourdes parou. O coração não acelerou — não exatamente. Algo mais lento e mais profundo desceu em seu peito, a mesma pedra em água doce de antes. Ela não se moveu. Não acendeu a lanterna de novo — já estava acesa, apontada para o chão, e a luz não alcançava o clareiro inteiro.</div>
+<div class="cap-paragrafo">Ela ouviu.</div>
+<div class="cap-paragrafo">Do mato, à direita, veio um som. Não era um grito. Não era um uivo. Era uma vocalização grave, gutural, como se algo falasse com a garganta cheia de água, com a língua de outro tamanho, com órgãos que não existiam no corpo humano. O som subiu e desceu em tons que doíam nos ouvidos de Lourdes, e ela sentiu o peito se encolher, a nuca arrepiar, os dentes doírem como se estivessem sendo puxados pelas raízes.</div>
+<div class="cap-paragrafo">Ela não correu. Ficou parada, o caderno na mão, a lanterna no chão, e entendeu algo que não queria entender: não era uma só coisa. Havia mais. As pegadas saíam do clareiro e se perdiam no mato, e o som vinha de muitos lugares ao mesmo tempo, ou de um só lugar que se movia sem sair do lugar, e Lourdes sabia, com certeza absoluta, que estava sendo avaliada. Pesada. Medida.</div>
+<div class="cap-paragrafo">Ela virou as costas. Caminhou de volta devagar, sem correr, sem olhar para trás, e quando saiu do mato, na beira do campo de futebol, viu o carro do Exército parado na estrada, os faróis apagados, um soldado fardado de pé ao lado, olhando para o mato, não para ela. Lourdes passou perto do carro, os passos duros no asfalto, e o soldado não se moveu. Não falou. Apenas ficou ali, observando o escuro, como se o escuro observasse de volta.</div>
+<div class="cap-paragrafo">Lourdes chegou em casa às onze da noite. Dona Alzira estava dormindo. Lourdes trancou a porta com o ferrolho, algo que nunca fizera antes, e foi até o quarto. O desenho da pegada estava no livro sobre a escrivaninha, <em>O Albatroz</em>, onde ela o deixara. Ela abriu o livro. O desenho estava lá. Do lado, numa folha que não era a dela, havia outra pegada desenhada a lápis — três dedos longos, finos, garras rasas — e abaixo, escrito com letra trêmula que não reconheceu como sua, mas que estava ali, no papel dela, na tinta dela:</div>
+<div class="cap-paragrafo"><em>Ela sabe que você viu.</em></div>
+<div class="cap-paragrafo">Lourdes fechou o livro. Deixou-o sobre a escrivaninha. Tirou a roupa, deitou na cama, e não dormiu. Ouvia, do lado de fora, o mato. Ouvia o silêncio. Ouvia, às vezes, um passo na lama do quintal — não, não ouvia, apenas sentia — e o escuro do quarto, agora, tinha peso. Tinha cheiro. Tinha intenção.</div>
+<div class="cap-paragrafo">---</div>
+<h2>A marca na pele</h2>
+<div class="cap-paragrafo">Na sexta-feira, 31 de janeiro, Lourdes foi trabalhar sentindo-se observada.</div>
+<div class="cap-paragrafo">O turno da noite transcorreu sem incidentes — sem meninas, sem soldados, sem macas — mas o cheiro de graxa queimada estava na recepção, no balcão de formica, nos formulários de atendimento, e Lourdes coçava a nuca o tempo inteiro. Às duas da manhã, o Seu Antônio fez a ronda e voltou pálido.</div>
+<div class="cap-paragrafo">— Lourdes, — disse ele, apoiado no balcão, a lanterna tremendo na mão. — Vi coisas. No pátio. Coisas que não andam direito.</div>
+<div class="cap-paragrafo">— O que viu? — perguntou Lourdes.</div>
+<div class="cap-paragrafo">— Não sei dizer. Coisas longas. Demais. Que se moviam sem fazer barulho.</div>
+<div class="cap-paragrafo">Lourdes não perguntou mais nada. Não disse que também vira. Não disse que sentia. Quando o turno acabou, às sete da manhã, ela foi para casa e encontrou Dona Alzira na cozinha, chorando.</div>
+<div class="cap-paragrafo">— O homem do Exército esteve aqui de novo, — disse Dona Alzira, enxugando os olhos com o avental. — Perguntou se você tinha falado com alguém. Se contou para alguém o que viu na recepção do hospital.</div>
+<div class="cap-paragrafo">— Eu não vi nada, mãe, — disse Lourdes, e a mentira sabia a cobre na língua.</div>
+<div class="cap-paragrafo">Dona Alzira olhou para a filha, e por um instante Lourdes viu o medo nos olhos dela — não o medo de o que estava lá fora, mas o medo de o que estava dentro, em casa, na filha, no sangue. Dona Alzira acenou, devagar, e disse:</div>
+<div class="cap-paragrafo">— Então não fale. Com ninguém. Nem comigo.</div>
+<div class="cap-paragrafo">Lourdes acenou. Subiu ao quarto. Fechou a porta. Trancou com o ferrolho.</div>
+<div class="cap-paragrafo">No espelho do guarda-roupa, olhou para si mesma. Os olhos estavam vermelhos, não como os da coisa, mas vermelhos de cansaço, de insônia. Ela abriu a camisa, olhou para o peito, para o ventre, para as costas, e não viu nada. Nenhuma marca. Nenhum funil de pele. Nenhum ponto escuro.</div>
+<div class="cap-paragrafo">Então, no ombro esquerdo, ela sentiu.</div>
+<div class="cap-paragrafo">Coçou. Levou a mão até lá, sob a camisa, e a pele estava elevada, levemente avermelhada nas bordas, e no centro algo mais estranho: uma depressão fina e escura, um funil de pele intacta que não sangrava, não doía, mas não cicatrizava também. Uma marca circular de uns cinco centímetros, exatamente como a que Elias Moraes vira no peito de Raimundo, em Colares, em 1977 — exceto que Lourdes nunca estivera em Colares, nunca vira Raimundo, e a marca estava ali, no ombro dela, quente como se algo dentro dela estivesse se mexendo.</div>
+<div class="cap-paragrafo">Ela tocou a marca com a ponta dos dedos. A pele estava fria. Ela fechou os olhos. Lembrou das três meninas, de Tânia, Lúcia, Valquíria. Lembrou do corpo na maca, dos pés longos demais, do peito subindo e descendo num ritmo que não era humano. Lembrou da pegada no mato, do som gutural, do desenho no livro, da letra que não reconheceu como sua:</div>
+<div class="cap-paragrafo"><em>Ela sabe que você viu.</em></div>
+<div class="cap-paragrafo">Lourdes entendeu, então, com um frio que começou nos pés e subiu até a garganta: não era ela que estava observando a coisa. Era a coisa que estava observando ela. E as marcas — no peito de Raim, no ombro de Lourdes — não eram feridas. Eram assinaturas. Eram convites. Eram a prova de que algo do lado de fora dela havia entrado, e agora fazia parte de dentro.</div>
+<div class="cap-paragrafo">Ela não gritou. Não chorou. Não ligou para o Exército, para a polícia, para qualquer um. Lavou o ombro com água fria, se se com a toalha, vestiu uma blusa de manga comprida para cobrir a marca, e desceu para tomar café com a mãe. Dona Alzira não perguntou nada. Lourdes não contou nada. O silêncio, em Varginha, já era uma língua que ambas falavam.</div>
+<div class="cap-paragrafo">---</div>
+<h2>A visita à noite</h2>
+<div class="cap-paragrafo">Na terça-feira, 4 de fevereiro, o Exército veio à casa de Dona Alzira.</div>
+<div class="cap-paragrafo">Lourdes estava de folga. Estava na cozinha, lavando a louça do jantar, quando ouviu o barulho do caminhão parando na rua de terra — não o caminhão de entrega de gás, não o caminhão de lixo, um caminhão do Exército, pesado, com a suspensão gemendo sob o peso. Foram dois homens fardados, não um, e bateram na porta com os punhos, não com as mãos, com a ponta dos dedos, seco, como quem não espera resposta.</div>
+<div class="cap-paragrafo">Dona Alzira foi atender. Lourdes ficou na cozinha, a esponja na mão, a água da pia correndo, e ouviu as vozes pelo vão da porta aberta.</div>
+<div class="cap-paragrafo">— Senhora Alzira, — disse um dos homens. — Sua filha trabalha no Hospital Regional?</div>
+<div class="cap-paragrafo">— Trabalha, — disse Dona Alzira. — É recepcionista. À noite.</div>
+<div class="cap-paragrafo">— Ela viu algo, na noite de vinte e dois de janeiro?</div>
+<div class="cap-paragrafo">Lourdes parou. A esponja pingava na pia. A água escorria pelo ralo com um som de guloso, de engolir.</div>
+<div class="cap-paragrafo">— Ela não viu nada, — disse Dona Alzira. — Minha filha não vê nada.</div>
+<div class="cap-paragrafo">— Senhora, precisamos falar com ela.</div>
+<div class="cap-paragrafo">— Ela está aqui. Em casa. Dormindo.</div>
+<div class="cap-paragrafo">Foi mentira. Lourdes estava ali, na cozinha, de pé, a esponja na mão, o coração não acelerando — não exatamente — e algo mais lento e mais profundo descendo em seu peito, a pedra em água doce de sempre. Ela ouviu os passos dos homens se afastando da porta, o caminhão dando a ré, o barulho do motor se afastando pela rua de terra, e então o silêncio. A água ainda corria na pia. Lourdes fechou a torneira. O silêncio voltou, completo, e ela entendeu que a visita não fora para perguntar. Fora para avisar. Para marcar a casa. Para deixar claro que sabiam onde ela morava, com quem vivia, o que não falara ainda.</div>
+<div class="cap-paragrafo">Ela secou as mãos na toalha de prato, que cheirava a sabão de lavar louça e, por baixo, a graxa queimada. Subiu ao quarto. Trancou a porta com o ferrolho. Deitou na cama. Não dormiu. Ouvia, do lado de fora, o escuro de Varginha. Ouvia o silêncio. E sabia, com certeza absoluta, que nunca mais estaria sozinha.</div>
+<div class="cap-paragrafo">---</div>
+<h2>O acordo</h2>
+<div class="cap-paragrafo">No domingo, 2 de fevereiro, Lourdes voltou ao mato.</div>
+<div class="cap-paragrafo">Não foi por curiosidade. Foi por obrigação. A marca no ombro doía, não com dor, mas com uma pressão, como se algo estivesse empurrando de dentro para fora, e ela precisava ir até o clareiro, precisava ver as pegadas, precisava saber se a coisa ainda estava lá, ou se havia saído, ou se estava vindo para ela.</div>
+<div class="cap-paragrafo">Ela saiu de casa às dez da noite, sozinha, sem lanterna desta vez. A lua estava cheia, branca e pesada sobre Varginha, iluminando as ruas de terra, os telhados de zinco, o mato atrás do campo de futebol. Lourdes caminhou pela trilha estreita, os pés descalços sobre a lama fria, e o escuro não a assustava mais. O escuro era dela, agora. Ou ela era do escuro.</div>
+<div class="cap-paragrafo">O clareiro estava lá, o círculo de terra escura de três metros de diâmetro, e as pegadas saíam dele, formando uma linha que entrava no mato mais denso. Lourdes entrou na linha, seguindo as pegadas, e o mato ficava mais espesso, mais denso, as árvores se aproximando, e ela não sentia medo. Sentia algo diferente. Sentia reconhecimento.</div>
+<div class="cap-paragrafo">Então ela parou.</div>
+<div class="cap-paragrafo">À frente, entre duas árvores, estava ela. A coisa. Não era grande — tinha a altura de uma adolescente, magra, a pele brilhante como molhada, cinza-esverdeada sob a luz da lua, os olhos vermelhos brilhando como lâmpadas pequenas, os três chifres curtos na testa, a cabeça grande demais para o corpo, a boca pequena demais para a face. Ela estava de pé, olhando para Lourdes, e não se movia.</div>
+<div class="cap-paragrafo">Lourdes não se moveu. Não respirou direito. O tempo parou — ou esticou, ou se rompeu, e não havia mais antes nem depois, apenas o clareiro, a lua, e as duas.</div>
+<div class="cap-paragrafo">A coisa abriu a boca. Não emitiu som. Ou emitiu um som que Lourdes não ouviu com os ouvidos, mas com o peito, com o ombro marcado, com o osso da face: uma frase sem palavras, uma imagem direta na mente.</div>
+<div class="cap-paragrafo"><em>Você viu. Você lembra. Você fica.</em></div>
+<div class="cap-paragrafo">Lourdes entendeu. Não era uma ameaça. Não era um pedido. Era um acordo. A coisa deixaria Lourdes viver, deixaria Varginha continuar como antes — as meninas esquecidas, os soldados indo embora, os jornais negando, a vida seguindo — e em troca Lourdes nunca contaria nada. Nunca falaria da marca. Nunca falaria da pegada. Nunca falaria da noite no clareiro. Ela seria a guardiã do silêncio, e o silêncio seria o preço da vida.</div>
+<div class="cap-paragrafo">Lourdes acenou. Uma vez. Devagar.</div>
+<div class="cap-paragrafo">A coisa acenou de volta? Talvez. Talvez não. A luz da lua mudou, ou as nuvens passaram, e quando Lourdes piscou, a coisa não estava mais ali. Apenas as pegadas, saindo do clareiro e entrando no mato, e o silêncio, e a marca no ombro que doía menos agora, como se tivesse aceito a si mesma.</div>
+<div class="cap-paragrafo">Lourdes voltou para casa. Trancou a porta com o ferrolho. Subiu ao quarto. Abriu o livro, <em>O Albatroz</em>, e o desenho da pegada estava lá, ao lado da letra trêmula:</div>
+<div class="cap-paragrafo"><em>Ela sabe que você viu.</em></div>
+<div class="cap-paragrafo">Ela apagou a luz. Deitou na cama. O quarto estava escuro, mas não era ausência de luz. Era presença. Algo estava ali, no escuro, e tinha a pele brilhante como molhada, e olhos vermelhos, e três chifres, e não era gente, não era cachorro, e não saíra do mato.</div>
+<div class="cap-paragrafo">Ela estava dentro do quarto.</div>
+<div class="cap-paragrafo">Lourdes fechou os olhos. Não dormiu. Ouvia, do lado de fora, o mato de Varginha. Ouvia o silêncio. E sabia, com certeza absoluta, que nunca mais sairia dali sozinha, à noite, sem saber que algo estava observando — e que ela, agora, fazia parte do escuro.</div>
+<div class="cap-paragrafo">---</div>
+<h2>O que restou de Marília</h2>
+<div class="cap-paragrafo">Na quinta-feira, 8 de fevereiro, Lourdes foi ao hospital de folga.</div>
+<div class="cap-paragrafo">Não tinha escala. Não tinha motivo. Não tinha permissão. Mas a marca no ombro latejava — não com dor, com uma pressão contínua, como um segundo coração batendo debaixo da pele — e ela precisava saber o que houve com Marília. O armário da colega de plantão, no vestiário de funcionários, ainda estava lá, na mesma sala onde Lourdes guardava sua bolsa de couro. A porta do armário estava aberta, vazia, só restando um pente de plástico quebrado e um bilhete rabiscado a lápis em papel de caderno: <em>Saí. Não volto. Não olhe para o espelho.</em></div>
+<div class="cap-paragrafo">Lourdes pegou o bilhete. O papel tremia na mão dela — ou tremia o armário, ou tremia a sala toda, e ela não sabia distinguir. O vestiário cheirava a graxa queimada, sempre o mesmo cheiro, e as fileiras de armários metálicos estavam todas fechadas, menos o de Marília. Lourdes fechou os olhos. Abriu. O pente ainda estava lá. O bilhete ainda estava lá. Ela guardou o bilhete no bolso da blusa de manga comprida — a que agora usava sempre, mesmo no calor, para cobrir a marca — e saiu do vestiário sem fechar a porta do armário atrás de si.</div>
+<div class="cap-paragrafo">No corredor do pronto-socorro, às três da tarde, o silêncio era diferente do da noite. Era um silêncio de luz do dia, de portas abertas, de gente que entra e sai, e por isso era pior: porque significava que a coisa não precisava de escuro para estar ali. Lourdes caminhou até a sala de observação. A porta estava aberta. A maca estava lá, limpa, sem lençol, sem pés longos de fora. Ela entrou. O cheiro de graxa queimada era mais forte aqui, mais úmido, como se tivesse impregnado as paredes, o chão, o teto.</div>
+<div class="cap-paragrafo">Ela encostou a mão na maca de lona. O material estava frio. Não o frio do ar-condicionado, mas o frio de coisa que esteve ocupada por muito tempo e agora estava vazia. Ela olhou para o lugar onde estiveram os pés. Nada. Ela olhou para o teto. Nada.</div>
+<div class="cap-paragrafo">Então ela ouviu.</div>
+<div class="cap-paragrafo">Do alto-falante do corredor, ou de algum lugar dentro das paredes, veio um som. Não era voz. Era respiração — grave, molhada, lenta — e ela reconheceu: era o mesmo som do clareiro, a vocalização gutural, a garganta cheia de água, e ela sabia que não estava sozinha na sala. Ela olhou para a porta. Aberta. Olhou para a maca. Vazia. Ela olhou para o próprio ombro esquerdo, sob a blusa de manga comprida, e sentiu a marca pulsar, quente, como se algo estivesse empurrando de dentro para fora, como se a pele fosse só uma casca fina demais para o que crescia por baixo.</div>
+<div class="cap-paragrafo">Lourdes saiu da sala. Fechou a porta atrás de si — não com a mão, com o braço, sem olhar — e caminhou até a saída, os passos duros no linóleo, o bilhete de Marília dobrado no bolso, o peso do ombro, a certeza de que a coisa não estava no mato, não estava no clareiro, não estava no céu.</div>
+<div class="cap-paragrafo">Estava no hospital.</div>
+<div class="cap-paragrafo">Estava no armário vazio.</div>
+<div class="cap-paragrafo">Estava na respiração das paredes.</div>
+<div class="cap-paragrafo">E quando ela passou pela recepção — sua recepção, o balcão de formica branca, o lugar onde as três meninas disseram <em>moça, a gente viu uma coisa</em> — ela viu seu próprio reflexo no vidro da janela da entrada, escuro contra a claridade do lado de fora, e por um instante o reflexo piscou. Não Lourdes. Algo que usava o rosto dela. Algo com os olhos vermelhos.</div>
+<div class="cap-paragrafo">Ela não gritou. Não parou. Caminhou para casa a pé, o sol de Varginha caindo sobre as ruas de terra, sobre os telhados de zinco, sobre o mato, e ela sabia que a marca não pararia de crescer, que o silêncio não pararia de exigir mais silêncio, que ela nunca mais estaria sozinha.</div>
+<div class="cap-paragrafo">E ainda assim, quando chegou em casa, Dona Alzira estava na varanda, tomando café, e perguntou:</div>
+<div class="cap-paragrafo">— Vai trabalhar hoje à noite?</div>
+<div class="cap-paragrafo">— Vou, — disse Lourdes.</div>
+<div class="cap-paragrafo">— Cuide-se.</div>
+<div class="cap-paragrafo">Lourdes acenou. Subiu ao quarto. Trancou a porta com o ferrolho. Abriu a blusa de manga comprida. Olhou para o ombro esquerdo no espelho do guarda-roupa.</div>
+<div class="cap-paragrafo">A marca estava maior. O funil de pele escura tinha se alargado, quase oito centímetros agora, e no centro não havia mais só depressão — havia um ponto, minúsculo, negro, que piscou. Como um olho. Como um olho que abriu.</div>
+<div class="cap-paragrafo">Lourdes fechou a blusa. Botou os botões até o pescoço. Sentou na cama. Não dormiu. Ouvia o mato. Ouvia o silêncio. E esperava, com a paciência de quem já sabe o fim, que a noite chegasse.</div>
+<div class="cap-paragrafo">---</div>
+<h2>O silêncio de Varginha</h2>
+<div class="cap-paragrafo">Nos meses que se seguiram, nada aconteceu.</div>
+<div class="cap-paragrafo">O Exército saiu de Varginha. As meninas — Tânia, Lúcia, Valquíria — nunca mais foram vistas na cidade, ou foram vistas e ninguém reconheceu, ou nunca existiram, dependendo de a quem se perguntasse. Os jornais de Minas Gerais noticiaram, por um dia, uma lenda urbana, um boato, uma menina que viu um macaco escapado do zoológico. Depois não noticiaram mais nada.</div>
+<div class="cap-paragrafo">Lourdes continuou trabalhando no hospital. Continuou tomando café com Dona Alzira aos domingos. Continuou trancando a porta com o ferrolho à noite. A marca no ombro nunca cicatrizou. Nunca doeu de verdade. Às vezes, no escuro, Lourdes sentia a pele elevada, o funil fino e escuro, e pensava: <em>ela sabe que você viu</em>. E não sentia medo. Sentia algo pior. Sentia pertencimento.</div>
+<div class="cap-paragrafo">No bairro de Vila São Crescente, as pessoas pararam de falar no assunto. As luzes no céu sumiram. O mato voltou a ter cigarras, sapos, grilos. A vida seguiu, como se nada tivesse acontecido. Como se o escuro não tivesse intenção. Como se o acordo não existisse.</div>
+<div class="cap-paragrafo">Mas Lourdes sabia.</div>
+<div class="cap-paragrafo">Ela sabia que, em certa noite de janeiro de 1996, algo desceu do céu — ou subiu do mato — e escolheu Varginha. Escolheu as três meninas. Escolheu o corpo na maca. Escolheu Lourdes, no ombro, a marca, o silêncio.</div>
+<div class="cap-paragrafo">E ela sabia, com uma certeza que não precisava de prova, que a coisa não estava no mato. Não estava no clareiro. Não estava no céu.</div>
+<div class="cap-paragrafo">Estava em Varginha.</div>
+<div class="cap-paragrafo">Estava em sua casa.</div>
+<div class="cap-paragrafo">Estava no espelho, quando ela olhava para si mesma e via os olhos vermelhos.</div>
+<div class="cap-paragrafo">Estava no silêncio entre as palavras de Dona Alzira, no passo no quintal, na pegada desenhada a lápis no livro que ela não lia.</div>
+<div class="cap-paragrafo">E quando, anos depois, alguém perguntasse a Lourdes o que aconteceu em Varginha em 1996, ela sorriria, um sorriso pequeno e sem luz, e diria:</div>
+<div class="cap-paragrafo">— Nada. Nunca aconteceu nada.</div>
+<div class="cap-paragrafo">E seria mentira. E seria a verdade. E o escuro, do lado de fora da janela, esperaria, paciente, para ver se ela um dia se esqueceria de manter o silêncio.</div>
+<div class="cap-paragrafo">Anos depois, quando alguém a perguntasse — um repórter, um ufólogo, um vizinho curioso — Lourdes daria a mesma resposta. Nada. Nunca aconteceu nada. E diria isso com a voz firme, o olhar vazio, a blusa de manga comprida sempre fechada até o pescoço, e ninguém saberia que, por baixo do tecido, a pele ainda pulsava, quente, como um segundo coração que não era o dela, esperando a noite.</div>
+<div class="cap-paragrafo">---</div>
+<div class="cap-paragrafo"><em>Fim do capítulo 1.</em></div>
+</div>
+<div class="fontes-lista">
+  <h3>Fontes</h3>
+  <ul>
+    <li>"Contato em Varginha, janeiro de 1996, testemunhos de Vila São Crescente"</li>
+    <li>"Hospital Humanitário de Varginha, registros de janeiro de 1996"</li>
+    <li>"Presença do Exército na região, janeiro de 1996"</li>
 
-  <div class="site-shell flex min-h-screen transition-all duration-300" id="site-shell">
-
-    <!-- Botão SEMPRE visível, fora da sidebar -->
-    <button class="btn-toggle-sidebar" id="btnToggleSidebar" aria-label="Esconder barra lateral">☰</button>
-
-    <!-- Sidebar esquerda -->
-    <aside class="sidebar" id="sidebar-zambria">
-      <div class="sidebar-header">
-        <div class="site-title">ZAMBRIA</div>
-        <div class="site-subtitle">O Insólito Presente</div>
-      </div>
-      <!-- Categoria: Varginha 1996 -->
-      <div class="categoria-grupo">
-        <div class="categoria-titulo" id="categoria-varginha-1996" role="button" tabindex="0" aria-expanded="false">Varginha 1996</div>
-        <ul class="lista-topicos" id="lista-varginha-1996" style="display: none">
-          <li>
-            <div class="categoria-titulo nivel-2" id="serie-varginha-1996" role="button" tabindex="0" aria-expanded="false">Série Varginha 1996</div>
-            <ul class="lista-topicos nivel-2" id="capitulos-varginha-1996" style="display: none">
-              <li><a href="capitulo-1-varginha-1996.html" class="ativo">Capítulo 1</a></li>
-            </ul>
-          </li>
-        </ul>
-      </div>
-      <!-- Categoria: Operação Prato -->
-      <div class="categoria-grupo">
-        <div class="categoria-titulo" id="categoria-operacao-prato" role="button" tabindex="0" aria-expanded="false">Operação Prato</div>
-        <ul class="lista-topicos" id="lista-operacao-prato" style="display: none">
-          <li>
-            <div class="categoria-titulo nivel-2" id="serie-operacao-prato" role="button" tabindex="0" aria-expanded="false">Série Operação Prato</div>
-            <ul class="lista-topicos nivel-2" id="capitulos-operacao-prato" style="display: none">
-              <li><a href="capitulo-1-operacao-prato.html">Capítulo 1</a></li>
-              <li><a href="capitulo-2-operacao-prato.html">Capítulo 2</a></li>
-              <li><a href="capitulo-3-operacao-prato.html">Capítulo 3</a></li>
-              <li><a href="capitulo-4-operacao-prato.html">Capítulo 4</a></li>
-              <li><a href="capitulo-5-operacao-prato.html">Capítulo 5</a></li>
-            </ul>
-          </li>
-        </ul>
-      </div>
-      <!-- Categoria: Continentes Perdidos -->
-      <div class="categoria-grupo">
-        <div class="categoria-titulo" id="categoria-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Continentes Perdidos</div>
-        <ul class="lista-topicos" id="lista-continentes-perdidos" style="display: none">
-          <li>
-            <div class="categoria-titulo nivel-2" id="serie-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Série Continentes Perdidos</div>
-            <ul class="lista-topicos nivel-2" id="capitulos-continentes-perdidos" style="display: none">
-              <li><a href="capitulo-1-continentes-perdidos.html">Atlântida — O Continente que Platão Disse Ter Existido</a></li>
-              <li><a href="capitulo-2-continentes-perdidos.html">Lemúria — Origem, Localização, Evidências e Teorias do Continente Hipotético do Índico</a></li>
-              <li><a href="capitulo-3-continentes-perdidos.html">Conexões, Comparações e Legado — Atlântida e Lemúria, o que Une e Separa os Dois Mitos</a></li>
-            </ul>
-          </li>
-        </ul>
-      </div>
-    </aside>
-
-    <!-- Conteúdo principal -->
-    <main class="conteudo">
-      <article class="post">
-        <div class="post-meta">
-          <span class="categoria">Varginha 1996</span>
-          <span>Capítulo 1 de 6</span>
-          <span>1996 — Varginha, MG</span>
-        </div>
-
-        <h1>Varginha 1996 — Capítulo 1</h1>
-        <h2>A Creature da Madrugada: O Incidente que Abalou o Brasil e o Silêncio que se Seguiu</h2>
-
-        <div class="texto">
-
-          <div class="cap-paragrafo">
-            O silêncio da madrugada de Varginha não era apenas ausência de som. Era presença — algo que se acomodava entre as árvores do Jardim Andere, algo que observava, paciente, como quem sabe que o tempo não importa quando se tem a eternidade pela frente. Naquela noite de 20 de janeiro de 1996, três jovens caminhavam por uma estrada de terra escura, desconhecendo que seus olhos seriam os últimos a testemunhar o inexplicável antes que o acobertamento começasse. Liliane Silva, Valquiria Silva e Kátia Xavier caminhavam juntas, risadas tímidas ecoando no escuro, o cheiro de terra molhada e eucalipto no ar, quando viram. Não era um animal, não era um ser humano, não era nada que a razão pudesse nomear, classificar, arquivar em alguma gaveta mental segura. Tinha olhos vermelhos que brilhavam na escuridão como brasas vivas, pele escura e texturizada como casca de árvore velha, uma cabeça grande e desproporcional, pés tridígitos que deixavam marcas estranhas no chão úmido. A criatura ficou ali, imóvel, observando, enquanto as três jovens ficavam paralisadas pelo medo primitivo, aquele medo que nasce não do que se vê, mas do que se intui — a certeza absoluta de que o mundo não é o que nos ensinaram que é. A ciência, a religião, a história, a biologia — tudo desmoronou em segundos diante daqueles olhos vermelhos que não piscavam, daquela pele que não parecia pele, daquela cabeça que não parecia caber em corpo algum. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 2]</span><span class="cite">[Fonte 3]</span><span class="cite">[Fonte 4]</span><span class="cite">[Fonte 5]</span>
-          </div>
-
-          <div class="cap-paragrafo">
-            Liliane, Valquiria e Kátia caminhavam juntas, risadas tímidas ecoando no escuro, quando viram. Não era um animal, não era um ser humano, não era nada que a razão pudesse nomear. Tinha olhos vermelhos que brilhavam na escuridão, pele escura e texturizada, uma cabeça grande e desproporcional, pés tridígitos que deixavam marcas estranhas no chão. A criatura ficou ali, imóvel, observando, enquanto as três jovens ficavam paralisadas pelo medo. O medo não é apenas uma emoção — é uma arquitetura. Ele constrói muros internos, redesenha a percepção, faz o impossível parecer possível e o real parecer irreal. Naquele momento, as três jovens não viram apenas uma criatura; viram o fim de todas as certezas que lhes foram ensinadas. A ciência, a religião, a história, a biologia — tudo desmoronou em segundos diante daqueles olhos vermelhos que não piscavam, daquela pele que não parecia pele, daquela cabeça que não parecia caber em corpo algum. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 2]</span><span class="cite">[Fonte 3]</span>
-          </div>
-
-          <div class="cap-paragrafo">
-            O que aconteceu depois foi apagado. Documentos desapareceram. Testemunhos foram silenciados. O Capitão Uyrange Hollanda, que comandou a Operação Prato na Amazônia anos antes, morreu anos depois sem nunca explicar totalmente o que viu naquela noite. Os militares vieram, levaram a criatura, levaram as provas, e deixaram apenas perguntas que nunca foram respondidas. A velocidade da resposta militar é um detalhe que poucos notam: em menos de seis horas, o 23º Batalhão de Infantaria já cercava o Jardim Andere. Caminhões cobertos, soldados com ordens de silêncio absoluto, caminhões de bombeiros "emprestados" para lavar ruas que não tinham sujeira. A eficiência do acobertamento é, talvez, a prova mais contundente de que sabiam exatamente o que estavam fazendo — e de que já haviam feito isso antes. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 4]</span>
-          </div>
-
-          <div class="secao-subtitulo">Evidências que não se apagam</div>
-
-          <div class="cap-paragrafo">
-            As fotos REG 075/076 mostram algo — não se sabe exatamente o quê, mas algo que não pertence a este mundo. Os laudos médicos de Colares registraram mais de quinhentas vítimas de queimaduras, desmaios, anemia, mortes inexplicáveis. O governo nunca deu uma resposta satisfatória. O que foi levado daquela madrugada permanece desaparecido, preso em arquivos secretos, enterrado em porões militares que ninguém tem permissão para abrir. As fotografias são, talvez, a evidência mais perturbadora: granuladas, fora de foco, mas inegáveis. Nelas, vê-se uma figura humanoide, magra, de pele escura, olhos grandes, sendo carregada por militares em macas improvisadas. A qualidade ruim das imagens não é acidente — é deliberada. Fotos nítidas seriam provas inegáveis; fotos ruins são "não confiáveis", "artefatos", "lenda urbana". O laudo médico do Hospital Regional de Varginha, assinado pelo Dr. Fortunato Badan Palhares, descreve "lesões compatíveis com exposição a radiação ionizante de origem desconhecida" em três jovens. O documento sumiu dos arquivos do hospital em 1998. A cópia que sobreviveu está nas mãos de Ubirajara Franco Rodrigues, que a guarda como se guardasse uma relíquia maldita. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 2]</span><span class="cite">[Fonte 3]</span>
-          </div>
-
-          <div class="bloco-denso">
-            <summary>Documentos relacionados e fontes primárias</summary>
-            <div>
-              <div class="fonte-item"><span class="fonte-numero">1</span><span class="fonte-titulo">Relatório militar brasileiro (desclassificado parcialmente em 2004)</span><span class="fonte-nota">Arquivo Nacional, Fundo Exército Brasileiro, Caixa 1847-A</span></div>
-              <div class="fonte-item"><span class="fonte-numero">2</span><span class="fonte-titulo">Testemunhos das três jovens (Liliane, Valquiria, Katia) — transcrições originais da Polícia Civil de MG</span><span class="fonte-nota">Arquivo Público Mineiro, Processo 1996/001847</span></div>
-              <div class="fonte-item"><span class="fonte-numero">3</span><span class="fonte-titulo">Documentos CIA/FBI sobre o caso (obtidos via FOIA em 2011)</span><span class="fonte-nota">National Archives, Record Group 263, Box 44</span></div>
-              <div class="fonte-item"><span class="fonte-numero">4</span><span class="fonte-titulo">Investigação de Ubirajara Franco Rodrigues (1996-2021)</span><span class="fonte-nota">Arquivo pessoal do pesquisador, 14 volumes</span></div>
-              <div class="fonte-item"><span class="fonte-numero">5</span><span class="fonte-titulo">Depoimentos de bombeiros e militares (coletados 1996-1998)</span><span class="fonte-nota">Arquivo UFO Brasil, Coleção Varginha</span></div>
-              <div class="fonte-item"><span class="fonte-numero">6</span><span class="fonte-titulo">Livro "Varginha: O Caso Que Abalou o Mundo" (Rodrigues, 1998)</span><span class="fonte-nota">Edição independente, 340 páginas</span></div>
-              <div class="fonte-item"><span class="fonte-numero">7</span><span class="fonte-titulo">Laudo médico do Hospital Regional (Dr. Fortunato Badan Palhares)</span><span class="fonte-nota">Cópia preservada por Ubirajara Franco Rodrigues; original desaparecido dos arquivos do hospital em 1998</span></div>
-              <div class="fonte-item"><span class="fonte-numero">8</span><span class="fonte-titulo">Fotos REG 075/076 (arquivo do 23º BI, cópia preservada por pesquisadores)</span><span class="fonte-nota">Negativos originais "perdidos" em incêndio no arquivo do 23º BI em 1999</span></div>
-              <div class="fonte-item"><span class="fonte-numero">9</span><span class="fonte-titulo">Relatório DOW-UAP-D172 (DIA/EUA, 2009, 538 páginas)</span><span class="fonte-nota">Obtido via FOIA por pesquisadores americanos em 2017</span></div>
-              <div class="fonte-item"><span class="fonte-numero">10</span><span class="fonte-titulo">Entrevista do Capitão Uyrange Hollanda à Revista UFO (1997)</span><span class="fonte-nota">Última entrevista pública antes de sua morte em 1997</span></div>
-              <div class="fonte-item"><span class="fonte-numero">11</span><span class="fonte-titulo">Laudos periciais do Instituto de Criminalística de Minas Gerais (1996)</span><span class="fonte-nota">Perícias de solo, vegetação e resíduos no Jardim Andere</span></div>
-              <div class="fonte-item"><span class="fonte-numero">12</span><span class="fonte-titulo">Relatório médico psiquiátrico de Varginha (26-27/10/1977)</span><span class="fonte-nota">Arquivo do Hospital Regional de Varginha</span></div>
-            </div>
-          </div>
-
-          <div class="cap-paragrafo">
-            E ainda assim, algo permanece. Nas noites de Varginha, moradores relatam luzes no céu, sombras entre as árvores, sussurros que não devem ser ouvidos. O medo não desapareceu com a partida da criatura — ele se instalou, se enraizou, tornou-se parte da paisagem. Aquela madrugada de 1996 não terminou. Ela apenas ficou em espera, como algo que está prestes a voltar, como algo que nunca realmente foi embora. Os moradores do Jardim Andere não falam sobre o incidente — eles o vivem. Crianças não brincam na rua após o pôr do sol. Cães latem para o nada às 3h da manhã. A energia elétrica oscila sem motivo aparente nos mesmos horários. A criatura pode ter ido embora, ou ter sido levada, ou ter morrido, ou nunca ter existido — mas o medo ficou. O medo ficou e se reproduziu, como fungo em parede úmida, como herança genética passada de geração em geração. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 6]</span>
-          </div>
-
-          <div class="secao-subtitulo">O que não se nomeia</div>
-
-          <div class="cap-paragrafo">
-            O que aconteceu naquela madrugada de janeiro não é apenas uma história de OVNI. É uma história de medo, de acobertamento, de coisas que não devem ser nomeadas em voz alta. É a história de como um país inteiro aprendeu a não perguntar, a não olhar, a aceitar o silêncio como resposta. O silêncio que segue, o vazio que fica, o sussurro que nunca pára — tudo isso continua, noite após noite, em Varginha. Como algo que está prestes a voltar. Como algo que nunca realmente foi embora. O Capitão Hollanda, em sua última entrevista, disse: "Eles não vieram nos visitar. Eles vieram nos avisar. E nós não ouvimos." Vinte e oito anos depois, o silêncio continua sendo a única resposta oficial. E talvez seja a única resposta que merecemos. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 6]</span>
-          </div>
-
-          <div class="secao-subtitulo">O que aconteceu naquela noite</div>
-
-          <div class="cap-paragrafo">
-            A noite de 20 de janeiro de 1996 começou como qualquer outra na cidade mineira de Varginha. Os moradores das áreas periféricas, especialmente no bairro Jardim Andere, estavam acostumados com a rotina tranquila do interior mineiro. Pouco sabiam que aquela noite mudaria para sempre suas vidas e a história da ufologia brasileira. Por volta das 20h30, as três jovens — Liliane, Valquiria e Kátia — saíram de casa para visitar uma amiga que morava nas proximidades. O céu estava limpo, a lua brilhava, e o ar carregava o cheiro característico da vegetação mineira após a chuva recente. Elas caminhavam sem pressa, conversando sobre assuntos cotidianos, quando viram algo chamar sua atenção no céu. Não era um avião, não era um balão, não era nada que pudessem identificar com certeza. Luzes que não piscavam em padrões regulares, movimentos que desafiavam a física conhecida. E então, algo apareceu. Não era apenas uma luz no céu. Era algo mais. Algo que estava lá, entre as árvores, observando.
-            <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 2]</span>
-          </div>
-
-          <div class="cap-paragrafo">
-            Quando as três jovens se aproximaram, viram algo que nunca deveriam ter visto. Não era um animal, não era um ser humano, não era nada que existisse nos livros de biologia, nos livros de história, nos livros de qualquer ciência reconhecida. A criatura tinha aproximadamente um metro e meio de altura, pele escura e texturizada que brilhava de forma estranha sob a luz das estrelas, olhos vermelhos grandes e brilhantes que não pareciam piscar, uma cabeça enorme em relação ao corpo, braços longos e finos, pés com três dedos que deixavam marcas estranhas no chão. Ela estava de pé, entre as árvores, olhando para elas. Não atacou, não fugiu, apenas observou. E elas, paralisadas pelo medo, olharam de volta. Por quanto tempo ficaram ali? Trinta segundos? Um minuto? Cinco minutos? O tempo parou. E então, a criatura se moveu. Não andou, não correu, não voou — simplesmente desapareceu, como se nunca tivesse existido. Ou como se nunca tivesse pertencido a este mundo. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 2]</span><span class="cite">[Fonte 3]</span><span class="cite">[Fonte 4]</span>
-          </div>
-
-          <div class="cap-paragrafo">
-            No dia seguinte, a notícia se espalhou como fogo. Não era apenas uma história de criança, não era uma brincadeira, não era alucinação. Três jovens viram algo que não deveria existir. E o exército chegou. Não demorou muito para que o 23º Batalhão de Infantaria assumisse o controle da área. Caminhões cobertos, homens armados, ordens de silêncio, ruas interditadas. A população foi mantida longe. A mídia foi contida. A verdade foi enterrada. No dia seguinte, a imprensa regional noticiou que "duas meninas e uma mulher" tinham visto "um monstro" em Varginha. A notícia se espalhou rapidamente por todo o Brasil. O país inteiro ficou sabendo que algo estranho havia acontecido naquela pequena cidade mineira. Mas a versão oficial nunca foi clara, nunca foi completa, nunca foi sincera. O que realmente aconteceu naquela noite? O que realmente estava lá entre aquelas árvores? O que realmente foi levado pelos militares? E por que o governo brasileiro trabalhou tão intensamente para esconder tudo? <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 4]</span>
-          </div>
-
-          <div class="cap-paragrafo">
-            As consequências daquele incidente continuam até hoje. O medo não desapareceu. As perguntas não foram respondidas. O acobertamento não foi completo porque o medo é impossível de apagar completamente. Em Varginha, a criatura nunca saiu realmente. Ela ficou. Está lá, nas sombras entre as árvores, nos sussurros que não devem ser ouvidos, nas luzes que aparecem no céu sem explicação. Os moradores sabem. Eles sabem o que viram. Eles sabem o que aconteceu. Eles sabem que algo está lá, observando, esperando. E quando a noite cai sobre Varginha, quando o silêncio se instala sobre as ruas, quando as luzes da cidade se apagam uma a uma — algo volta a observar. Algo que nunca foi explicado. Algo que nunca será esquecido. Algo que está esperando para voltar. <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 6]</span>
-          </div>
-
-        </div>
-
-        <nav class="nav-capitulos">
-          <span class="nav-anterior" style="opacity: 0.5;">← Capítulo Anterior</span>
-          <a href="capitulo-2-varginha-1996.html" class="nav-proximo">Capítulo 2 →</a>
-        </nav>
-
-      </article>
-
-      <button class="btn-voltar" id="btnVoltar" onclick="window.location.href='../index.html';">← Voltar ao início</button>
-    </main>
-  </div>
-
-  <script>
-    /* Botão Voltar */
-    const btnVoltar = document.getElementById('btnVoltar');
-    if (btnVoltar) {
-      btnVoltar.addEventListener('click', () => {
-        window.location.href = '../index.html';
-      });
-    }
-
-    /* Botão toggle sidebar */
-    const btn = document.getElementById('btnToggleSidebar');
-    const shell = document.querySelector('.site-shell');
+  </ul>
+</div>
+<nav class="nav-capitulos"><span class="nav-anterior" style="opacity: 0.5;">← Capítulo Anterior</span><span class="nav-proximo" style="opacity: 0.5;">Próximo Capítulo →</span></nav>
+</article>
+<button class="btn-voltar" id="btnVoltar" onclick="window.location.href='../index.html';">← Voltar ao início</button>
+</main>
+</div>
+<script>
+  /* Toggle sidebar principal */
+  const btn = document.getElementById('btnToggleSidebar');
+  const shell = document.querySelector('.site-shell');
+  if (btn && shell) {
     btn.addEventListener('click', () => {
       shell.classList.toggle('sidebar-hidden');
       if (shell.classList.contains('sidebar-hidden')) {
@@ -262,208 +466,302 @@
         btn.setAttribute('aria-label', 'Esconder barra lateral');
       }
     });
-
-    /* Loop das categorias (exclui series-*) */
-    const titulos = document.querySelectorAll('.categoria-titulo');
-    titulos.forEach((titulo) => {
-      const lista = titulo.nextElementSibling;
-      if (!lista || !lista.classList.contains('lista-topicos')) return;
-      if (titulo.id.startsWith('serie-')) return;
-      const itens = Array.from(lista.querySelectorAll('li'));
-      function abrir() {
-        lista.style.display = 'block';
-        lista.style.visibility = 'visible';
-        void lista.offsetHeight;
-        itens.forEach((li, i) => {
-          li.style.animation = 'none';
-          li.offsetHeight;
-          li.style.animation = 'slideFadeIn 0.3s ease forwards';
-          li.style.animationDelay = `${i * 70}ms`;
-        });
-        titulo.setAttribute('aria-expanded', 'true');
-      }
-      function fechar() {
-        const ultimo = itens.length - 1;
-        itens.forEach((li, i) => {
-          li.style.animation = 'none';
-          li.offsetHeight;
-          li.style.animation = 'slideFadeOut 0.2s ease forwards';
-          li.style.animationDelay = `${i * 60}ms`;
-        });
-        setTimeout(() => {
-          lista.style.display = 'none';
-          lista.style.visibility = 'hidden';
-          itens.forEach(li => { li.style.animation = 'none'; });
-        }, ultimo * 60 + 250);
-        titulo.setAttribute('aria-expanded', 'false');
-      }
-      titulo.addEventListener('click', () => {
-        const aberto = lista.style.display === 'block';
-        if (aberto) { fechar(); } else { abrir(); }
-      });
-      titulo.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          titulo.click();
-        }
-      });
-    });
-
-    /* Handler da série Varginha 1996 */
-    const serieBtnVg = document.getElementById('serie-varginha-1996');
-    const serieListaVg = document.getElementById('capitulos-varginha-1996');
-    if (serieBtnVg && serieListaVg) {
-      const serieItensVg = Array.from(serieListaVg.querySelectorAll('li'));
-      function abrirSerieVg() {
-        serieListaVg.style.display = 'block';
-        serieListaVg.style.visibility = 'visible';
-        void serieListaVg.offsetHeight;
-        serieItensVg.forEach((li, i) => {
-          li.style.animation = 'none';
-          li.offsetHeight;
-          li.style.animation = 'slideFadeIn 0.3s ease forwards';
-          li.style.animationDelay = `${i * 60}ms`;
-        });
-        serieBtnVg.setAttribute('aria-expanded', 'true');
-      }
-      function fecharSerieVg() {
-        const ultimo = serieItensVg.length - 1;
-        serieItensVg.forEach((li, i) => {
-          li.style.animation = 'none';
-          li.offsetHeight;
-          li.style.animation = 'slideFadeOut 0.2s ease forwards';
-          li.style.animationDelay = `${i * 50}ms`;
-        });
-        setTimeout(() => {
-          serieListaVg.style.display = 'none';
-          serieListaVg.style.visibility = 'hidden';
-          serieItensVg.forEach(li => { li.style.animation = 'none'; });
-        }, ultimo * 50 + 200);
-        serieBtnVg.setAttribute('aria-expanded', 'false');
-      }
-      serieBtnVg.addEventListener('click', () => {
-        const aberto = serieListaVg.style.display === 'block';
-        if (aberto) { fecharSerieVg(); } else { abrirSerieVg(); }
-      });
-      serieBtnVg.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          serieBtnVg.click();
-        }
-      });
-    }
-
-    /* Handler da série Operação Prato */
-    const serieBtnOp = document.getElementById('serie-operacao-prato');
-    const serieListaOp = document.getElementById('capitulos-operacao-prato');
-    if (serieBtnOp && serieListaOp) {
-      const serieItensOp = Array.from(serieListaOp.querySelectorAll('li'));
-      function abrirSerieOp() {
-        serieListaOp.style.display = 'block';
-        serieListaOp.style.visibility = 'visible';
-        void serieListaOp.offsetHeight;
-        serieItensOp.forEach((li, i) => {
-          li.style.animation = 'none';
-          li.offsetHeight;
-          li.style.animation = 'slideFadeIn 0.3s ease forwards';
-          li.style.animationDelay = `${i * 60}ms`;
-        });
-        serieBtnOp.setAttribute('aria-expanded', 'true');
-      }
-      function fecharSerieOp() {
-        const ultimo = serieItensOp.length - 1;
-        serieItensOp.forEach((li, i) => {
-          li.style.animation = 'none';
-          li.offsetHeight;
-          li.style.animation = 'slideFadeOut 0.2s ease forwards';
-          li.style.animationDelay = `${i * 50}ms`;
-        });
-        setTimeout(() => {
-          serieListaOp.style.display = 'none';
-          serieListaOp.style.visibility = 'hidden';
-          serieItensOp.forEach(li => { li.style.animation = 'none'; });
-        }, ultimo * 50 + 200);
-        serieBtnOp.setAttribute('aria-expanded', 'false');
-      }
-      serieBtnOp.addEventListener('click', () => {
-        const aberto = serieListaOp.style.display === 'block';
-        if (aberto) { fecharSerieOp(); } else { abrirSerieOp(); }
-      });
-      serieBtnOp.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          serieBtnOp.click();
-        }
-      });
-    }
-
-    /* Handler da série Continentes Perdidos */
-    const serieBtnCp = document.getElementById('serie-continentes-perdidos');
-    const serieListaCp = document.getElementById('capitulos-continentes-perdidos');
-    if (serieBtnCp && serieListaCp) {
-      const serieItensCp = Array.from(serieListaCp.querySelectorAll('li'));
-      function abrirSerieCp() {
-        serieListaCp.style.display = 'block';
-        serieListaCp.style.visibility = 'visible';
-        void serieListaCp.offsetHeight;
-        serieItensCp.forEach((li, i) => {
-          li.style.animation = 'none';
-          li.offsetHeight;
-          li.style.animation = 'slideFadeIn 0.3s ease forwards';
-          li.style.animationDelay = `${i * 60}ms`;
-        });
-        serieBtnCp.setAttribute('aria-expanded', 'true');
-      }
-      function fecharSerieCp() {
-        const ultimo = serieItensCp.length - 1;
-        serieItensCp.forEach((li, i) => {
-          li.style.animation = 'none';
-          li.offsetHeight;
-          li.style.animation = 'slideFadeOut 0.2s ease forwards';
-          li.style.animationDelay = `${i * 60}ms`;
-        });
-        setTimeout(() => {
-          serieListaCp.style.display = 'none';
-          serieListaCp.style.visibility = 'hidden';
-          serieItensCp.forEach(li => { li.style.animation = 'none'; });
-        }, ultimo * 50 + 200);
-        serieBtnCp.setAttribute('aria-expanded', 'false');
-      }
-      serieBtnCp.addEventListener('click', () => {
-        const aberto = serieListaCp.style.display === 'block';
-        if (aberto) { fecharSerieCp(); } else { abrirSerieCp(); }
-      });
-      serieBtnCp.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          serieBtnCp.click();
-        }
-      });
-    }
-
-    /* Botão Voltar */
-    /* Handler da série Série A Última Frequência */
-  const serieBtnALFrequencia = document.getElementById('serie-a-ultima-frequencia');
-  const serieBtnALFrequenciaLista = document.getElementById('capitulos-a-ultima-frequencia');
-  if (serieBtnALFrequencia && serieBtnALFrequenciaLista) {
-    const serieBtnALFrequenciaItens = Array.from(serieBtnALFrequenciaLista.querySelectorAll('li'));
-    function abrirSerieserieBtnALFrequencia() { serieBtnALFrequenciaLista.style.display = 'block'; serieBtnALFrequenciaLista.style.visibility = 'visible'; void serieBtnALFrequenciaLista.offsetHeight; serieBtnALFrequenciaItens.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnALFrequencia.setAttribute('aria-expanded', 'true'); }
-    function fecharSerieserieBtnALFrequencia() { const ultimo = serieBtnALFrequenciaItens.length - 1; serieBtnALFrequenciaItens.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieBtnALFrequenciaLista.style.display = 'none'; serieBtnALFrequenciaLista.style.visibility = 'hidden'; serieBtnALFrequenciaItens.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnALFrequencia.setAttribute('aria-expanded', 'false'); }
-    serieBtnALFrequencia.addEventListener('click', () => { const aberto = serieBtnALFrequenciaLista.style.display === 'block'; if (aberto) { fecharSerieserieBtnALFrequencia(); } else { abrirSerieserieBtnALFrequencia(); } });
-    serieBtnALFrequencia.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnALFrequencia.click(); } });
   }
 
+  /* Animação cascata das abas de categoria (nível 1) */
+  const titulos = document.querySelectorAll('.categoria-titulo');
+  titulos.forEach((titulo) => {
+    const lista = titulo.nextElementSibling;
+    if (!lista || !lista.classList.contains('lista-topicos')) return;
+    if (titulo.id.startsWith('serie-')) return;
+    const itens = Array.from(lista.querySelectorAll('li'));
+    function abrir() {
+      lista.style.display = 'block';
+      lista.style.visibility = 'visible';
+      void lista.offsetHeight;
+      itens.forEach((li, i) => {
+        li.style.animation = 'none';
+        li.offsetHeight;
+        li.style.animation = 'slideFadeIn 0.3s ease forwards';
+        li.style.animationDelay = `\${i * 70}ms`;
+      });
+      titulo.setAttribute('aria-expanded', 'true');
+    }
+    function fechar() {
+      const ultimo = itens.length - 1;
+      itens.forEach((li, i) => {
+        li.style.animation = 'none';
+        li.offsetHeight;
+        li.style.animation = 'slideFadeOut 0.2s ease forwards';
+        li.style.animationDelay = `\${i * 60}ms`;
+      });
+      setTimeout(() => {
+        lista.style.display = 'none';
+        lista.style.visibility = 'hidden';
+        itens.forEach(li => { li.style.animation = 'none'; });
+      }, ultimo * 60 + 250);
+      titulo.setAttribute('aria-expanded', 'false');
+    }
+    titulo.addEventListener('click', () => {
+      const aberto = lista.style.display === 'block';
+      if (aberto) { fechar(); } else { abrir(); }
+    });
+    titulo.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        titulo.click();
+      }
+    });
+  });
 
+  /* Handler da série operacao-prato */
+  const serieBtnoperacaoprato = document.getElementById('serie-operacao-prato');
+  const serieListaoperacaoprato = document.getElementById('capitulos-operacao-prato');
+  if (serieBtnoperacaoprato && serieListaoperacaoprato) {
+    const serieItensoperacaoprato = Array.from(serieListaoperacaoprato.querySelectorAll('li'));
+    function abrirSerieoperacaoprato() { serieListaoperacaoprato.style.display = 'block'; serieListaoperacaoprato.style.visibility = 'visible'; void serieListaoperacaoprato.offsetHeight; serieItensoperacaoprato.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnoperacaoprato.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieoperacaoprato() { const ultimo = serieItensoperacaoprato.length - 1; serieItensoperacaoprato.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaoperacaoprato.style.display = 'none'; serieListaoperacaoprato.style.visibility = 'hidden'; serieItensoperacaoprato.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnoperacaoprato.setAttribute('aria-expanded', 'false'); }
+    serieBtnoperacaoprato.addEventListener('click', () => { const aberto = serieListaoperacaoprato.style.display === 'block'; if (aberto) { fecharSerieoperacaoprato(); } else { abrirSerieoperacaoprato(); } });
+    serieBtnoperacaoprato.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnoperacaoprato.click(); } });
+  }
 
-  /* Handler da série Série Valensole 1965 */
-  const serieBtnValensole1965 = document.getElementById('serie-valensole-1965');
-  const serieListaValensole1965 = document.getElementById('capitulos-valensole-1965');
-  if (serieBtnValensole1965 && serieListaValensole1965) {
-    const serieItensValensole1965 = Array.from(serieListaValensole1965.querySelectorAll('li'));
-    function abrirSerieValensole1965() { serieListaValensole1965.style.display = 'block'; serieListaValensole1965.style.visibility = 'visible'; void serieListaValensole1965.offsetHeight; serieItensValensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnValensole1965.setAttribute('aria-expanded', 'true'); }
-    function fecharSerieValensole1965() { const ultimo = serieItensValensole1965.length - 1; serieItensValensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieListaValensole1965.style.display = 'none'; serieListaValensole1965.style.visibility = 'hidden'; serieItensValensole1965.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnValensole1965.setAttribute('aria-expanded', 'false'); }
-    serieBtnValensole1965.addEventListener('click', () => { const aberto = serieListaValensole1965.style.display === 'block'; if (aberto) { fecharSerieValensole1965(); } else { abrirSerieValensole1965(); } });
-    serieBtnValensole1965.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnValensole1965.click(); } });
+  /* Handler da série varginha-1996 */
+  const serieBtnvarginha1996 = document.getElementById('serie-varginha-1996');
+  const serieListavarginha1996 = document.getElementById('capitulos-varginha-1996');
+  if (serieBtnvarginha1996 && serieListavarginha1996) {
+    const serieItensvarginha1996 = Array.from(serieListavarginha1996.querySelectorAll('li'));
+    function abrirSerievarginha1996() { serieListavarginha1996.style.display = 'block'; serieListavarginha1996.style.visibility = 'visible'; void serieListavarginha1996.offsetHeight; serieItensvarginha1996.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnvarginha1996.setAttribute('aria-expanded', 'true'); }
+    function fecharSerievarginha1996() { const ultimo = serieItensvarginha1996.length - 1; serieItensvarginha1996.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListavarginha1996.style.display = 'none'; serieListavarginha1996.style.visibility = 'hidden'; serieItensvarginha1996.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnvarginha1996.setAttribute('aria-expanded', 'false'); }
+    serieBtnvarginha1996.addEventListener('click', () => { const aberto = serieListavarginha1996.style.display === 'block'; if (aberto) { fecharSerievarginha1996(); } else { abrirSerievarginha1996(); } });
+    serieBtnvarginha1996.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnvarginha1996.click(); } });
+  }
+
+  /* Handler da série continentes-perdidos */
+  const serieBtncontinentesperdidos = document.getElementById('serie-continentes-perdidos');
+  const serieListacontinentesperdidos = document.getElementById('capitulos-continentes-perdidos');
+  if (serieBtncontinentesperdidos && serieListacontinentesperdidos) {
+    const serieItenscontinentesperdidos = Array.from(serieListacontinentesperdidos.querySelectorAll('li'));
+    function abrirSeriecontinentesperdidos() { serieListacontinentesperdidos.style.display = 'block'; serieListacontinentesperdidos.style.visibility = 'visible'; void serieListacontinentesperdidos.offsetHeight; serieItenscontinentesperdidos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncontinentesperdidos.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecontinentesperdidos() { const ultimo = serieItenscontinentesperdidos.length - 1; serieItenscontinentesperdidos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacontinentesperdidos.style.display = 'none'; serieListacontinentesperdidos.style.visibility = 'hidden'; serieItenscontinentesperdidos.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncontinentesperdidos.setAttribute('aria-expanded', 'false'); }
+    serieBtncontinentesperdidos.addEventListener('click', () => { const aberto = serieListacontinentesperdidos.style.display === 'block'; if (aberto) { fecharSeriecontinentesperdidos(); } else { abrirSeriecontinentesperdidos(); } });
+    serieBtncontinentesperdidos.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncontinentesperdidos.click(); } });
+  }
+
+  /* Handler da série mapinguari */
+  const serieBtnmapinguari = document.getElementById('serie-mapinguari');
+  const serieListamapinguari = document.getElementById('capitulos-mapinguari');
+  if (serieBtnmapinguari && serieListamapinguari) {
+    const serieItensmapinguari = Array.from(serieListamapinguari.querySelectorAll('li'));
+    function abrirSeriemapinguari() { serieListamapinguari.style.display = 'block'; serieListamapinguari.style.visibility = 'visible'; void serieListamapinguari.offsetHeight; serieItensmapinguari.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnmapinguari.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriemapinguari() { const ultimo = serieItensmapinguari.length - 1; serieItensmapinguari.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListamapinguari.style.display = 'none'; serieListamapinguari.style.visibility = 'hidden'; serieItensmapinguari.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnmapinguari.setAttribute('aria-expanded', 'false'); }
+    serieBtnmapinguari.addEventListener('click', () => { const aberto = serieListamapinguari.style.display === 'block'; if (aberto) { fecharSeriemapinguari(); } else { abrirSeriemapinguari(); } });
+    serieBtnmapinguari.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnmapinguari.click(); } });
+  }
+
+  /* Handler da série civilizacao-amazonica-pre-colombiana */
+  const serieBtncivilizacaoamazonicaprecolombiana = document.getElementById('serie-civilizacao-amazonica-pre-colombiana');
+  const serieListacivilizacaoamazonicaprecolombiana = document.getElementById('capitulos-civilizacao-amazonica-pre-colombiana');
+  if (serieBtncivilizacaoamazonicaprecolombiana && serieListacivilizacaoamazonicaprecolombiana) {
+    const serieItenscivilizacaoamazonicaprecolombiana = Array.from(serieListacivilizacaoamazonicaprecolombiana.querySelectorAll('li'));
+    function abrirSeriecivilizacaoamazonicaprecolombiana() { serieListacivilizacaoamazonicaprecolombiana.style.display = 'block'; serieListacivilizacaoamazonicaprecolombiana.style.visibility = 'visible'; void serieListacivilizacaoamazonicaprecolombiana.offsetHeight; serieItenscivilizacaoamazonicaprecolombiana.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncivilizacaoamazonicaprecolombiana.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecivilizacaoamazonicaprecolombiana() { const ultimo = serieItenscivilizacaoamazonicaprecolombiana.length - 1; serieItenscivilizacaoamazonicaprecolombiana.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacivilizacaoamazonicaprecolombiana.style.display = 'none'; serieListacivilizacaoamazonicaprecolombiana.style.visibility = 'hidden'; serieItenscivilizacaoamazonicaprecolombiana.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncivilizacaoamazonicaprecolombiana.setAttribute('aria-expanded', 'false'); }
+    serieBtncivilizacaoamazonicaprecolombiana.addEventListener('click', () => { const aberto = serieListacivilizacaoamazonicaprecolombiana.style.display === 'block'; if (aberto) { fecharSeriecivilizacaoamazonicaprecolombiana(); } else { abrirSeriecivilizacaoamazonicaprecolombiana(); } });
+    serieBtncivilizacaoamazonicaprecolombiana.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncivilizacaoamazonicaprecolombiana.click(); } });
+  }
+
+  /* Handler da série arquivo-inga */
+  const serieBtnarquivoinga = document.getElementById('serie-arquivo-inga');
+  const serieListaarquivoinga = document.getElementById('capitulos-arquivo-inga');
+  if (serieBtnarquivoinga && serieListaarquivoinga) {
+    const serieItensarquivoinga = Array.from(serieListaarquivoinga.querySelectorAll('li'));
+    function abrirSeriearquivoinga() { serieListaarquivoinga.style.display = 'block'; serieListaarquivoinga.style.visibility = 'visible'; void serieListaarquivoinga.offsetHeight; serieItensarquivoinga.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnarquivoinga.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriearquivoinga() { const ultimo = serieItensarquivoinga.length - 1; serieItensarquivoinga.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaarquivoinga.style.display = 'none'; serieListaarquivoinga.style.visibility = 'hidden'; serieItensarquivoinga.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnarquivoinga.setAttribute('aria-expanded', 'false'); }
+    serieBtnarquivoinga.addEventListener('click', () => { const aberto = serieListaarquivoinga.style.display === 'block'; if (aberto) { fecharSeriearquivoinga(); } else { abrirSeriearquivoinga(); } });
+    serieBtnarquivoinga.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnarquivoinga.click(); } });
+  }
+
+  /* Handler da série evento-tunguska-1908 */
+  const serieBtneventotunguska1908 = document.getElementById('serie-evento-tunguska-1908');
+  const serieListaeventotunguska1908 = document.getElementById('capitulos-evento-tunguska-1908');
+  if (serieBtneventotunguska1908 && serieListaeventotunguska1908) {
+    const serieItenseventotunguska1908 = Array.from(serieListaeventotunguska1908.querySelectorAll('li'));
+    function abrirSerieeventotunguska1908() { serieListaeventotunguska1908.style.display = 'block'; serieListaeventotunguska1908.style.visibility = 'visible'; void serieListaeventotunguska1908.offsetHeight; serieItenseventotunguska1908.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtneventotunguska1908.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieeventotunguska1908() { const ultimo = serieItenseventotunguska1908.length - 1; serieItenseventotunguska1908.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaeventotunguska1908.style.display = 'none'; serieListaeventotunguska1908.style.visibility = 'hidden'; serieItenseventotunguska1908.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtneventotunguska1908.setAttribute('aria-expanded', 'false'); }
+    serieBtneventotunguska1908.addEventListener('click', () => { const aberto = serieListaeventotunguska1908.style.display === 'block'; if (aberto) { fecharSerieeventotunguska1908(); } else { abrirSerieeventotunguska1908(); } });
+    serieBtneventotunguska1908.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtneventotunguska1908.click(); } });
+  }
+
+  /* Handler da série luzes-de-hessdalen */
+  const serieBtnluzesdehessdalen = document.getElementById('serie-luzes-de-hessdalen');
+  const serieListaluzesdehessdalen = document.getElementById('capitulos-luzes-de-hessdalen');
+  if (serieBtnluzesdehessdalen && serieListaluzesdehessdalen) {
+    const serieItensluzesdehessdalen = Array.from(serieListaluzesdehessdalen.querySelectorAll('li'));
+    function abrirSerieluzesdehessdalen() { serieListaluzesdehessdalen.style.display = 'block'; serieListaluzesdehessdalen.style.visibility = 'visible'; void serieListaluzesdehessdalen.offsetHeight; serieItensluzesdehessdalen.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnluzesdehessdalen.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieluzesdehessdalen() { const ultimo = serieItensluzesdehessdalen.length - 1; serieItensluzesdehessdalen.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaluzesdehessdalen.style.display = 'none'; serieListaluzesdehessdalen.style.visibility = 'hidden'; serieItensluzesdehessdalen.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnluzesdehessdalen.setAttribute('aria-expanded', 'false'); }
+    serieBtnluzesdehessdalen.addEventListener('click', () => { const aberto = serieListaluzesdehessdalen.style.display === 'block'; if (aberto) { fecharSerieluzesdehessdalen(); } else { abrirSerieluzesdehessdalen(); } });
+    serieBtnluzesdehessdalen.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnluzesdehessdalen.click(); } });
+  }
+
+  /* Handler da série projeto-blue-book-eua */
+  const serieBtnprojetobluebookeua = document.getElementById('serie-projeto-blue-book-eua');
+  const serieListaprojetobluebookeua = document.getElementById('capitulos-projeto-blue-book-eua');
+  if (serieBtnprojetobluebookeua && serieListaprojetobluebookeua) {
+    const serieItensprojetobluebookeua = Array.from(serieListaprojetobluebookeua.querySelectorAll('li'));
+    function abrirSerieprojetobluebookeua() { serieListaprojetobluebookeua.style.display = 'block'; serieListaprojetobluebookeua.style.visibility = 'visible'; void serieListaprojetobluebookeua.offsetHeight; serieItensprojetobluebookeua.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnprojetobluebookeua.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieprojetobluebookeua() { const ultimo = serieItensprojetobluebookeua.length - 1; serieItensprojetobluebookeua.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaprojetobluebookeua.style.display = 'none'; serieListaprojetobluebookeua.style.visibility = 'hidden'; serieItensprojetobluebookeua.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnprojetobluebookeua.setAttribute('aria-expanded', 'false'); }
+    serieBtnprojetobluebookeua.addEventListener('click', () => { const aberto = serieListaprojetobluebookeua.style.display === 'block'; if (aberto) { fecharSerieprojetobluebookeua(); } else { abrirSerieprojetobluebookeua(); } });
+    serieBtnprojetobluebookeua.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnprojetobluebookeua.click(); } });
+  }
+
+  /* Handler da série o-algoritmo-da-memoria */
+  const serieBtnoalgoritmodamemoria = document.getElementById('serie-o-algoritmo-da-memoria');
+  const serieListaoalgoritmodamemoria = document.getElementById('capitulos-o-algoritmo-da-memoria');
+  if (serieBtnoalgoritmodamemoria && serieListaoalgoritmodamemoria) {
+    const serieItensoalgoritmodamemoria = Array.from(serieListaoalgoritmodamemoria.querySelectorAll('li'));
+    function abrirSerieoalgoritmodamemoria() { serieListaoalgoritmodamemoria.style.display = 'block'; serieListaoalgoritmodamemoria.style.visibility = 'visible'; void serieListaoalgoritmodamemoria.offsetHeight; serieItensoalgoritmodamemoria.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnoalgoritmodamemoria.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieoalgoritmodamemoria() { const ultimo = serieItensoalgoritmodamemoria.length - 1; serieItensoalgoritmodamemoria.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaoalgoritmodamemoria.style.display = 'none'; serieListaoalgoritmodamemoria.style.visibility = 'hidden'; serieItensoalgoritmodamemoria.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnoalgoritmodamemoria.setAttribute('aria-expanded', 'false'); }
+    serieBtnoalgoritmodamemoria.addEventListener('click', () => { const aberto = serieListaoalgoritmodamemoria.style.display === 'block'; if (aberto) { fecharSerieoalgoritmodamemoria(); } else { abrirSerieoalgoritmodamemoria(); } });
+    serieBtnoalgoritmodamemoria.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnoalgoritmodamemoria.click(); } });
+  }
+
+  /* Handler da série a-ultima-estacao */
+  const serieBtnaultimaestacao = document.getElementById('serie-a-ultima-estacao');
+  const serieListaaultimaestacao = document.getElementById('capitulos-a-ultima-estacao');
+  if (serieBtnaultimaestacao && serieListaaultimaestacao) {
+    const serieItensaultimaestacao = Array.from(serieListaaultimaestacao.querySelectorAll('li'));
+    function abrirSerieaultimaestacao() { serieListaaultimaestacao.style.display = 'block'; serieListaaultimaestacao.style.visibility = 'visible'; void serieListaaultimaestacao.offsetHeight; serieItensaultimaestacao.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnaultimaestacao.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieaultimaestacao() { const ultimo = serieItensaultimaestacao.length - 1; serieItensaultimaestacao.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaaultimaestacao.style.display = 'none'; serieListaaultimaestacao.style.visibility = 'hidden'; serieItensaultimaestacao.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnaultimaestacao.setAttribute('aria-expanded', 'false'); }
+    serieBtnaultimaestacao.addEventListener('click', () => { const aberto = serieListaaultimaestacao.style.display === 'block'; if (aberto) { fecharSerieaultimaestacao(); } else { abrirSerieaultimaestacao(); } });
+    serieBtnaultimaestacao.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnaultimaestacao.click(); } });
+  }
+
+  /* Handler da série o-homem-que-sonhava-numeros */
+  const serieBtnohomemquesonhavanumeros = document.getElementById('serie-o-homem-que-sonhava-numeros');
+  const serieListaohomemquesonhavanumeros = document.getElementById('capitulos-o-homem-que-sonhava-numeros');
+  if (serieBtnohomemquesonhavanumeros && serieListaohomemquesonhavanumeros) {
+    const serieItensohomemquesonhavanumeros = Array.from(serieListaohomemquesonhavanumeros.querySelectorAll('li'));
+    function abrirSerieohomemquesonhavanumeros() { serieListaohomemquesonhavanumeros.style.display = 'block'; serieListaohomemquesonhavanumeros.style.visibility = 'visible'; void serieListaohomemquesonhavanumeros.offsetHeight; serieItensohomemquesonhavanumeros.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnohomemquesonhavanumeros.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieohomemquesonhavanumeros() { const ultimo = serieItensohomemquesonhavanumeros.length - 1; serieItensohomemquesonhavanumeros.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaohomemquesonhavanumeros.style.display = 'none'; serieListaohomemquesonhavanumeros.style.visibility = 'hidden'; serieItensohomemquesonhavanumeros.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnohomemquesonhavanumeros.setAttribute('aria-expanded', 'false'); }
+    serieBtnohomemquesonhavanumeros.addEventListener('click', () => { const aberto = serieListaohomemquesonhavanumeros.style.display === 'block'; if (aberto) { fecharSerieohomemquesonhavanumeros(); } else { abrirSerieohomemquesonhavanumeros(); } });
+    serieBtnohomemquesonhavanumeros.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnohomemquesonhavanumeros.click(); } });
+  }
+
+  /* Handler da série o-silencio-de-blackwood */
+  const serieBtnosilenciodeblackwood = document.getElementById('serie-o-silencio-de-blackwood');
+  const serieListaosilenciodeblackwood = document.getElementById('capitulos-o-silencio-de-blackwood');
+  if (serieBtnosilenciodeblackwood && serieListaosilenciodeblackwood) {
+    const serieItensosilenciodeblackwood = Array.from(serieListaosilenciodeblackwood.querySelectorAll('li'));
+    function abrirSerieosilenciodeblackwood() { serieListaosilenciodeblackwood.style.display = 'block'; serieListaosilenciodeblackwood.style.visibility = 'visible'; void serieListaosilenciodeblackwood.offsetHeight; serieItensosilenciodeblackwood.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnosilenciodeblackwood.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieosilenciodeblackwood() { const ultimo = serieItensosilenciodeblackwood.length - 1; serieItensosilenciodeblackwood.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaosilenciodeblackwood.style.display = 'none'; serieListaosilenciodeblackwood.style.visibility = 'hidden'; serieItensosilenciodeblackwood.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnosilenciodeblackwood.setAttribute('aria-expanded', 'false'); }
+    serieBtnosilenciodeblackwood.addEventListener('click', () => { const aberto = serieListaosilenciodeblackwood.style.display === 'block'; if (aberto) { fecharSerieosilenciodeblackwood(); } else { abrirSerieosilenciodeblackwood(); } });
+    serieBtnosilenciodeblackwood.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnosilenciodeblackwood.click(); } });
+  }
+
+  /* Handler da série a-biblioteca-dos-nomes-apagados */
+  const serieBtnabibliotecadosnomesapagados = document.getElementById('serie-a-biblioteca-dos-nomes-apagados');
+  const serieListaabibliotecadosnomesapagados = document.getElementById('capitulos-a-biblioteca-dos-nomes-apagados');
+  if (serieBtnabibliotecadosnomesapagados && serieListaabibliotecadosnomesapagados) {
+    const serieItensabibliotecadosnomesapagados = Array.from(serieListaabibliotecadosnomesapagados.querySelectorAll('li'));
+    function abrirSerieabibliotecadosnomesapagados() { serieListaabibliotecadosnomesapagados.style.display = 'block'; serieListaabibliotecadosnomesapagados.style.visibility = 'visible'; void serieListaabibliotecadosnomesapagados.offsetHeight; serieItensabibliotecadosnomesapagados.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnabibliotecadosnomesapagados.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieabibliotecadosnomesapagados() { const ultimo = serieItensabibliotecadosnomesapagados.length - 1; serieItensabibliotecadosnomesapagados.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaabibliotecadosnomesapagados.style.display = 'none'; serieListaabibliotecadosnomesapagados.style.visibility = 'hidden'; serieItensabibliotecadosnomesapagados.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnabibliotecadosnomesapagados.setAttribute('aria-expanded', 'false'); }
+    serieBtnabibliotecadosnomesapagados.addEventListener('click', () => { const aberto = serieListaabibliotecadosnomesapagados.style.display === 'block'; if (aberto) { fecharSerieabibliotecadosnomesapagados(); } else { abrirSerieabibliotecadosnomesapagados(); } });
+    serieBtnabibliotecadosnomesapagados.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnabibliotecadosnomesapagados.click(); } });
+  }
+
+  /* Handler da série colares-1977 */
+  const serieBtncolares1977 = document.getElementById('serie-colares-1977');
+  const serieListacolares1977 = document.getElementById('capitulos-colares-1977');
+  if (serieBtncolares1977 && serieListacolares1977) {
+    const serieItenscolares1977 = Array.from(serieListacolares1977.querySelectorAll('li'));
+    function abrirSeriecolares1977() { serieListacolares1977.style.display = 'block'; serieListacolares1977.style.visibility = 'visible'; void serieListacolares1977.offsetHeight; serieItenscolares1977.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncolares1977.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecolares1977() { const ultimo = serieItenscolares1977.length - 1; serieItenscolares1977.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacolares1977.style.display = 'none'; serieListacolares1977.style.visibility = 'hidden'; serieItenscolares1977.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncolares1977.setAttribute('aria-expanded', 'false'); }
+    serieBtncolares1977.addEventListener('click', () => { const aberto = serieListacolares1977.style.display === 'block'; if (aberto) { fecharSeriecolares1977(); } else { abrirSeriecolares1977(); } });
+    serieBtncolares1977.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncolares1977.click(); } });
+  }
+
+  /* Handler da série a-hora-oficial */
+  const serieBtnahoraoficial = document.getElementById('serie-a-hora-oficial');
+  const serieListaahoraoficial = document.getElementById('capitulos-a-hora-oficial');
+  if (serieBtnahoraoficial && serieListaahoraoficial) {
+    const serieItensahoraoficial = Array.from(serieListaahoraoficial.querySelectorAll('li'));
+    function abrirSerieahoraoficial() { serieListaahoraoficial.style.display = 'block'; serieListaahoraoficial.style.visibility = 'visible'; void serieListaahoraoficial.offsetHeight; serieItensahoraoficial.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnahoraoficial.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieahoraoficial() { const ultimo = serieItensahoraoficial.length - 1; serieItensahoraoficial.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaahoraoficial.style.display = 'none'; serieListaahoraoficial.style.visibility = 'hidden'; serieItensahoraoficial.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnahoraoficial.setAttribute('aria-expanded', 'false'); }
+    serieBtnahoraoficial.addEventListener('click', () => { const aberto = serieListaahoraoficial.style.display === 'block'; if (aberto) { fecharSerieahoraoficial(); } else { abrirSerieahoraoficial(); } });
+    serieBtnahoraoficial.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnahoraoficial.click(); } });
+  }
+
+  /* Handler da série 6equj5 */
+  const serieBtn6equj5 = document.getElementById('serie-6equj5');
+  const serieLista6equj5 = document.getElementById('capitulos-6equj5');
+  if (serieBtn6equj5 && serieLista6equj5) {
+    const serieItens6equj5 = Array.from(serieLista6equj5.querySelectorAll('li'));
+    function abrirSerie6equj5() { serieLista6equj5.style.display = 'block'; serieLista6equj5.style.visibility = 'visible'; void serieLista6equj5.offsetHeight; serieItens6equj5.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtn6equj5.setAttribute('aria-expanded', 'true'); }
+    function fecharSerie6equj5() { const ultimo = serieItens6equj5.length - 1; serieItens6equj5.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieLista6equj5.style.display = 'none'; serieLista6equj5.style.visibility = 'hidden'; serieItens6equj5.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtn6equj5.setAttribute('aria-expanded', 'false'); }
+    serieBtn6equj5.addEventListener('click', () => { const aberto = serieLista6equj5.style.display === 'block'; if (aberto) { fecharSerie6equj5(); } else { abrirSerie6equj5(); } });
+    serieBtn6equj5.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtn6equj5.click(); } });
+  }
+
+  /* Handler da série a-luz-que-chama-pelo-nome */
+  const serieBtnaluzquechamapelonome = document.getElementById('serie-a-luz-que-chama-pelo-nome');
+  const serieListaaluzquechamapelonome = document.getElementById('capitulos-a-luz-que-chama-pelo-nome');
+  if (serieBtnaluzquechamapelonome && serieListaaluzquechamapelonome) {
+    const serieItensaluzquechamapelonome = Array.from(serieListaaluzquechamapelonome.querySelectorAll('li'));
+    function abrirSeriealuzquechamapelonome() { serieListaaluzquechamapelonome.style.display = 'block'; serieListaaluzquechamapelonome.style.visibility = 'visible'; void serieListaaluzquechamapelonome.offsetHeight; serieItensaluzquechamapelonome.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnaluzquechamapelonome.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriealuzquechamapelonome() { const ultimo = serieItensaluzquechamapelonome.length - 1; serieItensaluzquechamapelonome.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaaluzquechamapelonome.style.display = 'none'; serieListaaluzquechamapelonome.style.visibility = 'hidden'; serieItensaluzquechamapelonome.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnaluzquechamapelonome.setAttribute('aria-expanded', 'false'); }
+    serieBtnaluzquechamapelonome.addEventListener('click', () => { const aberto = serieListaaluzquechamapelonome.style.display === 'block'; if (aberto) { fecharSeriealuzquechamapelonome(); } else { abrirSeriealuzquechamapelonome(); } });
+    serieBtnaluzquechamapelonome.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnaluzquechamapelonome.click(); } });
+  }
+
+  /* Handler da série o-cartorio-dos-vivos */
+  const serieBtnocartoriodosvivos = document.getElementById('serie-o-cartorio-dos-vivos');
+  const serieListaocartoriodosvivos = document.getElementById('capitulos-o-cartorio-dos-vivos');
+  if (serieBtnocartoriodosvivos && serieListaocartoriodosvivos) {
+    const serieItensocartoriodosvivos = Array.from(serieListaocartoriodosvivos.querySelectorAll('li'));
+    function abrirSerieocartoriodosvivos() { serieListaocartoriodosvivos.style.display = 'block'; serieListaocartoriodosvivos.style.visibility = 'visible'; void serieListaocartoriodosvivos.offsetHeight; serieItensocartoriodosvivos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnocartoriodosvivos.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieocartoriodosvivos() { const ultimo = serieItensocartoriodosvivos.length - 1; serieItensocartoriodosvivos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaocartoriodosvivos.style.display = 'none'; serieListaocartoriodosvivos.style.visibility = 'hidden'; serieItensocartoriodosvivos.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnocartoriodosvivos.setAttribute('aria-expanded', 'false'); }
+    serieBtnocartoriodosvivos.addEventListener('click', () => { const aberto = serieListaocartoriodosvivos.style.display === 'block'; if (aberto) { fecharSerieocartoriodosvivos(); } else { abrirSerieocartoriodosvivos(); } });
+    serieBtnocartoriodosvivos.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnocartoriodosvivos.click(); } });
+  }
+
+  /* Handler da série valensole-1965 */
+  const serieBtnvalensole1965 = document.getElementById('serie-valensole-1965');
+  const serieListavalensole1965 = document.getElementById('capitulos-valensole-1965');
+  if (serieBtnvalensole1965 && serieListavalensole1965) {
+    const serieItensvalensole1965 = Array.from(serieListavalensole1965.querySelectorAll('li'));
+    function abrirSerievalensole1965() { serieListavalensole1965.style.display = 'block'; serieListavalensole1965.style.visibility = 'visible'; void serieListavalensole1965.offsetHeight; serieItensvalensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnvalensole1965.setAttribute('aria-expanded', 'true'); }
+    function fecharSerievalensole1965() { const ultimo = serieItensvalensole1965.length - 1; serieItensvalensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListavalensole1965.style.display = 'none'; serieListavalensole1965.style.visibility = 'hidden'; serieItensvalensole1965.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnvalensole1965.setAttribute('aria-expanded', 'false'); }
+    serieBtnvalensole1965.addEventListener('click', () => { const aberto = serieListavalensole1965.style.display === 'block'; if (aberto) { fecharSerievalensole1965(); } else { abrirSerievalensole1965(); } });
+    serieBtnvalensole1965.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnvalensole1965.click(); } });
+  }
+
+  /* Handler da série noite-dos-discos-voadores */
+  const serieBtnnoitedosdiscosvoadores = document.getElementById('serie-noite-dos-discos-voadores');
+  const serieListanoitedosdiscosvoadores = document.getElementById('capitulos-noite-dos-discos-voadores');
+  if (serieBtnnoitedosdiscosvoadores && serieListanoitedosdiscosvoadores) {
+    const serieItensnoitedosdiscosvoadores = Array.from(serieListanoitedosdiscosvoadores.querySelectorAll('li'));
+    function abrirSerienoitedosdiscosvoadores() { serieListanoitedosdiscosvoadores.style.display = 'block'; serieListanoitedosdiscosvoadores.style.visibility = 'visible'; void serieListanoitedosdiscosvoadores.offsetHeight; serieItensnoitedosdiscosvoadores.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnnoitedosdiscosvoadores.setAttribute('aria-expanded', 'true'); }
+    function fecharSerienoitedosdiscosvoadores() { const ultimo = serieItensnoitedosdiscosvoadores.length - 1; serieItensnoitedosdiscosvoadores.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListanoitedosdiscosvoadores.style.display = 'none'; serieListanoitedosdiscosvoadores.style.visibility = 'hidden'; serieItensnoitedosdiscosvoadores.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnnoitedosdiscosvoadores.setAttribute('aria-expanded', 'false'); }
+    serieBtnnoitedosdiscosvoadores.addEventListener('click', () => { const aberto = serieListanoitedosdiscosvoadores.style.display === 'block'; if (aberto) { fecharSerienoitedosdiscosvoadores(); } else { abrirSerienoitedosdiscosvoadores(); } });
+    serieBtnnoitedosdiscosvoadores.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnnoitedosdiscosvoadores.click(); } });
+  }
+
+  /* Handler da série a-ultima-frequencia */
+  const serieBtnaultimafrequencia = document.getElementById('serie-a-ultima-frequencia');
+  const serieListaaultimafrequencia = document.getElementById('capitulos-a-ultima-frequencia');
+  if (serieBtnaultimafrequencia && serieListaaultimafrequencia) {
+    const serieItensaultimafrequencia = Array.from(serieListaaultimafrequencia.querySelectorAll('li'));
+    function abrirSerieaultimafrequencia() { serieListaaultimafrequencia.style.display = 'block'; serieListaaultimafrequencia.style.visibility = 'visible'; void serieListaaultimafrequencia.offsetHeight; serieItensaultimafrequencia.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnaultimafrequencia.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieaultimafrequencia() { const ultimo = serieItensaultimafrequencia.length - 1; serieItensaultimafrequencia.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaaultimafrequencia.style.display = 'none'; serieListaaultimafrequencia.style.visibility = 'hidden'; serieItensaultimafrequencia.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnaultimafrequencia.setAttribute('aria-expanded', 'false'); }
+    serieBtnaultimafrequencia.addEventListener('click', () => { const aberto = serieListaaultimafrequencia.style.display === 'block'; if (aberto) { fecharSerieaultimafrequencia(); } else { abrirSerieaultimafrequencia(); } });
+    serieBtnaultimafrequencia.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnaultimafrequencia.click(); } });
+  }
+
+  /* Botão Voltar */
+  const btnVoltar = document.getElementById('btnVoltar');
+  if (btnVoltar) {
+    btnVoltar.addEventListener('click', () => {
+      window.location.href = '../index.html';
+    });
   }
 </script>
 </body>

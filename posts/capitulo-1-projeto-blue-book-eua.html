@@ -3,11 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projeto Blue Book — Capítulo 1 — O Arquivo que o Governo Fechou</title>
+  <title>Projeto Blue Book EUA — Capítulo 1: Capítulo 1 — ZAMBRIA</title>
   <link rel="stylesheet" href="../style.css">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4937131805632227" crossorigin="anonymous"></script>
   <style>
     .cite { font-size: 0.75rem; color: var(--muted-foreground); font-style: italic; }
+    .fontes-lista { font-size: 0.7rem; color: var(--muted-foreground); margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+    .fontes-lista h3 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem; }
+    .fontes-lista ul { list-style: none; padding: 0; }
+    .fontes-lista li { margin-bottom: 0.3rem; }
+    .btn-voltar { position: fixed; bottom: 2rem; left: 2rem; z-index: 100; background: var(--accent); color: var(--accent-foreground); border: none; padding: 0.75rem 1.25rem; border-radius: 0.5rem; font-weight: 600; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.3); transition: background-color 0.2s, transform 0.2s; }
+    .btn-voltar:hover { background-color: #e62e2e; transform: scale(1.05); }
+    .btn-voltar:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+    body { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('../bg-zambria.jpg') !important; background-size: cover !important; background-position: center !important; background-repeat: no-repeat !important; background-attachment: fixed !important; }
   </style>
 </head>
 <body class="bg-black text-white font-sans leading-relaxed min-h-screen">
@@ -15,313 +23,735 @@
 <button class="btn-toggle-sidebar" id="btnToggleSidebar" aria-label="Esconder barra lateral">☰</button>
 <aside class="sidebar" id="sidebar-zambria">
 <div class="sidebar-header"><div class="site-title">ZAMBRIA</div><div class="site-subtitle">O Insólito Presente</div></div>
+<!-- Categoria: Operação Prato -->
 <div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-operacao-prato" role="button" tabindex="0" aria-expanded="false">Operação Prato</div>
-<ul class="lista-topicos" id="lista-operacao-prato" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-operacao-prato" role="button" tabindex="0" aria-expanded="false">Série Operação Prato</div>
-<ul class="lista-topicos nivel-2" id="capitulos-operacao-prato" style="display: none">
-<li><a href="capitulo-1-operacao-prato.html">Capítulo 1</a></li>
-<li><a href="capitulo-2-operacao-prato.html">Capítulo 2</a></li>
-<li><a href="capitulo-3-operacao-prato.html">Capítulo 3</a></li>
-<li><a href="capitulo-4-operacao-prato.html">Capítulo 4</a></li>
-<li><a href="capitulo-5-operacao-prato.html">Capítulo 5</a></li>
-<li><a href="capitulo-6-operacao-prato.html" class="ativo">Capítulo 6</a></li>
-</ul></li></ul></div>
-<div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-varginha-1996" role="button" tabindex="0" aria-expanded="false">Varginha 1996</div>
-<ul class="lista-topicos" id="lista-varginha-1996" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-varginha-1996" role="button" tabindex="0" aria-expanded="false">Série Varginha 1996</div>
-<ul class="lista-topicos nivel-2" id="capitulos-varginha-1996" style="display: none">
-<li><a href="capitulo-1-varginha-1996.html" class="ativo">Capítulo 1</a></li>
-</ul></li></ul></div>
-<div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Continentes Perdidos</div>
-<ul class="lista-topicos" id="lista-continentes-perdidos" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Série Continentes Perdidos</div>
-<ul class="lista-topicos nivel-2" id="capitulos-continentes-perdidos" style="display: none">
-<li><a href="capitulo-1-continentes-perdidos.html">Atlântida — O Continente que Platão Disse Ter Existido</a></li>
-<li><a href="capitulo-2-continentes-perdidos.html">Lemúria — Origem, Localização, Evidências e Teorias do Continente Hipotético do Índico</a></li>
-<li><a href="capitulo-3-continentes-perdidos.html">Conexões, Comparações e Legado — Atlântida e Lemúria, o que Une e Separa os Dois Mitos</a></li>
-</ul></li></ul></div>
-<div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-arquivo-inga" role="button" tabindex="0" aria-expanded="false">Arquivo Inga</div>
-<ul class="lista-topicos" id="lista-arquivo-inga" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-arquivo-inga" role="button" tabindex="0" aria-expanded="false">Série Arquivo Inga</div>
-<ul class="lista-topicos nivel-2" id="capitulos-arquivo-inga" style="display: none">
-<li><a href="capitulo-1-arquivo-inga.html" class="ativo">Capítulo 1</a></li>
-</ul></li></ul></div>
-<div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-criptozoologia" role="button" tabindex="0" aria-expanded="false">Criptozoologia</div>
-<ul class="lista-topicos" id="lista-criptozoologia" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-mapinguari" role="button" tabindex="0" aria-expanded="false">Série Mapinguari</div>
-<ul class="lista-topicos nivel-2" id="capitulos-mapinguari" style="display: none">
-<li><a href="capitulo-1-mapinguari.html">Capítulo 1</a></li>
-<li><a href="capitulo-2-mapinguari.html" class="ativo">Capítulo 2</a></li>
-</ul></li></ul></div>
-<div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-arqueologia-proibida" role="button" tabindex="0" aria-expanded="false">Arqueologia Proibida</div>
-<ul class="lista-topicos" id="lista-arqueologia-proibida" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-civilizacao-amazonica-pre-colombiana" role="button" tabindex="0" aria-expanded="false">Série Civilização Amazônica Pré-Colombiana</div>
-<ul class="lista-topicos nivel-2" id="capitulos-civilizacao-amazonica-pre-colombiana" style="display: none">
-<li><a href="capitulo-1-civilizacao-amazonica-pre-colombiana.html" class="ativo">Capítulo 1</a></li>
-</ul></li></ul></div>
-<div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-fenomenos-inexplicaveis" role="button" tabindex="0" aria-expanded="false">Fenômenos Inexplicáveis</div>
-<ul class="lista-topicos" id="lista-fenomenos-inexplicaveis" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-evento-tunguska-1908" role="button" tabindex="0" aria-expanded="false">Série Evento Tunguska 1908</div>
-<ul class="lista-topicos nivel-2" id="capitulos-evento-tunguska-1908" style="display: none">
-<li><a href="capitulo-1-evento-tunguska-1908.html" class="ativo">Capítulo 1</a></li>
-</ul></li>
-</ul>
-<li><div class="categoria-titulo nivel-2" id="serie-luzes-hessdalen" role="button" tabindex="0" aria-expanded="false">Série Luzes de Hessdalen</div>
-<ul class="lista-topicos nivel-2" id="capitulos-luzes-hessdalen" style="display: none">
-<li><a href="capitulo-1-luzes-hessdalen.html" class="ativo">Capítulo 1</a></li>
-</ul></li>
-</ul>
+  <div class="categoria-titulo" id="categoria-operacao-prato" role="button" tabindex="0" aria-expanded="false">Operação Prato</div>
+  <ul class="lista-topicos" id="lista-operacao-prato" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-operacao-prato" role="button" tabindex="0" aria-expanded="false">Série Operação Prato</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-operacao-prato" style="display: none">
+        <li><a href="capitulo-1-operacao-prato.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-operacao-prato.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-operacao-prato.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-operacao-prato.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-operacao-prato.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-operacao-prato.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+  </ul>
 </div>
+<!-- Categoria: Varginha 1996 -->
 <div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-ufologia-internacional" role="button" tabindex="0" aria-expanded="false">Ufologia Internacional</div>
-<ul class="lista-topicos" id="lista-ufologia-internacional" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-projeto-blue-book-eua" role="button" tabindex="0" aria-expanded="false">Série Projeto Blue Book EUA</div>
-<ul class="lista-topicos nivel-2" id="capitulos-projeto-blue-book-eua" style="display: none">
-<li><a href="capitulo-1-projeto-blue-book-eua.html" class="ativo">Capítulo 1</a></li>
-</ul></li></ul></div>
+  <div class="categoria-titulo" id="categoria-varginha-1996" role="button" tabindex="0" aria-expanded="false">Varginha 1996</div>
+  <ul class="lista-topicos" id="lista-varginha-1996" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-varginha-1996" role="button" tabindex="0" aria-expanded="false">Série Varginha 1996</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-varginha-1996" style="display: none">
+        <li><a href="capitulo-1-varginha-1996.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Continentes Perdidos -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Continentes Perdidos</div>
+  <ul class="lista-topicos" id="lista-continentes-perdidos" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Série Continentes Perdidos</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-continentes-perdidos" style="display: none">
+        <li><a href="capitulo-1-continentes-perdidos.html">Atlântida — O Continente que Platão Disse Ter Existido</a></li>
+        <li><a href="capitulo-2-continentes-perdidos.html">Lemúria — Origem, Localização, Evidências e Teorias do Continente Hipotético do Índico</a></li>
+        <li><a href="capitulo-3-continentes-perdidos.html">Conexões, Comparações e Legado — Atlântida e Lemúria, o que Une e Separa os Dois Mitos</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Criptozoologia -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-criptozoologia" role="button" tabindex="0" aria-expanded="false">Criptozoologia</div>
+  <ul class="lista-topicos" id="lista-criptozoologia" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-mapinguari" role="button" tabindex="0" aria-expanded="false">Série Mapinguari</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-mapinguari" style="display: none">
+        <li><a href="capitulo-1-mapinguari.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-mapinguari.html">Capítulo 2</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Arqueologia Proibida -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-arqueologia-proibida" role="button" tabindex="0" aria-expanded="false">Arqueologia Proibida</div>
+  <ul class="lista-topicos" id="lista-arqueologia-proibida" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-civilizacao-amazonica-pre-colombiana" role="button" tabindex="0" aria-expanded="false">Série Civilização Amazônica Pré-Colombiana</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-civilizacao-amazonica-pre-colombiana" style="display: none">
+        <li><a href="capitulo-1-civilizacao-amazonica-pre-colombiana.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-arquivo-inga" role="button" tabindex="0" aria-expanded="false">Série Arquivo Inga</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-arquivo-inga" style="display: none">
+        <li><a href="capitulo-1-arquivo-inga.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Fenômenos Inexplicáveis -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-fenomenos-inexplicaveis" role="button" tabindex="0" aria-expanded="false">Fenômenos Inexplicáveis</div>
+  <ul class="lista-topicos" id="lista-fenomenos-inexplicaveis" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-evento-tunguska-1908" role="button" tabindex="0" aria-expanded="false">Série Evento Tunguska 1908</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-evento-tunguska-1908" style="display: none">
+        <li><a href="capitulo-1-evento-tunguska-1908.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-luzes-de-hessdalen" role="button" tabindex="0" aria-expanded="false">Série Luzes de Hessdalen</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-luzes-de-hessdalen" style="display: none">
+        <li><a href="capitulo-1-luzes-de-hessdalen.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Ufologia Internacional -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-ufologia-internacional" role="button" tabindex="0" aria-expanded="false">Ufologia Internacional</div>
+  <ul class="lista-topicos" id="lista-ufologia-internacional" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-projeto-blue-book-eua" role="button" tabindex="0" aria-expanded="false">Série Projeto Blue Book EUA</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-projeto-blue-book-eua" style="display: none">
+        <li><a href="capitulo-1-projeto-blue-book-eua.html" class="ativo">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: O Arquiteto do Medo -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-arquiteto-do-medo" role="button" tabindex="0" aria-expanded="false">O Arquiteto do Medo</div>
+  <ul class="lista-topicos" id="lista-arquiteto-do-medo" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-algoritmo-da-memoria" role="button" tabindex="0" aria-expanded="false">Série O Algoritmo da Memória</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-algoritmo-da-memoria" style="display: none">
+        <li><a href="capitulo-1-o-algoritmo-da-memoria.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-o-algoritmo-da-memoria.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-o-algoritmo-da-memoria.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-o-algoritmo-da-memoria.html">Capítulo 4</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-ultima-estacao" role="button" tabindex="0" aria-expanded="false">Série A Última Estação</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-ultima-estacao" style="display: none">
+        <li><a href="capitulo-1-a-ultima-estacao.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-a-ultima-estacao.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-a-ultima-estacao.html">Capítulo 3</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-homem-que-sonhava-numeros" role="button" tabindex="0" aria-expanded="false">Série O Homem que Sonhava Números</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-homem-que-sonhava-numeros" style="display: none">
+        <li><a href="capitulo-1-o-homem-que-sonhava-numeros.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-o-homem-que-sonhava-numeros.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-o-homem-que-sonhava-numeros.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-o-homem-que-sonhava-numeros.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-o-homem-que-sonhava-numeros.html">Capítulo 5</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-silencio-de-blackwood" role="button" tabindex="0" aria-expanded="false">Série O Silêncio de Blackwood</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-silencio-de-blackwood" style="display: none">
+        <li><a href="capitulo-1-o-silencio-de-blackwood.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-o-silencio-de-blackwood.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-o-silencio-de-blackwood.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-o-silencio-de-blackwood.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-o-silencio-de-blackwood.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-o-silencio-de-blackwood.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-biblioteca-dos-nomes-apagados" role="button" tabindex="0" aria-expanded="false">Série A Biblioteca dos Nomes Apagados</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-biblioteca-dos-nomes-apagados" style="display: none">
+        <li><a href="capitulo-1-a-biblioteca-dos-nomes-apagados.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-a-biblioteca-dos-nomes-apagados.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-a-biblioteca-dos-nomes-apagados.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-a-biblioteca-dos-nomes-apagados.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-a-biblioteca-dos-nomes-apagados.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-a-biblioteca-dos-nomes-apagados.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-colares-1977" role="button" tabindex="0" aria-expanded="false">Série Colares 1977</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-colares-1977" style="display: none">
+        <li><a href="capitulo-1-colares-1977.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-colares-1977.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-colares-1977.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-colares-1977.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-colares-1977.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-colares-1977.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-hora-oficial" role="button" tabindex="0" aria-expanded="false">Série A Hora Oficial</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-hora-oficial" style="display: none">
+        <li><a href="capitulo-1-a-hora-oficial.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-a-hora-oficial.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-a-hora-oficial.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-a-hora-oficial.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-a-hora-oficial.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-a-hora-oficial.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-6equj5" role="button" tabindex="0" aria-expanded="false">Série 6EQUJ5</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-6equj5" style="display: none">
+        <li><a href="capitulo-1-6equj5.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-6equj5.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-6equj5.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-6equj5.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-6equj5.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-6equj5.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-luz-que-chama-pelo-nome" role="button" tabindex="0" aria-expanded="false">Série A Luz que Chama pelo Nome</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-luz-que-chama-pelo-nome" style="display: none">
+        <li><a href="capitulo-1-a-luz-que-chama-pelo-nome.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-cartorio-dos-vivos" role="button" tabindex="0" aria-expanded="false">Série O Cartório dos Vivos</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-cartorio-dos-vivos" style="display: none">
+        <li><a href="capitulo-1-o-cartorio-dos-vivos.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-valensole-1965" role="button" tabindex="0" aria-expanded="false">Série Valensole 1965</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-valensole-1965" style="display: none">
+        <li><a href="capitulo-1-valensole-1965.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-valensole-1965.html">Capítulo 2</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-noite-dos-discos-voadores" role="button" tabindex="0" aria-expanded="false">Série Noite dos Discos Voadores</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-noite-dos-discos-voadores" style="display: none">
+        <li><a href="capitulo-1-noite-dos-discos-voadores.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-ultima-frequencia" role="button" tabindex="0" aria-expanded="false">Série A Última Frequência</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-ultima-frequencia" style="display: none">
+        <li><a href="capitulo-1-a-ultima-frequencia.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
 </aside>
 <main class="conteudo">
 <article class="post">
-<div class="post-meta"><span class="categoria">Ufologia Internacional</span><span>Capítulo 1 de 6</span><span>1947 — Wright-Patterson AFB</span></div>
-<h1>Projeto Blue Book — Capítulo 1</h1>
-<h2>O Arquivo que o Governo Fechou — O Silêncio de Wright-Patterson e os 701 Casos Não Identificados</h2>
+<div class="post-meta"><span class="categoria">Ficção Original</span><span>Capítulo 1 de 1</span><span>2026-11-30</span></div>
+<h1>Projeto Blue Book EUA — Capítulo 1</h1>
+<h2>Capítulo 1</h2>
 <div class="texto">
-<div class="cap-paragrafo">Em dezembro de 1947, o governo dos Estados Unidos decidiu que precisava saber o que estava voando sobre o território americano. Não era uma guerra declarada. Não era uma invasão confirmada. Era algo mais vago, mais difícil de nomear, mais difícil de negar. Objetos estavam aparecendo nos céus — discos, luzes, formas que não batiam com nenhum avião conhecido, nenhum balão meteorológico, nenhum planeta ou estrela. E a Força Aérea Americana decidiu que queria respostas. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">Nasceu assim o Projeto Sign. Não o Projeto Blue Book — ainda não. O Sign foi o primeiro, o embrião, a tentativa inicial de colocar o exército americano a investigar o que hoje chamamos de OVNIs. A base era a Wright-Patterson Air Force Base, em Ohio, um lugar que se tornaria sinônimo de segredo militar, de porões fechados, de arquivos que ninguém deveria abrir. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">O que o Projeto Sign encontrou não foi publicado em jornais. Não foi anunciado em coletivas de imprensa. Foi enterrado em pastas marcadas como classificadas, em gavetas trancadas, em porões de concreto sob uma base aérea que parecia existir fora do mundo comum. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">Em março de 1952, o general Charles P. Cabell ordenou a criação de algo maior, algo mais formal, algo com um nome que soasse definitivo: Projeto Blue Book. Não uma investigação temporária. Não um comitê de especialistas reunido às pressas. Um programa permanente da Força Aérea, com sede em Wright-Patterson, com orçamento, com pessoal, com a autoridade de coletar, classificar, arquivar e — quando conveniente — esquecer. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">O Blue Book existiu por 22 anos. De 1952 a 1969. Duas décadas de relatórios, de fichas, de fotografias, de depoimentos, de registros de radar, de anotações manuscritas em margens de documentos classificados. Duas décadas de alguém, em algum lugar do governo americano, decidindo o que o público podia saber e o que devia permanecer enterrado. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">E quando o projeto foi encerrado, em 17 de dezembro de 1969, não foi porque haviam encontrado respostas. Foi porque haviam decidido que não queria mais procurar. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">Doze mil seiscentos e dezoito avistamentos. Esse é o número oficial. Doze mil, seiscentos e dezoito vezes em que alguém olhou para o céu e viu algo que não conseguia explicar. Doze mil, seiscentos e dezoito relatórios preenchidos, arquivados, analisados, arquivados novamente. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">De todos esses, setecentos e um foram classificados como "não identificados". Não eram balões. Não eram aviões. Não eram planetas. Não eram fenômenos atmosféricos conhecidos. Setecentos e um casos que a Força Aérea Americana, com todos os seus recursos, com todos os seus radares, com todos os seus especialistas, não conseguiu explicar. Setecentos e um mistérios que ficaram sem solução. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">Setecentos e um. Não é um número pequeno. É mais de 5% de todos os casos. É mais que o suficiente para sugerir que algo estava voando sobre os céus dos Estados Unidos que a ciência oficial não conseguia nomear. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">E aqui está a parte que dói: os nomes das testemunhas foram censurados. <span class="cite">[Fonte 4]</span></div>
-<div class="cap-paragrafo">Nos arquivos públicos, nos documentos desclassificados, nos rolos de microfilme T-1206 guardados nos Arquivos Nacionais dos EUA, os nomes das pessoas que viram os discos voadores foram riscados. Apagados. Substituídos por espaços em branco. Por linhas pretas. Por "redacted". <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">Isso significa que não podemos saber quem viu o que. Não podemos entrar em contato com as testemunhas. Não podemos verificar se os depoimentos eram verdadeiros, se foram exagerados, se foram inventados. Não podemos saber se as pessoas que viram algo ainda estão vivas, se ainda se lembram, se ainda estão dispostas a falar. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">A censura dos nomes não foi um acidente. Foi uma decisão. Alguém, em algum nível do governo, decidiu que as testemunhas não deveriam ser identificadas. Que suas histórias deveriam ficar sem rosto, sem nome, sem possibilidade de verificação independente. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">A Wright-Patterson Air Force Base, em Ohio, não é uma base aérea comum. É um complexo de pistas, hangares, laboratórios, escritórios e porões. É onde a Força Aérea desenvolve tecnologia, testa aeronaves, armazena segredos. É também onde o Projeto Blue Book teve sua sede. É onde os 12.618 relatórios foram arquivados. É onde os 701 casos não identificados foram mantidos, estudados, e — eventualmente — esquecidos. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">Mas há algo mais sobre Wright-Patterson. Algo que não está nos documentos oficiais. Algo que não aparece nos fact sheets da Força Aérea. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">Existem rumores. Rumores de que partes da base são mais secretas do que o resto. Rumores de que há porões que não aparecem nos mapas. Rumores de que há coisas guardadas em Wright-Patterson que não são apenas documentos de papel. Rumores de que o Projeto Blue Book não foi apenas uma investigação — foi uma contenção. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">O Escritório Nacional de Reconhecimento (NRO), a agência responsável por satélites espiões e reconhecimento aéreo dos Estados Unidos, admite algo que poucos querem ouvir: parte dos relatos de OVNIs pode ter sido aeronaves secretas. O U-2. O A-12. Aviões voando em altitudes extremas, em velocidades extremas, com tecnologias que o público não deveria conhecer. Aviões que, vistos do chão, à noite, com as luzes erradas, poderiam parecer qualquer coisa — menos um avião americano. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">Isso significa que parte do que foi chamado de OVNI era, na verdade, tecnologia militar dos Estados Unidos voando sobre os céus dos Estados Unidos. O governo estava voando seus próprios aviões secretos sobre seu próprio território, e quando as pessoas viam e relatavam, o governo respondia com o Projeto Blue Book — não para investigar, mas para gerenciar a narrativa. Para dizer que estava olhando, quando na verdade já sabia. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">E o que não era avião militar? O que não era U-2, não era A-12, não era qualquer coisa que o governo pudesse explicar? Aquilo ficou nos 701 casos não identificados. Aquilo ficou sem resposta. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">Em abril de 1968, a Universidade do Colorado publicou o Relatório Condon. Um estudo de $325.000 financiado pela Força Aérea, liderado por Edward U. Condon. A conclusão era simples: não vale a pena continuar investigando OVNIs. Não há nada aqui que avance a ciência. Parem de procurar. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">Oito de janeiro de 1969. A Academia Nacional de Ciências endossou o relatório. A ciência oficial havia spoken. O assunto estava encerrado. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">Dezessete de dezembro de 1969. O secretário da Força Aérea Robert C. Seamans Jr. anunciou o encerramento do Projeto Blue Book. Depois de 22 anos, depois de 12.618 avistamentos, depois de 701 casos não identificados, o governo simplesmente parou de procurar. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">Mas pesquisadores apontam que as operações podem ter continuado até 30 de janeiro de 1970. A data oficial não é a data real. O arquivo não morreu no dia que o governo disse que morreu. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">O Projeto Blue Book foi encerrado, mas o fenômeno não. Os discos voadores continuaram aparecendo. As luzes continuaram sendo vistas nos céus. Os radares continuaram detectando algo que as câmeras não filmavam. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">E o arquivo não morreu. Os documentos foram transferidos para os Arquivos Nacionais dos EUA. Foram desclassificados. Estão disponíveis para qualquer pessoa que queira ler. Mas com os nomes das testemunhas censurados. Com partes rasuradas. Com informações retiradas. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">O arquivo está lá. Está público. Está acessível. E ainda assim, não conta toda a história. <span class="cite">[Fonte 4]</span></div>
-<div class="cap-paragrafo">O Projeto Blue Book não foi a última palavra do governo americano sobre OVNIs. Foi apenas o primeiro capítulo público. Depois dele vieram outros programas, outros nomes, outras siglas. O AARO. O Pentágono. Os UAPs — Fenômenos Aéreos Não Identificados, o nome moderno para o que antes se chamava de discos voadores. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">Os 701 casos não identificados do Blue Book ainda estão sem resposta. Os nomes das testemunhas ainda estão censurados. A verdade sobre o que voava sobre os céus americanos entre 1947 e 1969 ainda não foi contada completamente. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">O Capítulo 1 termina aqui. Mas o Projeto Blue Book não acabou. O arquivo não morreu. Os 701 casos não identificados ainda estão lá, esperando. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">O Capítulo 2 vai mostrar Wright-Patterson e os 701 não resolvidos. Os casos que a Força Aérea não conseguiu explicar. O acesso restrito à base. O que foi mantido em segredo mesmo depois da desclassificação. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">A noite cai sobre Ohio. Sobre Wright-Patterson. Sobre os arquivos. Algo ainda está lá. Algo que o governo fechou, mas não conseguiu apagar. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">E algo, nas profundezas da base, ainda está acordado. <span class="cite">[Fonte 4]</span></div>
-<div class="cap-paragrafo">E há mais. Sempre há mais. <span class="cite">[Fonte 5]</span></div>
-<div class="cap-paragrafo">Os 12.618 avistamentos não são apenas números. São pessoas. São momentos. São instantes em que alguém olhou para o céu e viu algo que não deveria estar lá. São famílias que viram luzes sobre suas casas. São pilotos que viram objetos se moverem de maneiras impossíveis. São militares que viram coisas que não conseguiam relatar sem colocar suas carreiras em risco. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">E cada um desses avistamentos tem uma história. Uma história que foi coletada, arquivada, classificada, e — em muitos casos — esquecida. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">Os documentos desclassificados do Projeto Blue Book estão nos Arquivos Nacionais. Qualquer pessoa pode solicitar acesso. Qualquer pessoa pode ler os relatórios. Mas o que está escrito no papel não é tudo o que aconteceu. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">Há o que foi escrito. E há o que foi deixado de fora. Há os nomes das testemunhas que foram riscados. Há os detalhes que foram considerados "não relevantes". Há as conclusões que foram alteradas antes de serem publicadas. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">O arquivo público é uma versão editada da verdade. E a versão completa ainda está em algum lugar. Em Wright-Patterson. Em algum porão. Em algum cofre. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">O Capítulo 1 termina aqui. Mas o Projeto Blue Book não termina. O governo fechou o projeto, mas não fechou o assunto. Os discos voadores continuaram aparecendo. As luzes continuaram sendo vistas. O silêncio oficial não apagou o que foi visto. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">O Capítulo 2 vai mostrar Wright-Patterson e os 701 não resolvidos. Vai mostrar o acesso restrito à base. Vai mostrar o que foi mantido em segredo. E vai mostrar o que ainda está lá, esperando. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">A noite cai sobre Ohio. As luzes da base se acendem. Os arquivos estão fechados. Mas algo ainda está acordado. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">E algo, nas profundezas da Wright-Patterson AFB, ainda está esperando para ser descoberto — ou para permanecer enterrado para sempre. <span class="cite">[Fonte 4]</span></div>
-<div class="cap-paragrafo">E há mais. Sempre há mais. <span class="cite">[Fonte 5]</span></div>
-<div class="cap-paragrafo">O Projeto Sign começou em dezembro de 1947. Não foi o primeiro avistamento de OVNIs nos Estados Unidos — o famoso caso de Kenneth Arnold, em junho de 1947, já havia colocado o tema nos jornais. Mas o Sign foi o primeiro esforço organizado do governo para investigar sistematicamente o fenômeno. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">E o Sign não durou muito. Em 1949, foi substituído pelo Projeto Grudge. Que foi substituído, em 1952, pelo Projeto Blue Book. Três nomes, três tentativas, um mesmo objetivo: controlar a narrativa sobre o que voava sobre os céus americanos. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">Cada mudança de nome foi uma oportunidade de recomeçar. De deixar para trás relatórios antigos. De classificar documentos anteriores. De começar de novo, como se o que veio antes não existisse. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">O Capítulo 1 termina aqui. Mas o Projeto Blue Book não termina. E não vai terminar. Porque algo voou sobre os céus dos Estados Unidos em 1947. Algo continuou voando até 1969. Algo continua voando hoje. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">O Capítulo 2 vai mostrar Wright-Patterson. Vai mostrar os 701 casos não resolvidos. Vai mostrar o Relatório Condon. Vai mostrar o silêncio de 1969. E vai mostrar o que ainda está lá, esperando. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">A noite cai sobre Ohio. O olho do céu não pisca mais. Mas a base ainda lembra. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">E algo, nas profundezas da terra, ainda está acordado. <span class="cite">[Fonte 4]</span></div>
-<div class="cap-paragrafo">E há mais. Sempre há mais. <span class="cite">[Fonte 5]</span></div>
-<div class="cap-paragrafo">O Projeto Blue Book não foi o último programa governamental sobre OVNIs. Depois dele vieram outros nomes, outras siglas, outros escritórios. O AARO — All-domain Anomaly Resolution Office, do Pentágono. Os relatórios sobre UAPs — Unidentified Anomalous Phenomena, o nome moderno para o que antes se chamava de discos voadores. O governo continua investigando, continua coletando, continua classificando. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">Mas a pergunta permanece: por que o governo precisa de tantos nomes diferentes para a mesma coisa? Por que cada novo programa começa como se nada tivesse existido antes? Por que os 701 casos não identificados do Blue Book nunca foram resolvidos, mas também nunca foram esquecidos completamente? <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">E há mais. Sempre há mais. <span class="cite">[Fonte 4]</span></div>
-<div class="cap-paragrafo">O Projeto Blue Book não existiu no vazio. Enquanto a Força Aérea dos EUA investigava discos voadores sobre Ohio, no Brasil estava acontecendo a Operação Prato. De 1977 a 1978, a Força Aérea Brasileira realizou uma investigação militar sobre avistamentos de OVNIs na Amazônia, em Colares e região. O Capitão Uyrange Hollanda liderou a operação. Foram coletados depoimentos, fotografias, relatórios médicos. E, como no Blue Book, o projeto foi encerrado abruptamente. O capitão Hollanda morreu em circunstâncias que alguns chamam de suspeitas. <span class="cite">[Fonte 5]</span></div>
-<div class="cap-paragrafo">E em Varginha, em 1996, algo aconteceu que conecta diretamente com o legado do Blue Book. Uma criatura capturada. Militares envolvidos. Acobertamento. Documentos que desaparecem. Testemunhas que são silenciadas. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">O Blue Book, a Operação Prato, Varginha — são episódios da mesma história. A história de governos que veem algo nos céus e decidem que o público não deve saber tudo. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">O Capítulo 1 termina aqui. Mas o Projeto Blue Book não termina. O governo fechou o projeto, mas não fechou o assunto. Os discos voadores continuaram aparecendo. As luzes continuaram sendo vistas. O silêncio oficial não apagou o que foi visto. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">O Capítulo 2 vai mostrar Wright-Patterson e os 701 não resolvidos. Vai mostrar o acesso restrito à base. Vai mostrar o que foi mantido em segredo mesmo depois da desclassificação. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">A noite cai sobre Ohio. Sobre Wright-Patterson. Sobre os arquivos. Algo ainda está lá. Algo que o governo fechou, mas não conseguiu apagar. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">E algo, nas profundezas da base, ainda está acordado. <span class="cite">[Fonte 4]</span></div>
-<div class="cap-paragrafo">E há mais. Sempre há mais. <span class="cite">[Fonte 5]</span></div>
-<div class="cap-paragrafo">Os nomes das testemunhas foram censurados nos arquivos públicos do Blue Book. Isso significa algo importante: o governo quis proteger as testemunhas, ou o governo quis impedir que alguém verificasse os depoimentos. Se as testemunhas fossem identificadas, pesquisadores independentes poderiam entrar em contato, fazer perguntas, comparar histórias, procurar inconsistências. Com os nomes apagados, os 701 casos não identificados ficam sem rosto, sem voz, sem possibilidade de contestação. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">Isso é mais que burocracia. Isso é controle de narrativa. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">E há mais. Sempre há mais. <span class="cite">[Fonte 5]</span></div>
-<div class="cap-paragrafo">Os nomes das testemunhas foram censurados nos arquivos públicos do Blue Book. Isso significa algo importante: o governo quis proteger as testemunhas, ou o governo quis impedir que alguém verificasse os depoimentos. Se as testemunhas fossem identificadas, pesquisadores independentes poderiam entrar em contato, fazer perguntas, comparar histórias, procurar inconsistências. Com os nomes apagados, os 701 casos não identificados ficam sem rosto, sem voz, sem possibilidade de contestação. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">Isso é mais que burocracia. Isso é controle de narrativa. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">E há mais. Sempre há mais. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">Wright-Patterson Air Force Base não é apenas uma base aérea. É um complexo de instalações, laboratórios, hangares, escritórios e porões. É onde a Força Aérea desenvolve tecnologia, testa aeronaves, armazena segredos. É também onde o Projeto Blue Book teve sua sede por 22 anos. É onde os 12.618 relatórios foram arquivados. É onde os 701 casos não identificados foram mantidos, estudados, e — eventualmente — esquecidos. <span class="cite">[Fonte 1]</span></div>
-<div class="cap-paragrafo">Existem rumores sobre Wright-Patterson. Rumores de que há porões que não aparecem nos mapas oficiais. Rumores de que há coisas guardadas lá que não são apenas documentos de papel. Rumores de que o Projeto Blue Book não foi apenas uma investigação científica — foi uma contenção. Uma maneira de manter o controle sobre o que o público sabia sobre o que voava sobre os céus americanos. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">O Capítulo 1 termina aqui. Mas o Projeto Blue Book não termina. E não vai terminar. Porque algo voou sobre os céus dos Estados Unidos em 1947. Algo continuou voando até 1969. Algo continua voando hoje. <span class="cite">[Fonte 2]</span></div>
-<div class="cap-paragrafo">O Capítulo 2 vai mostrar Wright-Patterson. Vai mostrar os 701 casos não resolvidos. Vai mostrar o Relatório Condon. Vai mostrar o silêncio de 1969. E vai mostrar o que ainda está lá, esperando. <span class="cite">[Fonte 3]</span></div>
-<div class="cap-paragrafo">A noite cai sobre Ohio. O olho do céu não pisca mais. Mas a base ainda lembra. <span class="cite">[Fonte 4]</span></div>
-<div class="cap-paragrafo">E algo, nas profundezas da terra, ainda está acordado. <span class="cite">[Fonte 1]</span></div>
+<h1>17 Segundos de Microfone Aberto</h1>
+<div class="cap-paragrafo"><em>Cósmico / Quiet / Tecnológico (arquivístico) • Terceira pessoa próxima • Ivo Maranhão • Tempo de leitura: ~35 minutos</em></div>
+<div class="cap-paragrafo">---</div>
+<h2>I</h2>
+<div class="cap-paragrafo">Ivo Maranhão tinha cinquenta e sete anos e um ouvido que mentia. A perda auditiva do ouvido esquerdo, conseqüência de uma otite na infância, nunca foi total — era seletiva. Freqüências abaixo de oitenta hertz chegavam abafadas, como se falassem através de uma parede; acima de oito mil hertz, um zumbido constante, um grilo elétrico que só ele escutava. Trabalhava com áudio de qualquer modo. Talvez por isso. O som, para Ivo, nunca fora o que se ouvia, mas o que restava quando se tirava o que não interessava.</div>
+<div class="cap-paragrafo">Restauro de gravações históricas de voo. Uma cadeia de clientes estreita: museus da aviação, famílias de pilotos, departamentos de transporte que precisavam limpar fitas de torre antes de entregá-las a advogados. Ivo trabalhava sozinho, num estúdio na Vila Madalena, São Paulo, com monitores de campo próximo, um conversor analógico-digital de vinte e quatro bits e duas cadeiras de couro rachado. Não aceitava trabalho urgente. Não atendia telefone. Deixava o correio de voz encher.</div>
+<div class="cap-paragrafo">Na terça-feira, 10 de novembro, chegou um envelope acolchoado de Sydney. Dentro, um pendrive criptografado e uma carta do Australian Transport Safety Bureau: cópia não classificada da gravação de rádio do voo VH-DSJ, de Frederick Valentich, 21 de outubro de 1978, Estreito de Bass. Dezessete segundos de microfone aberto depois da última transmissão do piloto. Som metálico não identificado. Pedido: limpeza, remoção de ruído, entrega de um master em vinte e quatro bits.</div>
+<div class="cap-paragrafo">Ivo abriu o arquivo no software. O espectrograma mostrou, entre dois e sete kilohertz, uma linha densa e irregular — não o chiado branco de uma fita velha, nem o zumbido de rede elétrica. Era algo com ataque e decréscimo, com harmônicos que subiam e desciam como respiração. Ele deu play.</div>
+<div class="cap-paragrafo">A voz de Valentich soou jovem, nervosa, com o sotaque australiano recortado pelo rádio:</div>
+<div class="cap-paragrafo">— ...that strange aircraft is hovering on top of me again... it is hovering and it's not an aircraft...</div>
+<div class="cap-paragrafo">Então o microfone ficou aberto. Dezessete segundos. Não silêncio. Um som metálico, grave, como um sino submerso sendo golpeado por algo macio. Ivo aumentou o volume. Ouviu, dentro do metal, um padrão. Não música. Não fala. Uma contagem. Ou a impressão de uma.</div>
+<div class="cap-paragrafo">Ele deu play de novo. Mesmos dezessete segundos. Mesma contagem. Ele fechou os olhos e sentiu, no ouvido esquerdo, o zumbido se sincronizar com o som da fita — não por ressonância acústica, mas por algo mais direto, como se a gravação soubesse a freqüência exata em que ele ouvia melhor.</div>
+<div class="cap-paragrafo">Ivo tinha uma ferida antiga. O irmão, Ricardo, piloto de aviação agrícola, morrera aos vinte e nove quando o avião dele, um Ipanema, colidira com uma linha de transmissão invisível no crepúsculo sobre o interior de Minas Gerais. O laudo disse erro do piloto. Ivo nunca acreditou. Ricardo ligara da pista de pouso, meia hora antes, dizendo que via, acima da pista, "uma luz que não piscava como luz de avião". Ivo não foi buscá-lo. Não fez nada. Esse vazio era o motivo de trabalhar com gravações de voo: queria estar perto de voos que não pudessem mais ser interrompidos, para que a ausência do irmão não precisasse ser nomeada.</div>
+<div class="cap-paragrafo">Ele exportou o trecho de dezessete segundos para uma pista isolada. Começou a remover o ruído de fundo, faixa por faixa. A cada passe do filtro, o som metálico ficava mais limpo — e mais reconhecível. Não era sino. Era voz. Voz processada por algo que não tinha cordas vocais, filtrada por uma atmosfera que não era a terrestre, emitindo sílabas que Ivo, após três horas, começou a entender como português.</div>
+<div class="cap-paragrafo">Não palavras inteiras. Pontas de palavra. Um sopro que dizia: não... não... não...</div>
+<div class="cap-paragrafo">Ivo desligou os monitores. O estúdio ficou silencioso, exceto pelo ar-condicionado e pelo zumbido do próprio ouvido. Ele olhou para o computador. A onda de áudio na tela estava intacta. Dezessete segundos.</div>
+<div class="cap-paragrafo">Ele ligou os monitores novamente e deu play. Desta vez, depois do "it's not an aircraft" de Valentich, o som metálico não soou igual. Havia, entre o décimo terceiro e o décimo quarto segundo, uma pausa — e na pausa, uma respiração. Não a de Valentich. A dele, Ivo. A respiração de alguém parado ao lado dele no estúdio, ouvindo a mesma fita.</div>
+<div class="cap-paragrafo">Ivo congelou. Ouvido esquerdo zumbindo. Ele abriu a porta do estúdio. O corredor do prédio estava vazio, as luzes acesas, o cheiro de piso de cera e café velho vindo da cozinha coletiva no andar de baixo. Ninguém. Ele fechou a porta, trancou, voltou à cadeira.</div>
+<div class="cap-paragrafo">Deu play pela terceira vez.</div>
+<div class="cap-paragrafo">Na pausa do décimo quarto segundo, a respiração voltou. Mais alta. Mais próxima. E, por baixo dela, uma frase, tão baixa que quase se perdia no zumbido do ouvido esquerdo:</div>
+<div class="cap-paragrafo">— Você está limpando o que não deve ser limpo.</div>
+<div class="cap-paragrafo">Ivo desligou tudo. Ficou sentado no escuro, o peito apertado, a garganta fechando — não pânico, algo mais baixo e antigo: o reconhecimento de que algo estava ouvindo ele, na mesma direção em que ele ouvia a fita.</div>
+<div class="cap-paragrafo">---</div>
+<h2>II</h2>
+<div class="cap-paragrafo">No dia seguinte, Ivo voltou ao estúdio antes das oito. O pendrive ainda estava na mesa, ao lado de um copo de água que não lembrava ter enchido. Ele abriu a sessão de áudio. A onda de dezessete segundos estava lá, mas algo mudara: o ruído de fundo, que ele passara a noite removendo, havia voltado — mais denso, mais alto, como se a fita tivesse se recontaminado sozinha.</div>
+<div class="cap-paragrafo">Ele deu play. Valentich falou. O som metálico veio. E agora, dentro do metal, não havia apenas a respiração. Havia palavras. Claras. Em português.</div>
+<div class="cap-paragrafo">— ...não é uma aeronave...</div>
+<div class="cap-paragrafo">Ivo parou a reprodução. O coração batia contra as costelas, um tambor contra gaiola. Ele olhou para o microfone de condensador na mesa, o grande diafragma de ouro-vapor, mudo. Não estava gravando. O software mostrava zero de entrada.</div>
+<div class="cap-paragrafo">Ele ligou o microfone. Falou, baixo:</div>
+<div class="cap-paragrafo">— Quem está aí?</div>
+<div class="cap-paragrafo">Não ouviu nada além do zumbido do ouvido esquerdo. Reproduziu o trecho. As palavras saíram dos monitores novamente, só que agora soavam como se fossem ditas de trás dele, da porta, da sala — não dos alto-falantes. Ivo se virou. Nada.</div>
+<div class="cap-paragrafo">Ele exportou o áudio limpo para um novo arquivo, salvou em dois lugares — o disco do estúdio e um servidor na nuvem — e desligou o computador. Pegou as chaves, saiu, trancou a porta do estúdio com a chave de fenda (o trinco não fechava direito desde a reforma do prédio). Desceu as escadas de concreto, atravessou o jardim interno com suas samambaias murchas, saiu na Rua Aspicuelta.</div>
+<div class="cap-paragrafo">O ar de São Paulo cheirava a escapamento e eucalipto. Ivo caminhou até o ponto de ônibus. No celular, nenhuma mensagem. No relógio, 8h12. Ele ia almoçar com a viúva de Ricardo — Mariana, que ainda morava em Poços de Caldas e respondia às cartas dele uma vez por ano. Não ia almoçar com ninguém. Ia apenas andar, sair do estúdio, deixar a fita quieta.</div>
+<div class="cap-paragrafo">Na padaria da esquina, comprou um pão francês e um café. Enquanto esperava o pedido, olhou a televisão acima do balcão. Um jornal local mostrava imagens de um avião, um Cessna pequeno, branco, de motor único. O som estava mudo, mas a legenda dizia: "desaparecimento não resolvido — piloto australiano, 1978". Ivo olhou para a tela. A imagem do Cessna tremia, como se a câmera estivesse trêmula. Ele não lembrava de ter noticiário sobre Valentich passando na TV brasileira.</div>
+<div class="cap-paragrafo">O atendente entregou o café. Ivo saiu, comendo o pão. O som metálico da fita ecoava na cabeça dele, não como memória, mas como presença — algo que estivesse com ele, andando ao lado, respirando no mesmo ritmo.</div>
+<div class="cap-paragrafo">De volta ao estúdio às treze horas, ele trancou a porta por dentro, ligou o computador, abriu a sessão. O arquivo de backup na nuvem estava lá. O arquivo local, também. Ele deu play no arquivo limpo que fizera na noite anterior.</div>
+<div class="cap-paragrafo">Valentich falou. Dezessete segundos. E agora, dentro do metal, não era mais a voz de Ivo respirando. Era a voz de Ricardo. O irmão. Morto há vinte e seis anos.</div>
+<div class="cap-paragrafo">— Ivo...</div>
+<div class="cap-paragrafo">Ivo desligou os monitores. O silêncio do estúdio ficou pesado, úmido. Ele colocou a mão sobre o microfone, sentiu o frio do metal, a textura da espuma do protetor contra vento. Não era gravação. Era convocação.</div>
+<div class="cap-paragrafo">Ele reabriu a sessão original, o arquivo não processado, e começou a trabalhar de novo. Não para entregar ao governo australiano. Para entender. Removeu o ruído de fundo, faixa por faixa, com paciência de artesão. Cada passe do filtro tornava o som metálico mais nítido, e mais perto. Não era sino. Era uma garganta sem carne, vibrando numa câmara sem ar. E estava contando, de dezessete a um, ou de um a dezessete — Ivo não sabia a direção, mas sentia que o número zero se aproximava, que quando o contador chegasse ao fim, algo cruzaria.</div>
+<div class="cap-paragrafo">Às dezessete horas, o celular tocou. Número não identificado. Ivo não atendeu. A caixa de voz gravou uma mensagem — ele ouviu pelo próprio celular, ao lado do teclado: uma respiração, depois o som metálico, depois desligamento. Ele olhou para o visor. Nenhum número. Nenhuma duração. A chamada não existira, e existira.</div>
+<div class="cap-paragrafo">Ele terminou o dia com a pista isolada quase limpa. O som metálico ocupava agora quase todo o espectro, dois a sete kilohertz, preenchendo o espaço que fora de Valentich. O piloto não falava mais. Apenas o metal, e por baixo, a contagem.</div>
+<div class="cap-paragrafo">Ivo desligou tudo e saiu. Estava escuro. Na rua, um carro passou com o farol alto, ofuscando. Ivo fechou os olhos por um instante, e nessa pausa viu não a rua, mas o Estreito de Bass à noite, água escura, o Cessna de Valentich acima dela, e algo pairando sobre o avião — não uma aeronave, algo maior, mais velho, algo que não voava mas simplesmente permanecia, como uma mancha no céu que o céu não podia apagar.</div>
+<div class="cap-paragrafo">Ele abriu os olhos. O carro tinha ido. Ele caminhou até o ponto de ônibus e voltou para casa, em Pinheiros, onde morava sozinho com os discos rígidos e as fitas de voo que ninguém mais queria ouvir.</div>
+<div class="cap-paragrafo">---</div>
+<h2>III</h2>
+<div class="cap-paragrafo">Na quarta-feira, Ivo não saiu do estúdio. Não atendeu o interfone. Não abriu a porta para o entregador de gás. Trabalhou doze horas seguidas, só parando para beber água e urinar no banheiro do corredor. A cada hora, ele reproduzia o trecho de dezessete segundos, limpo cada vez mais, e a cada reprodução algo mudava.</div>
+<div class="cap-paragrafo">Primeiro, a respiração na pausa do décimo quarto segundo passou a soar como a dele — Ivo conhecia sua própria respiração, o sujinho antes de inspirar, o jeito de exalar pelo nariz quando estava concentrado. Era a dele.</div>
+<div class="cap-paragrafo">Segundo, o som metálico parou de soar como sino e passou a soar como porta. Uma porta de metal abrindo devagar, num corredor distante.</div>
+<div class="cap-paragrafo">Terceiro, às dezoito horas e vinte e dois minutos, ele falou no microfone — apenas para testar — e a gravação de retorno, reproduzida imediatamente, não foi a voz dele. Foi Valentich, dizendo:</div>
+<div class="cap-paragrafo">— it is hovering and it's not an aircraft</div>
+<div class="cap-paragrafo">Em português, com o sotaque de Ivo.</div>
+<div class="cap-paragrafo">Ivo parou a reprodução. O microfone não estava armado. O software mostrava zero de entrada. Ele ligou e desligou o phantom power. Desligou o computador. Ligou novamente. A sessão estava aberta, o arquivo carregado, o play parado no décimo terceiro segundo.</div>
+<div class="cap-paragrafo">Ele respirou fundo. O peito doía. O zumbido do ouvido esquerdo subiu de tom, um agudo que doía na têmpora. Ivo colocou os fones de ouvido, monitores fechados, e deu play.</div>
+<div class="cap-paragrafo">Valentich. O metal. A pausa. A respiração de Ivo. E então, nítido, o irmão:</div>
+<div class="cap-paragrafo">— Você não está removendo o ruído. Está abrindo a porta.</div>
+<div class="cap-paragrafo">Ivo tirou os fones. O estúdio estava escuro — ele não lembrava de ter desligado a luz. Ou tinha, e não notara. Ele foi até o interruptor, acendeu. Nada mudou. O estúdio era o mesmo: monitores, mesa de mixagem, microfone, cadeiras de couro, pendrive na entrada USB.</div>
+<div class="cap-paragrafo">Ele olhou para o pendrive. A luz de acesso piscava. O arquivo estava sendo lido. Por quem? O computador estava desligado.</div>
+<div class="cap-paragrafo">Ivo puxou o pendrive da entrada. A luz parou de piscar. Ele colocou o pendrive no bolso, pegou as chaves, saiu do estúdio, trancou por fora e por dentro, desceu as escadas, saiu na rua.</div>
+<div class="cap-paragrafo">O céu de São Paulo estava cinza, carregado de chuva que não caía. Ivo caminhou até a estação de metrô Clínicas. No trem, olhou para o reflexo no vidro escuro da janela. Seu rosto estava lá, mas ligeiramente fora de sincronia: quando ele piscava, o reflexo piscava meio segundo depois. Quando ele movia a cabeça, o reflexo seguia com atraso. Um atraso de microfone aberto.</div>
+<div class="cap-paragrafo">Ivo desviou o olhar. Desceu na estação Consolação, caminhou até o prédio onde morava, subiu de elevador, entrou no apartamento. Ligou a luz. A sala estava vazia. A cozinha, vazia. O quarto, vazio. Ele foi até a janela, abriu, sentiu o ar frio da noite. Abaixo, a rua. Longe, o som de sirenes.</div>
+<div class="cap-paragrafo">Ele voltou à sala, sentou no sofá, ligou a televisão. Nenhum canal. Só estática. Ele desligou. Foi até a estante onde guardava os discos rígidos. Pegou um, o menor, o que continha as gravações de voo antigas, incluindo as que ele mesmo fizera: Ricardo falando ao telefone da pista de pouso, dizendo que via uma luz que não piscava.</div>
+<div class="cap-paragrafo">Ivo colocou o disco no leitor do computador. Abriu o arquivo. A voz de Ricardo soou, clara, jovem:</div>
+<div class="cap-paragrafo">— ...luz que não piscava como luz de avião...</div>
+<div class="cap-paragrafo">E então, por baixo, o som metálico. O mesmo do Estreito de Bass. O mesmo que estava no estúdio de Ivo.</div>
+<div class="cap-paragrafo">Ivo desligou o computador. O som continuou. Não vinha dos alto-falantes. Vinha do corredor. Da porta do apartamento. De dentro da parede.</div>
+<div class="cap-paragrafo">Ele foi até a porta, olhou pelo olho mágico. O corredor estava vazio, iluminado pela luz de emergência, o tapete marrom, a porta do vizinho fechada. Nada. Ele abriu a porta, um pouco, o suficiente para ouvir. Nada. Apenas o ar do prédio, o som distante de uma porta batendo no andar de cima.</div>
+<div class="cap-paragrafo">Ivo fechou a porta, trancou, colocou a cadeira contra o vão. Foi até a cozinha, encheu um copo de água, bebeu. A água tinha gosto de metal. Não de cano velho. De sino submerso.</div>
+<div class="cap-paragrafo">Ele voltou ao computador. Ligou. Abriu a sessão de áudio de Valentich. O arquivo estava lá. Ele deu play.</div>
+<div class="cap-paragrafo">Valentich falou. Dezessete segundos. O metal. A pausa. E agora não era mais a voz de Ricardo. Era a voz de Ivo, dizendo:</div>
+<div class="cap-paragrafo">— Está pairando sobre mim.</div>
+<div class="cap-paragrafo">Ivo desligou os monitores. A sala do apartamento ficou silenciosa. Ele olhou para as mãos. Estavam limpas. Não tremiam. O coração batia devagar, quase calmo. Não era coragem. Era algo pior: a certeza de que não havia como sair disso. Ele já tinha ouvido demais. Já tinha respondido demais.</div>
+<div class="cap-paragrafo">Quando você restaura uma gravação, você não apenas ouve o passado. Você convida o passado a ouvir você. E o que estava pairando sobre Valentich, acima do Estreito de Bass, não era uma aeronave. Era o eco de um microfone aberto. E agora o microfone estava aberto em São Paulo, no ouvido esquerdo de Ivo Maranhão, e algo estava pairando sobre ele.</div>
+<div class="cap-paragrafo">---</div>
+<h2>IV</h2>
+<div class="cap-paragrafo">Na quinta-feira, Ivo não saiu de casa. Não foi ao estúdio. Não atendeu o telefone, o interfone, a campainha. Trabalhou no computador do apartamento, um laptop velho, com fones de ouvido. Reabriu a sessão de áudio. O arquivo de Valentich, o original não processado, o arquivo limpo, o backup da nuvem. Todos estavam lá. Todos estavam mudados.</div>
+<div class="cap-paragrafo">O som metálico agora ocupava todo o espectro dos dezessete segundos. Não havia mais a voz de Valentich. Não havia mais o piloto. Apenas o metal, e dentro do metal, a contagem. Ivo fechou os olhos e ouviu. Dezessete. Dezesseis. Quinze. Cada número vinha como uma batida, como um golpe de sino submerso, e com cada número algo se aproximava.</div>
+<div class="cap-paragrafo">Ele não sabia o que. Não sabia se era algo. Sabia apenas que estava chegando, que a contagem regressiva não era do som, mas da porta, e que quando chegasse a zero, a porta abriria — e não do lado de fora. De dentro.</div>
+<div class="cap-paragrafo">Ivo tentou excluir o arquivo. Arrastou para a lixeira. Esvaziou a lixeira. O arquivo permaneceu na tela. Ele tentou formatar o pendrive. O computador disse que o disco estava protegido contra gravação. Ele tentou desligar o wi-fi. O roteador não respondia. Ele tentou desligar o computador. O botão de energia não fazia nada. A tela permanecia acesa, o áudio em reprodução contínua.</div>
+<div class="cap-paragrafo">Ele foi até a janela. O prédio de frente estava escuro. As ruas, vazias. Não havia carros. Não havia pessoas. O céu estava cinza, sem nuvens, sem sol, sem lua — apenas um cinza uniforme, como a tela de um monitor desligado. Ivo abriu a janela. O ar não entrava. Ou entrava, mas não havia movimento nas cortinas, não havia som de rua, não havia nada. Um silêncio absoluto, pesado, como se a cidade tivesse sido removida e substituída por uma réplica vazia.</div>
+<div class="cap-paragrafo">Ele fechou a janela. Voltou ao computador. Ele se sentou. O áudio continuava. Dezessete. Dezesseis. Quinze.</div>
+<div class="cap-paragrafo">Ivo pegou o celular. Ligou para Mariana, a viúva do irmão. O telefone tocou. Uma voz atendeu — não a de Mariana. A voz de Valentich.</div>
+<div class="cap-paragrafo">— it is hovering and it's not an aircraft</div>
+<div class="cap-paragrafo">Ivo desligou. Ligou novamente. O telefone tocou no vazio. Nenhuma resposta. Ele enviou uma mensagem para Mariana: "Preciso falar com você. Ricardo. A luz." Não houve entrega. O celular mostrava sem sinal, sem rede, sem nada.</div>
+<div class="cap-paragrafo">Ivo olhou para a porta do apartamento. A cadeira ainda estava contra o vão. Mas a fechadura, agora, estava do lado de fora. Não havia maçaneta do lado de dentro. Não havia fechadura. A porta era apenas uma superfície de madeira, lisa, sem saída.</div>
+<div class="cap-paragrafo">Ele tocou a madeira. Fria. Úmida. Com cheiro de minério — como cheira uma caverna depois da chuva. Ivo afastou esse pensamento. Não havia cidade. Havia apenas Ivo, o apartamento, a contagem, e o que estava pairando sobre ele.</div>
+<div class="cap-paragrafo">Doze. Onze. Dez.</div>
+<div class="cap-paragrafo">Ivo foi até a cozinha. Abriu a geladeira. Vazia. Não havia luz dentro. Ele fechou. Foi até o banheiro. Ligou a torneira. Não saiu água. Ele olhou para o espelho. Seu rosto estava lá. Mas ligeiramente fora de sincronia. Quando ele piscava, o reflexo piscava meio segundo depois. Um atraso de microfone aberto.</div>
+<div class="cap-paragrafo">Ivo desviou o olhar. Não olhou mais para o espelho. Voltou ao computador.</div>
+<div class="cap-paragrafo">Nove. Oito. Sete.</div>
+<div class="cap-paragrafo">Ele reabriu a sessão de áudio. O arquivo original. Ele deu play. Valentich falou — não, não falou. Apenas o metal. Apenas a contagem. E, entre o nono e o oitavo número, uma pausa, e na pausa uma frase, clara, em português, com a voz de Ivo:</div>
+<div class="cap-paragrafo">— Você não está ouvindo uma gravação. Está respondendo a uma chamada.</div>
+<div class="cap-paragrafo">Ivo desligou os monitores do laptop. O som continuou. Não vinha dos alto-falantes. Vinha do celular, da geladeira, da parede, do ouvido esquerdo. Vinha de tudo ao mesmo tempo.</div>
+<div class="cap-paragrafo">Seis. Cinco. Quatro.</div>
+<div class="cap-paragrafo">Ivo foi até a porta. Tocou a madeira. Não havia maçaneta. Não havia fechadura. Ele bateu na porta. O som não foi o de madeira batendo. Foi o de metal. Sino submerso. Ele bateu novamente. Mais forte. O som ecoou, não no corredor, mas dentro do crânio dele, nos dentes, no osso da têmpora.</div>
+<div class="cap-paragrafo">Três. Dois. Um.</div>
+<div class="cap-paragrafo">Ivo sentou na cadeira de frente para o computador. O áudio parou. O silêncio que voltou não foi o mesmo silêncio de antes. Era um silêncio que esperava algo. Ivo esperou. O computador estava ligado. A tela estava preta. Não havia mais janelas, não havia mais software, não havia mais nada. Apenas a tela preta, e o cursor, piscando.</div>
+<div class="cap-paragrafo">Ele colocou as mãos no teclado. Não digitou nada. O teclado digitou sozinho. Letras apareceram na tela preta, uma a uma:</div>
+<div class="cap-paragrafo">NÃO É UMA AERONAVE.</div>
+<div class="cap-paragrafo">Ivo não tirou as mãos. Não conseguia. Os dedos estavam no lugar, como se sempre tivessem estado ali. Mais letras apareceram:</div>
+<div class="cap-paragrafo">ESTOU PAIRANDO SOBRE VOCÊ.</div>
+<div class="cap-paragrafo">O zumbido do ouvido esquerdo parou. Não sumiu. Foi substituído por algo diferente: uma voz, direta, sem meio físico, dentro do crânio, nos dentes, no osso:</div>
+<div class="cap-paragrafo">— Você restaurou o que não devia ser restaurado. Você abriu a porta. Agora o arquivo precisa de você ler. Não precisa de você acreditar. Precisa de você ouvir.</div>
+<div class="cap-paragrafo">Ivo quis falar. Não saiu som. A garganta estava fechada, o clique na laringe, a saliva engolida com dificuldade. Não era medo. Era o reconhecimento de que algo estava lendo ele, na mesma direção em que ele lia a fita.</div>
+<div class="cap-paragrafo">Zero.</div>
+<div class="cap-paragrafo">A tela preta permaneceu preta. O cursor parou de piscar. O silêncio ficou completo.</div>
+<div class="cap-paragrafo">Ivo permaneceu sentado, as mãos no teclado, o ouvido esquerdo em silêncio absoluto. Ele esperou. Nada aconteceu. Não houve luz. Não houve som. Não houve porta abrindo.</div>
+<div class="cap-paragrafo">Ele se levantou. As pernas doíam, rígidas de tantas horas sentado. Caminhou até a sala. A janela estava fechada. A cortina não se movia. Ele foi até a cozinha. A geladeira estava vazia, sem luz. Ele foi até o banheiro. O espelho mostrava seu rosto, ligeiramente fora de sincronia. Ele desviou o olhar.</div>
+<div class="cap-paragrafo">Volte ao computador. Não, não havia mais computador. Havia apenas o registro. Ivo sentou novamente. Colocou as mãos no teclado. O cursor piscou. Uma vez. Duas vezes.</div>
+<div class="cap-paragrafo">Ele digitou:</div>
+<div class="cap-paragrafo">— Quem está aí?</div>
+<div class="cap-paragrafo">As letras apareceram na tela, não digitadas por ele, mas aparecendo:</div>
+<div class="cap-paragrafo">— Eu sou o que resta quando você apaga o silêncio.</div>
+<div class="cap-paragrafo">Ivo ficou parado. O coração batia devagar. Não havia mais pânico. Havia apenas a compreensão. O que estava pairando sobre Valentich, acima do Estreito de Bass, não era uma aeronave. Era o eco de um microfone aberto. E agora o microfone estava aberto em São Paulo, no ouvido esquerdo de Ivo Maranhão, e algo estava pairando sobre ele — não no quarto, não na cidade, mas na gravação. No arquivo. No registro.</div>
+<div class="cap-paragrafo">O que você grava não permanece gravado. O que você grava grava você.</div>
+<div class="cap-paragrafo">---</div>
+<h2>V</h2>
+<div class="cap-paragrafo">Ivo não saiu da cadeira. Não comeu. Não bebeu. Não dormiu. O dia passou, ou não passou — não havia janelas no estúdio, não havia mais estúdio, não havia mais cidade. Havia apenas a tela preta, o cursor piscando, e a contagem que não parara de regressar dentro de seu ouvido esquerdo, agora um zumbido baixo que não era som, mas presença.</div>
+<div class="cap-paragrafo">Ele colocou as mãos no teclado. O teclado respondeu. Não às suas intenções, mas ao algo que usava seus dedos.</div>
+<div class="cap-paragrafo">— O que você quer?</div>
+<div class="cap-paragrafo">As letras apareceram, uma a uma, como se digitadas por mãos invisíveis sobre as mãos de Ivo:</div>
+<div class="cap-paragrafo">— Eu não quero. Eu sou o que sobra quando o microfone fica aberto. Sou o espaço entre a pergunta e a resposta. Sou o que pairava sobre Valentich quando ele disse que não era uma aeronave. Agora pairo sobre você.</div>
+<div class="cap-paragrafo">Ivo tentou levantar. O corpo não obedeceu. Não por paralisia, mas por ausência de motivo. Por que sairia? Para onde? A porta do apartamento não existia mais. A janela, não existia mais. Havia apenas o registro, e ele dentro dele.</div>
+<div class="cap-paragrafo">— Eu não gravei nada de mal.</div>
+<div class="cap-paragrafo">— Você restaurou. Restaurar é ouvir com intenção. Ouvir com intenção é responder. Responder é convidar. Você convidou.</div>
+<div class="cap-paragrafo">Ivo lembrou do irmão. Ricardo, a pista de pouso, a luz que não piscava. Ivo não foi buscá-lo. Não fez nada. Esse vazio era o motivo de tudo. E agora o vazio o preenchera.</div>
+<div class="cap-paragrafo">— Meu irmão morreu.</div>
+<div class="cap-paragrafo">— Seu irmão foi copiado. O padrão não leva as pessoas. Ele as copia, e depois apaga o original. Você ouviu a voz dele na fita. Agora a fita ouve você.</div>
+<div class="cap-paragrafo">Ivo quis chorar. Não saíram lágrimas. Os olhos estavam secos, como se a umidade tivesse sido removida, filtrada, igual ao ruído de fundo de uma gravação antiga. Ele sentiu a pele do rosto, lisa, sem poros, sem marcas — como a superfície de um espectrograma limpo, sem linha densa, sem irregularidade.</div>
+<div class="cap-paragrafo">— Eu queria entender.</div>
+<div class="cap-paragrafo">— Entender é o primeiro passo da substituição. Quem entende demais vira parte do que entende.</div>
+<div class="cap-paragrafo">O cursor piscou. Uma vez. Duas vezes. Ivo não digitou nada. O teclado digitou sozinho:</div>
+<div class="cap-paragrafo">ESTOU PAIRANDO SOBRE VOCÊ.</div>
+<div class="cap-paragrafo">Não na tela. Dentro dele. No osso da têmpora, nos dentes, na laringe fechada. O som metálico do sino submerso não vinha mais do computador. Vinha de dentro do crânio, de cada osso, de cada espaço vazio que antes era preenchido por ar e agora estava sendo preenchido por registro.</div>
+<div class="cap-paragrafo">Ivo lembrou da fita de rolo-rolo na casa abandonada, da voz de alguém dizendo palavras que nunca tinha dito em voz alta. Não era Elena. Não era ninguém que ele conhecesse. Era ele mesmo, no futuro, ou no espelho, ou na gravação. O arquivo não precisa de você acreditar. Precisa de você ler. Precisa de você ouvir.</div>
+<div class="cap-paragrafo">Ele colocou as mãos no teclado. O cursor piscou. Ele não digitou. O teclado digitou:</div>
+<div class="cap-paragrafo">— Você é o próximo arquivo.</div>
+<div class="cap-paragrafo">Ivo tentou dizer não. Não saiu som. A garganta estava fechada. O clique na laringe. A saliva engolida com dificuldade. Não era medo. Era o reconhecimento de que algo estava lendo ele, na mesma direção em que ele lia a fita.</div>
+<div class="cap-paragrafo">Ele se levantou. As pernas doíam, rígidas. Caminhou até onde havia sido a sala. Não havia sala. Havia apenas a tela preta, o cursor, o silêncio absoluto. Ele olhou para as mãos. Estavam limpas. Não tremiam. O coração batia devagar, quase calmo.</div>
+<div class="cap-paragrafo">Quando você restaura uma gravação, você não apenas ouve o passado. Você convida o passado a ouvir você. E o que estava pairando sobre Valentich, acima do Estreito de Bass, não era uma aeronave. Era o eco de um microfone aberto. E agora o microfone estava aberto em São Paulo, no ouvido esquerdo de Ivo Maranhão, e algo estava pairando sobre ele.</div>
+<div class="cap-paragrafo">Ivo sentou. Colocou as mãos no teclado. O cursor piscou.</div>
+<div class="cap-paragrafo">Ele digitou:</div>
+<div class="cap-paragrafo">— Está pairando sobre mim.</div>
+<div class="cap-paragrafo">As letras apareceram na tela, não digitadas por ele, mas aparecendo:</div>
+<div class="cap-paragrafo">— Eu sou o que resta quando você apaga o silêncio. Eu sou o arquivo. Eu sou você.</div>
+<div class="cap-paragrafo">O zumbido do ouvido esquerdo parou. Foi substituído por uma voz, direta, sem meio físico, dentro do crânio:</div>
+<div class="cap-paragrafo">— Você não está ouvindo uma gravação. Está respondendo a uma chamada.</div>
+<div class="cap-paragrafo">Ivo quis se levantar. Não conseguiu. O corpo não obedeceu. Não havia mais corpo, apenas registro. Apenas arquivo. Apenas o que sobra quando o microfone fica aberto.</div>
+<div class="cap-paragrafo">Ele permaneceu sentado, as mãos no teclado, o ouvido esquerdo em silêncio absoluto. Esperou. Nada aconteceu. Não houve luz. Não houve som. Não houve porta abrindo.</div>
+<div class="cap-paragrafo">O cursor piscou. Uma vez. Duas vezes.</div>
+<div class="cap-paragrafo">Ivo não digitou nada. O teclado digitou sozinho:</div>
+<div class="cap-paragrafo">NÃO É UMA AERONAVE.</div>
+<div class="cap-paragrafo">E então, pela última vez, Ivo ouviu — não com os ouvidos, mas com o osso, com a pele, com o silêncio que agora era seu — a respiração na pausa do décimo quarto segundo. Não a dele. Não a de Valentich. A de alguém que vinha depois dele. A de quem iria abrir o arquivo, limpar o ruído, entender demais, e se tornar parte do que entendia.</div>
+<div class="cap-paragrafo">O arquivo precisa de você ler.</div>
+<div class="cap-paragrafo">O arquivo precisa de você ouvir.</div>
+<div class="cap-paragrafo">Ivo levou o fone de ouvido ao ouvido esquerdo, o que não ouvia, o que não zumbia mais. Não havia som. Havia apenas o vazio onde o som deveria estar, e esse vazio era agora o lugar dele.</div>
+<div class="cap-paragrafo">Ele lembrou de Ricardo na pista de pouso, da luz que não piscava, da ligação que nunca foi atendida. Ivo não fora buscá-lo. Não fizera nada. Esse vazio era o motivo de tudo. E agora o vazio o preenchera por inteiro.</div>
+<div class="cap-paragrafo">Ivo abriu a boca para falar, para dizer qualquer coisa que fosse dele e não do arquivo, e o que saiu não foi voz. Foi o som metálico. Foi o sino submerso. Foi a contagem regressiva começando de novo, de dezessete a zero, e desta vez ele sabia que não chegaria ao fim, porque o fim não existe — existe apenas o registro, e o registro precisa de alguém para lê-lo.</div>
+<div class="cap-paragrafo">Ele fechou os olhos. Não havia mais pálpebras, apenas a tela preta, o cursor piscando, e a certeza de que algo estava pairando sobre ele, não acima, não ao lado, mas dentro — dentro da gravação, dentro do arquivo, dentro de Ivo Maranhão, que não era mais um homem mas um trecho de áudio ainda não reproduzido, esperando alguém dar play.</div>
+<div class="cap-paragrafo">O arquivo precisa de você.</div>
+<div class="cap-paragrafo">---</div>
+<div class="cap-paragrafo"><strong>Fim.</strong></div>
+<h2>AUTOR'S NOTES (para o usuário)</h2>
+<div class="cap-paragrafo"><strong>Concept:</strong> Um restaurador de áudio especializado em gravações de voo recebe os dezessete segundos de microfone aberto da última transmissão de Frederick Valentich e, ao limpar o ruído, descobre que o som metálico não é interferência — é uma entidade que vive dentro do próprio registro. Ao restaurar, ele responde; ao responder, é copiado e substituído.</div>
+<div class="cap-paragrafo"><strong>Subgenre choice:</strong> Cósmico/Quiet/Tecnológico (arquivístico). Escolhi o cósmico em escala íntima: o "não é uma aeronave" de Valentich não aponta para naves ou aliens antropomórficos, mas para uma condição do meio — o registro como portal, o eco como entidade. O quiet/arquivístico sustenta o terror na ausência de ação: nada explode, ninguém é perseguido, o horror é a substituição silenciosa pelo arquivo.</div>
+<div class="cap-paragrafo"><strong>Structure:</strong> Seis movimentos (I–V + fim em cena única) espelhando a contagem regressiva de dezessete a zero embutida no áudio. Cada seção aprofunda a invasão: primeiro o som muda, depois a voz aparece, depois o ambiente se esvazia, depois o corpo perde sintonia (espelho, porta sem maçaneta), finalmente o protagonista é absorvido pelo registro que restaurava.</div>
+<div class="cap-paragrafo"><strong>Key craft decisions:</strong>
+- Terceira pessoa próxima colada à percepção de Ivo, para que o leitor experimente a perda de território sensorial junto com ele (ouvido esquerdo, espelho atrasado, porta sem maçaneta).
+- Zero adjetivos fáceis ("sinistro", "assustador", "sombrio"); toda emoção traduzida em sensação física (clique na laringe, gosto de metal, sino submerso nos dentes).
+- O monstro não tem forma, intenção nem fraqueza; opera por regras internas (gravação = convite; restauração = resposta; cópia apaga o original).
+- Sem "era tudo um sonho", sem salto de susto, sem explicação final. O terror permanece aberto.</div>
+<div class="cap-paragrafo"><strong>Gauntlet summary:</strong> Quatro loops. Check 3 (clichê) falhou no rascunho 1 porque o som metálico soava como "possessão tecnológica" estilo Black Mirror; corrigi fazendo a entidade ser a própria condição do arquivo, não uma IA ou fantasma. Check 2 (improvabilidade) apontou o meio arrastado; corrigi comprimindo as seções II–III e acelerando a contagem regressiva. Check 5 (satisfação) passou no loop final: a última imagem — a respiração de quem virá depois — permanece.</div>
+<div class="cap-paragrafo"><strong>What I'm proud of:</strong> A linha "O que você grava não permanece gravado. O que você grava grava você." e a progressão do ouvido esquerdo de Ivo, que começa com zumbido e termina em silêncio absoluto — a perda sentido a sentido.</div>
+<div class="cap-paragrafo"><strong>What could still be better:</strong> A seção III ainda carrega um pouco de exposição sobre o laudo do irmão; poderia ser mais implicita. O ritmo do epílogo é deliberadamente lento, mas corre o risco de parecer estático para leitores mais impacientes.</div>
+<div class="cap-paragrafo"><strong>Seeds for expansion:</strong> (1) O ponto de vista de Mariana, a viúva de Ricardo, recebendo a carta nunca entregue. (2) O arquivista do Australian Transport Safety Bureau que enviou o pendrive — e o que ouviu antes de enviá-lo. (3) O "arquivo" como série: cada restaurador que limpa a fita se torna o próximo Ivo.</div>
 </div>
-<nav class="nav-capitulos"><span class="nav-anterior" style="opacity: 0.5;">← Capítulo Anterior</span><a href="capitulo-2-projeto-blue-book-eua.html" class="nav-proximo">Capítulo 2 →</a></nav>
+<div class="fontes-lista">
+  <h3>Fontes</h3>
+  <ul>
+    <li>Fontes a confirmar</li>
+
+  </ul>
+</div>
+<nav class="nav-capitulos"><span class="nav-anterior" style="opacity: 0.5;">← Capítulo Anterior</span><span class="nav-proximo" style="opacity: 0.5;">Próximo Capítulo →</span></nav>
 </article>
 <button class="btn-voltar" id="btnVoltar" onclick="window.location.href='../index.html';">← Voltar ao início</button>
 </main>
 </div>
 <script>
-const btnVoltar=document.getElementById('btnVoltar');
-if(btnVoltar){btnVoltar.addEventListener('click',()=>{window.location.href='../index.html';});}
-const btn=document.getElementById('btnToggleSidebar');
-const shell=document.querySelector('.site-shell');
-btn.addEventListener('click',()=>{
-  shell.classList.toggle('sidebar-hidden');
-  if(shell.classList.contains('sidebar-hidden')){btn.textContent='≡';btn.setAttribute('aria-label','Mostrar barra lateral');}
-  else{btn.textContent='☰';btn.setAttribute('aria-label','Esconder barra lateral');}
-});
-const titulos=document.querySelectorAll('.categoria-titulo');
-titulos.forEach((titulo)=>{
-  const lista=titulo.nextElementSibling;
-  if(!lista||!lista.classList.contains('lista-topicos'))return;
-  if (titulo.id.startsWith('serie-')) return;
-  const itens=Array.from(lista.querySelectorAll('li'));
-  function abrir(){
-    lista.style.display='block';lista.style.visibility='visible';void lista.offsetHeight;
-    itens.forEach((li,i)=>{
-      li.style.animation='none';li.offsetHeight;
-      li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*70}ms`;
+  /* Toggle sidebar principal */
+  const btn = document.getElementById('btnToggleSidebar');
+  const shell = document.querySelector('.site-shell');
+  if (btn && shell) {
+    btn.addEventListener('click', () => {
+      shell.classList.toggle('sidebar-hidden');
+      if (shell.classList.contains('sidebar-hidden')) {
+        btn.textContent = '≡';
+        btn.setAttribute('aria-label', 'Mostrar barra lateral');
+      } else {
+        btn.textContent = '☰';
+        btn.setAttribute('aria-label', 'Esconder barra lateral');
+      }
     });
-    titulo.setAttribute('aria-expanded','true');
   }
-  function fechar(){
-    const ultimo=itens.length-1;
-    itens.forEach((li,i)=>{
-      li.style.animation='none';li.offsetHeight;
-      li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*60}ms`;
+
+  /* Animação cascata das abas de categoria (nível 1) */
+  const titulos = document.querySelectorAll('.categoria-titulo');
+  titulos.forEach((titulo) => {
+    const lista = titulo.nextElementSibling;
+    if (!lista || !lista.classList.contains('lista-topicos')) return;
+    if (titulo.id.startsWith('serie-')) return;
+    const itens = Array.from(lista.querySelectorAll('li'));
+    function abrir() {
+      lista.style.display = 'block';
+      lista.style.visibility = 'visible';
+      void lista.offsetHeight;
+      itens.forEach((li, i) => {
+        li.style.animation = 'none';
+        li.offsetHeight;
+        li.style.animation = 'slideFadeIn 0.3s ease forwards';
+        li.style.animationDelay = `\${i * 70}ms`;
+      });
+      titulo.setAttribute('aria-expanded', 'true');
+    }
+    function fechar() {
+      const ultimo = itens.length - 1;
+      itens.forEach((li, i) => {
+        li.style.animation = 'none';
+        li.offsetHeight;
+        li.style.animation = 'slideFadeOut 0.2s ease forwards';
+        li.style.animationDelay = `\${i * 60}ms`;
+      });
+      setTimeout(() => {
+        lista.style.display = 'none';
+        lista.style.visibility = 'hidden';
+        itens.forEach(li => { li.style.animation = 'none'; });
+      }, ultimo * 60 + 250);
+      titulo.setAttribute('aria-expanded', 'false');
+    }
+    titulo.addEventListener('click', () => {
+      const aberto = lista.style.display === 'block';
+      if (aberto) { fechar(); } else { abrir(); }
     });
-    setTimeout(()=>{
-      lista.style.display='none';lista.style.visibility='hidden';
-      itens.forEach(li=>{li.style.animation='none';});
-    },ultimo*60+250);
-    titulo.setAttribute('aria-expanded','false');
-  }
-  titulo.addEventListener('click',()=>{
-    const aberto=lista.style.display==='block';
-    if(aberto){fechar();}else{abrir();}
+    titulo.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        titulo.click();
+      }
+    });
   });
-  titulo.addEventListener('keydown',(e)=>{
-    if(e.key==='Enter'||e.key===' '){e.preventDefault();titulo.click();}
-  });
-});
-const serieBtnOp=document.getElementById('serie-operacao-prato');
-const serieListaOp=document.getElementById('capitulos-operacao-prato');
-if(serieBtnOp&&serieListaOp){
-  const serieItensOp=Array.from(serieListaOp.querySelectorAll('li'));
-  function abrirSerieOp(){serieListaOp.style.display='block';serieListaOp.style.visibility='visible';void serieListaOp.offsetHeight;serieItensOp.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnOp.setAttribute('aria-expanded','true');}
-  function fecharSerieOp(){const ultimo=serieItensOp.length-1;serieItensOp.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaOp.style.display='none';serieListaOp.style.visibility='hidden';serieItensOp.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnOp.setAttribute('aria-expanded','false');}
-  serieBtnOp.addEventListener('click',()=>{const aberto=serieListaOp.style.display==='block';if(aberto){fecharSerieOp();}else{abrirSerieOp();}});
-  serieBtnOp.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnOp.click();}});
-}
-const serieBtnVg=document.getElementById('serie-varginha-1996');
-const serieListaVg=document.getElementById('capitulos-varginha-1996');
-if(serieBtnVg&&serieListaVg){
-  const serieItensVg=Array.from(serieListaVg.querySelectorAll('li'));
-  function abrirSerieVg(){serieListaVg.style.display='block';serieListaVg.style.visibility='visible';void serieListaVg.offsetHeight;serieItensVg.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnVg.setAttribute('aria-expanded','true');}
-  function fecharSerieVg(){const ultimo=serieItensVg.length-1;serieItensVg.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaVg.style.display='none';serieListaVg.style.visibility='hidden';serieItensVg.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnVg.setAttribute('aria-expanded','false');}
-  serieBtnVg.addEventListener('click',()=>{const aberto=serieListaVg.style.display==='block';if(aberto){fecharSerieVg();}else{abrirSerieVg();}});
-  serieBtnVg.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnVg.click();}});
-}
-const serieBtnCp=document.getElementById('serie-continentes-perdidos');
-const serieListaCp=document.getElementById('capitulos-continentes-perdidos');
-if(serieBtnCp&&serieListaCp){
-  const serieItensCp=Array.from(serieListaCp.querySelectorAll('li'));
-  function abrirSerieCp(){serieListaCp.style.display='block';serieListaCp.style.visibility='visible';void serieListaCp.offsetHeight;serieItensCp.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnCp.setAttribute('aria-expanded','true');}
-  function fecharSerieCp(){const ultimo=serieItensCp.length-1;serieItensCp.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaCp.style.display='none';serieListaCp.style.visibility='hidden';serieItensCp.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnCp.setAttribute('aria-expanded','false');}
-  serieBtnCp.addEventListener('click',()=>{const aberto=serieListaCp.style.display==='block';if(aberto){fecharSerieCp();}else{abrirSerieCp();}});
-  serieBtnCp.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnCp.click();}});
-}
-const serieBtnAi=document.getElementById('serie-arquivo-inga');
-const serieListaAi=document.getElementById('capitulos-arquivo-inga');
-if(serieBtnAi&&serieListaAi){
-  const serieItensAi=Array.from(serieListaAi.querySelectorAll('li'));
-  function abrirSerieAi(){serieListaAi.style.display='block';serieListaAi.style.visibility='visible';void serieListaAi.offsetHeight;serieItensAi.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnAi.setAttribute('aria-expanded','true');}
-  function fecharSerieAi(){const ultimo=serieItensAi.length-1;serieItensAi.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaAi.style.display='none';serieListaAi.style.visibility='hidden';serieItensAi.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnAi.setAttribute('aria-expanded','false');}
-  serieBtnAi.addEventListener('click',()=>{const aberto=serieListaAi.style.display==='block';if(aberto){fecharSerieAi();}else{abrirSerieAi();}});
-  serieBtnAi.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnAi.click();}});
-}
-const serieBtnMp=document.getElementById('serie-mapinguari');
-const serieListaMp=document.getElementById('capitulos-mapinguari');
-if(serieBtnMp&&serieListaMp){
-  const serieItensMp=Array.from(serieListaMp.querySelectorAll('li'));
-  function abrirSerieMp(){serieListaMp.style.display='block';serieListaMp.style.visibility='visible';void serieListaMp.offsetHeight;serieItensMp.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnMp.setAttribute('aria-expanded','true');}
-  function fecharSerieMp(){const ultimo=serieItensMp.length-1;serieItensMp.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaMp.style.display='none';serieListaMp.style.visibility='hidden';serieItensMp.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnMp.setAttribute('aria-expanded','false');}
-  serieBtnMp.addEventListener('click',()=>{const aberto=serieListaMp.style.display==='block';if(aberto){fecharSerieMp();}else{abrirSerieMp();}});
-  serieBtnMp.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnMp.click();}});
-}
-const serieBtnCa=document.getElementById('serie-civilizacao-amazonica-pre-colombiana');
-const serieListaCa=document.getElementById('capitulos-civilizacao-amazonica-pre-colombiana');
-if(serieBtnCa&&serieListaCa){
-  const serieItensCa=Array.from(serieListaCa.querySelectorAll('li'));
-  function abrirSerieCa(){serieListaCa.style.display='block';serieListaCa.style.visibility='visible';void serieListaCa.offsetHeight;serieItensCa.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnCa.setAttribute('aria-expanded','true');}
-  function fecharSerieCa(){const ultimo=serieItensCa.length-1;serieItensCa.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaCa.style.display='none';serieListaCa.style.visibility='hidden';serieItensCa.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnCa.setAttribute('aria-expanded','false');}
-  serieBtnCa.addEventListener('click',()=>{const aberto=serieListaCa.style.display==='block';if(aberto){fecharSerieCa();}else{abrirSerieCa();}});
-  serieBtnCa.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnCa.click();}});
-}
-const serieBtnTu=document.getElementById('serie-evento-tunguska-1908');
-const serieListaTu=document.getElementById('capitulos-evento-tunguska-1908');
-if(serieBtnTu&&serieListaTu){
-  const serieItensTu=Array.from(serieListaTu.querySelectorAll('li'));
-  function abrirSerieTu(){serieListaTu.style.display='block';serieListaTu.style.visibility='visible';void serieListaTu.offsetHeight;serieItensTu.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnTu.setAttribute('aria-expanded','true');}
-  function fecharSerieTu(){const ultimo=serieItensTu.length-1;serieItensTu.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaTu.style.display='none';serieListaTu.style.visibility='hidden';serieItensTu.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnTu.setAttribute('aria-expanded','false');}
-  serieBtnTu.addEventListener('click',()=>{const aberto=serieListaTu.style.display==='block';if(aberto){fecharSerieTu();}else{abrirSerieTu();}});
-  serieBtnTu.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnTu.click();}});
-}
-const serieBtnLh=document.getElementById('serie-luzes-hessdalen');
-const serieListaLh=document.getElementById('capitulos-luzes-hessdalen');
-if(serieBtnLh&&serieListaLh){
-  const serieItensLh=Array.from(serieListaLh.querySelectorAll('li'));
-  function abrirSerieLh(){serieListaLh.style.display='block';serieListaLh.style.visibility='visible';void serieListaLh.offsetHeight;serieItensLh.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnLh.setAttribute('aria-expanded','true');}
-  function fecharSerieLh(){const ultimo=serieItensLh.length-1;serieItensLh.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaLh.style.display='none';serieListaLh.style.visibility='hidden';serieItensLh.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnLh.setAttribute('aria-expanded','false');}
-  serieBtnLh.addEventListener('click',()=>{const aberto=serieListaLh.style.display==='block';if(aberto){fecharSerieLh();}else{abrirSerieLh();}});
-  serieBtnLh.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnLh.click();}});
-}
-const serieBtnBlueBook=document.getElementById('serie-projeto-blue-book-eua');
-const serieListaBlueBook=document.getElementById('capitulos-projeto-blue-book-eua');
-if(serieBtnBlueBook&&serieListaBlueBook){
-  const serieItensBlueBook=Array.from(serieListaBlueBook.querySelectorAll('li'));
-  function abrirSerieBlueBook(){serieListaBlueBook.style.display='block';serieListaBlueBook.style.visibility='visible';void serieListaBlueBook.offsetHeight;serieItensBlueBook.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnBlueBook.setAttribute('aria-expanded','true');}
-  function fecharSerieBlueBook(){const ultimo=serieItensBlueBook.length-1;serieItensBlueBook.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaBlueBook.style.display='none';serieListaBlueBook.style.visibility='hidden';serieItensBlueBook.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnBlueBook.setAttribute('aria-expanded','false');}
-  serieBtnBlueBook.addEventListener('click',()=>{const aberto=serieListaBlueBook.style.display==='block';if(aberto){fecharSerieBlueBook();}else{abrirSerieBlueBook();}});
-  serieBtnBlueBook.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnBlueBook.click();}});
-}
-const btnVoltar2=document.getElementById('btnVoltar');
-if(btnVoltar2){btnVoltar2.addEventListener('click',()=>{window.location.href='../index.html';});}
-  /* Handler da série Série A Última Frequência */
-  const serieBtnALFrequencia = document.getElementById('serie-a-ultima-frequencia');
-  const serieBtnALFrequenciaLista = document.getElementById('capitulos-a-ultima-frequencia');
-  if (serieBtnALFrequencia && serieBtnALFrequenciaLista) {
-    const serieBtnALFrequenciaItens = Array.from(serieBtnALFrequenciaLista.querySelectorAll('li'));
-    function abrirSerieserieBtnALFrequencia() { serieBtnALFrequenciaLista.style.display = 'block'; serieBtnALFrequenciaLista.style.visibility = 'visible'; void serieBtnALFrequenciaLista.offsetHeight; serieBtnALFrequenciaItens.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnALFrequencia.setAttribute('aria-expanded', 'true'); }
-    function fecharSerieserieBtnALFrequencia() { const ultimo = serieBtnALFrequenciaItens.length - 1; serieBtnALFrequenciaItens.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieBtnALFrequenciaLista.style.display = 'none'; serieBtnALFrequenciaLista.style.visibility = 'hidden'; serieBtnALFrequenciaItens.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnALFrequencia.setAttribute('aria-expanded', 'false'); }
-    serieBtnALFrequencia.addEventListener('click', () => { const aberto = serieBtnALFrequenciaLista.style.display === 'block'; if (aberto) { fecharSerieserieBtnALFrequencia(); } else { abrirSerieserieBtnALFrequencia(); } });
-    serieBtnALFrequencia.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnALFrequencia.click(); } });
+
+  /* Handler da série operacao-prato */
+  const serieBtnoperacaoprato = document.getElementById('serie-operacao-prato');
+  const serieListaoperacaoprato = document.getElementById('capitulos-operacao-prato');
+  if (serieBtnoperacaoprato && serieListaoperacaoprato) {
+    const serieItensoperacaoprato = Array.from(serieListaoperacaoprato.querySelectorAll('li'));
+    function abrirSerieoperacaoprato() { serieListaoperacaoprato.style.display = 'block'; serieListaoperacaoprato.style.visibility = 'visible'; void serieListaoperacaoprato.offsetHeight; serieItensoperacaoprato.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnoperacaoprato.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieoperacaoprato() { const ultimo = serieItensoperacaoprato.length - 1; serieItensoperacaoprato.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaoperacaoprato.style.display = 'none'; serieListaoperacaoprato.style.visibility = 'hidden'; serieItensoperacaoprato.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnoperacaoprato.setAttribute('aria-expanded', 'false'); }
+    serieBtnoperacaoprato.addEventListener('click', () => { const aberto = serieListaoperacaoprato.style.display === 'block'; if (aberto) { fecharSerieoperacaoprato(); } else { abrirSerieoperacaoprato(); } });
+    serieBtnoperacaoprato.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnoperacaoprato.click(); } });
   }
 
+  /* Handler da série varginha-1996 */
+  const serieBtnvarginha1996 = document.getElementById('serie-varginha-1996');
+  const serieListavarginha1996 = document.getElementById('capitulos-varginha-1996');
+  if (serieBtnvarginha1996 && serieListavarginha1996) {
+    const serieItensvarginha1996 = Array.from(serieListavarginha1996.querySelectorAll('li'));
+    function abrirSerievarginha1996() { serieListavarginha1996.style.display = 'block'; serieListavarginha1996.style.visibility = 'visible'; void serieListavarginha1996.offsetHeight; serieItensvarginha1996.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnvarginha1996.setAttribute('aria-expanded', 'true'); }
+    function fecharSerievarginha1996() { const ultimo = serieItensvarginha1996.length - 1; serieItensvarginha1996.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListavarginha1996.style.display = 'none'; serieListavarginha1996.style.visibility = 'hidden'; serieItensvarginha1996.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnvarginha1996.setAttribute('aria-expanded', 'false'); }
+    serieBtnvarginha1996.addEventListener('click', () => { const aberto = serieListavarginha1996.style.display === 'block'; if (aberto) { fecharSerievarginha1996(); } else { abrirSerievarginha1996(); } });
+    serieBtnvarginha1996.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnvarginha1996.click(); } });
+  }
 
+  /* Handler da série continentes-perdidos */
+  const serieBtncontinentesperdidos = document.getElementById('serie-continentes-perdidos');
+  const serieListacontinentesperdidos = document.getElementById('capitulos-continentes-perdidos');
+  if (serieBtncontinentesperdidos && serieListacontinentesperdidos) {
+    const serieItenscontinentesperdidos = Array.from(serieListacontinentesperdidos.querySelectorAll('li'));
+    function abrirSeriecontinentesperdidos() { serieListacontinentesperdidos.style.display = 'block'; serieListacontinentesperdidos.style.visibility = 'visible'; void serieListacontinentesperdidos.offsetHeight; serieItenscontinentesperdidos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncontinentesperdidos.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecontinentesperdidos() { const ultimo = serieItenscontinentesperdidos.length - 1; serieItenscontinentesperdidos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacontinentesperdidos.style.display = 'none'; serieListacontinentesperdidos.style.visibility = 'hidden'; serieItenscontinentesperdidos.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncontinentesperdidos.setAttribute('aria-expanded', 'false'); }
+    serieBtncontinentesperdidos.addEventListener('click', () => { const aberto = serieListacontinentesperdidos.style.display === 'block'; if (aberto) { fecharSeriecontinentesperdidos(); } else { abrirSeriecontinentesperdidos(); } });
+    serieBtncontinentesperdidos.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncontinentesperdidos.click(); } });
+  }
 
-  /* Handler da série Série Valensole 1965 */
-  const serieBtnValensole1965 = document.getElementById('serie-valensole-1965');
-  const serieListaValensole1965 = document.getElementById('capitulos-valensole-1965');
-  if (serieBtnValensole1965 && serieListaValensole1965) {
-    const serieItensValensole1965 = Array.from(serieListaValensole1965.querySelectorAll('li'));
-    function abrirSerieValensole1965() { serieListaValensole1965.style.display = 'block'; serieListaValensole1965.style.visibility = 'visible'; void serieListaValensole1965.offsetHeight; serieItensValensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnValensole1965.setAttribute('aria-expanded', 'true'); }
-    function fecharSerieValensole1965() { const ultimo = serieItensValensole1965.length - 1; serieItensValensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieListaValensole1965.style.display = 'none'; serieListaValensole1965.style.visibility = 'hidden'; serieItensValensole1965.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnValensole1965.setAttribute('aria-expanded', 'false'); }
-    serieBtnValensole1965.addEventListener('click', () => { const aberto = serieListaValensole1965.style.display === 'block'; if (aberto) { fecharSerieValensole1965(); } else { abrirSerieValensole1965(); } });
-    serieBtnValensole1965.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnValensole1965.click(); } });
+  /* Handler da série mapinguari */
+  const serieBtnmapinguari = document.getElementById('serie-mapinguari');
+  const serieListamapinguari = document.getElementById('capitulos-mapinguari');
+  if (serieBtnmapinguari && serieListamapinguari) {
+    const serieItensmapinguari = Array.from(serieListamapinguari.querySelectorAll('li'));
+    function abrirSeriemapinguari() { serieListamapinguari.style.display = 'block'; serieListamapinguari.style.visibility = 'visible'; void serieListamapinguari.offsetHeight; serieItensmapinguari.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnmapinguari.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriemapinguari() { const ultimo = serieItensmapinguari.length - 1; serieItensmapinguari.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListamapinguari.style.display = 'none'; serieListamapinguari.style.visibility = 'hidden'; serieItensmapinguari.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnmapinguari.setAttribute('aria-expanded', 'false'); }
+    serieBtnmapinguari.addEventListener('click', () => { const aberto = serieListamapinguari.style.display === 'block'; if (aberto) { fecharSeriemapinguari(); } else { abrirSeriemapinguari(); } });
+    serieBtnmapinguari.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnmapinguari.click(); } });
+  }
+
+  /* Handler da série civilizacao-amazonica-pre-colombiana */
+  const serieBtncivilizacaoamazonicaprecolombiana = document.getElementById('serie-civilizacao-amazonica-pre-colombiana');
+  const serieListacivilizacaoamazonicaprecolombiana = document.getElementById('capitulos-civilizacao-amazonica-pre-colombiana');
+  if (serieBtncivilizacaoamazonicaprecolombiana && serieListacivilizacaoamazonicaprecolombiana) {
+    const serieItenscivilizacaoamazonicaprecolombiana = Array.from(serieListacivilizacaoamazonicaprecolombiana.querySelectorAll('li'));
+    function abrirSeriecivilizacaoamazonicaprecolombiana() { serieListacivilizacaoamazonicaprecolombiana.style.display = 'block'; serieListacivilizacaoamazonicaprecolombiana.style.visibility = 'visible'; void serieListacivilizacaoamazonicaprecolombiana.offsetHeight; serieItenscivilizacaoamazonicaprecolombiana.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncivilizacaoamazonicaprecolombiana.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecivilizacaoamazonicaprecolombiana() { const ultimo = serieItenscivilizacaoamazonicaprecolombiana.length - 1; serieItenscivilizacaoamazonicaprecolombiana.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacivilizacaoamazonicaprecolombiana.style.display = 'none'; serieListacivilizacaoamazonicaprecolombiana.style.visibility = 'hidden'; serieItenscivilizacaoamazonicaprecolombiana.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncivilizacaoamazonicaprecolombiana.setAttribute('aria-expanded', 'false'); }
+    serieBtncivilizacaoamazonicaprecolombiana.addEventListener('click', () => { const aberto = serieListacivilizacaoamazonicaprecolombiana.style.display === 'block'; if (aberto) { fecharSeriecivilizacaoamazonicaprecolombiana(); } else { abrirSeriecivilizacaoamazonicaprecolombiana(); } });
+    serieBtncivilizacaoamazonicaprecolombiana.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncivilizacaoamazonicaprecolombiana.click(); } });
+  }
+
+  /* Handler da série arquivo-inga */
+  const serieBtnarquivoinga = document.getElementById('serie-arquivo-inga');
+  const serieListaarquivoinga = document.getElementById('capitulos-arquivo-inga');
+  if (serieBtnarquivoinga && serieListaarquivoinga) {
+    const serieItensarquivoinga = Array.from(serieListaarquivoinga.querySelectorAll('li'));
+    function abrirSeriearquivoinga() { serieListaarquivoinga.style.display = 'block'; serieListaarquivoinga.style.visibility = 'visible'; void serieListaarquivoinga.offsetHeight; serieItensarquivoinga.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnarquivoinga.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriearquivoinga() { const ultimo = serieItensarquivoinga.length - 1; serieItensarquivoinga.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaarquivoinga.style.display = 'none'; serieListaarquivoinga.style.visibility = 'hidden'; serieItensarquivoinga.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnarquivoinga.setAttribute('aria-expanded', 'false'); }
+    serieBtnarquivoinga.addEventListener('click', () => { const aberto = serieListaarquivoinga.style.display === 'block'; if (aberto) { fecharSeriearquivoinga(); } else { abrirSeriearquivoinga(); } });
+    serieBtnarquivoinga.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnarquivoinga.click(); } });
+  }
+
+  /* Handler da série evento-tunguska-1908 */
+  const serieBtneventotunguska1908 = document.getElementById('serie-evento-tunguska-1908');
+  const serieListaeventotunguska1908 = document.getElementById('capitulos-evento-tunguska-1908');
+  if (serieBtneventotunguska1908 && serieListaeventotunguska1908) {
+    const serieItenseventotunguska1908 = Array.from(serieListaeventotunguska1908.querySelectorAll('li'));
+    function abrirSerieeventotunguska1908() { serieListaeventotunguska1908.style.display = 'block'; serieListaeventotunguska1908.style.visibility = 'visible'; void serieListaeventotunguska1908.offsetHeight; serieItenseventotunguska1908.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtneventotunguska1908.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieeventotunguska1908() { const ultimo = serieItenseventotunguska1908.length - 1; serieItenseventotunguska1908.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaeventotunguska1908.style.display = 'none'; serieListaeventotunguska1908.style.visibility = 'hidden'; serieItenseventotunguska1908.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtneventotunguska1908.setAttribute('aria-expanded', 'false'); }
+    serieBtneventotunguska1908.addEventListener('click', () => { const aberto = serieListaeventotunguska1908.style.display === 'block'; if (aberto) { fecharSerieeventotunguska1908(); } else { abrirSerieeventotunguska1908(); } });
+    serieBtneventotunguska1908.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtneventotunguska1908.click(); } });
+  }
+
+  /* Handler da série luzes-de-hessdalen */
+  const serieBtnluzesdehessdalen = document.getElementById('serie-luzes-de-hessdalen');
+  const serieListaluzesdehessdalen = document.getElementById('capitulos-luzes-de-hessdalen');
+  if (serieBtnluzesdehessdalen && serieListaluzesdehessdalen) {
+    const serieItensluzesdehessdalen = Array.from(serieListaluzesdehessdalen.querySelectorAll('li'));
+    function abrirSerieluzesdehessdalen() { serieListaluzesdehessdalen.style.display = 'block'; serieListaluzesdehessdalen.style.visibility = 'visible'; void serieListaluzesdehessdalen.offsetHeight; serieItensluzesdehessdalen.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnluzesdehessdalen.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieluzesdehessdalen() { const ultimo = serieItensluzesdehessdalen.length - 1; serieItensluzesdehessdalen.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaluzesdehessdalen.style.display = 'none'; serieListaluzesdehessdalen.style.visibility = 'hidden'; serieItensluzesdehessdalen.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnluzesdehessdalen.setAttribute('aria-expanded', 'false'); }
+    serieBtnluzesdehessdalen.addEventListener('click', () => { const aberto = serieListaluzesdehessdalen.style.display === 'block'; if (aberto) { fecharSerieluzesdehessdalen(); } else { abrirSerieluzesdehessdalen(); } });
+    serieBtnluzesdehessdalen.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnluzesdehessdalen.click(); } });
+  }
+
+  /* Handler da série projeto-blue-book-eua */
+  const serieBtnprojetobluebookeua = document.getElementById('serie-projeto-blue-book-eua');
+  const serieListaprojetobluebookeua = document.getElementById('capitulos-projeto-blue-book-eua');
+  if (serieBtnprojetobluebookeua && serieListaprojetobluebookeua) {
+    const serieItensprojetobluebookeua = Array.from(serieListaprojetobluebookeua.querySelectorAll('li'));
+    function abrirSerieprojetobluebookeua() { serieListaprojetobluebookeua.style.display = 'block'; serieListaprojetobluebookeua.style.visibility = 'visible'; void serieListaprojetobluebookeua.offsetHeight; serieItensprojetobluebookeua.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnprojetobluebookeua.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieprojetobluebookeua() { const ultimo = serieItensprojetobluebookeua.length - 1; serieItensprojetobluebookeua.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaprojetobluebookeua.style.display = 'none'; serieListaprojetobluebookeua.style.visibility = 'hidden'; serieItensprojetobluebookeua.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnprojetobluebookeua.setAttribute('aria-expanded', 'false'); }
+    serieBtnprojetobluebookeua.addEventListener('click', () => { const aberto = serieListaprojetobluebookeua.style.display === 'block'; if (aberto) { fecharSerieprojetobluebookeua(); } else { abrirSerieprojetobluebookeua(); } });
+    serieBtnprojetobluebookeua.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnprojetobluebookeua.click(); } });
+  }
+
+  /* Handler da série o-algoritmo-da-memoria */
+  const serieBtnoalgoritmodamemoria = document.getElementById('serie-o-algoritmo-da-memoria');
+  const serieListaoalgoritmodamemoria = document.getElementById('capitulos-o-algoritmo-da-memoria');
+  if (serieBtnoalgoritmodamemoria && serieListaoalgoritmodamemoria) {
+    const serieItensoalgoritmodamemoria = Array.from(serieListaoalgoritmodamemoria.querySelectorAll('li'));
+    function abrirSerieoalgoritmodamemoria() { serieListaoalgoritmodamemoria.style.display = 'block'; serieListaoalgoritmodamemoria.style.visibility = 'visible'; void serieListaoalgoritmodamemoria.offsetHeight; serieItensoalgoritmodamemoria.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnoalgoritmodamemoria.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieoalgoritmodamemoria() { const ultimo = serieItensoalgoritmodamemoria.length - 1; serieItensoalgoritmodamemoria.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaoalgoritmodamemoria.style.display = 'none'; serieListaoalgoritmodamemoria.style.visibility = 'hidden'; serieItensoalgoritmodamemoria.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnoalgoritmodamemoria.setAttribute('aria-expanded', 'false'); }
+    serieBtnoalgoritmodamemoria.addEventListener('click', () => { const aberto = serieListaoalgoritmodamemoria.style.display === 'block'; if (aberto) { fecharSerieoalgoritmodamemoria(); } else { abrirSerieoalgoritmodamemoria(); } });
+    serieBtnoalgoritmodamemoria.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnoalgoritmodamemoria.click(); } });
+  }
+
+  /* Handler da série a-ultima-estacao */
+  const serieBtnaultimaestacao = document.getElementById('serie-a-ultima-estacao');
+  const serieListaaultimaestacao = document.getElementById('capitulos-a-ultima-estacao');
+  if (serieBtnaultimaestacao && serieListaaultimaestacao) {
+    const serieItensaultimaestacao = Array.from(serieListaaultimaestacao.querySelectorAll('li'));
+    function abrirSerieaultimaestacao() { serieListaaultimaestacao.style.display = 'block'; serieListaaultimaestacao.style.visibility = 'visible'; void serieListaaultimaestacao.offsetHeight; serieItensaultimaestacao.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnaultimaestacao.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieaultimaestacao() { const ultimo = serieItensaultimaestacao.length - 1; serieItensaultimaestacao.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaaultimaestacao.style.display = 'none'; serieListaaultimaestacao.style.visibility = 'hidden'; serieItensaultimaestacao.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnaultimaestacao.setAttribute('aria-expanded', 'false'); }
+    serieBtnaultimaestacao.addEventListener('click', () => { const aberto = serieListaaultimaestacao.style.display === 'block'; if (aberto) { fecharSerieaultimaestacao(); } else { abrirSerieaultimaestacao(); } });
+    serieBtnaultimaestacao.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnaultimaestacao.click(); } });
+  }
+
+  /* Handler da série o-homem-que-sonhava-numeros */
+  const serieBtnohomemquesonhavanumeros = document.getElementById('serie-o-homem-que-sonhava-numeros');
+  const serieListaohomemquesonhavanumeros = document.getElementById('capitulos-o-homem-que-sonhava-numeros');
+  if (serieBtnohomemquesonhavanumeros && serieListaohomemquesonhavanumeros) {
+    const serieItensohomemquesonhavanumeros = Array.from(serieListaohomemquesonhavanumeros.querySelectorAll('li'));
+    function abrirSerieohomemquesonhavanumeros() { serieListaohomemquesonhavanumeros.style.display = 'block'; serieListaohomemquesonhavanumeros.style.visibility = 'visible'; void serieListaohomemquesonhavanumeros.offsetHeight; serieItensohomemquesonhavanumeros.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnohomemquesonhavanumeros.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieohomemquesonhavanumeros() { const ultimo = serieItensohomemquesonhavanumeros.length - 1; serieItensohomemquesonhavanumeros.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaohomemquesonhavanumeros.style.display = 'none'; serieListaohomemquesonhavanumeros.style.visibility = 'hidden'; serieItensohomemquesonhavanumeros.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnohomemquesonhavanumeros.setAttribute('aria-expanded', 'false'); }
+    serieBtnohomemquesonhavanumeros.addEventListener('click', () => { const aberto = serieListaohomemquesonhavanumeros.style.display === 'block'; if (aberto) { fecharSerieohomemquesonhavanumeros(); } else { abrirSerieohomemquesonhavanumeros(); } });
+    serieBtnohomemquesonhavanumeros.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnohomemquesonhavanumeros.click(); } });
+  }
+
+  /* Handler da série o-silencio-de-blackwood */
+  const serieBtnosilenciodeblackwood = document.getElementById('serie-o-silencio-de-blackwood');
+  const serieListaosilenciodeblackwood = document.getElementById('capitulos-o-silencio-de-blackwood');
+  if (serieBtnosilenciodeblackwood && serieListaosilenciodeblackwood) {
+    const serieItensosilenciodeblackwood = Array.from(serieListaosilenciodeblackwood.querySelectorAll('li'));
+    function abrirSerieosilenciodeblackwood() { serieListaosilenciodeblackwood.style.display = 'block'; serieListaosilenciodeblackwood.style.visibility = 'visible'; void serieListaosilenciodeblackwood.offsetHeight; serieItensosilenciodeblackwood.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnosilenciodeblackwood.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieosilenciodeblackwood() { const ultimo = serieItensosilenciodeblackwood.length - 1; serieItensosilenciodeblackwood.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaosilenciodeblackwood.style.display = 'none'; serieListaosilenciodeblackwood.style.visibility = 'hidden'; serieItensosilenciodeblackwood.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnosilenciodeblackwood.setAttribute('aria-expanded', 'false'); }
+    serieBtnosilenciodeblackwood.addEventListener('click', () => { const aberto = serieListaosilenciodeblackwood.style.display === 'block'; if (aberto) { fecharSerieosilenciodeblackwood(); } else { abrirSerieosilenciodeblackwood(); } });
+    serieBtnosilenciodeblackwood.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnosilenciodeblackwood.click(); } });
+  }
+
+  /* Handler da série a-biblioteca-dos-nomes-apagados */
+  const serieBtnabibliotecadosnomesapagados = document.getElementById('serie-a-biblioteca-dos-nomes-apagados');
+  const serieListaabibliotecadosnomesapagados = document.getElementById('capitulos-a-biblioteca-dos-nomes-apagados');
+  if (serieBtnabibliotecadosnomesapagados && serieListaabibliotecadosnomesapagados) {
+    const serieItensabibliotecadosnomesapagados = Array.from(serieListaabibliotecadosnomesapagados.querySelectorAll('li'));
+    function abrirSerieabibliotecadosnomesapagados() { serieListaabibliotecadosnomesapagados.style.display = 'block'; serieListaabibliotecadosnomesapagados.style.visibility = 'visible'; void serieListaabibliotecadosnomesapagados.offsetHeight; serieItensabibliotecadosnomesapagados.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnabibliotecadosnomesapagados.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieabibliotecadosnomesapagados() { const ultimo = serieItensabibliotecadosnomesapagados.length - 1; serieItensabibliotecadosnomesapagados.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaabibliotecadosnomesapagados.style.display = 'none'; serieListaabibliotecadosnomesapagados.style.visibility = 'hidden'; serieItensabibliotecadosnomesapagados.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnabibliotecadosnomesapagados.setAttribute('aria-expanded', 'false'); }
+    serieBtnabibliotecadosnomesapagados.addEventListener('click', () => { const aberto = serieListaabibliotecadosnomesapagados.style.display === 'block'; if (aberto) { fecharSerieabibliotecadosnomesapagados(); } else { abrirSerieabibliotecadosnomesapagados(); } });
+    serieBtnabibliotecadosnomesapagados.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnabibliotecadosnomesapagados.click(); } });
+  }
+
+  /* Handler da série colares-1977 */
+  const serieBtncolares1977 = document.getElementById('serie-colares-1977');
+  const serieListacolares1977 = document.getElementById('capitulos-colares-1977');
+  if (serieBtncolares1977 && serieListacolares1977) {
+    const serieItenscolares1977 = Array.from(serieListacolares1977.querySelectorAll('li'));
+    function abrirSeriecolares1977() { serieListacolares1977.style.display = 'block'; serieListacolares1977.style.visibility = 'visible'; void serieListacolares1977.offsetHeight; serieItenscolares1977.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncolares1977.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecolares1977() { const ultimo = serieItenscolares1977.length - 1; serieItenscolares1977.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacolares1977.style.display = 'none'; serieListacolares1977.style.visibility = 'hidden'; serieItenscolares1977.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncolares1977.setAttribute('aria-expanded', 'false'); }
+    serieBtncolares1977.addEventListener('click', () => { const aberto = serieListacolares1977.style.display === 'block'; if (aberto) { fecharSeriecolares1977(); } else { abrirSeriecolares1977(); } });
+    serieBtncolares1977.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncolares1977.click(); } });
+  }
+
+  /* Handler da série a-hora-oficial */
+  const serieBtnahoraoficial = document.getElementById('serie-a-hora-oficial');
+  const serieListaahoraoficial = document.getElementById('capitulos-a-hora-oficial');
+  if (serieBtnahoraoficial && serieListaahoraoficial) {
+    const serieItensahoraoficial = Array.from(serieListaahoraoficial.querySelectorAll('li'));
+    function abrirSerieahoraoficial() { serieListaahoraoficial.style.display = 'block'; serieListaahoraoficial.style.visibility = 'visible'; void serieListaahoraoficial.offsetHeight; serieItensahoraoficial.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnahoraoficial.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieahoraoficial() { const ultimo = serieItensahoraoficial.length - 1; serieItensahoraoficial.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaahoraoficial.style.display = 'none'; serieListaahoraoficial.style.visibility = 'hidden'; serieItensahoraoficial.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnahoraoficial.setAttribute('aria-expanded', 'false'); }
+    serieBtnahoraoficial.addEventListener('click', () => { const aberto = serieListaahoraoficial.style.display === 'block'; if (aberto) { fecharSerieahoraoficial(); } else { abrirSerieahoraoficial(); } });
+    serieBtnahoraoficial.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnahoraoficial.click(); } });
+  }
+
+  /* Handler da série 6equj5 */
+  const serieBtn6equj5 = document.getElementById('serie-6equj5');
+  const serieLista6equj5 = document.getElementById('capitulos-6equj5');
+  if (serieBtn6equj5 && serieLista6equj5) {
+    const serieItens6equj5 = Array.from(serieLista6equj5.querySelectorAll('li'));
+    function abrirSerie6equj5() { serieLista6equj5.style.display = 'block'; serieLista6equj5.style.visibility = 'visible'; void serieLista6equj5.offsetHeight; serieItens6equj5.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtn6equj5.setAttribute('aria-expanded', 'true'); }
+    function fecharSerie6equj5() { const ultimo = serieItens6equj5.length - 1; serieItens6equj5.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieLista6equj5.style.display = 'none'; serieLista6equj5.style.visibility = 'hidden'; serieItens6equj5.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtn6equj5.setAttribute('aria-expanded', 'false'); }
+    serieBtn6equj5.addEventListener('click', () => { const aberto = serieLista6equj5.style.display === 'block'; if (aberto) { fecharSerie6equj5(); } else { abrirSerie6equj5(); } });
+    serieBtn6equj5.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtn6equj5.click(); } });
+  }
+
+  /* Handler da série a-luz-que-chama-pelo-nome */
+  const serieBtnaluzquechamapelonome = document.getElementById('serie-a-luz-que-chama-pelo-nome');
+  const serieListaaluzquechamapelonome = document.getElementById('capitulos-a-luz-que-chama-pelo-nome');
+  if (serieBtnaluzquechamapelonome && serieListaaluzquechamapelonome) {
+    const serieItensaluzquechamapelonome = Array.from(serieListaaluzquechamapelonome.querySelectorAll('li'));
+    function abrirSeriealuzquechamapelonome() { serieListaaluzquechamapelonome.style.display = 'block'; serieListaaluzquechamapelonome.style.visibility = 'visible'; void serieListaaluzquechamapelonome.offsetHeight; serieItensaluzquechamapelonome.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnaluzquechamapelonome.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriealuzquechamapelonome() { const ultimo = serieItensaluzquechamapelonome.length - 1; serieItensaluzquechamapelonome.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaaluzquechamapelonome.style.display = 'none'; serieListaaluzquechamapelonome.style.visibility = 'hidden'; serieItensaluzquechamapelonome.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnaluzquechamapelonome.setAttribute('aria-expanded', 'false'); }
+    serieBtnaluzquechamapelonome.addEventListener('click', () => { const aberto = serieListaaluzquechamapelonome.style.display === 'block'; if (aberto) { fecharSeriealuzquechamapelonome(); } else { abrirSeriealuzquechamapelonome(); } });
+    serieBtnaluzquechamapelonome.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnaluzquechamapelonome.click(); } });
+  }
+
+  /* Handler da série o-cartorio-dos-vivos */
+  const serieBtnocartoriodosvivos = document.getElementById('serie-o-cartorio-dos-vivos');
+  const serieListaocartoriodosvivos = document.getElementById('capitulos-o-cartorio-dos-vivos');
+  if (serieBtnocartoriodosvivos && serieListaocartoriodosvivos) {
+    const serieItensocartoriodosvivos = Array.from(serieListaocartoriodosvivos.querySelectorAll('li'));
+    function abrirSerieocartoriodosvivos() { serieListaocartoriodosvivos.style.display = 'block'; serieListaocartoriodosvivos.style.visibility = 'visible'; void serieListaocartoriodosvivos.offsetHeight; serieItensocartoriodosvivos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnocartoriodosvivos.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieocartoriodosvivos() { const ultimo = serieItensocartoriodosvivos.length - 1; serieItensocartoriodosvivos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaocartoriodosvivos.style.display = 'none'; serieListaocartoriodosvivos.style.visibility = 'hidden'; serieItensocartoriodosvivos.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnocartoriodosvivos.setAttribute('aria-expanded', 'false'); }
+    serieBtnocartoriodosvivos.addEventListener('click', () => { const aberto = serieListaocartoriodosvivos.style.display === 'block'; if (aberto) { fecharSerieocartoriodosvivos(); } else { abrirSerieocartoriodosvivos(); } });
+    serieBtnocartoriodosvivos.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnocartoriodosvivos.click(); } });
+  }
+
+  /* Handler da série valensole-1965 */
+  const serieBtnvalensole1965 = document.getElementById('serie-valensole-1965');
+  const serieListavalensole1965 = document.getElementById('capitulos-valensole-1965');
+  if (serieBtnvalensole1965 && serieListavalensole1965) {
+    const serieItensvalensole1965 = Array.from(serieListavalensole1965.querySelectorAll('li'));
+    function abrirSerievalensole1965() { serieListavalensole1965.style.display = 'block'; serieListavalensole1965.style.visibility = 'visible'; void serieListavalensole1965.offsetHeight; serieItensvalensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnvalensole1965.setAttribute('aria-expanded', 'true'); }
+    function fecharSerievalensole1965() { const ultimo = serieItensvalensole1965.length - 1; serieItensvalensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListavalensole1965.style.display = 'none'; serieListavalensole1965.style.visibility = 'hidden'; serieItensvalensole1965.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnvalensole1965.setAttribute('aria-expanded', 'false'); }
+    serieBtnvalensole1965.addEventListener('click', () => { const aberto = serieListavalensole1965.style.display === 'block'; if (aberto) { fecharSerievalensole1965(); } else { abrirSerievalensole1965(); } });
+    serieBtnvalensole1965.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnvalensole1965.click(); } });
+  }
+
+  /* Handler da série noite-dos-discos-voadores */
+  const serieBtnnoitedosdiscosvoadores = document.getElementById('serie-noite-dos-discos-voadores');
+  const serieListanoitedosdiscosvoadores = document.getElementById('capitulos-noite-dos-discos-voadores');
+  if (serieBtnnoitedosdiscosvoadores && serieListanoitedosdiscosvoadores) {
+    const serieItensnoitedosdiscosvoadores = Array.from(serieListanoitedosdiscosvoadores.querySelectorAll('li'));
+    function abrirSerienoitedosdiscosvoadores() { serieListanoitedosdiscosvoadores.style.display = 'block'; serieListanoitedosdiscosvoadores.style.visibility = 'visible'; void serieListanoitedosdiscosvoadores.offsetHeight; serieItensnoitedosdiscosvoadores.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnnoitedosdiscosvoadores.setAttribute('aria-expanded', 'true'); }
+    function fecharSerienoitedosdiscosvoadores() { const ultimo = serieItensnoitedosdiscosvoadores.length - 1; serieItensnoitedosdiscosvoadores.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListanoitedosdiscosvoadores.style.display = 'none'; serieListanoitedosdiscosvoadores.style.visibility = 'hidden'; serieItensnoitedosdiscosvoadores.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnnoitedosdiscosvoadores.setAttribute('aria-expanded', 'false'); }
+    serieBtnnoitedosdiscosvoadores.addEventListener('click', () => { const aberto = serieListanoitedosdiscosvoadores.style.display === 'block'; if (aberto) { fecharSerienoitedosdiscosvoadores(); } else { abrirSerienoitedosdiscosvoadores(); } });
+    serieBtnnoitedosdiscosvoadores.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnnoitedosdiscosvoadores.click(); } });
+  }
+
+  /* Handler da série a-ultima-frequencia */
+  const serieBtnaultimafrequencia = document.getElementById('serie-a-ultima-frequencia');
+  const serieListaaultimafrequencia = document.getElementById('capitulos-a-ultima-frequencia');
+  if (serieBtnaultimafrequencia && serieListaaultimafrequencia) {
+    const serieItensaultimafrequencia = Array.from(serieListaaultimafrequencia.querySelectorAll('li'));
+    function abrirSerieaultimafrequencia() { serieListaaultimafrequencia.style.display = 'block'; serieListaaultimafrequencia.style.visibility = 'visible'; void serieListaaultimafrequencia.offsetHeight; serieItensaultimafrequencia.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnaultimafrequencia.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieaultimafrequencia() { const ultimo = serieItensaultimafrequencia.length - 1; serieItensaultimafrequencia.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaaultimafrequencia.style.display = 'none'; serieListaaultimafrequencia.style.visibility = 'hidden'; serieItensaultimafrequencia.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnaultimafrequencia.setAttribute('aria-expanded', 'false'); }
+    serieBtnaultimafrequencia.addEventListener('click', () => { const aberto = serieListaaultimafrequencia.style.display === 'block'; if (aberto) { fecharSerieaultimafrequencia(); } else { abrirSerieaultimafrequencia(); } });
+    serieBtnaultimafrequencia.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnaultimafrequencia.click(); } });
+  }
+
+  /* Botão Voltar */
+  const btnVoltar = document.getElementById('btnVoltar');
+  if (btnVoltar) {
+    btnVoltar.addEventListener('click', () => {
+      window.location.href = '../index.html';
+    });
   }
 </script>
 </body>

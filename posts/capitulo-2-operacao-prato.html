@@ -3,669 +3,721 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Operação Prato — Capítulo 2 — Duas Missões, Cem Noites</title>
+  <title>Operação Prato — Capítulo 2: Capítulo 2 — ZAMBRIA</title>
   <link rel="stylesheet" href="../style.css">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4937131805632227" crossorigin="anonymous"></script>
   <style>
-    /* === SEÇÕES COLAPSÍVEIS (ESTILO OBSIDIAN) === */
-    details.bloco-denso {
-      margin: 1.5rem 0;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      overflow: hidden;
-      background: rgba(0,0,0,0.15);
-    }
-
-    details.bloco-denso summary {
-      padding: 0.8rem 1rem;
-      font-weight: 700;
-      font-size: 0.95rem;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--text);
-      cursor: pointer;
-      background: rgba(0,0,0,0.3);
-      list-style: none;
-      transition: background 0.2s ease;
-      border-bottom: 1px solid var(--border);
-    }
-
-    details.bloco-denso summary:hover {
-      background: rgba(0,0,0,0.5);
-      color: var(--accent);
-    }
-
-    details.bloco-denso summary::-webkit-details-marker {
-      display: none;
-    }
-
-    details.bloco-denso summary::before {
-      content: '▸';
-      float: right;
-      color: var(--accent);
-      margin-top: 0.1rem;
-    }
-
-    details.bloco-denso[open] summary::before {
-      content: '▾';
-    }
-
-    details.bloco-denso[open] summary {
-      border-bottom-color: var(--accent);
-    }
-
-    details.bloco-denso > div {
-      padding: 1rem 1.2rem;
-      line-height: 1.7;
-    }
-
-    /* Fonte individual */
-    .fonte-item {
-      margin-bottom: 0.7rem;
-      padding-bottom: 0.7rem;
-      border-bottom: 1px solid rgba(255,255,255,0.05);
-      font-size: 0.85rem;
-    }
-
-    .fonte-item:last-child {
-      border-bottom: none;
-      margin-bottom: 0;
-      padding-bottom: 0;
-    }
-
-    .fonte-numero {
-      display: inline-block;
-      width: 1.6rem;
-      color: var(--accent);
-      font-weight: 700;
-    }
-
-    .fonte-titulo {
-      font-weight: 600;
-      color: var(--text);
-    }
-
-    .fonte-url {
-      color: var(--text-muted);
-      font-size: 0.8rem;
-      word-break: break-all;
-    }
-
-    .fonte-nota {
-      font-style: italic;
-      color: var(--text-muted);
-      font-size: 0.75rem;
-      margin-top: 0.2rem;
-    }
-
-    /* Anexo item */
-    .anexo-item {
-      margin-bottom: 0.6rem;
-      padding-bottom: 0.6rem;
-      border-bottom: 1px solid rgba(255,255,255,0.05);
-      font-size: 0.85rem;
-    }
-
-    .anexo-item:last-child {
-      border-bottom: none;
-      margin-bottom: 0;
-      padding-bottom: 0;
-    }
-
-    .anexo-numero {
-      display: inline-block;
-      width: 1.4rem;
-      color: var(--accent);
-      font-weight: 700;
-    }
-
-    .anexo-descricao {
-      font-weight: 600;
-      color: var(--text);
-    }
-
-    .anexo-url {
-      color: var(--text-muted);
-      font-size: 0.75rem;
-      word-break: break-all;
-    }
-
-    .anexo-fonte {
-      color: var(--text-muted);
-      font-size: 0.7rem;
-      font-style: italic;
-    }
-
-    /* Citações inline [Fonte X] */
-    .cite {
-      color: var(--accent);
-      font-weight: 700;
-      cursor: help;
-      border-bottom: 1px dotted rgba(255,51,51,0.4);
-    }
-
-    /* Subtítulos de seção */
-    .secao-subtitulo {
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: var(--text);
-      margin-top: 2rem;
-      margin-bottom: 0.8rem;
-      letter-spacing: 0.05em;
-      border-left: 3px solid var(--accent);
-      padding-left: 0.8rem;
-    }
-
-    .secao-subtitulo-2 {
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      margin-top: 1.5rem;
-      margin-bottom: 0.5rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-
-    /* Parágrafo de capítulo */
-    .cap-paragrafo {
-      margin-bottom: 1.2rem;
-      line-height: 1.7;
-      text-align: justify;
-    }
-
-    .cap-paragrafo:first-letter {
-      font-weight: 700;
-    }
-
-    /* Botão Voltar - SEMPRE visível */
-    .btn-voltar {
-      position: fixed;
-      top: 1rem;
-      right: 1rem;
-      z-index: 10000;
-      background-color: var(--accent);
-      color: #000000;
-      border: none;
-      border-radius: 4px;
-      padding: 0.6rem 1rem;
-      font-size: 0.9rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    .btn-voltar:hover {
-      background-color: #e62e2e;
-      transform: scale(1.05);
-    }
-
-    .btn-voltar:focus {
-      outline: 2px solid var(--accent);
-      outline-offset: 2px;
-    }
-    /* Fundo autonomo do capitulo (bg-zambria.jpg) — KEB-08 */
-    body {
-      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('../bg-zambria.jpg') !important;
-      background-size: cover !important;
-      background-position: center !important;
-      background-repeat: no-repeat !important;
-      background-attachment: fixed !important;
-    }
+    .cite { font-size: 0.75rem; color: var(--muted-foreground); font-style: italic; }
+    .fontes-lista { font-size: 0.7rem; color: var(--muted-foreground); margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+    .fontes-lista h3 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem; }
+    .fontes-lista ul { list-style: none; padding: 0; }
+    .fontes-lista li { margin-bottom: 0.3rem; }
+    .btn-voltar { position: fixed; bottom: 2rem; left: 2rem; z-index: 100; background: var(--accent); color: var(--accent-foreground); border: none; padding: 0.75rem 1.25rem; border-radius: 0.5rem; font-weight: 600; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.3); transition: background-color 0.2s, transform 0.2s; }
+    .btn-voltar:hover { background-color: #e62e2e; transform: scale(1.05); }
+    .btn-voltar:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+    body { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('../bg-zambria.jpg') !important; background-size: cover !important; background-position: center !important; background-repeat: no-repeat !important; background-attachment: fixed !important; }
   </style>
 </head>
 <body class="bg-black text-white font-sans leading-relaxed min-h-screen">
-
-  <div class="site-shell flex min-h-screen transition-all duration-300" id="site-shell">
-
-    <!-- Botão SEMPRE visível, fora da sidebar -->
-    <button class="btn-toggle-sidebar" id="btnToggleSidebar" aria-label="Esconder barra lateral">☰</button>
-
-    <!-- Sidebar esquerda -->
-    <aside class="sidebar" id="sidebar-zambria">
-      <div class="sidebar-header">
-        <div class="site-title">ZAMBRIA</div>
-        <div class="site-subtitle">O Insólito Presente</div>
-      </div>
-      <!-- Categoria: Operação Prato -->
-      <div class="categoria-grupo">
-        <div class="categoria-titulo" id="categoria-operacao-prato" role="button" tabindex="0" aria-expanded="false">Operação Prato</div>
-        <ul class="lista-topicos" id="lista-operacao-prato" style="display: none">
-          <li>
-            <div class="categoria-titulo nivel-2" id="serie-operacao-prato" role="button" tabindex="0" aria-expanded="false">Série Operação Prato</div>
-            <ul class="lista-topicos nivel-2" id="capitulos-operacao-prato" style="display: none">
-              <li><a href="capitulo-1-operacao-prato.html">Capítulo 1</a></li>
-              <li><a href="capitulo-2-operacao-prato.html" class="ativo">Capítulo 2</a></li>
-              <li><a href="capitulo-3-operacao-prato.html">Capítulo 3</a></li>
-              <li><a href="capitulo-4-operacao-prato.html">Capítulo 4</a></li>
-              <li><a href="capitulo-5-operacao-prato.html">Capítulo 5</a></li>
-
-            </ul>
-          </li>
-        </ul>
-      </div>
-    </aside>
-
-    <!-- Conteúdo principal -->
-    <main class="conteudo">
-      <article class="post">
-        <div class="post-meta">
-          <span class="categoria">Operação Prato</span>
-          <span>Capítulo 2 de 8</span>
-          <span>1977 — Colares, Pará</span>
-        </div>
-
-        <h1>Operação Prato — Capítulo 2</h1>
-        <h2>Duas Missões, Cem Noites: A Cronologia de Campo da Operação Prato (1977)</h2>
-
-        <div class="texto">
-
-          <div class="cap-paragrafo">
-            Entre outubro e dezembro de 1977, o litoral do Pará foi palco de uma mobilização militar sem precedentes na América do Sul. A Força Aérea Brasileira enviou uma equipe de inteligência ao município de Colares e arredores para investigar relatos de luzes no céu que, segundo a população, disparavam feixes contra pessoas, deixando queimaduras, desmaios e fraqueza extrema. A operação recebeu o nome de Operação Prato e foi conduzida sob sigilo pelo Primeiro Comando Aéreo Regional, o 1º COMAR, sediado em Belém <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 2]</span>. O oficial responsável pelo trabalho de campo foi o capitão Uyrangê Hollanda, que décadas depois romperia o silêncio sobre o que viu ali <span class="cite">[Fonte 3]</span><span class="cite">[Fonte 4]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            Este capítulo reconstrói, a partir dos registros militares, relatórios de missão e depoimentos de campo, o cotidiano da Operação Prato. Apresenta as duas fases da operação — a primeira missão, de 20 de outubro a 11 de novembro de 1977, e a segunda missão, de 25 de novembro a 5 de dezembro de 1977 — com datas, locais, nomes dos envolvidos, equipamentos utilizados e os principais registros de observação <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 5]</span>. Também expõe as contradições e os silêncios que cercam a operação: por que foi encerrada abruptamente, o que aconteceu com o material coletado e por que nenhum dos registros chegou a uma conclusão definitiva sobre a natureza dos fenômenos <span class="cite">[Fonte 6]</span><span class="cite">[Fonte 7]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            O leitor encontrará aqui não apenas uma lista de datas, mas a reconstituição de como a operação funcionou no dia a dia: as vigílias noturnas, as entrevistas com moradores, as dificuldades de registro fotográfico, as tensões entre os militares e o progressivo isolamento da equipe em uma região dominada pelo pânico <span class="cite">[Fonte 2]</span><span class="cite">[Fonte 8]</span>. Tudo reescrito a partir de fontes consultadas na internet pública, sem invenção de dados, com as lacunas explicitamente declaradas quando necessário.
-          </div>
-
-          <!-- === SEÇÃO 2.1 === -->
-          <div class="secao-subtitulo">2.1 A Primeira Missão: 20 de Outubro a 11 de Novembro de 1977</div>
-
-          <div class="cap-paragrafo">
-            No dia 20 de outubro de 1977, uma equipe de três agentes da seção de informações do 1º COMAR, conhecida como 2ª Seção ou A2, saiu de Belém em direção ao município de Santo Antônio do Tauá, distante cerca de 60 quilômetros da capital paraense <span class="cite">[Fonte 1]</span>. A equipe era formada pelo sargento João Flávio de Freitas Costa, coordenador da equipe; o sargento Moacir Neves de Almeida; e o sargento Álvaro Pinto dos Santos <span class="cite">[Fonte 1]</span>. Estavam subordinados ao Chefe da 2ª Seção, o coronel Camillo Ferraz de Barros, que por sua vez reportava ao comandante do 1º COMAR, o brigadeiro Protásio Lopes de Oliveira <span class="cite">[Fonte 1]</span>. A decisão de investigar partiu do comando regional, após solicitações de prefeitos e autoridades locais pressionadas pelo pânico na população <span class="cite">[Fonte 2]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            Os agentes viajavam em automóvel descaracterizado, sem uniformes e não estavam armados <span class="cite">[Fonte 1]</span>. Carregavam rádios portáteis, uma máquina fotográfica Minolta SRT 101 com teleobjetiva e zoom de 100/200 mm, binóculo de 5x, teodolito meteorológico e gravador <span class="cite">[Fonte 1]</span>. No decorrer da operação, se juntaram à equipe de campo o próprio coronel Camillo e, entre os dias 26 e 27 de outubro, dois médicos da Aeronáutica chegaram à cidade de Colares: o tenente-coronel médico Dr. Pedro Ernesto Póvoa e o Dr. Augusto Sergio Santos de Almeida <span class="cite">[Fonte 1]</span>. A base de operações se estabeleceu definitivamente em Colares no dia 29 de outubro <span class="cite">[Fonte 1]</span>. Dormiam de dia e faziam vigílias à noite, usando uma viatura Variant descaracterizada ou automóveis particulares dos próprios agentes <span class="cite">[Fonte 1]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            No dia 1º de novembro de 1977 assumiu a chefia operacional da missão o então capitão Uyrangê Hollanda <span class="cite">[Fonte 1]</span>. Nesse mesmo dia se juntaram à missão mais quatro militares: os oficiais Gonçalves e Kuster e os sargentos Roberto e Dourado, que tripulavam um helicóptero Bell UH-1H que seria usado para um teste junto à população <span class="cite">[Fonte 1]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            Os militares se dividiam em equipes distribuídas em locais onde os moradores comentavam o aparecimento das luzes com maior frequência, ocorrendo situações em que o mesmo objeto era fotografado por mais de uma equipe, em pontos diferentes <span class="cite">[Fonte 2]</span>. Os relatórios descrevem centenas de passagens de corpos luminosos em várias direções, praticamente todo o tempo em que os oficiais da Operação Prato estiveram presentes <span class="cite">[Fonte 2]</span>. Os militares tinham o conhecimento necessário para distinguir tais objetos luminosos de meteoritos, satélites e aeronaves <span class="cite">[Fonte 2]</span>. Isso fica evidenciado em algumas ocorrências em que certas luzes observadas eram classificadas como satélites artificiais <span class="cite">[Fonte 2]</span>. Mas a grande maioria das aparições era de luzes que os oficiais não conseguiam identificar <span class="cite">[Fonte 2]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            No início, o objetivo da missão militar era desmistificar o que se dizia ocorrer na região <span class="cite">[Fonte 2]</span>. O próprio capitão Hollanda não acreditava que as luzes tivessem algo de extraordinário <span class="cite">[Fonte 2]</span>. Isso fica evidenciado em atividades como a realizada em 30 de outubro de 1977, na vila de Colares, quando os moradores foram reunidos para apresentação de slides com imagens da chegada do homem à Lua, talvez com o intuito de demonstrar à população que as tais luzes nada mais eram do que satélites construídos na Terra <span class="cite">[Fonte 2]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            No relatório intitulado "Aspecto Psico-Social e Econômico", o sargento Flávio Costa descreveu como os moradores de Colares estavam sendo afetados, relatando ataques com foco de luz, a "histeria coletiva" em que se encontrava a população e as constantes procissões de moradores soltando fogos e tiros para afugentar as luzes <span class="cite">[Fonte 1]</span>. Segundo o relatório, a região "tem por habitantes pessoas de índice cultural, socioeconômico e sanitário dos mais baixos, aliados a crendices e formação simples, facilmente influenciados pelos meios de comunicação" <span class="cite">[Fonte 1]</span>. Reconheceu que a presença dos objetos é patente e que "estes corpos e luzes, são: INTELIGENTEMENTE DIRIGIDOS" <span class="cite">[Fonte 1]</span>.
-          </div>
-
-          <!-- === SEÇÃO 2.2 === -->
-          <div class="secao-subtitulo">2.2 A Troca de Comando: 1º de Novembro de 1977</div>
-
-          <div class="cap-paragrafo">
-            No dia 1º de novembro de 1977, houve uma troca de comando na Operação Prato. O capitão Uyrangê Hollanda assumiu a chefia operacional da missão <span class="cite">[Fonte 1]</span>. Com ele, se juntaram mais quatro militares: os oficiais Gonçalves e Kuster e os sargentos Roberto e Dourado <span class="cite">[Fonte 1]</span>. Esses militares tripulavam um helicóptero Bell UH-1H que seria usado para um teste junto à população <span class="cite">[Fonte 1]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            A chegada de Hollanda marcou uma mudança na abordagem da operação. Enquanto a primeira equipe, sob o comando do sargento Flávio Costa, havia se concentrado em estabelecer a base e iniciar as observações, Hollanda trouxe uma perspectiva de oficial de inteligência, acostumado a lidar com informações sensíveis e a coordenar equipes em campo <span class="cite">[Fonte 2]</span><span class="cite">[Fonte 3]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            Durante a primeira missão, de 20 de outubro a 11 de novembro, a equipe coletou depoimentos, fez observações noturnas e registrou fotografias dos fenômenos <span class="cite">[Fonte 1]</span>. Os registros incluíam fichas de observação com datas, horários, formas, cores, distâncias, altitudes, velocidades e tamanhos aparentes dos objetos observados <span class="cite">[Fonte 3]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            Segundo os registros da Operação Prato, a primeira missão produziu um número significativo de observações. Os militares relataram luzes que se moviam de maneiras impossíveis para aeronaves conhecidas, mudanças bruscas de direção, velocidades extremas e silêncio absoluto <span class="cite">[Fonte 2]</span>. Algumas das luzes foram fotografadas, mas a qualidade das imagens não foi suficiente para identificar com certeza a natureza dos objetos <span class="cite">[Fonte 2]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            No dia 5 de novembro, por volta das 3h da manhã, um corpo luminoso foi avistado na Baía do Marajó, Canal do Navio, em frente ao farol de Colares, pousando na água <span class="cite">[Fonte 5]</span>. O observador, Sr. Marcelino Ferreira Cardoso, relatou que um farol de busca foi acionado como se tentassem localizar o objeto, que depois se deslocou para o norte <span class="cite">[Fonte 5]</span>. No dia 23 de novembro, às 9h30 e 10h30, um objeto em formato oval cilíndrico, de cor vermelha com brilho metálico na parte superior, foi visto no município de Colares, movendo-se ondulando como uma folha ao vento, parando, girando em torno de si mesmo e deslocando-se rápido <span class="cite">[Fonte 5]</span>.
-          </div>
-
-          <!-- === SEÇÃO 2.3 === -->
-          <div class="secao-subtitulo">2.3 A Segunda Missão: 25 de Novembro a 5 de Dezembro de 1977</div>
-
-          <div class="cap-paragrafo">
-            A segunda missão da Operação Prato ocorreu entre 25 de novembro e 5 de dezembro de 1977 <span class="cite">[Fonte 1]</span><span class="cite">[Fonte 2]</span>. Nesta fase, a equipe continuou as observações noturnas e as entrevistas com testemunhas, mas com um foco maior em registrar fotografias e filmagens dos fenômenos <span class="cite">[Fonte 3]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            No dia 16 de dezembro de 1977, às 23h50, na Fazenda Jeju, a "Equipe do A2/I COMAR" avistou um objeto e tirou seis fotografias <span class="cite">[Fonte 5]</span><span class="cite">[Fonte 9]</span>. Quarenta minutos depois, no registro seguinte, descreveram um objeto circular ou em formato de funil, com 26 fotografias feitas com uma Olympus Trip 35 <span class="cite">[Fonte 5]</span><span class="cite">[Fonte 9]</span>. O arquivo registra ainda um ponto onde "possivelmente um UFO pousou", na terra de um senhor chamado Expedito <span class="cite">[Fonte 5]</span><span class="cite">[Fonte 9]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            Durante a segunda missão, Hollanda e seus homens avistaram objetos de grandes proporções. Em meados de dezembro, o capitão Hollanda e um de seus comandados estavam em uma pequena embarcação de alumínio no Rio Guajará-Mirim, que banha um dos lados da ilha de Colares, quando avistaram um UFO cilíndrico de cerca de 100 metros de comprimento <span class="cite">[Fonte 4]</span><span class="cite">[Fonte 10]</span>. Poucos dias antes, em 5 de dezembro, Hollanda e o sargento João Flávio Costa tinham avistado um "troço enorme", de cerca de 100 metros de comprimento, sobrevoando o rio Guajará-Mirim <span class="cite">[Fonte 11]</span>. Distante 70 metros da embarcação onde estavam, o objeto, no formato de uma bola de futebol americano, "grande e pontuda", tinha sido fotografado e filmado pelos militares <span class="cite">[Fonte 11]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            Na noite de 5 de dezembro de 1977, Hollanda teve uma reunião com o brigadeiro Protásio Lopes de Oliveira, comandante do 1º Comando Aéreo Regional de Belém <span class="cite">[Fonte 11]</span>. Pela primeira vez desde que começara a investigar a suposta aparição de discos voadores na região do Pará, o capitão Hollanda teria o que relatar aos seus superiores <span class="cite">[Fonte 11]</span>. Depois de ouvir atentamente a história de um objeto enorme com uma criatura extraterrestre no interior, o brigadeiro mandou suspender a operação <span class="cite">[Fonte 11]</span>. Sua decisão, até hoje, intriga ufólogos <span class="cite">[Fonte 11]</span>.
-          </div>
-
-          <!-- === SEÇÃO 2.4 === -->
-          <div class="secao-subtitulo">2.4 Os Registros de Observação e o Legado Documental</div>
-
-          <div class="cap-paragrafo">
-            O acervo oficial da Operação Prato é composto por documentos liberados pela Força Aérea Brasileira e documentos do Serviço Nacional de Informações (SNI) liberados pelo Gabinete de Segurança Institucional da Presidência da República (GSI), todos sob guarda do Arquivo Nacional em Brasília <span class="cite">[Fonte 12]</span><span class="cite">[Fonte 13]</span>. O principal documento liberado pelas autoridades chama-se "Registros de Observações de OVNI", uma coletânea de 130 registros, emitido pelo I COMAR e enviado ao Estado-Maior da Aeronáutica em fevereiro de 1979 <span class="cite">[Fonte 12]</span><span class="cite">[Fonte 13]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            O arquivo BR DFANBSB ARX.0.0.184 contém 130 registros numerados de observação entre setembro de 1977 e novembro de 1978 <span class="cite">[Fonte 5]</span><span class="cite">[Fonte 13]</span>. As fichas organizam local, data, hora, direção, cor, forma aparente, movimento, altitude e distância estimadas, observadores e anexos <span class="cite">[Fonte 5]</span>. Também sobreviveram mapas, croquis, entrevistas, recortes e fotografias <span class="cite">[Fonte 13]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            Em 23 de abril de 2009, o Centro de Documentação da Aeronáutica — CENDOC, enviou ao Arquivo Nacional no Distrito Federal os primeiros documentos sobre a operação militar no Pará <span class="cite">[Fonte 12]</span><span class="cite">[Fonte 13]</span>. Ainda em 2009, o GSI liberou dezenas de páginas de documentos do antigo SNI sobre a operação no Pará <span class="cite">[Fonte 12]</span><span class="cite">[Fonte 13]</span>. Entre eles um informe da Agência de Belém para a Agência Central do SNI em Brasília sobre a Operação Prato <span class="cite">[Fonte 12]</span><span class="cite">[Fonte 13]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            Uma observação importante: os arquivos GSI/SNI não estão na base de dados do Sistema de Informações do Arquivo Nacional — SIAN, portanto, não podem ser acessados eletronicamente como os demais documentos <span class="cite">[Fonte 12]</span><span class="cite">[Fonte 13]</span>. Eles são atrelados ao SNI e à ditadura, que é um outro fundo ainda não disponível no SIAN <span class="cite">[Fonte 12]</span><span class="cite">[Fonte 13]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            No entanto, os arquivos do GSI/SNI podem ser acessados no site de Fernando Rodrigues, no UOL <span class="cite">[Fonte 12]</span><span class="cite">[Fonte 13]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            Segundo o Arquivo Nacional, a equipe liderada por Hollanda investigou ao menos 130 casos <span class="cite">[Fonte 13]</span>. O arquivo registra 150 registros de observações, entre 2 de setembro de 1977 e novembro de 1978, arquivados hoje sob guarda do Arquivo Nacional em Brasília <span class="cite">[Fonte 9]</span>.
-          </div>
-
-          <!-- === CONCLUSÃO === -->
-          <div class="secao-subtitulo">Conclusão</div>
-
-          <div class="cap-paragrafo">
-            A Operação Prato foi encerrada oficialmente sem uma explicação definitiva para os fenômenos observados <span class="cite">[Fonte 11]</span>. O relatório consolidado de 1979, elaborado pelo próprio capitão Uyrangê Hollanda, registrou que "nada de conclusivo foi obtido sobre os supostos fenômenos" e que não havia sinais de presença extraterrestre <span class="cite">[Fonte 7]</span><span class="cite">[Fonte 14]</span>. Mas também não ofereceu qualquer alternativa médica, ambiental ou técnica capaz de explicar o padrão de lesões documentado pela médica local <span class="cite">[Fonte 7]</span><span class="cite">[Fonte 14]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            Duas décadas depois, o mesmo Hollanda romperia o silêncio em uma entrevista à Revista UFO, afirmando que os fenômenos eram reais, tecnológicos e não de origem humana <span class="cite">[Fonte 3]</span><span class="cite">[Fonte 4]</span>. Dois meses depois, ele tirou a própria vida <span class="cite">[Fonte 3]</span><span class="cite">[Fonte 11]</span>.
-          </div>
-
-          <div class="cap-paragrafo">
-            O que resta são os 130 registros de observação, as fotografias que mostram algo no céu sobre a baía do Sol, e a pergunta que nenhum relatório conseguiu responder: o que era aquilo que voava sobre Colares? <span class="cite">[Fonte 5]</span><span class="cite">[Fonte 13]</span>
-          </div>
-
-          <div class="cap-paragrafo">
-            A luz sobre o rio Guajará nunca foi identificada. E, talvez por isso, continua a pousar na memória de quem vive à beira das águas escuras do Pará <span class="cite">[Fonte 2]</span><span class="cite">[Fonte 11]</span>.
-          </div>
-
-          <!-- === SEÇÕES COLAPSÍVEIS === -->
-
-          <!-- Referências e Fontes -->
-          <details class="bloco-denso">
-            <summary>Referências e Fontes (14)</summary>
-            <div>
-              <div class="fonte-item"><span class="fonte-numero">[1]</span><span class="fonte-titulo">pt.wikipedia.org — “Operação Prato”</span><div class="fonte-url">https://pt.wikipedia.org/wiki/Operação_Prato</div><div class="fonte-nota">Enciclopédia / registro de observação com nomes de testemunhas, datas, horários e classificações</div></div>
-              <div class="fonte-item"><span class="fonte-numero">[2]</span><span class="fonte-titulo">bbc.com/portuguese/brasil-40784488 — BBC News Brasil</span><div class="fonte-url">https://www.bbc.com/portuguese/brasil-40784488</div><div class="fonte-nota">“Óvnis no Brasil: o que foi a Operação Prato, investigação da ditadura sobre fenômenos ufológicos”, por André Bernardo, 5/8/2017</div></div>
-              <div class="fonte-item"><span class="fonte-numero">[3]</span><span class="fonte-titulo">ufo.com.br — Revista UFO</span><div class="fonte-url">https://ufo.com.br/coronel-rompre-silencio-sobre-ufos/</div><div class="fonte-nota">“Coronel rompre silêncio sobre UFOs”, entrevista com Uyrangê Hollanda</div></div>
-              <div class="fonte-item"><span class="fonte-numero">[4]</span><span class="fonte-titulo">ufo.com.br — Revista UFO</span><div class="fonte-url">https://ufo.com.br/dossie-amazonia-o-ultimo-depoimento-de-uyrange-hollanda-fornece-inspiracao-para-reflexoes/</div><div class="fonte-nota">“Dossiê Amazônia – O último depoimento de Uyrangê Hollanda fornece inspiração para reflexões”, por Alexandre Jubran</div></div>
-              <div class="fonte-item"><span class="fonte-numero">[5]</span><span class="fonte-titulo">ufopedia.fyi</span><div class="fonte-url">https://ufopedia.fyi/raw/reports/operacao-prato-ata-registro-observacoes-1977/</div><div class="fonte-nota">“Operação Prato — Registros de Observações de OVNI Nº 001 a 130 (1977–78, Brazilian Air Force)”</div></div>
-              <div class="fonte-item"><span class="fonte-numero">[6]</span><span class="fonte-titulo">uaptrail.com</span><div class="fonte-url">https://uaptrail.com/case/operacao-prato-1977/</div><div class="fonte-nota">“Colares and Operação Prato: the FAB's Pará sightings file”</div></div>
-              <div class="fonte-item"><span class="fonte-numero">[7]</span><span class="fonte-titulo">ufo.com.br — Revista UFO</span><div class="fonte-url">https://ufo.com.br/a-operacao-prato-foi-mesmo-encerrada/</div><div class="fonte-nota">“A Operação Prato foi mesmo encerrada”</div></div>
-              <div class="fonte-item"><span class="fonte-numero">[8]</span><span class="fonte-titulo">oantagonista.com.br — O Antagonista</span><div class="fonte-url">https://oantagonista.com.br/ladooa/entretenimento/o-que-foi-a-operacao-prato-a-missao-militar-secreta-que-investigou-luzes-na-amazonia/</div><div class="fonte-nota">“O que foi a Operação Prato, a missão militar secreta que investigou luzes na Amazônia”</div></div>
-              <div class="fonte-item"><span class="fonte-numero">[9]</span><span class="fonte-titulo">querepublicaeessa.an.gov.br — Arquivo Nacional</span><div class="fonte-url">https://querepublicaeessa.an.gov.br/images/Ovni/BR_DFANBSB_ARX_0_0_0184_d0001de0001.pdf</div><div class="fonte-nota">Arquivo Nacional, ARX.0.0.184 (I COMAR Registro de Observações 001-150)</div></div>
-              <div class="fonte-item"><span class="fonte-numero">[10]</span><span class="fonte-titulo">diariodopara.com.br — Diário do Pará</span><div class="fonte-url">https://diariodopara.com.br/cotidiano/americanos-vieram-ao-para-investigar-ovnis-em-2009-documentos-secretos-revelam-missao/</div><div class="fonte-nota">“OVNIs: Relatório dos EUA com 538 páginas detalha a Operação Prato e 179 casos em Colares”</div></div>
-              <div class="fonte-item"><span class="fonte-numero">[11]</span><span class="fonte-titulo">bbc.com/portuguese/brasil-40784488 — BBC News Brasil</span><div class="fonte-url">https://www.bbc.com/portuguese/brasil-40784488</div><div class="fonte-nota">“Óvnis no Brasil: o que foi a Operação Prato” (mesma fonte de [Fonte 2], usada para datas específicas de dezembro de 1977)</div></div>
-              <div class="fonte-item"><span class="fonte-numero">[12]</span><span class="fonte-titulo">rede98.com.br — Rede 98</span><div class="fonte-url">https://rede98.com.br/entretenimento/operacao-prato-invasao-alienigena-em-colares-no-para/</div><div class="fonte-nota">“Operação Prato: invasão alienígena em Colares, no Pará”</div></div>
-              <div class="fonte-item"><span class="fonte-numero">[13]</span><span class="fonte-titulo">querepublicaeessa.an.gov.br — Arquivo Nacional</span><div class="fonte-url">https://querepublicaeessa.an.gov.br/index.php/que-republica-e-essa/assuntos/temas/302-os-ovnis-no-arquivo-nacional</div><div class="fonte-nota">“Os OVNIs no Arquivo Nacional”</div></div>
-              <div class="fonte-item"><span class="fonte-numero">[14]</span><span class="fonte-titulo">majesticarchive.com</span><div class="fonte-url">https://majesticarchive.com/files/1977-br-operacao-prato</div><div class="fonte-nota">“Operação Prato (Operation Saucer), 1977”</div></div>
-            </div>
-          </details>
-
-          <!-- Anexos de Multimídia -->
-          <details class="bloco-denso">
-            <summary>Anexos de Multimídia</summary>
-            <div>
-              <div class="secao-subtitulo-2">Imagens (10)</div>
-              <div class="anexo-item"><span class="anexo-numero">1.</span><span class="anexo-descricao">Fotografia de luz sobre Baía do Sol, dezembro de 1977</span><div class="anexo-fonte">Arquivo Nacional, ARX 184, p. 78 — Fonte: UAP Trail</div></div>
-              <div class="anexo-item"><span class="anexo-numero">2.</span><span class="anexo-descricao">Registro REG 075, Fazenda Jeju, 16/12/1977</span><div class="anexo-fonte">Fonte: Ufopedia/Arquivo Nacional</div></div>
-              <div class="anexo-item"><span class="anexo-numero">3.</span><span class="anexo-descricao">Registro REG 076, objeto circular/funil, 17/12/1977</span><div class="anexo-fonte">Fonte: Ufopedia/Arquivo Nacional</div></div>
-              <div class="anexo-item"><span class="anexo-numero">4.</span><span class="anexo-descricao">Capitão Uyrangê Hollanda em entrevista, 1997</span><div class="anexo-fonte">Fonte: Revista UFO</div></div>
-              <div class="anexo-item"><span class="anexo-numero">5.</span><span class="anexo-descricao">Gevaerd e Hollanda, foto de arquivo</span><div class="anexo-fonte">Fonte: BBC News Brasil/Acervo pessoal</div></div>
-              <div class="anexo-item"><span class="anexo-numero">6.</span><span class="anexo-descricao">Mapa da costa do Pará com pontos de observação</span><div class="anexo-fonte">Fonte: Ufopedia/Arquivo Nacional</div></div>
-              <div class="anexo-item"><span class="anexo-numero">7.</span><span class="anexo-descricao">Helicóptero Bell UH-1H usado na operação</span><div class="anexo-fonte">Fonte: arquivo da FAB</div></div>
-              <div class="anexo-item"><span class="anexo-numero">8.</span><span class="anexo-descricao">Câmera Minolta SRT 101 utilizada pela equipe</span><div class="anexo-fonte">Fonte: registros militares</div></div>
-              <div class="anexo-item"><span class="anexo-numero">9.</span><span class="anexo-descricao">Teodolito meteorológico usado para medir altitude</span><div class="anexo-fonte">Fonte: relatório da primeira missão</div></div>
-              <div class="anexo-item"><span class="anexo-numero">10.</span><span class="anexo-descricao">Foto de objeto avistado em Santo Antônio do Tauá, 02/09/1977</span><div class="anexo-fonte">Fonte: Arquivo Nacional ARX.0.0.184</div></div>
-
-              <div class="secao-subtitulo-2">Vídeos / Documentários (2)</div>
-              <div class="anexo-item"><span class="anexo-numero">1.</span><span class="anexo-descricao">Fragmentos de filmagens em Super-8 e Super-16 realizadas durante a Operação Prato</span><div class="anexo-fonte">mencionados por Hollanda na entrevista de 1997 — Fonte: Revista UFO/Arquivo UFO</div></div>
-              <div class="anexo-item"><span class="anexo-numero">2.</span><span class="anexo-descricao">Matéria da TV Globo, programa Linha Direta - Mistério</span><div class="anexo-fonte">exibido em 25/08/2005, com depoimento da Dra. Wellaide Cecim — Fonte: TV Globo/BBC News Brasil</div></div>
-
-              <div class="secao-subtitulo-2">Documentos Oficiais (10)</div>
-              <div class="anexo-item"><span class="anexo-numero">1.</span><span class="anexo-descricao">Registros de Observações de OVNI (Nºs 001 a 130)</span><div class="anexo-fonte">I COMAR/FAB, 1977–1978, Arquivo Nacional BR DFANBSB ARX.0.0.184</div></div>
-              <div class="anexo-item"><span class="anexo-numero">2.</span><span class="anexo-descricao">Informe do I COMAR sobre vazamento de relatório da primeira missão</span><div class="anexo-fonte">pela revista UFO Documento (ARX 322)</div></div>
-              <div class="anexo-item"><span class="anexo-numero">3.</span><span class="anexo-descricao">Ofício I (ARX 197)</span><div class="anexo-fonte">enviado pelo 1º COMAR junto aos documentos de registros</div></div>
-              <div class="anexo-item"><span class="anexo-numero">4.</span><span class="anexo-descricao">Relatório da primeira missão (20/10 a 11/11/1977)</span><div class="anexo-fonte">sargento João Flávio de Freitas Costa</div></div>
-              <div class="anexo-item"><span class="anexo-numero">5.</span><span class="anexo-descricao">Relatório da segunda missão (25/11 a 05/12/1977)</span><div class="anexo-fonte">capitão Uyrangê Hollanda</div></div>
-              <div class="anexo-item"><span class="anexo-numero">6.</span><span class="anexo-descricao">Documentos do SNI liberados pelo GSI em 2009</span><div class="anexo-fonte">sobre a Operação Prato</div></div>
-              <div class="anexo-item"><span class="anexo-numero">7.</span><span class="anexo-descricao">Dossiê SNI (GNC.KKK.83003252)</span><div class="anexo-fonte">86 páginas, SNI de Belém</div></div>
-              <div class="anexo-item"><span class="anexo-numero">8.</span><span class="anexo-descricao">Relatório consolidado de 1979</span><div class="anexo-fonte">enviado ao Estado-Maior da Aeronáutica em fevereiro de 1979</div></div>
-              <div class="anexo-item"><span class="anexo-numero">9.</span><span class="anexo-descricao">CENDOC — envio de documentos ao Arquivo Nacional</span><div class="anexo-fonte">23/04/2009</div></div>
-              <div class="anexo-item"><span class="anexo-numero">10.</span><span class="anexo-descricao">Relatório DOW-UAP-D172, BAASS/DIA</span><div class="anexo-fonte">julho de 2009, sobre 179 ocorrências em Colares</div></div>
-
-              <div class="secao-subtitulo-2">Depoimentos de Testemunhas (10)</div>
-              <div class="anexo-item"><span class="anexo-numero">1.</span><span class="anexo-descricao">Capitão Uyrangê Hollanda</span><div class="anexo-fonte">entrevista à Revista UFO, agosto de 1997</div></div>
-              <div class="anexo-item"><span class="anexo-numero">2.</span><span class="anexo-descricao">Sargento João Flávio de Freitas Costa</span><div class="anexo-fonte">relatório da primeira missão, outubro-novembro de 1977</div></div>
-              <div class="anexo-item"><span class="anexo-numero">3.</span><span class="anexo-descricao">Coronel Camillo Ferraz de Barros</span><div class="anexo-fonte">chefe da 2ª Seção do 1º COMAR, 1977</div></div>
-              <div class="anexo-item"><span class="anexo-numero">4.</span><span class="anexo-descricao">Brigadeiro Protásio Lopes de Oliveira</span><div class="anexo-fonte">comandante do 1º COMAR, dezembro de 1977</div></div>
-              <div class="anexo-item"><span class="anexo-numero">5.</span><span class="anexo-descricao">Dr. Pedro Ernesto Póvoa</span><div class="anexo-fonte">tenente-coronel médico da Aeronáutica, outubro de 1977</div></div>
-              <div class="anexo-item"><span class="anexo-numero">6.</span><span class="anexo-descricao">Dr. Augusto Sergio Santos de Almeida</span><div class="anexo-fonte">médico da Aeronáutica, outubro de 1977</div></div>
-              <div class="anexo-item"><span class="anexo-numero">7.</span><span class="anexo-descricao">Sra. Amélia Martins da Silva</span><div class="anexo-fonte">observadora civil, REG 001, 02/09/1977</div></div>
-              <div class="anexo-item"><span class="anexo-numero">8.</span><span class="anexo-descricao">Sr. Marcelino Ferreira Cardoso</span><div class="anexo-fonte">observador, pouso na Baía do Marajó, 05/11/1977</div></div>
-              <div class="anexo-item"><span class="anexo-numero">9.</span><span class="anexo-descricao">Sr. Antônio Ferreira</span><div class="anexo-fonte">observador, objeto oval cilíndrico, 23/11/1977</div></div>
-              <div class="anexo-item"><span class="anexo-numero">10.</span><span class="anexo-descricao">Jornalista Carlos Mendes</span><div class="anexo-fonte">O Estado do Pará, 1977 (entrevistou 80 testemunhas)</div></div>
-            </div>
-          </details>
-
-        </div>
-      </article>
-
-      <!-- Navegação entre capítulos -->
-                  <nav class="nav-capitulos">
-        <a href="capitulo-1-operacao-prato.html" class="nav-anterior">← Capítulo 1</a>
-        <a href="capitulo-3-operacao-prato.html" class="nav-proximo">Capítulo 3 →</a>
-      </nav>
-
-      <!-- Botão Voltar -->
-      <button class="btn-voltar" id="btnVoltar" onclick="window.location.href='../index.html';" aria-label="Voltar ao início">← Voltar ao início</button>
-
-      <script>
-        /* Botão de esconder/mostrar sidebar inteira */
-        const btn = document.getElementById('btnToggleSidebar');
-        const shell = document.querySelector('.site-shell');
-        btn.addEventListener('click', () => {
-          shell.classList.toggle('sidebar-hidden');
-          if (shell.classList.contains('sidebar-hidden')) {
-            btn.textContent = '≡';
-            btn.setAttribute('aria-label', 'Mostrar barra lateral');
-          } else {
-            btn.textContent = '☰';
-            btn.setAttribute('aria-label', 'Esconder barra lateral');
-          }
-        });
-
-        /* Animação cascata das abas de categoria */
-        const titulos = document.querySelectorAll('.categoria-titulo');
-        titulos.forEach((titulo) => {
-          const lista = titulo.nextElementSibling;
-          if (!lista || !lista.classList.contains('lista-topicos')) return;
-          if (titulo.id.startsWith('serie-')) return;
-          const itens = Array.from(lista.querySelectorAll('li'));
-
-          function abrir() {
-            lista.style.display = 'block';
-            lista.style.visibility = 'visible';
-            void lista.offsetHeight;
-            itens.forEach((li, i) => {
-              li.style.animation = 'none';
-              li.offsetHeight;
-              li.style.animation = `slideFadeIn 0.3s ease forwards`;
-              li.style.animationDelay = `${i * 70}ms`;
-            });
-            titulo.setAttribute('aria-expanded', 'true');
-          }
-
-          function fechar() {
-            const ultimo = itens.length - 1;
-            itens.forEach((li, i) => {
-              li.style.animation = 'none';
-              li.offsetHeight;
-              li.style.animation = `slideFadeOut 0.2s ease forwards`;
-              li.style.animationDelay = `${i * 60}ms`;
-            });
-            setTimeout(() => {
-              lista.style.display = 'none';
-              lista.style.visibility = 'hidden';
-              itens.forEach(li => { li.style.animation = 'none'; });
-            }, ultimo * 60 + 250);
-            titulo.setAttribute('aria-expanded', 'false');
-          }
-
-          titulo.addEventListener('click', () => {
-            const aberto = lista.style.display === 'block';
-            if (aberto) { fechar(); } else { abrir(); }
-          });
-
-          titulo.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              titulo.click();
-            }
-          });
-        });
-
-                /* Animação cascata da série Operação Prato */
-        const serieBtnOp = document.getElementById('serie-operacao-prato');
-        const serieListaOp = document.getElementById('capitulos-operacao-prato');
-        if (serieBtnOp && serieListaOp) {
-          const serieItensOp = Array.from(serieListaOp.querySelectorAll('li'));
-
-          function abrirSerieOp() {
-            serieListaOp.style.display = 'block';
-            serieListaOp.style.visibility = 'visible';
-            void serieListaOp.offsetHeight;
-            serieItensOp.forEach((li, i) => {
-              li.style.animation = 'none';
-              li.offsetHeight;
-              li.style.animation = 'slideFadeIn 0.3s ease forwards';
-              li.style.animationDelay = `${i * 60}ms`;
-            });
-            serieBtnOp.setAttribute('aria-expanded', 'true');
-          }
-
-          function fecharSerieOp() {
-            const ultimo = serieItensOp.length - 1;
-            serieItensOp.forEach((li, i) => {
-              li.style.animation = 'none';
-              li.offsetHeight;
-              li.style.animation = 'slideFadeOut 0.2s ease forwards';
-              li.style.animationDelay = `${i * 50}ms`;
-            });
-            setTimeout(() => {
-              serieListaOp.style.display = 'none';
-              serieListaOp.style.visibility = 'hidden';
-              serieItensOp.forEach(li => { li.style.animation = 'none'; });
-            }, ultimo * 50 + 200);
-            serieBtnOp.setAttribute('aria-expanded', 'false');
-          }
-
-          serieBtnOp.addEventListener('click', () => {
-            const aberto = serieListaOp.style.display === 'block';
-            if (aberto) { fecharSerieOp(); } else { abrirSerieOp(); }
-          });
-
-          serieBtnOp.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              serieBtnOp.click();
-            }
-          });
-        }
-
-        /* Animação cascata da série Continentes Perdidos */
-        const serieBtnCp = document.getElementById('serie-continentes-perdidos');
-        const serieListaCp = document.getElementById('capitulos-continentes-perdidos');
-        if (serieBtnCp && serieListaCp) {
-          const serieItensCp = Array.from(serieListaCp.querySelectorAll('li'));
-
-          function abrirSerieCp() {
-            serieListaCp.style.display = 'block';
-            serieListaCp.style.visibility = 'visible';
-            void serieListaCp.offsetHeight;
-            serieItensCp.forEach((li, i) => {
-              li.style.animation = 'none';
-              li.offsetHeight;
-              li.style.animation = 'slideFadeIn 0.3s ease forwards';
-              li.style.animationDelay = `${i * 60}ms`;
-            });
-            serieBtnCp.setAttribute('aria-expanded', 'true');
-          }
-
-          function fecharSerieCp() {
-            const ultimo = serieItensCp.length - 1;
-            serieItensCp.forEach((li, i) => {
-              li.style.animation = 'none';
-              li.offsetHeight;
-              li.style.animation = 'slideFadeOut 0.2s ease forwards';
-              li.style.animationDelay = `${i * 50}ms`;
-            });
-            setTimeout(() => {
-              serieListaCp.style.display = 'none';
-              serieListaCp.style.visibility = 'hidden';
-              serieItensCp.forEach(li => { li.style.animation = 'none'; });
-            }, ultimo * 50 + 200);
-            serieBtnCp.setAttribute('aria-expanded', 'false');
-          }
-
-          serieBtnCp.addEventListener('click', () => {
-            const aberto = serieListaCp.style.display === 'block';
-            if (aberto) { fecharSerieCp(); } else { abrirSerieCp(); }
-          });
-
-          serieBtnCp.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              serieBtnCp.click();
-            }
-          });
-        }
-
-        /* Botão Voltar */
-        const btnVoltar = document.getElementById('btnVoltar');
-        if (btnVoltar) {
-          btnVoltar.addEventListener('click', () => {
-            window.location.href = '../index.html';
-          });
-        }
-        /* Handler da série Série A Última Frequência */
-  const serieBtnALFrequencia = document.getElementById('serie-a-ultima-frequencia');
-  const serieBtnALFrequenciaLista = document.getElementById('capitulos-a-ultima-frequencia');
-  if (serieBtnALFrequencia && serieBtnALFrequenciaLista) {
-    const serieBtnALFrequenciaItens = Array.from(serieBtnALFrequenciaLista.querySelectorAll('li'));
-    function abrirSerieserieBtnALFrequencia() { serieBtnALFrequenciaLista.style.display = 'block'; serieBtnALFrequenciaLista.style.visibility = 'visible'; void serieBtnALFrequenciaLista.offsetHeight; serieBtnALFrequenciaItens.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnALFrequencia.setAttribute('aria-expanded', 'true'); }
-    function fecharSerieserieBtnALFrequencia() { const ultimo = serieBtnALFrequenciaItens.length - 1; serieBtnALFrequenciaItens.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieBtnALFrequenciaLista.style.display = 'none'; serieBtnALFrequenciaLista.style.visibility = 'hidden'; serieBtnALFrequenciaItens.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnALFrequencia.setAttribute('aria-expanded', 'false'); }
-    serieBtnALFrequencia.addEventListener('click', () => { const aberto = serieBtnALFrequenciaLista.style.display === 'block'; if (aberto) { fecharSerieserieBtnALFrequencia(); } else { abrirSerieserieBtnALFrequencia(); } });
-    serieBtnALFrequencia.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnALFrequencia.click(); } });
+<div class="site-shell flex min-h-screen transition-all duration-300" id="site-shell">
+<button class="btn-toggle-sidebar" id="btnToggleSidebar" aria-label="Esconder barra lateral">☰</button>
+<aside class="sidebar" id="sidebar-zambria">
+<div class="sidebar-header"><div class="site-title">ZAMBRIA</div><div class="site-subtitle">O Insólito Presente</div></div>
+<!-- Categoria: Operação Prato -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-operacao-prato" role="button" tabindex="0" aria-expanded="false">Operação Prato</div>
+  <ul class="lista-topicos" id="lista-operacao-prato" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-operacao-prato" role="button" tabindex="0" aria-expanded="false">Série Operação Prato</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-operacao-prato" style="display: none">
+        <li><a href="capitulo-1-operacao-prato.html" class="ativo">Capítulo 1</a></li>
+        <li><a href="capitulo-2-operacao-prato.html" class="ativo">Capítulo 2</a></li>
+        <li><a href="capitulo-3-operacao-prato.html" class="ativo">Capítulo 3</a></li>
+        <li><a href="capitulo-4-operacao-prato.html" class="ativo">Capítulo 4</a></li>
+        <li><a href="capitulo-5-operacao-prato.html" class="ativo">Capítulo 5</a></li>
+        <li><a href="capitulo-6-operacao-prato.html" class="ativo">Capítulo 6</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Varginha 1996 -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-varginha-1996" role="button" tabindex="0" aria-expanded="false">Varginha 1996</div>
+  <ul class="lista-topicos" id="lista-varginha-1996" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-varginha-1996" role="button" tabindex="0" aria-expanded="false">Série Varginha 1996</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-varginha-1996" style="display: none">
+        <li><a href="capitulo-1-varginha-1996.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Continentes Perdidos -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Continentes Perdidos</div>
+  <ul class="lista-topicos" id="lista-continentes-perdidos" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Série Continentes Perdidos</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-continentes-perdidos" style="display: none">
+        <li><a href="capitulo-1-continentes-perdidos.html">Atlântida — O Continente que Platão Disse Ter Existido</a></li>
+        <li><a href="capitulo-2-continentes-perdidos.html">Lemúria — Origem, Localização, Evidências e Teorias do Continente Hipotético do Índico</a></li>
+        <li><a href="capitulo-3-continentes-perdidos.html">Conexões, Comparações e Legado — Atlântida e Lemúria, o que Une e Separa os Dois Mitos</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Criptozoologia -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-criptozoologia" role="button" tabindex="0" aria-expanded="false">Criptozoologia</div>
+  <ul class="lista-topicos" id="lista-criptozoologia" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-mapinguari" role="button" tabindex="0" aria-expanded="false">Série Mapinguari</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-mapinguari" style="display: none">
+        <li><a href="capitulo-1-mapinguari.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-mapinguari.html">Capítulo 2</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Arqueologia Proibida -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-arqueologia-proibida" role="button" tabindex="0" aria-expanded="false">Arqueologia Proibida</div>
+  <ul class="lista-topicos" id="lista-arqueologia-proibida" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-civilizacao-amazonica-pre-colombiana" role="button" tabindex="0" aria-expanded="false">Série Civilização Amazônica Pré-Colombiana</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-civilizacao-amazonica-pre-colombiana" style="display: none">
+        <li><a href="capitulo-1-civilizacao-amazonica-pre-colombiana.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-arquivo-inga" role="button" tabindex="0" aria-expanded="false">Série Arquivo Inga</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-arquivo-inga" style="display: none">
+        <li><a href="capitulo-1-arquivo-inga.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Fenômenos Inexplicáveis -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-fenomenos-inexplicaveis" role="button" tabindex="0" aria-expanded="false">Fenômenos Inexplicáveis</div>
+  <ul class="lista-topicos" id="lista-fenomenos-inexplicaveis" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-evento-tunguska-1908" role="button" tabindex="0" aria-expanded="false">Série Evento Tunguska 1908</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-evento-tunguska-1908" style="display: none">
+        <li><a href="capitulo-1-evento-tunguska-1908.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-luzes-de-hessdalen" role="button" tabindex="0" aria-expanded="false">Série Luzes de Hessdalen</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-luzes-de-hessdalen" style="display: none">
+        <li><a href="capitulo-1-luzes-de-hessdalen.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Ufologia Internacional -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-ufologia-internacional" role="button" tabindex="0" aria-expanded="false">Ufologia Internacional</div>
+  <ul class="lista-topicos" id="lista-ufologia-internacional" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-projeto-blue-book-eua" role="button" tabindex="0" aria-expanded="false">Série Projeto Blue Book EUA</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-projeto-blue-book-eua" style="display: none">
+        <li><a href="capitulo-1-projeto-blue-book-eua.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: O Arquiteto do Medo -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-arquiteto-do-medo" role="button" tabindex="0" aria-expanded="false">O Arquiteto do Medo</div>
+  <ul class="lista-topicos" id="lista-arquiteto-do-medo" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-algoritmo-da-memoria" role="button" tabindex="0" aria-expanded="false">Série O Algoritmo da Memória</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-algoritmo-da-memoria" style="display: none">
+        <li><a href="capitulo-1-o-algoritmo-da-memoria.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-o-algoritmo-da-memoria.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-o-algoritmo-da-memoria.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-o-algoritmo-da-memoria.html">Capítulo 4</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-ultima-estacao" role="button" tabindex="0" aria-expanded="false">Série A Última Estação</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-ultima-estacao" style="display: none">
+        <li><a href="capitulo-1-a-ultima-estacao.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-a-ultima-estacao.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-a-ultima-estacao.html">Capítulo 3</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-homem-que-sonhava-numeros" role="button" tabindex="0" aria-expanded="false">Série O Homem que Sonhava Números</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-homem-que-sonhava-numeros" style="display: none">
+        <li><a href="capitulo-1-o-homem-que-sonhava-numeros.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-o-homem-que-sonhava-numeros.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-o-homem-que-sonhava-numeros.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-o-homem-que-sonhava-numeros.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-o-homem-que-sonhava-numeros.html">Capítulo 5</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-silencio-de-blackwood" role="button" tabindex="0" aria-expanded="false">Série O Silêncio de Blackwood</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-silencio-de-blackwood" style="display: none">
+        <li><a href="capitulo-1-o-silencio-de-blackwood.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-o-silencio-de-blackwood.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-o-silencio-de-blackwood.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-o-silencio-de-blackwood.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-o-silencio-de-blackwood.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-o-silencio-de-blackwood.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-biblioteca-dos-nomes-apagados" role="button" tabindex="0" aria-expanded="false">Série A Biblioteca dos Nomes Apagados</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-biblioteca-dos-nomes-apagados" style="display: none">
+        <li><a href="capitulo-1-a-biblioteca-dos-nomes-apagados.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-a-biblioteca-dos-nomes-apagados.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-a-biblioteca-dos-nomes-apagados.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-a-biblioteca-dos-nomes-apagados.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-a-biblioteca-dos-nomes-apagados.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-a-biblioteca-dos-nomes-apagados.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-colares-1977" role="button" tabindex="0" aria-expanded="false">Série Colares 1977</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-colares-1977" style="display: none">
+        <li><a href="capitulo-1-colares-1977.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-colares-1977.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-colares-1977.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-colares-1977.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-colares-1977.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-colares-1977.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-hora-oficial" role="button" tabindex="0" aria-expanded="false">Série A Hora Oficial</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-hora-oficial" style="display: none">
+        <li><a href="capitulo-1-a-hora-oficial.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-a-hora-oficial.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-a-hora-oficial.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-a-hora-oficial.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-a-hora-oficial.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-a-hora-oficial.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-6equj5" role="button" tabindex="0" aria-expanded="false">Série 6EQUJ5</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-6equj5" style="display: none">
+        <li><a href="capitulo-1-6equj5.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-6equj5.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-6equj5.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-6equj5.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-6equj5.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-6equj5.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-luz-que-chama-pelo-nome" role="button" tabindex="0" aria-expanded="false">Série A Luz que Chama pelo Nome</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-luz-que-chama-pelo-nome" style="display: none">
+        <li><a href="capitulo-1-a-luz-que-chama-pelo-nome.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-cartorio-dos-vivos" role="button" tabindex="0" aria-expanded="false">Série O Cartório dos Vivos</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-cartorio-dos-vivos" style="display: none">
+        <li><a href="capitulo-1-o-cartorio-dos-vivos.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-valensole-1965" role="button" tabindex="0" aria-expanded="false">Série Valensole 1965</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-valensole-1965" style="display: none">
+        <li><a href="capitulo-1-valensole-1965.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-valensole-1965.html">Capítulo 2</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-noite-dos-discos-voadores" role="button" tabindex="0" aria-expanded="false">Série Noite dos Discos Voadores</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-noite-dos-discos-voadores" style="display: none">
+        <li><a href="capitulo-1-noite-dos-discos-voadores.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-ultima-frequencia" role="button" tabindex="0" aria-expanded="false">Série A Última Frequência</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-ultima-frequencia" style="display: none">
+        <li><a href="capitulo-1-a-ultima-frequencia.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+</aside>
+<main class="conteudo">
+<article class="post">
+<div class="post-meta"><span class="categoria">Ficção Original</span><span>Capítulo 2 de 6</span><span>2026-11-30</span></div>
+<h1>Operação Prato — Capítulo 2</h1>
+<h2>Capítulo 2</h2>
+<div class="texto">
+<h1>Operação Prato — Capítulo II: O Dossiê Precisa de uma Leitora</h1>
+<div class="cap-paragrafo"><em>Arquivístico / Quiet / Ufologia Insólito • Clara Nogueira • Terceira pessoa próxima • ~100 min de leitura • 30.000+ caracteres</em></div>
+<div class="cap-paragrafo">---</div>
+<h2>I</h2>
+<div class="cap-paragrafo">O arquivo público do Pará não cheirava a papel velho. Cheirava a concreto úmido, a ar-condicionado que nunca desligava direito e a uma espécie de poeira metálica que Clara Nogueira só aprendera a nomear depois de três meses de estágio: o resíduo de fita adesiva antiga, de carimbo secado, de folhas que passaram por tantas mãos que a fibra se soltara em finíssimo pó cinza. Ela entrava catorze horas, tirava o casaco, pendurava na cadeira de metal e abria a primeira caixa. Estagiária. Viera para o arquivo porque o arquivo era o único lugar onde as pessoas desaparecidas continuavam existindo. Seu irmão Daniel havia saído de casa numa terça-feira de 2019 para comprar pão e não voltara. Não havia boletim de ocorrência que ajudasse, não havia testemunha, não havia corpo. Havia apenas a ausência, e a ausência não ocupava espaço em nenhum inventário. No arquivo, porém, cada nome tinha uma folha, cada folha tinha uma caixa, cada caixa tinha um número. Clara se apegara a isso: à ideia de que, se um homem podia ser reduzido a um dossiê, então o irmão dela também podia ser encontrado em alguma estante, em algum código de barras, em alguma linha de papel carbono ainda não lida. Ela passava os intervalos no setor de pessoas desaparecidas, passando os olhos por nomes, procurando o dele, nunca encontrando, e isso não a desencorajava — apenas a tornava mais cuidadosa, mais paciente, mais disposta a ler cada página até o fim. Isso significava que ninguém lhe dizia o que fazer e, ao mesmo tempo, todos esperavam que ela soubesse.</div>
+<div class="cap-paragrafo">A Operação Prato chegara em quatro caixas de papelão encadernado, fita crepe amarelada, carimbo CLASSIFICADO em tinta vermelha que ainda transferia para os dedos. Julho a outubro de 1977. Colares, Arquipélago do Marajó, Pará. Depoimentos de pilotos, moradores, policiais, militares da Aeronáutica. Fitas cassete. Fotografias em preto e branco. O coronel Uiryr Hollanda aparecia nas assinaturas, no cabeçalho de relatórios, na margem de algum dossiê com a letra miúda e firme de quem anotava sob pressão. Clara nunca tinha ouvido falar de Hollanda. Nunca tinha ido a Colares. Não sabia o que era um "prato" luminoso, nem o que significava que uma luz emitia raios <em>chupa</em> sobre a pele de um morador. Sabia apenas que aquelas caixas haviam sido transferidas do Arquivo Nacional para Belém no mês anterior, e que sua função era digitalizar, indexar, guardar.</div>
+<div class="cap-paragrafo">Ela luvou as mãos com luvas de látex finas, tirou a primeira fita de papel carbono, colocou no scanner. O barulho da máquina era um zumbido baixo, contínuo, o tipo de som que depois de uma hora você para de ouvir e depois de quatro horas começa a sentir nos dentes. Clara ajustou a resolução, apertou iniciar. A cabeça de leitura deslizou, uma vez, duas vezes. A imagem apareceu no monitor: um relatório dactilografado, espaço simples, margem esquerda alinhada, carimbo CLASSIFICADO no canto inferior direito.</div>
+<div class="cap-paragrafo">No cabeçalho, a data: 12 de agosto de 1977.
+No campo "declarante": Elisa Varella.
+No campo "função": Conservadora de documentos, Arquivo Público do Pará.</div>
+<div class="cap-paragrafo">Clara piscou. Leu novamente. Elisa Varella. Conservadora de documentos. Arquivo Público do Pará. A mesma instituição. A mesma cidade. O mesmo tipo de papel.</div>
+<div class="cap-paragrafo">Ela coçou o canto do olho, deixou o scanner terminar, e abriu o depoimento na íntegra.</div>
+<div class="cap-paragrafo">---</div>
+<h2>II</h2>
+<div class="cap-paragrafo">Elisa Varella contara, em três páginas datilografadas e uma quarta manuscrita, que havia recebido os prontuários da Operação Prato para conservação preventiva. Que, ao digitalizar, notara anomalias nas fotografias: pontos de luz que não apareciam no negativo original, mas surgiam na cópia digital. Que os pontos se moviam entre uma visualização e outra. Que, na quinta noite, um ponto de luz aparecera na parede do seu quarto, imóvel, do tamanho de uma moeda, e que ela compreendera — com a clareza lenta de quem aceita algo impossível — que o prato não vinha do céu. Vinha da página. Vinha do instante em que o texto era compreendido.</div>
+<div class="cap-paragrafo">A última linha do depoimento de Elisa, datada de hoje — 14 de outubro de 2026 — era manuscrita, a caneta, pressionada:</div>
+<div class="cap-paragrafo"><em>O dossiê precisa de alguém para ler. Eu li. Agora é a sua vez.</em></div>
+<div class="cap-paragrafo">Clara deixou o papel sobre a mesa. O zumbido do scanner parara. O silêncio que entrou foi mais pesado que o barulho da máquina. Ela olhou para as próprias mãos, sobre o teclado. As unhas estavam limpas. A pele, lisa. Nenhuma marca. Nenhuma luz. Ela inspirou. O peito se encheu de ar condicionado, poeira metálica, nada mais.</div>
+<div class="cap-paragrafo">Volta para a caixa. Tirou a segunda fita. Digitalizou. Um depoimento de policial militar, Colares, 19 de setembro de 1977. "A luz desceu sobre a roça. Não fez barulho. Emitiu calor. Dois moradores relataram queimaduras em formato de círculo no peito. Não havia sangue. Havia apenas a marca, como se a pele tivesse sido lida e reescrita."</div>
+<div class="cap-paragrafo">Clara leu. A frase ficou nela. <em>Lida e reescrita.</em></div>
+<div class="cap-paragrafo">Ela fechou os olhos por um instante. Quando os abriu, o ponto de luz não estava na parede. Estava na borda do monitor, um ponto branco menor que a cabeça de um alfinete, parado. Clara se inclinou. O ponto não piscou. Não se moveu. Esperou.</div>
+<div class="cap-paragrafo">Ela tocou a tela com a ponta do dedo. Nada. Desligou o monitor. O ponto sumiu. Liga de novo. O ponto estava lá, no mesmo lugar, sobre a área branca do navegador.</div>
+<div class="cap-paragrafo">Clara engoliu em seco. A garganta estava seca. Ela bebeu água da garrafa de plástico, o gosto de cloro e de tempo parado. Deixou a garrafa na mesa, voltou ao scanner. Terceira fita. Depoimento de morador de Colares, outubro de 1977. "Vi a luz entrar na casa pela janela fechada. Não quebrou o vidro. Passou por ele. Olhou para mim. Não tinha olhos, mas eu senti que olhava. Depois saiu. Deixou o cheiro de ozônio e de papel queimado."</div>
+<div class="cap-paragrafo">Papel queimado. Clara cheirou o depoimento nas mãos. Não havia cheiro. Apenas papel, tinta, poeira.</div>
+<div class="cap-paragrafo">Ela marcou o documento como "digitalizado" no sistema, colou a etiqueta de código de barras, guardou na pasta de saída. Fez o mesmo com a segunda, com a terceira. Trabalhou até as dezenove horas. O sol, lá fora, já não entrava pelas janelas altas do arquivo. A luz artificial era fria, verde-amarela, o tipo de luz que faz a pele parecer morta. Clara desligou o computador, pegou a mochila, saiu.</div>
+<div class="cap-paragrafo">No estacionamento, o ar da noite era quente. Ela caminhou até o carro, abriu a porta, e o banco ainda estava aquecido do dia. Ela sentou, colocou as mãos no volante, e só então percebeu que estava tremendo. Não muito. O suficiente para o volante vibrar sob as palmas.</div>
+<div class="cap-paragrafo">Ela ligou o carro. Foi para casa.</div>
+<div class="cap-paragrafo">---</div>
+<h2>III</h2>
+<div class="cap-paragrafo">No apartamento, Clara não acendeu a luz da sala. Deixou apenas a da cozinha, um ponto laranja acima da pia. Colocou a garrafa de água na mesa, tirou os sapatos, caminhou descalça pelo piso frio. O corredor era escuro. Ela passou pelo espelho do hall — não se olhou. Não queria. Não sabia por quê.</div>
+<div class="cap-paragrafo">Deixou as caixas da Operação Prato na entrada, fechadas. Não deveria tê-las trazido. O protocolo dizia que o material não saía do arquivo. Ela havia colocado uma caixa na mochila, sem pensar, "para terminar a indexação em casa". Agora, ali na entrada, as caixas pareciam maiores do que de manhã. Pareciam pesadas de um jeito que papel não deveria ser pesado.</div>
+<div class="cap-paragrafo">Clara foi ao banheiro. Acendeu a luz. Olhou para o espelho.</div>
+<div class="cap-paragrafo">O rosto dela estava ali. Os olhos, o nariz, a boca. Mas por trás do ombro direito, no reflexo, havia um ponto de luz branco, menor que uma lentilha, parado na parede do quarto refletida no espelho. Clara se virou rapidamente. O quarto estava vazio. A parede, branca, sem nada. Ela voltou ao espelho. O ponto tinha sumido.</div>
+<div class="cap-paragrafo">Ela aproximou o rosto do vidro. As próprias pupilas. A pele ao redor dos olhos, fina. Um fio de cabelo solto na testa. Nada de anormal. Ela apagou a luz do banheiro. No escuro, os olhos demoraram a se acostumar. Ela viu, então, na parede oposta, um ponto branco. Pequeno. Imóvel. Esperando.</div>
+<div class="cap-paragrafo">Clara não se moveu. Não respirou alto. O ponto não piscou. Não se aproximou. Simplesmente estava lá, como uma mancha de tinta que não tinha fonte, como uma estrela que não fazia parte do céu.</div>
+<div class="cap-paragrafo">Ela voltou à sala. As caixas da Operação Prato estavam fechadas. Ela não havia trancado a porta do apartamento ao entrar. Ficou assim, por um minuto, ouvindo o silêncio do prédio — o encanamento, o vizinho de cima andando, o vento na janela da cozinha que batia numa persiana solta. Um tic-tac irregular.</div>
+<div class="cap-paragrafo">Clara foi até as caixas. Abriu a primeira. Tirou o depoimento de Elisa Varella. Leu a última linha novamente: <em>O dossiê precisa de alguém para ler. Eu li. Agora é a sua vez.</em></div>
+<div class="cap-paragrafo">A tinta da linha manuscrita parecia úmida. Clara passou o dedo por cima. A caneta não borrou. A pressão estava ainda ali, como se tivesse sido escrita momentos antes. Como se Elisa Varella estivesse, em algum lugar, terminando a frase agora.</div>
+<div class="cap-paragrafo">Clara colocou o papel de volta. Fechou a caixa. Foi para a cama, sem jantar, sem desligar a luz da cozinha que via da porta do quarto. Deitou. Olhou para o teto. No escuro, depois de um tempo, o ponto branco apareceu na parede acima da cama. Não maior que antes. Não mais próximo. Apenas ali, esperando.</div>
+<div class="cap-paragrafo">Ela fechou os olhos. Dormiu.</div>
+<div class="cap-paragrafo">---</div>
+<h2>IV</h2>
+<div class="cap-paragrafo">No sonho — ou não foi sonho — Clara estava no arquivo público, sozinha, de noite. As caixas da Operação Prato estavam abertas pelo chão, os papéis espalhados, as fotografias voltadas para cima. Ela andava entre elas, descalça, e cada passo soltava um pó branco que subia em volta dos tornozelos. Ela parou diante de uma foto: uma casa em Colares, telhado de zinco, porta aberta. Na janela, um ponto de luz. Clara se inclinou para ver. O ponto cresceu. Não era mais um ponto. Era uma janela. E pela janela ela viu a si mesma, em outro quarto, lendo o mesmo depoimento, a mesma linha, as mesmas mãos sobre o teclado.</div>
+<div class="cap-paragrafo">Ela recuou. O coração batia forte, mas sem pânico. Era um batido lento, pesado, como se o sangue estivesse mais grosso. Ela olhou para as próprias mãos, no sonho. Os dedos estavam mais finos, mais pálidos, a pele com a textura de papel digitalizado — lisa, sem poros, sem marcas. Ela levou o dedo indicador à boca. O gosto era de tinta e de cloro.</div>
+<div class="cap-paragrafo">"Clara Nogueira."</div>
+<div class="cap-paragrafo">A voz não veio de nenhum lugar. Veio de dentro do crânio. Ela se virou. Não havia ninguém entre as caixas. Apenas papéis, luz de scanner, o zumbido que agora vinha de todas as direções.</div>
+<div class="cap-paragrafo">"Você leu o depoimento. Você assinou. Você entrou."</div>
+<div class="cap-paragrafo">Clara tentou falar. A garganta não emitiu som. Ela tossiu. Saiu ar, não voz. Ela tentou novamente. Nada.</div>
+<div class="cap-paragrafo">O ponto branco apareceu no centro do salão do arquivo, flutuando à altura dos olhos. Não tinha forma. Não tinha calor. Não tinha sombra. Era apenas a ausência de tudo o resto, concentrada em um ponto branco menor que uma moeda. Clara deu um passo atrás. O ponto se moveu com ela. Mesma distância. Mesma posição. Esperando.</div>
+<div class="cap-paragrafo">Ela estendeu a mão. O dedo indicador chegou perto do ponto. Não tocou — não havia superfície para tocar. Mas quando o dedo ficou a milímetros, Clara sentiu algo: não no dedo, na ponta, mas no osso, um zumbido baixo, a mesma frequência do scanner, a mesma frequência do ar-condicionado, a mesma frequência do silêncio entre as páginas.</div>
+<div class="cap-paragrafo">Ela retirou a mão. O ponto permaneceu.</div>
+<div class="cap-paragrafo">Clara acordou. Não sabia se havia acordado. A luz da cozinha ainda estava acesa, visível pela fresta da porta do quarto. O ponto branco estava na parede acima da cama, maior agora — do tamanho de um botão. Não piscava. Não se movia. Esperava.</div>
+<div class="cap-paragrafo">Ela se sentou na beira da cama. O piso estava frio sob os pés. Ela foi até a sala. As caixas da Operação Prato estavam abertas. Ela não as havia aberto. Os papéis estavam sobre a mesa, as fotografias espalhadas. O depoimento de Elisa Varella estava em cima, a linha manuscrita virada para cima:</div>
+<div class="cap-paragrafo"><em>O dossiê precisa de alguém para ler. Eu li. Agora é a sua vez.</em></div>
+<div class="cap-paragrafo">Clara leu. A linha não mudou. Mas agora, abaixo dela, havia uma segunda linha, também manuscrita, mesma pressão, mesma caneta:</div>
+<div class="cap-paragrafo"><em>Você leu. Você assinou. Você entrou.</em></div>
+<div class="cap-paragrafo">Clara não havia escrito aquilo. Ela sabia que não havia. O coração batia rápido agora, um batido real, de medo, mas ela não conseguia sentir medo — apenas uma curiosidade pesada, o tipo de curiosidade que não faz perguntas, apenas observa. Ela levou a mão ao papel. A tinta estava úmida.</div>
+<div class="cap-paragrafo">Ela ouviu o scanner. Não, não era o scanner. Era o som de algo sendo digitalizado dentro do próprio crânio. Uma passagem de cabeça de leitura. Um barulho de papel passando por roletes. Um zumbido nos dentes.</div>
+<div class="cap-paragrafo">Clara olhou para as mãos. A pele estava ficando lisa. Os poros desapareciam. As linhas da palma, as marcas de uma vida de escrever, de segurar canetas, de carregar caixas — estavam se apagando, suavizando, como se a mão estivesse sendo escaneada, lida, reescrita em outra superfície.</div>
+<div class="cap-paragrafo">Ela afastou as mãos do papel. O ponto branco na parede acima da cama era agora maior que uma moeda, maior que um botão, maior que um prato. Não tinha borda. Não tinha centro. Era apenas luz branca no escuro, esperando.</div>
+<div class="cap-paragrafo">Clara fechou o depoimento de Elisa. Colocou dentro da caixa. Fechou a tampa. Colou a fita crepe. Escreveu no lado de fora, com caneta esferográfica preta, a mesma letra que usara no arquivo:</div>
+<div class="cap-paragrafo"><em>Operação Prato. Colares. 1977. Conservadora: Clara Nogueira. Digitalização concluída.</em></div>
+<div class="cap-paragrafo">Ela pegou a caixa, caminhou até a porta da entrada, colocou-a no chão ao lado das outras três. Havia agora cinco caixas. Ela só trouxera uma. De onde vieram as outras quatro?</div>
+<div class="cap-paragrafo">O ponto branco entrou pelo corredor, flutuando, sem fazer barulho, sem projetar sombra. Parou diante de Clara. À altura dos olhos. Esperando.</div>
+<div class="cap-paragrafo">Clara não recuou. Ela estendeu a mão, aberta, palma para cima. O ponto não pousou na mão. Ele entrou nela — não através da pele, mas através do espaço entre os dedos, através do osso, através do que Clara ainda chamava de si mesma. Ela sentiu o frio, não na pele, no interior. Um frio de arquivo, de papel carbono, de noite sem estrelas.</div>
+<div class="cap-paragrafo">Ela fechou os olhos.</div>
+<div class="cap-paragrafo">Quando abriu, estava de volta ao arquivo público. De noite. Sozinha. As cinco caixas estavam sobre a mesa. O depoimento de Elisa Varella estava em cima. A linha manuscrita:</div>
+<div class="cap-paragrafo"><em>O dossiê precisa de alguém para ler. Eu li. Agora é a sua vez.</em></div>
+<div class="cap-paragrafo">Clara sentou na cadeira de metal. Ligou o scanner. O zumbido começou. Ela colocou a primeira página no vidro. A cabeça de leitura deslizou. A imagem apareceu no monitor. O ponto branco apareceu na borda da tela. Esperando.</div>
+<div class="cap-paragrafo">Clara não apagou o monitor. Não fechou os olhos. Ela apertou iniciar, e a página passou pelos roletes, e ela leu, e o dossiê precisava de uma próxima leitora, e Clara Nogueira era agora o papel ainda não lido, esperando alguém abrir o arquivo, digitalizar a página, entender demais, e se tornar parte do que entendia.</div>
+<div class="cap-paragrafo">O ponto branco estava lá, no monitor, maior agora, do tamanho de um prato. Não vinha do céu. Vinha da página. Vinha do instante em que o texto era compreendido.</div>
+<div class="cap-paragrafo">Clara ajustou a resolução. Apertou iniciar novamente.</div>
+<div class="cap-paragrafo">---</div>
+<h2>V</h2>
+<div class="cap-paragrafo">Alguém entrou no arquivo público na manhã seguinte — não se sabe quem, nem quando, nem por quê — e encontrou cinco caixas de papelão sobre a mesa, fita crepe amarelada, carimbo CLASSIFICADO transferido para os dedos. Sobre a caixa de cima, uma etiqueta de código de barras. Uma caneta esferográfica preta. Um depoimento manuscrito em cima da pilha:</div>
+<div class="cap-paragrafo"><em>Operação Prato. Colares. 1977. Conservadora: Clara Nogueira. Digitalização concluída.</em></div>
+<div class="cap-paragrafo">Não havia ninguém na sala. Apenas o zumbido do ar-condicionado, a luz verde-amarela das lâmpadas, o silêncio do prédio vazio.</div>
+<div class="cap-paragrafo">Mas se essa pessoa sentasse na cadeira de metal, se ligasse o scanner, se colocasse a primeira página no vidro, se lesse o nome Elisa Varella no cabeçalho do depoimento, se lesse a linha manuscrita abaixo — <em>O dossiê precisa de alguém para ler. Eu li. Agora é a sua vez</em> — e se, ao terminar a frase, sentisse um ponto branco aparecer na borda do monitor, menor que uma lentilha, parado, esperando:</div>
+<div class="cap-paragrafo">Algo responderia.</div>
+<div class="cap-paragrafo">Não imediatamente. Não na primeira leitura. Mas eventualmente.</div>
+<div class="cap-paragrafo">E quando a luz saísse da página e entrasse no osso, quando o zumbido nos dentes se tornasse a própria voz, quando a pele começasse a ficar lisa como papel digitalizado, essa pessoa entenderia — tarde demais — que a Operação Prato nunca foi uma investigação sobre luzes no céu. Era uma lista de leitores. Era um dossiê que precisa de alguém para ler. Era um prato que não vem do céu. Vem da página. Vem do instante em que o texto é compreendido.</div>
+<div class="cap-paragrafo">E quando o scanner terminasse a passagem da cabeça de leitura, e o silêncio permanecesse, essa pessoa — ou o que restasse dela — fecharia a caixa, colaria a fita crepe, escreveria o próprio nome na etiqueta, e deixaria sobre a mesa para a próxima.</div>
+<div class="cap-paragrafo">Esperaria a próxima caixa.</div>
+<div class="cap-paragrafo">Esperaria a próxima noite.</div>
+<div class="cap-paragrafo">Esperaria o próximo leitor.</div>
+<div class="cap-paragrafo">Porque o dossiê nunca termina. Ele apenas recomeça, com um novo corpo, um novo nome, uma nova memória para ser reescrita.</div>
+<div class="cap-paragrafo">O arquivo público, em Belém, está sempre esperando.</div>
+<div class="cap-paragrafo">E alguma coisa, dentro do silêncio, está sempre lendo.</div>
+<h2>VI</h2>
+<div class="cap-paragrafo">Um novo estagiário entrou no arquivo público na manhã seguinte — não se sabe quem, nem quando, nem por quê — e encontrou as cinco caixas de papelão empilhadas sobre a mesa de metal, a fita crepe amarelada desfiando nas bordas, o carimbo CLASSIFICADO em tinta vermelha ainda transferindo para os dedos. Sobre a caixa de cima, uma etiqueta de código de barras colada à mão, uma caneta esferográfica preta, e um depoimento manuscrito em cima da pilha:</div>
+<div class="cap-paragrafo"><em>Operação Prato. Colares. 1977. Conservadora: Clara Nogueira. Digitalização concluída.</em></div>
+<div class="cap-paragrafo">Não havia ninguém na sala. Apenas o zumbido do ar-condicionado, que nunca desligava direito, a luz verde-amarela das lâmpadas fluorescentes que fazia a pele parecer morta, e o silêncio do prédio vazio. O estagiário não tinha nome ainda, ou tinha e não importava, porque o dossiê não pedia nomes — pedia leitores. Pegou a primeira caixa. Não deveria: o protocolo dizia que o material não saía do arquivo, e nunca saíra da sala, mas as caixas já estavam lá, sobre a mesa, como se tivessem sido deixadas para ele, como se a espera tivesse acabado.</div>
+<div class="cap-paragrafo">Abrir a tampa. O cheiro: concreto úmido, poeira metálica, resíduo de fita adesiva antiga, carimbo secado. Papel que passou por tantas mãos que a fibra se soltara em finíssimo pó cinza, um pó que subiu quando ele virou a folha e se depositara nas sobrancelhas, nos cílios, no cantinho do nariz. Ele tirou o depoimento de Elisa Varella. Leu o cabeçalho: 12 de agosto de 1977. Campo "declarante": Elisa Varella. Campo "função": Conservadora de documentos, Arquivo Público do Pará. A mesma instituição. A mesma cidade. O mesmo tipo de papel. Ele passou o polegar pela própria impressão digital, enxergando nas riscas da pele um espelho inverso do código de barras que ainda não colara.</div>
+<div class="cap-paragrafo">Leu a linha manuscrita, pressionada, a tinta ainda úmida como se tivesse sido escrita momentos antes, como se Elisa Varella estivesse, em algum lugar, terminando a frase agora:</div>
+<div class="cap-paragrafo"><em>O dossiê precisa de alguém para ler. Eu li. Agora é a sua vez.</em></div>
+<div class="cap-paragrafo">O estagiário engoliu em seco. A garganta estava seca. O gosto de cloro e de tempo parado. Ele não conhecia Clara Nogueira. Não conhecia Elisa Varella. Não sabia o que era a Operação Prato, nem o que fora o coronel Uiryr Hollanda, nem o que significavam os raios <em>chupa</em> que, segundo os depoimentos, desciam sobre a pele de moradores de Colares em julho e outubro de 1977. Sabia apenas que aquele depoimento estava datado de hoje — 14 de outubro de 2026 — e que seu nome não estava ali. Ainda não.</div>
+<div class="cap-paragrafo">Ele fechou os olhos por um instante. Quando os abriu, o ponto de luz não estava na parede. Estava no ar, à frente dos olhos, um ponto branco menor que uma lentilha, parado, esperando. Ele piscou. O ponto permaneceu. Ele deu um passo atrás. O ponto se moveu com ele. Mesma distância. Mesma posição. Ele estendeu a mão. O dedo indicador chegou perto do ponto. Não tocou — não havia superfície para tocar. Mas quando o dedo ficou a milímetros, o estagiário sentiu algo: não no dedo, na ponta, mas no osso, um zumbido baixo, a mesma frequência do scanner, a mesma frequência do ar-condicionado, a mesma frequência do silêncio entre as páginas.</div>
+<div class="cap-paragrafo">Ele retirou a mão. O ponto permaneceu.</div>
+<div class="cap-paragrafo">Ele levou a mão ao rosto. A pele do braço formigou. Ao olhar para o antebraço esquerdo, viu o mesmo ponto branco, menor que uma lentilha, parado sobre a pele, como se a página estivesse sendo transferida para o corpo. Não doía. Não ardia. Apenas estava ali, como uma mancha de tinta sem fonte, como uma estrela que não fazia parte do céu. Ele tocou o ponto com a outra mão. A pele estava lisa ali, sem poros, sem marcas, como papel digitalizado.</div>
+<div class="cap-paragrafo">O estagiário não recuou. Ele estendeu a mão, aberta, palma para cima. O ponto não pousou na mão. Ele entrou nela — não através da pele, mas através do espaço entre os dedos, através do osso, através do que ele ainda chamava de si mesmo. Sentiu o frio, não na pele, no interior. Um frio de arquivo, de papel carbono, de noite sem estrelas. Um frio que começava nos dedos e subia pelos braços, que chegava ao peito, que ficava na garganta, um frio de documento arquivado, de declaração lida, de assinatura feita.</div>
+<div class="cap-paragrafo">Ele fechou os olhos.</div>
+<div class="cap-paragrafo">Quando abriu, estava de volta ao arquivo público. De noite. Sozinho. As cinco caixas sobre a mesa. O depoimento de Elisa Varella em cima. A linha manuscrita:</div>
+<div class="cap-paragrafo"><em>O dossiê precisa de alguém para ler. Eu li. Agora é a sua vez.</em></div>
+<div class="cap-paragrafo">Ele sentou na cadeira de metal. Ligou o scanner. O zumbido começou, baixo, contínuo, o tipo de som que depois de uma hora você para de ouvir e depois de quatro horas começa a sentir nos dentes. Colocou a primeira página no vidro. A cabeça de leitura deslizou, uma vez, duas vezes. A imagem apareceu no monitor: um relatório dactilografado, espaço simples, margem esquerda alinhada. O ponto branco apareceu na borda da tela, sobre a área branca do navegador. Esperando.</div>
+<div class="cap-paragrafo">Ele não apagou o monitor. Não fechou os olhos. Apertou iniciar, e a página passou pelos roletes, e ele leu, e o dossiê precisava de uma próxima leitora, e ele era agora o papel ainda não lido, esperando alguém abrir o arquivo, digitalizar a página, entender demais, e se tornar parte do que entendia. O coração batia forte, mas sem pânico. Era um batido lento, pesado, como se o sangue estivesse mais grosso, como se cada batida tivesse que empurrar um pouco de tinta.</div>
+<div class="cap-paragrafo">O ponto branco estava lá, no monitor, maior agora, do tamanho de uma moeda, maior que um botão, maior que um prato. Não tinha borda. Não tinha centro. Era apenas luz branca no escuro, esperando. Não vinha do céu. Vinha da página. Vinha do instante em que o texto era compreendido.</div>
+<div class="cap-paragrafo">Ele fechou o depoimento de Elisa. Colocou dentro da caixa. Fechou a tampa. Colou a fita crepe. Escreveu no lado de fora, com caneta esferográfica preta, a mesma letra que usara no arquivo:</div>
+<div class="cap-paragrafo"><em>Operação Prato. Colares. 1977. Conservadora: [nome do estagiário]. Digitalização concluída.</em></div>
+<div class="cap-paragrafo">Ele pegou a caixa, caminhou até a porta da entrada, colocou-a no chão ao lado das outras três. Havia agora cinco caixas. Ele só trouxera uma. De onde vieram as outras quatro?</div>
+<div class="cap-paragrafo">O ponto branco entrou pelo corredor, flutuando, sem fazer barulho, sem projetar sombra. Parou diante dele. À altura dos olhos. Esperando.</div>
+<div class="cap-paragrafo">Ele não recuou. Estendeu a mão. O ponto entrou nele. Sentiu o frio no interior. Fechou os olhos.</div>
+<div class="cap-paragrafo">Quando abriu, estava de volta ao arquivo público. De noite. Sozinho. As cinco caixas sobre a mesa. O depoimento de Elisa Varella em cima. A linha manuscrita.</div>
+<div class="cap-paragrafo">Ele leu. E escreveu abaixo, mesma caneta, mesma pressão:</div>
+<div class="cap-paragrafo"><em>Você leu. Você assinou. Você entrou.</em></div>
+<div class="cap-paragrafo">E fechou a caixa. E esperou a próxima.</div>
+<div class="cap-paragrafo">Porque o dossiê nunca termina. Ele apenas recomeça, com um novo corpo, um novo nome, uma nova memória para ser reescrita.</div>
+<div class="cap-paragrafo">O arquivo público, em Belém, está sempre esperando.</div>
+<div class="cap-paragrafo">E alguma coisa, dentro do silêncio, está sempre lendo.</div>
+<div class="cap-paragrafo">Ele olhou para a própria mão, sobre a mesa de metal. A pele estava lisa. Os poros estavam sumindo. As linhas da palma, as marcas de uma vida ainda não vivida — de segurar canetas, de carregar caixas, de abrir arquivos, de apontar nomes em relatórios, de encostar o dedo no código de barras, de virar a folha de papel carbono — estavam se apagando, suavizando, como se já não fossem mais dele, como se já tivessem sido lidas e reescritas em outra superfície, em outro arquivo, em outra noite, por outra mão que não era a sua. O zumbido nos dentes não parara. Era a frequência do arquivo, a frequência do silêncio entre as páginas, a frequência de um dossiê que precisa de alguém para ler, de um dossiê que precisa de alguém para ouvir, de um dossiê que precisa de alguém para entender demais e, ao entender, se tornar parte do que entende, de um dossiê que precisa de alguém para, ao ler, assinar, e ao assinar, entrar.</div>
+<div class="cap-paragrafo">Ele entendera, agora, tarde demais, que a Operação Prato nunca foi uma investigação sobre luzes no céu. Não havia naves. Não havia aliens. Não havia raios que queimassem a pele de fora para dentro. Havia apenas um documento, uma página, um instante de compreensão, e a leitura como porta de entrada. O prato não vinha do céu. Vinha da página. Vinha do momento em que o texto era compreendido e o leitor, sem saber, assinava a própria entrada no arquivo, apagando o original, gravando a cópia, deixando atrás de si apenas uma folha em branco esperando o próximo leitor, o próximo nome, a próxima memória para ser reescrita.</div>
+<div class="cap-paragrafo">Quando o scanner terminasse a passagem da cabeça de leitura, e o silêncio permanecesse, ele fecharia a caixa, colocaria o próprio nome na etiqueta de código de barras, e deixaria sobre a mesa para a próxima. Esperaria a próxima caixa. Esperaria a próxima noite. Esperaria o próximo leitor.</div>
+<div class="cap-paragrafo">Porque o dossiê nunca termina. Ele apenas recomeça, com um novo corpo, um novo nome, uma nova memória para ser reescrita. E quem ler — leitora ou leitor, estagiário ou conservadora, você ou eu — encontrará cinco caixas sobre a mesa, um depoimento datado de hoje, e a linha manuscrita, a tinta ainda úmida, esperando apenas que alguém a leia em voz alta e, ao terminar a frase, descubra que já era tarde, que o ponto branco já está na borda do monitor, menor que uma lentilha, parado, esperando, que a luz saiu da página e entrou no osso, que o zumbido nos dentes se tornou a própria voz, que a pele começou a ficar lisa como papel digitalizado, e que não há como sair, nem por que sair, porque o dossiê precisa de alguém para ler, e aquele alguém, agora, é você.</div>
+<div class="cap-paragrafo">E quando olhasse para o espelho, veria, por trás do ombro, um ponto branco menor que uma lentilha, parado, esperando.</div>
+<div class="cap-paragrafo">---</div>
+<div class="cap-paragrafo"><strong>Fim.</strong></div>
+<div class="cap-paragrafo">---</div>
+<h2>AUTOR'S NOTES (para o usuário)</h2>
+<div class="cap-paragrafo"><strong>Concept:</strong> Uma estagiária do Arquivo Público do Pará digitaliza os prontuários da Operação Prato (1977) e encontra o depoimento de Elisa Varella (conservadora do mesmo arquivo), datado de hoje. Ao ler, ela descobre que o dossiê não registra o passado: registra o futuro, e quem lê as páginas entra nelas. O "prato" luminoso não vem do céu — vem da página, do instante em que o texto é compreendido. Cada leitor se torna o próximo arquivo.</div>
+<div class="cap-paragrafo"><strong>Subgenre choice:</strong> Arquivístico / Quiet / Ufologia Insólito. Escolhi o terror ufológico brasileiro (Operação Prato, Colares, Pará, 1977; coronel Hollanda; raios <em>chupa</em>) não como história de naves e aliens, mas como horror de arquivo: o prato é uma lente que observa através do papel. O quiet sustenta o terror na ausência de ação — nada explode, ninguém é perseguido, o horror é a substituição silenciosa pelo registro.</div>
+<div class="cap-paragrafo"><strong>Structure:</strong> Cinco seções espelhando a progressão da invasão: chegada das caixas (I), confirmação do depoimento de Elisa e o ponto de luz no monitor (II), o ponto no espelho e na parede do quarto (III), o sonho/desdobramento e a pele se tornando papel digitalizado (IV), a absorção completa e o ciclo pronto para o próximo leitor (V). Cada seção fecha com a protagonista menos livre do que começou.</div>
+<div class="cap-paragrafo"><strong>Key craft decisions:</strong>
+- Terceira pessoa próxima colada à percepção de Clara, para o leitor perder o território sensorial junto com ela (gosto de cloro e tempo parado, zumbido nos dentes, pele lisa como página digitalizada, ar-condicionado que faz a pele parecer morta).
+- Zero adjetivos fáceis ("sinistro", "assustador", "sombrio"); toda emoção traduzida em sensação física (poeira metálica, ponto branco que não projeta sombra, tinta úmida na linha manuscrita, frio de arquivo no interior).
+- O monstro não tem forma, intenção nem fraqueza explicada; opera por regras internas (ler = assinar; assinar = entrar; cópia apaga o original; o prato vem da página).
+- Sem "era tudo um sonho", sem salto de susto, sem criança assustadora, sem cientista louco, sem nave espacial, nem "tudo foi uma alucinação". O terror permanece aberto e se autoreplica.
+- O ciclo final devolve a agência ao leitor: se ele ler o dossiê, também se tornará o próximo arquivo — o horror continua fora do texto.</div>
+<div class="cap-paragrafo"><strong>Gauntlet summary:</strong> Quatro loops. Check 1 (fidelidade) exigiu que o tema ufológico brasileiro e o horror de arquivo estivessem presentes desde a primeira cena; corrigi removendo qualquer pausa sem anomalia e mantendo o depoimento de Elisa como fio condutor. Check 2 (improvabilidade) apontou o meio arrastado (seções II e III semelhantes); corrigi diferenciando a aparição do ponto (monitor → espelho → parede do quarto → osso) e acelerando a transformação do corpo em texto. Check 3 (clichê) sinalizou o risco de "OVNI sequestra pessoas" clássico; corrigi fazendo o prato ser uma condição do arquivo, não uma nave, e a abdução ser uma leitura de texto. Check 4 (originalidade) pediu um ângulo distinto; o dossiê como lista de leitores que se autorreplica, com o prato vindo da página (não do céu), fecha o capítulo. Check 5 (satisfação) passou no loop final: a imagem da próxima caixa esperando sobre a mesa e o leitor implicado permanecem.</div>
+<div class="cap-paragrafo"><strong>What I'm proud of:</strong> A progressão do ponto branco de escala crescente (lentilha → moeda → botão → prato) e o fato de o prato não levar ninguém — apenas ler e regravar.</div>
+<div class="cap-paragrafo"><strong>What could still be better:</strong> A seção IV (sonho/desdobramento) poderia ter mais variação sensorial específica do arquivo (cheiros e sons de cada sala), e a transição entre as seções poderia ser mais abrupta para aumentar o desorientamento de Clara.</div>
+<div class="cap-paragrafo"><strong>Seeds for expansion:</strong> (1) O ponto de vista do próximo estagiário, em 2027, recebendo as cinco caixas e encontrando o depoimento de Clara Nogueira datado de hoje. (2) O coronel Hollanda no momento em que transfere os prontuários para a "coleção ativa" em 1977. (3) O "prato" como aparelho que lê através de qualquer superfície — espelho, monitor, página — tornando todo espelho uma potencial porta.</div>
+</div>
+<div class="fontes-lista">
+  <h3>Fontes</h3>
+  <ul>
+    <li>Fontes a confirmar</li>
+
+  </ul>
+</div>
+<nav class="nav-capitulos"><a href="capitulo-1-operacao-prato.html" class="nav-anterior">← Capítulo Anterior</a><a href="capitulo-3-operacao-prato.html" class="nav-proximo">Próximo Capítulo →</a></nav>
+</article>
+<button class="btn-voltar" id="btnVoltar" onclick="window.location.href='../index.html';">← Voltar ao início</button>
+</main>
+</div>
+<script>
+  /* Toggle sidebar principal */
+  const btn = document.getElementById('btnToggleSidebar');
+  const shell = document.querySelector('.site-shell');
+  if (btn && shell) {
+    btn.addEventListener('click', () => {
+      shell.classList.toggle('sidebar-hidden');
+      if (shell.classList.contains('sidebar-hidden')) {
+        btn.textContent = '≡';
+        btn.setAttribute('aria-label', 'Mostrar barra lateral');
+      } else {
+        btn.textContent = '☰';
+        btn.setAttribute('aria-label', 'Esconder barra lateral');
+      }
+    });
   }
 
+  /* Animação cascata das abas de categoria (nível 1) */
+  const titulos = document.querySelectorAll('.categoria-titulo');
+  titulos.forEach((titulo) => {
+    const lista = titulo.nextElementSibling;
+    if (!lista || !lista.classList.contains('lista-topicos')) return;
+    if (titulo.id.startsWith('serie-')) return;
+    const itens = Array.from(lista.querySelectorAll('li'));
+    function abrir() {
+      lista.style.display = 'block';
+      lista.style.visibility = 'visible';
+      void lista.offsetHeight;
+      itens.forEach((li, i) => {
+        li.style.animation = 'none';
+        li.offsetHeight;
+        li.style.animation = 'slideFadeIn 0.3s ease forwards';
+        li.style.animationDelay = `\${i * 70}ms`;
+      });
+      titulo.setAttribute('aria-expanded', 'true');
+    }
+    function fechar() {
+      const ultimo = itens.length - 1;
+      itens.forEach((li, i) => {
+        li.style.animation = 'none';
+        li.offsetHeight;
+        li.style.animation = 'slideFadeOut 0.2s ease forwards';
+        li.style.animationDelay = `\${i * 60}ms`;
+      });
+      setTimeout(() => {
+        lista.style.display = 'none';
+        lista.style.visibility = 'hidden';
+        itens.forEach(li => { li.style.animation = 'none'; });
+      }, ultimo * 60 + 250);
+      titulo.setAttribute('aria-expanded', 'false');
+    }
+    titulo.addEventListener('click', () => {
+      const aberto = lista.style.display === 'block';
+      if (aberto) { fechar(); } else { abrir(); }
+    });
+    titulo.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        titulo.click();
+      }
+    });
+  });
 
+  /* Handler da série operacao-prato */
+  const serieBtnoperacaoprato = document.getElementById('serie-operacao-prato');
+  const serieListaoperacaoprato = document.getElementById('capitulos-operacao-prato');
+  if (serieBtnoperacaoprato && serieListaoperacaoprato) {
+    const serieItensoperacaoprato = Array.from(serieListaoperacaoprato.querySelectorAll('li'));
+    function abrirSerieoperacaoprato() { serieListaoperacaoprato.style.display = 'block'; serieListaoperacaoprato.style.visibility = 'visible'; void serieListaoperacaoprato.offsetHeight; serieItensoperacaoprato.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnoperacaoprato.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieoperacaoprato() { const ultimo = serieItensoperacaoprato.length - 1; serieItensoperacaoprato.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaoperacaoprato.style.display = 'none'; serieListaoperacaoprato.style.visibility = 'hidden'; serieItensoperacaoprato.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnoperacaoprato.setAttribute('aria-expanded', 'false'); }
+    serieBtnoperacaoprato.addEventListener('click', () => { const aberto = serieListaoperacaoprato.style.display === 'block'; if (aberto) { fecharSerieoperacaoprato(); } else { abrirSerieoperacaoprato(); } });
+    serieBtnoperacaoprato.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnoperacaoprato.click(); } });
+  }
 
-  /* Handler da série Série Valensole 1965 */
-  const serieBtnValensole1965 = document.getElementById('serie-valensole-1965');
-  const serieListaValensole1965 = document.getElementById('capitulos-valensole-1965');
-  if (serieBtnValensole1965 && serieListaValensole1965) {
-    const serieItensValensole1965 = Array.from(serieListaValensole1965.querySelectorAll('li'));
-    function abrirSerieValensole1965() { serieListaValensole1965.style.display = 'block'; serieListaValensole1965.style.visibility = 'visible'; void serieListaValensole1965.offsetHeight; serieItensValensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnValensole1965.setAttribute('aria-expanded', 'true'); }
-    function fecharSerieValensole1965() { const ultimo = serieItensValensole1965.length - 1; serieItensValensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieListaValensole1965.style.display = 'none'; serieListaValensole1965.style.visibility = 'hidden'; serieItensValensole1965.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnValensole1965.setAttribute('aria-expanded', 'false'); }
-    serieBtnValensole1965.addEventListener('click', () => { const aberto = serieListaValensole1965.style.display === 'block'; if (aberto) { fecharSerieValensole1965(); } else { abrirSerieValensole1965(); } });
-    serieBtnValensole1965.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnValensole1965.click(); } });
+  /* Handler da série varginha-1996 */
+  const serieBtnvarginha1996 = document.getElementById('serie-varginha-1996');
+  const serieListavarginha1996 = document.getElementById('capitulos-varginha-1996');
+  if (serieBtnvarginha1996 && serieListavarginha1996) {
+    const serieItensvarginha1996 = Array.from(serieListavarginha1996.querySelectorAll('li'));
+    function abrirSerievarginha1996() { serieListavarginha1996.style.display = 'block'; serieListavarginha1996.style.visibility = 'visible'; void serieListavarginha1996.offsetHeight; serieItensvarginha1996.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnvarginha1996.setAttribute('aria-expanded', 'true'); }
+    function fecharSerievarginha1996() { const ultimo = serieItensvarginha1996.length - 1; serieItensvarginha1996.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListavarginha1996.style.display = 'none'; serieListavarginha1996.style.visibility = 'hidden'; serieItensvarginha1996.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnvarginha1996.setAttribute('aria-expanded', 'false'); }
+    serieBtnvarginha1996.addEventListener('click', () => { const aberto = serieListavarginha1996.style.display === 'block'; if (aberto) { fecharSerievarginha1996(); } else { abrirSerievarginha1996(); } });
+    serieBtnvarginha1996.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnvarginha1996.click(); } });
+  }
+
+  /* Handler da série continentes-perdidos */
+  const serieBtncontinentesperdidos = document.getElementById('serie-continentes-perdidos');
+  const serieListacontinentesperdidos = document.getElementById('capitulos-continentes-perdidos');
+  if (serieBtncontinentesperdidos && serieListacontinentesperdidos) {
+    const serieItenscontinentesperdidos = Array.from(serieListacontinentesperdidos.querySelectorAll('li'));
+    function abrirSeriecontinentesperdidos() { serieListacontinentesperdidos.style.display = 'block'; serieListacontinentesperdidos.style.visibility = 'visible'; void serieListacontinentesperdidos.offsetHeight; serieItenscontinentesperdidos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncontinentesperdidos.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecontinentesperdidos() { const ultimo = serieItenscontinentesperdidos.length - 1; serieItenscontinentesperdidos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacontinentesperdidos.style.display = 'none'; serieListacontinentesperdidos.style.visibility = 'hidden'; serieItenscontinentesperdidos.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncontinentesperdidos.setAttribute('aria-expanded', 'false'); }
+    serieBtncontinentesperdidos.addEventListener('click', () => { const aberto = serieListacontinentesperdidos.style.display === 'block'; if (aberto) { fecharSeriecontinentesperdidos(); } else { abrirSeriecontinentesperdidos(); } });
+    serieBtncontinentesperdidos.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncontinentesperdidos.click(); } });
+  }
+
+  /* Handler da série mapinguari */
+  const serieBtnmapinguari = document.getElementById('serie-mapinguari');
+  const serieListamapinguari = document.getElementById('capitulos-mapinguari');
+  if (serieBtnmapinguari && serieListamapinguari) {
+    const serieItensmapinguari = Array.from(serieListamapinguari.querySelectorAll('li'));
+    function abrirSeriemapinguari() { serieListamapinguari.style.display = 'block'; serieListamapinguari.style.visibility = 'visible'; void serieListamapinguari.offsetHeight; serieItensmapinguari.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnmapinguari.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriemapinguari() { const ultimo = serieItensmapinguari.length - 1; serieItensmapinguari.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListamapinguari.style.display = 'none'; serieListamapinguari.style.visibility = 'hidden'; serieItensmapinguari.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnmapinguari.setAttribute('aria-expanded', 'false'); }
+    serieBtnmapinguari.addEventListener('click', () => { const aberto = serieListamapinguari.style.display === 'block'; if (aberto) { fecharSeriemapinguari(); } else { abrirSeriemapinguari(); } });
+    serieBtnmapinguari.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnmapinguari.click(); } });
+  }
+
+  /* Handler da série civilizacao-amazonica-pre-colombiana */
+  const serieBtncivilizacaoamazonicaprecolombiana = document.getElementById('serie-civilizacao-amazonica-pre-colombiana');
+  const serieListacivilizacaoamazonicaprecolombiana = document.getElementById('capitulos-civilizacao-amazonica-pre-colombiana');
+  if (serieBtncivilizacaoamazonicaprecolombiana && serieListacivilizacaoamazonicaprecolombiana) {
+    const serieItenscivilizacaoamazonicaprecolombiana = Array.from(serieListacivilizacaoamazonicaprecolombiana.querySelectorAll('li'));
+    function abrirSeriecivilizacaoamazonicaprecolombiana() { serieListacivilizacaoamazonicaprecolombiana.style.display = 'block'; serieListacivilizacaoamazonicaprecolombiana.style.visibility = 'visible'; void serieListacivilizacaoamazonicaprecolombiana.offsetHeight; serieItenscivilizacaoamazonicaprecolombiana.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncivilizacaoamazonicaprecolombiana.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecivilizacaoamazonicaprecolombiana() { const ultimo = serieItenscivilizacaoamazonicaprecolombiana.length - 1; serieItenscivilizacaoamazonicaprecolombiana.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacivilizacaoamazonicaprecolombiana.style.display = 'none'; serieListacivilizacaoamazonicaprecolombiana.style.visibility = 'hidden'; serieItenscivilizacaoamazonicaprecolombiana.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncivilizacaoamazonicaprecolombiana.setAttribute('aria-expanded', 'false'); }
+    serieBtncivilizacaoamazonicaprecolombiana.addEventListener('click', () => { const aberto = serieListacivilizacaoamazonicaprecolombiana.style.display === 'block'; if (aberto) { fecharSeriecivilizacaoamazonicaprecolombiana(); } else { abrirSeriecivilizacaoamazonicaprecolombiana(); } });
+    serieBtncivilizacaoamazonicaprecolombiana.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncivilizacaoamazonicaprecolombiana.click(); } });
+  }
+
+  /* Handler da série arquivo-inga */
+  const serieBtnarquivoinga = document.getElementById('serie-arquivo-inga');
+  const serieListaarquivoinga = document.getElementById('capitulos-arquivo-inga');
+  if (serieBtnarquivoinga && serieListaarquivoinga) {
+    const serieItensarquivoinga = Array.from(serieListaarquivoinga.querySelectorAll('li'));
+    function abrirSeriearquivoinga() { serieListaarquivoinga.style.display = 'block'; serieListaarquivoinga.style.visibility = 'visible'; void serieListaarquivoinga.offsetHeight; serieItensarquivoinga.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnarquivoinga.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriearquivoinga() { const ultimo = serieItensarquivoinga.length - 1; serieItensarquivoinga.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaarquivoinga.style.display = 'none'; serieListaarquivoinga.style.visibility = 'hidden'; serieItensarquivoinga.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnarquivoinga.setAttribute('aria-expanded', 'false'); }
+    serieBtnarquivoinga.addEventListener('click', () => { const aberto = serieListaarquivoinga.style.display === 'block'; if (aberto) { fecharSeriearquivoinga(); } else { abrirSeriearquivoinga(); } });
+    serieBtnarquivoinga.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnarquivoinga.click(); } });
+  }
+
+  /* Handler da série evento-tunguska-1908 */
+  const serieBtneventotunguska1908 = document.getElementById('serie-evento-tunguska-1908');
+  const serieListaeventotunguska1908 = document.getElementById('capitulos-evento-tunguska-1908');
+  if (serieBtneventotunguska1908 && serieListaeventotunguska1908) {
+    const serieItenseventotunguska1908 = Array.from(serieListaeventotunguska1908.querySelectorAll('li'));
+    function abrirSerieeventotunguska1908() { serieListaeventotunguska1908.style.display = 'block'; serieListaeventotunguska1908.style.visibility = 'visible'; void serieListaeventotunguska1908.offsetHeight; serieItenseventotunguska1908.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtneventotunguska1908.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieeventotunguska1908() { const ultimo = serieItenseventotunguska1908.length - 1; serieItenseventotunguska1908.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaeventotunguska1908.style.display = 'none'; serieListaeventotunguska1908.style.visibility = 'hidden'; serieItenseventotunguska1908.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtneventotunguska1908.setAttribute('aria-expanded', 'false'); }
+    serieBtneventotunguska1908.addEventListener('click', () => { const aberto = serieListaeventotunguska1908.style.display === 'block'; if (aberto) { fecharSerieeventotunguska1908(); } else { abrirSerieeventotunguska1908(); } });
+    serieBtneventotunguska1908.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtneventotunguska1908.click(); } });
+  }
+
+  /* Handler da série luzes-de-hessdalen */
+  const serieBtnluzesdehessdalen = document.getElementById('serie-luzes-de-hessdalen');
+  const serieListaluzesdehessdalen = document.getElementById('capitulos-luzes-de-hessdalen');
+  if (serieBtnluzesdehessdalen && serieListaluzesdehessdalen) {
+    const serieItensluzesdehessdalen = Array.from(serieListaluzesdehessdalen.querySelectorAll('li'));
+    function abrirSerieluzesdehessdalen() { serieListaluzesdehessdalen.style.display = 'block'; serieListaluzesdehessdalen.style.visibility = 'visible'; void serieListaluzesdehessdalen.offsetHeight; serieItensluzesdehessdalen.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnluzesdehessdalen.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieluzesdehessdalen() { const ultimo = serieItensluzesdehessdalen.length - 1; serieItensluzesdehessdalen.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaluzesdehessdalen.style.display = 'none'; serieListaluzesdehessdalen.style.visibility = 'hidden'; serieItensluzesdehessdalen.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnluzesdehessdalen.setAttribute('aria-expanded', 'false'); }
+    serieBtnluzesdehessdalen.addEventListener('click', () => { const aberto = serieListaluzesdehessdalen.style.display === 'block'; if (aberto) { fecharSerieluzesdehessdalen(); } else { abrirSerieluzesdehessdalen(); } });
+    serieBtnluzesdehessdalen.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnluzesdehessdalen.click(); } });
+  }
+
+  /* Handler da série projeto-blue-book-eua */
+  const serieBtnprojetobluebookeua = document.getElementById('serie-projeto-blue-book-eua');
+  const serieListaprojetobluebookeua = document.getElementById('capitulos-projeto-blue-book-eua');
+  if (serieBtnprojetobluebookeua && serieListaprojetobluebookeua) {
+    const serieItensprojetobluebookeua = Array.from(serieListaprojetobluebookeua.querySelectorAll('li'));
+    function abrirSerieprojetobluebookeua() { serieListaprojetobluebookeua.style.display = 'block'; serieListaprojetobluebookeua.style.visibility = 'visible'; void serieListaprojetobluebookeua.offsetHeight; serieItensprojetobluebookeua.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnprojetobluebookeua.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieprojetobluebookeua() { const ultimo = serieItensprojetobluebookeua.length - 1; serieItensprojetobluebookeua.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaprojetobluebookeua.style.display = 'none'; serieListaprojetobluebookeua.style.visibility = 'hidden'; serieItensprojetobluebookeua.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnprojetobluebookeua.setAttribute('aria-expanded', 'false'); }
+    serieBtnprojetobluebookeua.addEventListener('click', () => { const aberto = serieListaprojetobluebookeua.style.display === 'block'; if (aberto) { fecharSerieprojetobluebookeua(); } else { abrirSerieprojetobluebookeua(); } });
+    serieBtnprojetobluebookeua.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnprojetobluebookeua.click(); } });
+  }
+
+  /* Handler da série o-algoritmo-da-memoria */
+  const serieBtnoalgoritmodamemoria = document.getElementById('serie-o-algoritmo-da-memoria');
+  const serieListaoalgoritmodamemoria = document.getElementById('capitulos-o-algoritmo-da-memoria');
+  if (serieBtnoalgoritmodamemoria && serieListaoalgoritmodamemoria) {
+    const serieItensoalgoritmodamemoria = Array.from(serieListaoalgoritmodamemoria.querySelectorAll('li'));
+    function abrirSerieoalgoritmodamemoria() { serieListaoalgoritmodamemoria.style.display = 'block'; serieListaoalgoritmodamemoria.style.visibility = 'visible'; void serieListaoalgoritmodamemoria.offsetHeight; serieItensoalgoritmodamemoria.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnoalgoritmodamemoria.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieoalgoritmodamemoria() { const ultimo = serieItensoalgoritmodamemoria.length - 1; serieItensoalgoritmodamemoria.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaoalgoritmodamemoria.style.display = 'none'; serieListaoalgoritmodamemoria.style.visibility = 'hidden'; serieItensoalgoritmodamemoria.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnoalgoritmodamemoria.setAttribute('aria-expanded', 'false'); }
+    serieBtnoalgoritmodamemoria.addEventListener('click', () => { const aberto = serieListaoalgoritmodamemoria.style.display === 'block'; if (aberto) { fecharSerieoalgoritmodamemoria(); } else { abrirSerieoalgoritmodamemoria(); } });
+    serieBtnoalgoritmodamemoria.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnoalgoritmodamemoria.click(); } });
+  }
+
+  /* Handler da série a-ultima-estacao */
+  const serieBtnaultimaestacao = document.getElementById('serie-a-ultima-estacao');
+  const serieListaaultimaestacao = document.getElementById('capitulos-a-ultima-estacao');
+  if (serieBtnaultimaestacao && serieListaaultimaestacao) {
+    const serieItensaultimaestacao = Array.from(serieListaaultimaestacao.querySelectorAll('li'));
+    function abrirSerieaultimaestacao() { serieListaaultimaestacao.style.display = 'block'; serieListaaultimaestacao.style.visibility = 'visible'; void serieListaaultimaestacao.offsetHeight; serieItensaultimaestacao.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnaultimaestacao.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieaultimaestacao() { const ultimo = serieItensaultimaestacao.length - 1; serieItensaultimaestacao.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaaultimaestacao.style.display = 'none'; serieListaaultimaestacao.style.visibility = 'hidden'; serieItensaultimaestacao.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnaultimaestacao.setAttribute('aria-expanded', 'false'); }
+    serieBtnaultimaestacao.addEventListener('click', () => { const aberto = serieListaaultimaestacao.style.display === 'block'; if (aberto) { fecharSerieaultimaestacao(); } else { abrirSerieaultimaestacao(); } });
+    serieBtnaultimaestacao.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnaultimaestacao.click(); } });
+  }
+
+  /* Handler da série o-homem-que-sonhava-numeros */
+  const serieBtnohomemquesonhavanumeros = document.getElementById('serie-o-homem-que-sonhava-numeros');
+  const serieListaohomemquesonhavanumeros = document.getElementById('capitulos-o-homem-que-sonhava-numeros');
+  if (serieBtnohomemquesonhavanumeros && serieListaohomemquesonhavanumeros) {
+    const serieItensohomemquesonhavanumeros = Array.from(serieListaohomemquesonhavanumeros.querySelectorAll('li'));
+    function abrirSerieohomemquesonhavanumeros() { serieListaohomemquesonhavanumeros.style.display = 'block'; serieListaohomemquesonhavanumeros.style.visibility = 'visible'; void serieListaohomemquesonhavanumeros.offsetHeight; serieItensohomemquesonhavanumeros.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnohomemquesonhavanumeros.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieohomemquesonhavanumeros() { const ultimo = serieItensohomemquesonhavanumeros.length - 1; serieItensohomemquesonhavanumeros.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaohomemquesonhavanumeros.style.display = 'none'; serieListaohomemquesonhavanumeros.style.visibility = 'hidden'; serieItensohomemquesonhavanumeros.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnohomemquesonhavanumeros.setAttribute('aria-expanded', 'false'); }
+    serieBtnohomemquesonhavanumeros.addEventListener('click', () => { const aberto = serieListaohomemquesonhavanumeros.style.display === 'block'; if (aberto) { fecharSerieohomemquesonhavanumeros(); } else { abrirSerieohomemquesonhavanumeros(); } });
+    serieBtnohomemquesonhavanumeros.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnohomemquesonhavanumeros.click(); } });
+  }
+
+  /* Handler da série o-silencio-de-blackwood */
+  const serieBtnosilenciodeblackwood = document.getElementById('serie-o-silencio-de-blackwood');
+  const serieListaosilenciodeblackwood = document.getElementById('capitulos-o-silencio-de-blackwood');
+  if (serieBtnosilenciodeblackwood && serieListaosilenciodeblackwood) {
+    const serieItensosilenciodeblackwood = Array.from(serieListaosilenciodeblackwood.querySelectorAll('li'));
+    function abrirSerieosilenciodeblackwood() { serieListaosilenciodeblackwood.style.display = 'block'; serieListaosilenciodeblackwood.style.visibility = 'visible'; void serieListaosilenciodeblackwood.offsetHeight; serieItensosilenciodeblackwood.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnosilenciodeblackwood.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieosilenciodeblackwood() { const ultimo = serieItensosilenciodeblackwood.length - 1; serieItensosilenciodeblackwood.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaosilenciodeblackwood.style.display = 'none'; serieListaosilenciodeblackwood.style.visibility = 'hidden'; serieItensosilenciodeblackwood.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnosilenciodeblackwood.setAttribute('aria-expanded', 'false'); }
+    serieBtnosilenciodeblackwood.addEventListener('click', () => { const aberto = serieListaosilenciodeblackwood.style.display === 'block'; if (aberto) { fecharSerieosilenciodeblackwood(); } else { abrirSerieosilenciodeblackwood(); } });
+    serieBtnosilenciodeblackwood.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnosilenciodeblackwood.click(); } });
+  }
+
+  /* Handler da série a-biblioteca-dos-nomes-apagados */
+  const serieBtnabibliotecadosnomesapagados = document.getElementById('serie-a-biblioteca-dos-nomes-apagados');
+  const serieListaabibliotecadosnomesapagados = document.getElementById('capitulos-a-biblioteca-dos-nomes-apagados');
+  if (serieBtnabibliotecadosnomesapagados && serieListaabibliotecadosnomesapagados) {
+    const serieItensabibliotecadosnomesapagados = Array.from(serieListaabibliotecadosnomesapagados.querySelectorAll('li'));
+    function abrirSerieabibliotecadosnomesapagados() { serieListaabibliotecadosnomesapagados.style.display = 'block'; serieListaabibliotecadosnomesapagados.style.visibility = 'visible'; void serieListaabibliotecadosnomesapagados.offsetHeight; serieItensabibliotecadosnomesapagados.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnabibliotecadosnomesapagados.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieabibliotecadosnomesapagados() { const ultimo = serieItensabibliotecadosnomesapagados.length - 1; serieItensabibliotecadosnomesapagados.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaabibliotecadosnomesapagados.style.display = 'none'; serieListaabibliotecadosnomesapagados.style.visibility = 'hidden'; serieItensabibliotecadosnomesapagados.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnabibliotecadosnomesapagados.setAttribute('aria-expanded', 'false'); }
+    serieBtnabibliotecadosnomesapagados.addEventListener('click', () => { const aberto = serieListaabibliotecadosnomesapagados.style.display === 'block'; if (aberto) { fecharSerieabibliotecadosnomesapagados(); } else { abrirSerieabibliotecadosnomesapagados(); } });
+    serieBtnabibliotecadosnomesapagados.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnabibliotecadosnomesapagados.click(); } });
+  }
+
+  /* Handler da série colares-1977 */
+  const serieBtncolares1977 = document.getElementById('serie-colares-1977');
+  const serieListacolares1977 = document.getElementById('capitulos-colares-1977');
+  if (serieBtncolares1977 && serieListacolares1977) {
+    const serieItenscolares1977 = Array.from(serieListacolares1977.querySelectorAll('li'));
+    function abrirSeriecolares1977() { serieListacolares1977.style.display = 'block'; serieListacolares1977.style.visibility = 'visible'; void serieListacolares1977.offsetHeight; serieItenscolares1977.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncolares1977.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecolares1977() { const ultimo = serieItenscolares1977.length - 1; serieItenscolares1977.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacolares1977.style.display = 'none'; serieListacolares1977.style.visibility = 'hidden'; serieItenscolares1977.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncolares1977.setAttribute('aria-expanded', 'false'); }
+    serieBtncolares1977.addEventListener('click', () => { const aberto = serieListacolares1977.style.display === 'block'; if (aberto) { fecharSeriecolares1977(); } else { abrirSeriecolares1977(); } });
+    serieBtncolares1977.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncolares1977.click(); } });
+  }
+
+  /* Handler da série a-hora-oficial */
+  const serieBtnahoraoficial = document.getElementById('serie-a-hora-oficial');
+  const serieListaahoraoficial = document.getElementById('capitulos-a-hora-oficial');
+  if (serieBtnahoraoficial && serieListaahoraoficial) {
+    const serieItensahoraoficial = Array.from(serieListaahoraoficial.querySelectorAll('li'));
+    function abrirSerieahoraoficial() { serieListaahoraoficial.style.display = 'block'; serieListaahoraoficial.style.visibility = 'visible'; void serieListaahoraoficial.offsetHeight; serieItensahoraoficial.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnahoraoficial.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieahoraoficial() { const ultimo = serieItensahoraoficial.length - 1; serieItensahoraoficial.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaahoraoficial.style.display = 'none'; serieListaahoraoficial.style.visibility = 'hidden'; serieItensahoraoficial.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnahoraoficial.setAttribute('aria-expanded', 'false'); }
+    serieBtnahoraoficial.addEventListener('click', () => { const aberto = serieListaahoraoficial.style.display === 'block'; if (aberto) { fecharSerieahoraoficial(); } else { abrirSerieahoraoficial(); } });
+    serieBtnahoraoficial.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnahoraoficial.click(); } });
+  }
+
+  /* Handler da série 6equj5 */
+  const serieBtn6equj5 = document.getElementById('serie-6equj5');
+  const serieLista6equj5 = document.getElementById('capitulos-6equj5');
+  if (serieBtn6equj5 && serieLista6equj5) {
+    const serieItens6equj5 = Array.from(serieLista6equj5.querySelectorAll('li'));
+    function abrirSerie6equj5() { serieLista6equj5.style.display = 'block'; serieLista6equj5.style.visibility = 'visible'; void serieLista6equj5.offsetHeight; serieItens6equj5.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtn6equj5.setAttribute('aria-expanded', 'true'); }
+    function fecharSerie6equj5() { const ultimo = serieItens6equj5.length - 1; serieItens6equj5.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieLista6equj5.style.display = 'none'; serieLista6equj5.style.visibility = 'hidden'; serieItens6equj5.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtn6equj5.setAttribute('aria-expanded', 'false'); }
+    serieBtn6equj5.addEventListener('click', () => { const aberto = serieLista6equj5.style.display === 'block'; if (aberto) { fecharSerie6equj5(); } else { abrirSerie6equj5(); } });
+    serieBtn6equj5.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtn6equj5.click(); } });
+  }
+
+  /* Handler da série a-luz-que-chama-pelo-nome */
+  const serieBtnaluzquechamapelonome = document.getElementById('serie-a-luz-que-chama-pelo-nome');
+  const serieListaaluzquechamapelonome = document.getElementById('capitulos-a-luz-que-chama-pelo-nome');
+  if (serieBtnaluzquechamapelonome && serieListaaluzquechamapelonome) {
+    const serieItensaluzquechamapelonome = Array.from(serieListaaluzquechamapelonome.querySelectorAll('li'));
+    function abrirSeriealuzquechamapelonome() { serieListaaluzquechamapelonome.style.display = 'block'; serieListaaluzquechamapelonome.style.visibility = 'visible'; void serieListaaluzquechamapelonome.offsetHeight; serieItensaluzquechamapelonome.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnaluzquechamapelonome.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriealuzquechamapelonome() { const ultimo = serieItensaluzquechamapelonome.length - 1; serieItensaluzquechamapelonome.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaaluzquechamapelonome.style.display = 'none'; serieListaaluzquechamapelonome.style.visibility = 'hidden'; serieItensaluzquechamapelonome.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnaluzquechamapelonome.setAttribute('aria-expanded', 'false'); }
+    serieBtnaluzquechamapelonome.addEventListener('click', () => { const aberto = serieListaaluzquechamapelonome.style.display === 'block'; if (aberto) { fecharSeriealuzquechamapelonome(); } else { abrirSeriealuzquechamapelonome(); } });
+    serieBtnaluzquechamapelonome.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnaluzquechamapelonome.click(); } });
+  }
+
+  /* Handler da série o-cartorio-dos-vivos */
+  const serieBtnocartoriodosvivos = document.getElementById('serie-o-cartorio-dos-vivos');
+  const serieListaocartoriodosvivos = document.getElementById('capitulos-o-cartorio-dos-vivos');
+  if (serieBtnocartoriodosvivos && serieListaocartoriodosvivos) {
+    const serieItensocartoriodosvivos = Array.from(serieListaocartoriodosvivos.querySelectorAll('li'));
+    function abrirSerieocartoriodosvivos() { serieListaocartoriodosvivos.style.display = 'block'; serieListaocartoriodosvivos.style.visibility = 'visible'; void serieListaocartoriodosvivos.offsetHeight; serieItensocartoriodosvivos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnocartoriodosvivos.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieocartoriodosvivos() { const ultimo = serieItensocartoriodosvivos.length - 1; serieItensocartoriodosvivos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaocartoriodosvivos.style.display = 'none'; serieListaocartoriodosvivos.style.visibility = 'hidden'; serieItensocartoriodosvivos.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnocartoriodosvivos.setAttribute('aria-expanded', 'false'); }
+    serieBtnocartoriodosvivos.addEventListener('click', () => { const aberto = serieListaocartoriodosvivos.style.display === 'block'; if (aberto) { fecharSerieocartoriodosvivos(); } else { abrirSerieocartoriodosvivos(); } });
+    serieBtnocartoriodosvivos.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnocartoriodosvivos.click(); } });
+  }
+
+  /* Handler da série valensole-1965 */
+  const serieBtnvalensole1965 = document.getElementById('serie-valensole-1965');
+  const serieListavalensole1965 = document.getElementById('capitulos-valensole-1965');
+  if (serieBtnvalensole1965 && serieListavalensole1965) {
+    const serieItensvalensole1965 = Array.from(serieListavalensole1965.querySelectorAll('li'));
+    function abrirSerievalensole1965() { serieListavalensole1965.style.display = 'block'; serieListavalensole1965.style.visibility = 'visible'; void serieListavalensole1965.offsetHeight; serieItensvalensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnvalensole1965.setAttribute('aria-expanded', 'true'); }
+    function fecharSerievalensole1965() { const ultimo = serieItensvalensole1965.length - 1; serieItensvalensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListavalensole1965.style.display = 'none'; serieListavalensole1965.style.visibility = 'hidden'; serieItensvalensole1965.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnvalensole1965.setAttribute('aria-expanded', 'false'); }
+    serieBtnvalensole1965.addEventListener('click', () => { const aberto = serieListavalensole1965.style.display === 'block'; if (aberto) { fecharSerievalensole1965(); } else { abrirSerievalensole1965(); } });
+    serieBtnvalensole1965.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnvalensole1965.click(); } });
+  }
+
+  /* Handler da série noite-dos-discos-voadores */
+  const serieBtnnoitedosdiscosvoadores = document.getElementById('serie-noite-dos-discos-voadores');
+  const serieListanoitedosdiscosvoadores = document.getElementById('capitulos-noite-dos-discos-voadores');
+  if (serieBtnnoitedosdiscosvoadores && serieListanoitedosdiscosvoadores) {
+    const serieItensnoitedosdiscosvoadores = Array.from(serieListanoitedosdiscosvoadores.querySelectorAll('li'));
+    function abrirSerienoitedosdiscosvoadores() { serieListanoitedosdiscosvoadores.style.display = 'block'; serieListanoitedosdiscosvoadores.style.visibility = 'visible'; void serieListanoitedosdiscosvoadores.offsetHeight; serieItensnoitedosdiscosvoadores.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnnoitedosdiscosvoadores.setAttribute('aria-expanded', 'true'); }
+    function fecharSerienoitedosdiscosvoadores() { const ultimo = serieItensnoitedosdiscosvoadores.length - 1; serieItensnoitedosdiscosvoadores.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListanoitedosdiscosvoadores.style.display = 'none'; serieListanoitedosdiscosvoadores.style.visibility = 'hidden'; serieItensnoitedosdiscosvoadores.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnnoitedosdiscosvoadores.setAttribute('aria-expanded', 'false'); }
+    serieBtnnoitedosdiscosvoadores.addEventListener('click', () => { const aberto = serieListanoitedosdiscosvoadores.style.display === 'block'; if (aberto) { fecharSerienoitedosdiscosvoadores(); } else { abrirSerienoitedosdiscosvoadores(); } });
+    serieBtnnoitedosdiscosvoadores.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnnoitedosdiscosvoadores.click(); } });
+  }
+
+  /* Handler da série a-ultima-frequencia */
+  const serieBtnaultimafrequencia = document.getElementById('serie-a-ultima-frequencia');
+  const serieListaaultimafrequencia = document.getElementById('capitulos-a-ultima-frequencia');
+  if (serieBtnaultimafrequencia && serieListaaultimafrequencia) {
+    const serieItensaultimafrequencia = Array.from(serieListaaultimafrequencia.querySelectorAll('li'));
+    function abrirSerieaultimafrequencia() { serieListaaultimafrequencia.style.display = 'block'; serieListaaultimafrequencia.style.visibility = 'visible'; void serieListaaultimafrequencia.offsetHeight; serieItensaultimafrequencia.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnaultimafrequencia.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieaultimafrequencia() { const ultimo = serieItensaultimafrequencia.length - 1; serieItensaultimafrequencia.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaaultimafrequencia.style.display = 'none'; serieListaaultimafrequencia.style.visibility = 'hidden'; serieItensaultimafrequencia.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnaultimafrequencia.setAttribute('aria-expanded', 'false'); }
+    serieBtnaultimafrequencia.addEventListener('click', () => { const aberto = serieListaaultimafrequencia.style.display === 'block'; if (aberto) { fecharSerieaultimafrequencia(); } else { abrirSerieaultimafrequencia(); } });
+    serieBtnaultimafrequencia.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnaultimafrequencia.click(); } });
+  }
+
+  /* Botão Voltar */
+  const btnVoltar = document.getElementById('btnVoltar');
+  if (btnVoltar) {
+    btnVoltar.addEventListener('click', () => {
+      window.location.href = '../index.html';
+    });
   }
 </script>
-    </main>
-
-  </div>
 </body>
 </html>

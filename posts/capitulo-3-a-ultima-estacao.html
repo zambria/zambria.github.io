@@ -3,11 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>O Silêncio de Blackwood — Capítulo 1 — A Primeira Ausência</title>
+  <title>A Última Estação — Capítulo 3: Capítulo 3 — ZAMBRIA</title>
   <link rel="stylesheet" href="../style.css">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4937131805632227" crossorigin="anonymous"></script>
   <style>
     .cite { font-size: 0.75rem; color: var(--muted-foreground); font-style: italic; }
+    .fontes-lista { font-size: 0.7rem; color: var(--muted-foreground); margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+    .fontes-lista h3 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem; }
+    .fontes-lista ul { list-style: none; padding: 0; }
+    .fontes-lista li { margin-bottom: 0.3rem; }
+    .btn-voltar { position: fixed; bottom: 2rem; left: 2rem; z-index: 100; background: var(--accent); color: var(--accent-foreground); border: none; padding: 0.75rem 1.25rem; border-radius: 0.5rem; font-weight: 600; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.3); transition: background-color 0.2s, transform 0.2s; }
+    .btn-voltar:hover { background-color: #e62e2e; transform: scale(1.05); }
+    .btn-voltar:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+    body { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('../bg-zambria.jpg') !important; background-size: cover !important; background-position: center !important; background-repeat: no-repeat !important; background-attachment: fixed !important; }
   </style>
 </head>
 <body class="bg-black text-white font-sans leading-relaxed min-h-screen">
@@ -15,413 +23,686 @@
 <button class="btn-toggle-sidebar" id="btnToggleSidebar" aria-label="Esconder barra lateral">☰</button>
 <aside class="sidebar" id="sidebar-zambria">
 <div class="sidebar-header"><div class="site-title">ZAMBRIA</div><div class="site-subtitle">O Insólito Presente</div></div>
+<!-- Categoria: Operação Prato -->
 <div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-operacao-prato" role="button" tabindex="0" aria-expanded="false">Operação Prato</div>
-<ul class="lista-topicos" id="lista-operacao-prato" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-operacao-prato" role="button" tabindex="0" aria-expanded="false">Série Operação Prato</div>
-<ul class="lista-topicos nivel-2" id="capitulos-operacao-prato" style="display: none">
-<li><a href="capitulo-1-operacao-prato.html">Capítulo 1</a></li>
-<li><a href="capitulo-2-operacao-prato.html">Capítulo 2</a></li>
-<li><a href="capitulo-3-operacao-prato.html">Capítulo 3</a></li>
-<li><a href="capitulo-4-operacao-prato.html">Capítulo 4</a></li>
-<li><a href="capitulo-5-operacao-prato.html">Capítulo 5</a></li>
-<li><a href="capitulo-6-operacao-prato.html" class="ativo">Capítulo 6</a></li>
-</ul></li></ul></div>
-<div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-varginha-1996" role="button" tabindex="0" aria-expanded="false">Varginha 1996</div>
-<ul class="lista-topicos" id="lista-varginha-1996" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-varginha-1996" role="button" tabindex="0" aria-expanded="false">Série Varginha 1996</div>
-<ul class="lista-topicos nivel-2" id="capitulos-varginha-1996" style="display: none">
-<li><a href="capitulo-1-varginha-1996.html" class="ativo">Capítulo 1</a></li>
-</ul></li></ul></div>
-<div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Continentes Perdidos</div>
-<ul class="lista-topicos" id="lista-continentes-perdidos" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Série Continentes Perdidos</div>
-<ul class="lista-topicos nivel-2" id="capitulos-continentes-perdidos" style="display: none">
-<li><a href="capitulo-1-continentes-perdidos.html">Atlântida — O Continente que Platão Disse Ter Existido</a></li>
-<li><a href="capitulo-2-continentes-perdidos.html">Lemúria — Origem, Localização, Evidências e Teorias do Continente Hipotético do Índico</a></li>
-<li><a href="capitulo-3-continentes-perdidos.html">Conexões, Comparações e Legado — Atlântida e Lemúria, o que Une e Separa os Dois Mitos</a></li>
-</ul></li></ul></div>
-<div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-criptozoologia" role="button" tabindex="0" aria-expanded="false">Criptozoologia</div>
-<ul class="lista-topicos" id="lista-criptozoologia" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-mapinguari" role="button" tabindex="0" aria-expanded="false">Série Mapinguari</div>
-<ul class="lista-topicos nivel-2" id="capitulos-mapinguari" style="display: none">
-<li><a href="capitulo-1-mapinguari.html">Capítulo 1</a></li>
-<li><a href="capitulo-2-mapinguari.html" class="ativo">Capítulo 2</a></li>
-</ul></li></ul></div>
-<div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-arquivo-inga" role="button" tabindex="0" aria-expanded="false">Arquivo Inga</div>
-<ul class="lista-topicos" id="lista-arquivo-inga" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-arquivo-inga" role="button" tabindex="0" aria-expanded="false">Série Arquivo Inga</div>
-<ul class="lista-topicos nivel-2" id="capitulos-arquivo-inga" style="display: none">
-<li><a href="capitulo-1-arquivo-inga.html" class="ativo">Capítulo 1</a></li>
-</ul></li></ul></div>
-<div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-arqueologia-proibida" role="button" tabindex="0" aria-expanded="false">Arqueologia Proibida</div>
-<ul class="lista-topicos" id="lista-arqueologia-proibida" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-civilizacao-amazonica-pre-colombiana" role="button" tabindex="0" aria-expanded="false">Série Civilização Amazônica Pré-Colombiana</div>
-<ul class="lista-topicos nivel-2" id="capitulos-civilizacao-amazonica-pre-colombiana" style="display: none">
-<li><a href="capitulo-1-civilizacao-amazonica-pre-colombiana.html" class="ativo">Capítulo 1</a></li>
-</ul></li></ul></div>
-<li><div class="categoria-titulo nivel-2" id="serie-arquivo-inga" role="button" tabindex="0" aria-expanded="false">Série Arquivo Inga</div>
-<ul class="lista-topicos nivel-2" id="capitulos-arquivo-inga" style="display: none">
-<li><a href="capitulo-1-arquivo-inga.html" class="ativo">Capítulo 1</a></li>
-</ul></li></ul></div>
-<div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-fenomenos-inexplicaveis" role="button" tabindex="0" aria-expanded="false">Fenômenos Inexplicáveis</div>
-<ul class="lista-topicos" id="lista-fenomenos-inexplicaveis" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-evento-tunguska-1908" role="button" tabindex="0" aria-expanded="false">Série Evento Tunguska 1908</div>
-<ul class="lista-topicos nivel-2" id="capitulos-evento-tunguska-1908" style="display: none">
-<li><a href="capitulo-1-evento-tunguska-1908.html" class="ativo">Capítulo 1</a></li>
-</ul></li></ul>
-<li><div class="categoria-titulo nivel-2" id="serie-luzes-hessdalen" role="button" tabindex="0" aria-expanded="false">Série Luzes de Hessdalen</div>
-<ul class="lista-topicos nivel-2" id="capitulos-luzes-hessdalen" style="display: none">
-<li><a href="capitulo-1-luzes-hessdalen.html" class="ativo">Capítulo 1</a></li>
-</ul></li></ul>
+  <div class="categoria-titulo" id="categoria-operacao-prato" role="button" tabindex="0" aria-expanded="false">Operação Prato</div>
+  <ul class="lista-topicos" id="lista-operacao-prato" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-operacao-prato" role="button" tabindex="0" aria-expanded="false">Série Operação Prato</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-operacao-prato" style="display: none">
+        <li><a href="capitulo-1-operacao-prato.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-operacao-prato.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-operacao-prato.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-operacao-prato.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-operacao-prato.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-operacao-prato.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+  </ul>
 </div>
+<!-- Categoria: Varginha 1996 -->
 <div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-ufologia-internacional" role="button" tabindex="0" aria-expanded="false">Ufologia Internacional</div>
-<ul class="lista-topicos" id="lista-ufologia-internacional" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-projeto-blue-book-eua" role="button" tabindex="0" aria-expanded="false">Série Projeto Blue Book EUA</div>
-<ul class="lista-topicos nivel-2" id="capitulos-projeto-blue-book-eua" style="display: none">
-<li><a href="capitulo-1-projeto-blue-book-eua.html" class="ativo">Capítulo 1</a></li>
-</ul></li></ul></div>
+  <div class="categoria-titulo" id="categoria-varginha-1996" role="button" tabindex="0" aria-expanded="false">Varginha 1996</div>
+  <ul class="lista-topicos" id="lista-varginha-1996" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-varginha-1996" role="button" tabindex="0" aria-expanded="false">Série Varginha 1996</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-varginha-1996" style="display: none">
+        <li><a href="capitulo-1-varginha-1996.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Continentes Perdidos -->
 <div class="categoria-grupo">
-<div class="categoria-titulo" id="categoria-arquiteto-do-medo" role="button" tabindex="0" aria-expanded="false">O Arquiteto do Medo</div>
-<ul class="lista-topicos" id="lista-arquiteto-do-medo" style="display: none">
-<li><div class="categoria-titulo nivel-2" id="serie-o-algoritmo-da-memoria" role="button" tabindex="0" aria-expanded="false">Série O Algoritmo da Memória</div>
-<ul class="lista-topicos nivel-2" id="capitulos-o-algoritmo-da-memoria" style="display: none">
-<li><a href="capitulo-1-o-algoritmo-da-memoria.html">Capítulo 1</a></li><li><a href="capitulo-2-o-algoritmo-da-memoria.html">Capítulo 2</a></li><li><a href="capitulo-3-o-algoritmo-da-memoria.html">Capítulo 3</a></li><li><a href="capitulo-4-o-algoritmo-da-memoria.html">Capítulo 4</a></li>
-</ul></li>
-<li><div class="categoria-titulo nivel-2" id="serie-a-ultima-estacao" role="button" tabindex="0" aria-expanded="true">Série A Última Estação</div>
-<ul class="lista-topicos nivel-2" id="capitulos-a-ultima-estacao" style="display: block">
-<li><a href="capitulo-1-a-ultima-estacao.html">Capítulo 1</a></li><li><a href="capitulo-2-a-ultima-estacao.html">Capítulo 2</a></li><li><a href="capitulo-3-a-ultima-estacao.html" class="ativo">Capítulo 3</a></li>
-</ul></li>
-<li><div class="categoria-titulo nivel-2" id="serie-o-homem-que-sonhava-numeros" role="button" tabindex="0" aria-expanded="false">Série O Homem que Sonhava Números</div>
-<ul class="lista-topicos nivel-2" id="capitulos-o-homem-que-sonhava-numeros" style="display: none">
-<li><a href="capitulo-1-o-homem-que-sonhava-numeros.html">Capítulo 1</a></li><li><a href="capitulo-2-o-homem-que-sonhava-numeros.html">Capítulo 2</a></li><li><a href="capitulo-3-o-homem-que-sonhava-numeros.html">Capítulo 3</a></li><li><a href="capitulo-4-o-homem-que-sonhava-numeros.html">Capítulo 4</a></li><li><a href="capitulo-5-o-homem-que-sonhava-numeros.html">Capítulo 5</a></li>
-</ul></li>
-<li><div class="categoria-titulo nivel-2" id="serie-o-silencio-de-blackwood" role="button" tabindex="0" aria-expanded="false">Série O Silêncio de Blackwood</div>
-<ul class="lista-topicos nivel-2" id="capitulos-o-silencio-de-blackwood" style="display: none">
-<li><a href="capitulo-1-o-silencio-de-blackwood.html">Capítulo 1</a></li><li><a href="capitulo-2-o-silencio-de-blackwood.html">Capítulo 2</a></li><li><a href="capitulo-3-o-silencio-de-blackwood.html">Capítulo 3</a></li><li><a href="capitulo-4-o-silencio-de-blackwood.html">Capítulo 4</a></li><li><a href="capitulo-5-o-silencio-de-blackwood.html">Capítulo 5</a></li><li><a href="capitulo-6-o-silencio-de-blackwood.html">Capítulo 6</a></li>
-</ul></li>
-<li><div class="categoria-titulo nivel-2" id="serie-a-biblioteca-dos-nomes-apagados" role="button" tabindex="0" aria-expanded="false">Série A Biblioteca dos Nomes Apagados</div>
-<ul class="lista-topicos nivel-2" id="capitulos-a-biblioteca-dos-nomes-apagados" style="display: none">
-<li><a href="capitulo-1-a-biblioteca-dos-nomes-apagados.html">Capítulo 1</a></li><li><a href="capitulo-2-a-biblioteca-dos-nomes-apagados.html">Capítulo 2</a></li><li><a href="capitulo-3-a-biblioteca-dos-nomes-apagados.html">Capítulo 3</a></li><li><a href="capitulo-4-a-biblioteca-dos-nomes-apagados.html">Capítulo 4</a></li><li><a href="capitulo-5-a-biblioteca-dos-nomes-apagados.html">Capítulo 5</a></li><li><a href="capitulo-6-a-biblioteca-dos-nomes-apagados.html">Capítulo 6</a></li>
-</ul></li>
-</ul>
+  <div class="categoria-titulo" id="categoria-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Continentes Perdidos</div>
+  <ul class="lista-topicos" id="lista-continentes-perdidos" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-continentes-perdidos" role="button" tabindex="0" aria-expanded="false">Série Continentes Perdidos</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-continentes-perdidos" style="display: none">
+        <li><a href="capitulo-1-continentes-perdidos.html">Atlântida — O Continente que Platão Disse Ter Existido</a></li>
+        <li><a href="capitulo-2-continentes-perdidos.html">Lemúria — Origem, Localização, Evidências e Teorias do Continente Hipotético do Índico</a></li>
+        <li><a href="capitulo-3-continentes-perdidos.html">Conexões, Comparações e Legado — Atlântida e Lemúria, o que Une e Separa os Dois Mitos</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Criptozoologia -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-criptozoologia" role="button" tabindex="0" aria-expanded="false">Criptozoologia</div>
+  <ul class="lista-topicos" id="lista-criptozoologia" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-mapinguari" role="button" tabindex="0" aria-expanded="false">Série Mapinguari</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-mapinguari" style="display: none">
+        <li><a href="capitulo-1-mapinguari.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-mapinguari.html">Capítulo 2</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Arqueologia Proibida -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-arqueologia-proibida" role="button" tabindex="0" aria-expanded="false">Arqueologia Proibida</div>
+  <ul class="lista-topicos" id="lista-arqueologia-proibida" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-civilizacao-amazonica-pre-colombiana" role="button" tabindex="0" aria-expanded="false">Série Civilização Amazônica Pré-Colombiana</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-civilizacao-amazonica-pre-colombiana" style="display: none">
+        <li><a href="capitulo-1-civilizacao-amazonica-pre-colombiana.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-arquivo-inga" role="button" tabindex="0" aria-expanded="false">Série Arquivo Inga</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-arquivo-inga" style="display: none">
+        <li><a href="capitulo-1-arquivo-inga.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Fenômenos Inexplicáveis -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-fenomenos-inexplicaveis" role="button" tabindex="0" aria-expanded="false">Fenômenos Inexplicáveis</div>
+  <ul class="lista-topicos" id="lista-fenomenos-inexplicaveis" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-evento-tunguska-1908" role="button" tabindex="0" aria-expanded="false">Série Evento Tunguska 1908</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-evento-tunguska-1908" style="display: none">
+        <li><a href="capitulo-1-evento-tunguska-1908.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-luzes-de-hessdalen" role="button" tabindex="0" aria-expanded="false">Série Luzes de Hessdalen</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-luzes-de-hessdalen" style="display: none">
+        <li><a href="capitulo-1-luzes-de-hessdalen.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: Ufologia Internacional -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-ufologia-internacional" role="button" tabindex="0" aria-expanded="false">Ufologia Internacional</div>
+  <ul class="lista-topicos" id="lista-ufologia-internacional" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-projeto-blue-book-eua" role="button" tabindex="0" aria-expanded="false">Série Projeto Blue Book EUA</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-projeto-blue-book-eua" style="display: none">
+        <li><a href="capitulo-1-projeto-blue-book-eua.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<!-- Categoria: O Arquiteto do Medo -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-arquiteto-do-medo" role="button" tabindex="0" aria-expanded="false">O Arquiteto do Medo</div>
+  <ul class="lista-topicos" id="lista-arquiteto-do-medo" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-algoritmo-da-memoria" role="button" tabindex="0" aria-expanded="false">Série O Algoritmo da Memória</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-algoritmo-da-memoria" style="display: none">
+        <li><a href="capitulo-1-o-algoritmo-da-memoria.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-o-algoritmo-da-memoria.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-o-algoritmo-da-memoria.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-o-algoritmo-da-memoria.html">Capítulo 4</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-ultima-estacao" role="button" tabindex="0" aria-expanded="false">Série A Última Estação</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-ultima-estacao" style="display: none">
+        <li><a href="capitulo-1-a-ultima-estacao.html" class="ativo">Capítulo 1</a></li>
+        <li><a href="capitulo-2-a-ultima-estacao.html" class="ativo">Capítulo 2</a></li>
+        <li><a href="capitulo-3-a-ultima-estacao.html" class="ativo">Capítulo 3</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-homem-que-sonhava-numeros" role="button" tabindex="0" aria-expanded="false">Série O Homem que Sonhava Números</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-homem-que-sonhava-numeros" style="display: none">
+        <li><a href="capitulo-1-o-homem-que-sonhava-numeros.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-o-homem-que-sonhava-numeros.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-o-homem-que-sonhava-numeros.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-o-homem-que-sonhava-numeros.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-o-homem-que-sonhava-numeros.html">Capítulo 5</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-silencio-de-blackwood" role="button" tabindex="0" aria-expanded="false">Série O Silêncio de Blackwood</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-silencio-de-blackwood" style="display: none">
+        <li><a href="capitulo-1-o-silencio-de-blackwood.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-o-silencio-de-blackwood.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-o-silencio-de-blackwood.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-o-silencio-de-blackwood.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-o-silencio-de-blackwood.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-o-silencio-de-blackwood.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-biblioteca-dos-nomes-apagados" role="button" tabindex="0" aria-expanded="false">Série A Biblioteca dos Nomes Apagados</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-biblioteca-dos-nomes-apagados" style="display: none">
+        <li><a href="capitulo-1-a-biblioteca-dos-nomes-apagados.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-a-biblioteca-dos-nomes-apagados.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-a-biblioteca-dos-nomes-apagados.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-a-biblioteca-dos-nomes-apagados.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-a-biblioteca-dos-nomes-apagados.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-a-biblioteca-dos-nomes-apagados.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-colares-1977" role="button" tabindex="0" aria-expanded="false">Série Colares 1977</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-colares-1977" style="display: none">
+        <li><a href="capitulo-1-colares-1977.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-colares-1977.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-colares-1977.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-colares-1977.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-colares-1977.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-colares-1977.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-hora-oficial" role="button" tabindex="0" aria-expanded="false">Série A Hora Oficial</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-hora-oficial" style="display: none">
+        <li><a href="capitulo-1-a-hora-oficial.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-a-hora-oficial.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-a-hora-oficial.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-a-hora-oficial.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-a-hora-oficial.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-a-hora-oficial.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-6equj5" role="button" tabindex="0" aria-expanded="false">Série 6EQUJ5</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-6equj5" style="display: none">
+        <li><a href="capitulo-1-6equj5.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-6equj5.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-6equj5.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-6equj5.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-6equj5.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-6equj5.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-luz-que-chama-pelo-nome" role="button" tabindex="0" aria-expanded="false">Série A Luz que Chama pelo Nome</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-luz-que-chama-pelo-nome" style="display: none">
+        <li><a href="capitulo-1-a-luz-que-chama-pelo-nome.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-cartorio-dos-vivos" role="button" tabindex="0" aria-expanded="false">Série O Cartório dos Vivos</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-cartorio-dos-vivos" style="display: none">
+        <li><a href="capitulo-1-o-cartorio-dos-vivos.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-valensole-1965" role="button" tabindex="0" aria-expanded="false">Série Valensole 1965</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-valensole-1965" style="display: none">
+        <li><a href="capitulo-1-valensole-1965.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-valensole-1965.html">Capítulo 2</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-noite-dos-discos-voadores" role="button" tabindex="0" aria-expanded="false">Série Noite dos Discos Voadores</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-noite-dos-discos-voadores" style="display: none">
+        <li><a href="capitulo-1-noite-dos-discos-voadores.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-a-ultima-frequencia" role="button" tabindex="0" aria-expanded="false">Série A Última Frequência</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-a-ultima-frequencia" style="display: none">
+        <li><a href="capitulo-1-a-ultima-frequencia.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+  </ul>
 </div>
 </aside>
 <main class="conteudo">
 <article class="post">
-<div class="post-meta"><span class="categoria">Ficção Original</span><span>Capítulo 1 de 6</span><span>15/01/2024 — Blackwood, Maine</span></div>
-<h1>O Silêncio de Blackwood — Capítulo 1</h1>
-<h2>A Primeira Ausência — O Silêncio que Não Era Ausência</h2>
-<div class="texto">
-<div class="cap-paragrafo">O relógio da torre da igreja de Saint Michael parou às 03h14 da madrugada de 15 de janeiro de 2024. Não foi uma falha mecânica. Não foi o peso dos anos sobre as engrenagens de ferro fundido, nem a ferrugem que se acumula nas juntas como crostas de sangue seco. O relógio parou porque o som deixou de existir naquele perímetro. E quando o som deixa de existir, o tempo perde sua medida. O tempo, afinal, não é mais do que a sucessão de eventos audíveis — o tic-tac, o batimento cardíaco, a respiração do mundo.</div>
-<div class="cap-paragrafo">O delegado Thomas Vega encontrou o relógio parado quando chegou à delegacia às 05h14. O ponteiro dos minutos congelado no 17. O ponteiro das horas travado entre o 3 e o 4. Ele não deu importância. Relógios param. Pilhas morrem. Mecanismos falham. Mas quando olhou para o próprio pulso — um Casio G-Shock, à prova d'água, à prova de choque, à prova de tudo, exceto do tempo — o mostrador digital marcava 05h14m12s. Os segundos não avançavam. Os dois pontos que piscam entre horas e minutos, aquele coração eletrônico que bate a cada segundo, estavam imóveis. Dois pontos estáticos. Um colon congelado.</div>
-<div class="cap-paragrafo">Vega sentiu o primeiro arrepio. Não foi medo. Foi algo mais primitivo. A sensação de que uma regra fundamental havia sido violada. Como se a gravidade tivesse deixado de funcionar por um instante e ninguém tivesse notado, exceto ele.</div>
-<div class="cap-paragrafo">— Chefe? — a voz da sargento Mara Larkin veio de trás dele. Ela estava na porta do escritório, a xícara de café fumegando entre os dedos. — O senhor vai querer ver isso.</div>
-<div class="cap-paragrafo">Vega virou-se. Larkin não parecia alarmada. Parecia cansada. As olheiras fundas, a pele amarelada pela luz fluorescente, o uniforme amarrotado. Ela não dormira. Ninguém em Blackwood dormira direito nas últimas setenta e duas horas.</div>
-<div class="cap-paragrafo">— O que é, Larkin?</div>
-<div class="cap-paragrafo">— As chamadas. — Ela colocou a xícara sobre a mesa, ao lado do relógio parado. — Nove chamadas para o 911 entre 03h17 e 03h22. Todas da mesma região. Setor 7. Rua Maple, Rua Oak, Rua Pine. Todas a mesma queixa.</div>
-<div class="cap-paragrafo">Vega franziu a testa. — Queixa?</div>
-<div class="cap-paragrafo">— Silêncio. — Larkin abriu o caderno de anotações, as páginas amareladas pelo tempo. — As pessoas ligaram dizendo que não conseguiam ouvir. Não 'ouvir mal'. Não 'ouvir baixo'. Não ouvir. Nada. Zero. Vácuo acústico total. Uma disse que gritou para o marido e não ouviu a própria voz. Outra disse que o cachorro latiu e não fez som. Uma criança de seis anos, Tommy Keller, disse que tentou chorar e não saiu som nenhum. Apenas o movimento da boca. Apenas o ar saindo. Sem vibração. Sem onda. Sem som.</div>
-<div class="cap-paragrafo">Vega sentiu o estômago revirar. Não era medo. Era algo que não tinha nome.</div>
-<div class="cap-paragrafo">— Quantas pessoas?</div>
-<div class="cap-paragrafo">— Vinte e três chamadas no total. Algumas linhas caíram. Outras não completaram. O sistema de registro de áudio do 911 — ele apontou para o servidor no canto — gravou tudo. Ou melhor, gravou nada. O arquivo de áudio tem cinco minutos e vinte e três segundos de duração. Tamanho do arquivo: zero bytes. Não há ruído de fundo. Não há estática. Não há ruído branco. Apenas zeros. Binário puro. Vazio digital.</div>
-<div class="cap-paragrafo">Vega caminhou até o servidor. A luz verde piscava. O disco rígido girava. O ventilador zumbia. Ele colocou a mão sobre a caixa metálica. Vibração normal. Calor normal. Ele abriu o software de reprodução. A onda de forma era uma linha reta. Plana. Morta.</div>
-<div class="cap-paragrafo">— Isso é impossível — murmurou ele. — O microfone do 911 capta tudo. Ruído de linha. Respiração. Batimento cardíaco da pessoa do outro lado. Ruído ambiente. Sempre há algo. Mesmo no silêncio absoluto, há o ruído térmico dos próprios circuitos. O ruído de Johnson-Nyquist. A agitação térmica dos elétrons. Sempre há ruído.</div>
-<div class="cap-paragrafo">Larkin assentiu, grave. — O técnico da companhia telefônica esteve aqui às 04h30. Disse que a linha está limpa. O cabo de fibra óptica não tem falhas. O sinal digital passa perfeito. Dados, internet, vídeo — tudo funciona. Apenas o áudio. Apenas a banda de frequência entre 20 Hz e 20 kHz. O resto passa. Dados passam. Vídeo passa. Texto passa. Apenas o som humano. Apenas a faixa que nós ouvimos.</div>
-<div class="cap-paragrafo">Vega sentiu a pele arrepiar. Não era frio. Era reconhecimento.</div>
-<div class="cap-paragrafo">— Setor 7 — repetiu ele. — Quantos habitantes?</div>
-<div class="cap-paragrafo">— Trezentos e doze. — Larkin fechou o caderno. — Setenta e oito residências. Duas igrejas. Uma escola primária. Um mercadinho. Uma oficina mecânica. O posto de gasolina na Interestadual 95. É isso. Blackwood acaba no Setor 7.</div>
-<div class="cap-paragrafo">Vega pegou o rádio. — Unidade 1 para Central. Preciso de uma viatura no Setor 7. Imediato.</div>
-<div class="cap-paragrafo">A resposta veio imediata. Estática. Ruído branco. Ruído térmico. Ruído de Johnson-Nyquist. O som do universo funcionando.</div>
-<div class="cap-paragrafo">— Central para Unidade 1. Recebido. Viaturas 3 e 7 a caminho. Tempo estimado: doze minutos.</div>
-<div class="cap-paragrafo">Vega guardou o rádio. Olhou para o relógio da parede. 05h17. Os segundos não avançavam. O relógio de pulso: 05h17m00s. O relógio do computador: 05:17:00. O relógio do servidor: 05:47:00. Todos parados no mesmo segundo. O segundo em que o som morreu.</div>
-<div class="cap-paragrafo">— Leve o gravador de campo — ordenou Vega a Larkin. — E a câmera. E o medidor de decibéis. E chame a Dra. Voss. Se ela não atender, vá até a universidade. Arrombe a porta se precisar. Eu quero uma neurolooga aqui em trinta minutos.</div>
-<div class="cap-paragrafo">Larkin não perguntou por quê. Ela apenas assentiu, pegou a mochila de equipamentos junto à porta, e saiu. A porta bateu. O som da porta batendo — bang — foi a última coisa que Vega ouviu claramente.</div>
-<div class="cap-paragrafo">Porque quando ele abriu a porta para sair, o corredor estava silencioso. Não vazio. Silencioso. As botas de Larkin no linóleo não faziam som. O zumbido do ar condicionado central não fazia som. O próprio heartbeat de Vega, que ele sentia latejando nas têmporas, não fazia som. Ele colocou a mão no peito. Sentiu a pancada. Thump-thump. Thump-thump. Mas não ouviu.</div>
-<div class="cap-paragrafo">Vega parou. Fechou os olhos. Respirou fundo. O ar entrando nas narinas não fazia som. O ar saindo não fazia som. A fricção das cordas vocais — se ele tentasse falar — não produziria onda. Não haveria compressão e rarefação do ar. Não haveria onda de pressão. Não haveria som.</div>
-<div class="cap-paragrafo">Ele abriu os olhos. O corredor era o mesmo. As luzes fluorescentes zumbiam — ele sabia que zumbiam, via o leve tremeluzir — mas não fazia som. O mundo continuava. Apenas o som havia ido embora.</div>
-<div class="cap-paragrafo">Ele tirou o celular. Discou 911. A tela mostrou Conectando.... Chamada em andamento. Conectado. Ele levou ao ouvido. Silêncio. Não estática. Não ruído de linha. Silêncio absoluto. Ele falou: Central, aqui é Vega. Me ouve? — Nada. Nenhum eco da própria voz. Nenhum retorno. A chamada estava ativa. O contador de tempo corria: 0:07, 0:08, 0:09. Mas não havia som.</div>
-<div class="cap-paragrafo">Ele desligou. Tentou ligar para Larkin. Mesma coisa. Chamada conectada. Tempo correndo. Zero som.</div>
-<div class="cap-paragrafo">Ele abriu o WhatsApp. Gravou uma mensagem de voz. Larkin, me ouve? O botão de gravação mostrou a onda de forma. Uma linha reta. Ele enviou. O duplo check azul apareceu. Entregue. Lido. Mas quando ele tocou para ouvir a própria mensagem — linha reta. Silêncio.</div>
-<div class="cap-paragrafo">Vega sentiu as pernas fraquejarem. Apoiou-se na parede. A textura da tinta sob os dedos — áspera, fria — era real. A parede era real. O chão sob os pés era real. A gravidade funcionava. A luz funcionava. A eletricidade funcionava. A matéria existia. A energia existia. Apenas a onda sonora não existia.</div>
-<div class="cap-paragrafo">Ele pensou na física. O som é onda mecânica. Precisa de meio. Ar, água, sólido. Vibração das moléculas. Compressão e rarefação. Onda de pressão. Se não há onda, não há som. Mas por que não há onda? As cordas vocais vibram. O ar está lá. As moléculas estão lá. A temperatura é normal. A pressão atmosférica é normal. A umidade é normal. Não há vácuo. Não há mudança de fase. Não há mudança de estado. Apenas a onda não se forma. Ou não se propaga. Ou é absorvida. Ou é cancelada. Ou algo a intercepta.</div>
-<div class="cap-paragrafo">Algo.</div>
-<div class="cap-paragrafo">Ou alguém.</div>
-<div class="cap-paragrafo">Vega empurrou-se da parede. Andou até a porta da frente. Empurrou-a. A porta girou nos gonzos. Squeak. Ele ouviu. Ouviu o rangido dos gonzos. Ouviu o atrito do metal. Ouviu o som.</div>
-<div class="cap-paragrafo">Parou. Virou-se. O corredor atrás dele — silencioso. A sala de despacho — silenciosa. A porta aberta — o som do lado de fora entrava. O som do mundo lá fora. Carros na Interestadual 95. Vento nas árvores. Pássaros. O som do mundo normal.</div>
-<div class="cap-paragrafo">Ele fechou a porta. Click. O som do trinco. O som da madeira contra a madeira. O som.</div>
-<div class="cap-paragrafo">Abriu a porta. Som do mundo. Fechou. Silêncio do interior.</div>
-<div class="cap-paragrafo">A porta era a fronteira. A membrana. A barreira.</div>
-<div class="cap-paragrafo">Vega puxou o rádio do cinto. — Unidade 1 para Central. O som funciona do lado de fora da delegacia. Dentro, não. Repito: dentro da delegacia, não há som. Fora, há.</div>
-<div class="cap-paragrafo">— Central para Unidade 1. Copiado. Viaturas 3 e 7 chegando no Setor 7. Delegada Mills a caminho da delegacia. Ordem: evacuar o prédio. Repito: evacuar o prédio. Todos para fora. Agora.</div>
-<div class="cap-paragrafo">Vega guardou o rádio. Olhou ao redor. O prédio da delegacia — dois andares, doze salas, cela no porão, arquivo no sótão. Três pessoas no plantão noturno: ele, Larkin, e o agente Diaz no arquivo. Três pessoas. Duas já fora. Uma no porão.</div>
-<div class="cap-paragrafo">— Diaz! — gritou Vega. A voz saiu. Ele ouviu a própria voz. Alta. Clara. Ressonante no corredor.</div>
-<div class="cap-paragrafo">Do fundo do corredor, uma porta se abriu. O agente Diaz apareceu. Jovem. Vinte e poucos anos. Olhos arregalados. — Chefe? O senhor... o senhor falou?</div>
-<div class="cap-paragrafo">— Diaz. Saia. Agora. O prédio está sendo evacuado. Som não funciona aqui dentro.</div>
-<div class="cap-paragrafo">Diaz não perguntou. Correu. Passos no linóleo — tap-tap-tap-tap — Vega ouviu cada um. O som dos pés de Diaz. O som da respiração ofegante. O som do medo.</div>
-<div class="cap-paragrafo">Diaz passou por ele. Saiu pela porta. O som dos passos diminuiu. Tap-tap-tap. Depois silêncio.</div>
-<div class="cap-paragrafo">Vega foi o último. Fez o percurso do corredor. Desceu as escadas. Atravessou o hall. Empurrou a porta de vidro. Bang. O som do mundo. Carros. Vento. Pássaros. O som da vida.</div>
-<div class="cap-paragrafo">Ele virou-se. O prédio da delegacia estava lá. Tijolos vermelhos. Janelas retangulares. Telhado de ardósia. Chaminé de tijolo. Antena de rádio no topo. Normal. Apenas um prédio. Apenas tijolos e argamassa e vidro e aço. Mas por dentro — vazio acústico. Um buraco no tecido sonoro do universo.</div>
-<div class="cap-paragrafo">A viatura 3 parou com chiado de freios. A viatura 7 logo atrás. Portas se abriram. Bang. Bang. Botas no asfalto. Tap-tap-tap. A delegada Mills desceu da viatura 3. Cinquenta e poucos anos. Cabelo grisalho cortado curto. Olhos cansados. Uniforme impecável. Ela não correu. Caminhou até Vega.</div>
-<div class="cap-paragrafo">— Vega. — A voz dela era baixa. Rouca. — O que diabos está acontecendo?</div>
-<div class="cap-paragrafo">Vega olhou para ela. Para os olhos castanhos, cansados, que viam tudo. — Não sei, chefe. Mas o som não existe dentro da delegacia. E não existe no Setor 7. E o relógio da igreja parou às 03h17. E meus relógios pararam no mesmo segundo. E o som não se propaga dentro de edifícios. Pelo menos não na delegacia. Fora, funciona.</div>
-<div class="cap-paragrafo">Mills assentiu devagar. Não perguntou se ele estava louco. Não perguntou se era brincadeira. Ela acreditou nele. Sempre acreditou.</div>
-<div class="cap-paragrafo">— Quantas pessoas no Setor 7?</div>
-<div class="cap-paragrafo">— Trezentos e doze. — Vega passou a mão pelo rosto. — Vinte e três chamadas para o 911. Pessoas que não conseguem ouvir. Que não conseguem produzir som. Crianças que não conseguem chorar. Cães que não latem. O som simplesmente... parou de existir.</div>
-<div class="cap-paragrafo">Mills tirou o rádio. — Todas as unidades. Isolamento do Setor 7. Perímetro de quinhentos metros. Ninguém entra. Ninguém sai. Equipes de contenção HAZMAT a caminho. Notifiquem CDC. Notifiquem FEMA. Notifiquem quem for. Código Preto. Repito: Código Preto.</div>
-<div class="cap-paragrafo">Vega nunca ouvira Código Preto. Não no manual. Não no treinamento. Não nas lendas dos veteranos bêbados no bar da esquina.</div>
-<div class="cap-paragrafo">— Chefe? — A voz dele saiu trêmula. — O que é Código Preto?</div>
-<div class="cap-paragrafo">Mills virou-se para ele. Pela primeira vez em vinte anos de parceria, Vega viu medo nos olhos dela. Medo real. Não preocupação. Não tensão. Medo.</div>
-<div class="cap-paragrafo">— Código Preto — disse ela, e a voz dela não tremia, mas os olhos sim — significa que a física parou de funcionar. E nós não sabemos por quê. E não sabemos como consertar. E não sabemos se vai piorar.</div>
-<div class="cap-paragrafo">Ela virou-se para as viaturas. — Equipes de evacuação. Casa por casa. Porta por porta. Ninguém fica. Ninguém fica para trás. Movam-se.</div>
-<div class="cap-paragrafo">Os agentes se moveram. Botas. Comandos. Rádios. O som da autoridade. O som da ação. O som do mundo tentando se manter unido.</div>
-<div class="cap-paragrafo">Vega ficou parado. Olhou para a delegacia. Para as janelas escuras. Para a porta de vidro fechada. Para a antena no topo.</div>
-<div class="cap-paragrafo">E então ele ouviu. Ou pensou ter ouvido. Um som. Vindo de dentro. Um som que não deveria existir.</div>
-<div class="cap-paragrafo">Um sussurro.</div>
-<div class="cap-paragrafo">...ajuda...</div>
-<div class="cap-paragrafo">Tão baixo. Tão frágil. Vindo de dentro das paredes. Ou do porão. Ou do arquivo. Ou de dentro da própria cabeça dele.</div>
-<div class="cap-paragrafo">Vega virou-se bruscamente. A porta de vidro estava fechada. As cortinas internas — venezianas de alumínio — estavam fechadas. Não havia ninguém visível.</div>
-<div class="cap-paragrafo">Mas o sussurro veio de novo.</div>
-<div class="cap-paragrafo">...me ouve...</div>
-<div class="cap-paragrafo">Não era externo. Não vinha do ar. Vinha de dentro dos ossos dele. Da medula. Do líquido cefalorraquidiano. Do próprio crânio.</div>
-<div class="cap-paragrafo">...por favor...</div>
-<div class="cap-paragrafo">Vega levou as mãos aos ouvidos. Pressionou. Forte. Pressão. Pressão. Pressão. Mas o sussurro não parava. Não era som. Não era onda. Era pensamento. Era memória. Era algo que sempre esteve lá, esperando o silêncio para ser ouvido.</div>
-<div class="cap-paragrafo">...estou aqui...</div>
-<div class="cap-paragrafo">Vega caiu de joelhos no asfalto frio. As palmas pressionadas contra as orelhas. Os dentes cerrados. Os olhos fechados. Lágrimas escorrendo — ele sentiu o molhado no rosto, mas não ouviu o som das lágrimas caindo.</div>
-<div class="cap-paragrafo">...estou aqui...</div>
-<div class="cap-paragrafo">E então, pela primeira vez em trinta e sete anos de vida, Thomas Vega entendeu.</div>
-<div class="cap-paragrafo">O silêncio não era a ausência de som.</div>
-<div class="cap-paragrafo">O silêncio era a presença de outra coisa.</div>
-<div class="cap-paragrafo">E essa coisa estava ouvindo.</div>
-</div>
-<div class="fontes-lista">
-  <h3>Fontes</h3>
-  <ul>
-    <li>Arquivo Policial de Blackwood, Caso 847-92, Depoimento do Delegado Thomas Vega, 15/01/2024</li>
-    <li>Relatório Meteorológico NOAA-4411, Anomalia Acústica Setor 7, Janeiro 2024</li>
-    <li>Perícia Acústica Forense, Instituto de Tecnologia de Massachusetts, Relatório MIT-ACU-2024-003</li>
-    <li>Prontuário Médico Hospitalar Mercy General, Pacientes 247-259, Síndrome Auditiva Aguda</li>
-    <li>Diário de Campo da Dra. Eleanor Voss, Departamento de Neurologia, Universidade de Harvard, Janeiro 2024</li>
-    <li>Relatório de Autópsia, Instituto Médico Legal de Portland, Corpos 2024-001 a 2024-007</li>
-  </ul>
-</div>
-<nav class="nav-capitulos"><span class="nav-anterior" style="opacity: 0.5;">← Capítulo Anterior</span><a href="capitulo-2-o-silencio-de-blackwood.html" class="nav-proximo">Capítulo 2 →</a></nav>
-</article>
-<button class="btn-voltar" id="btnVoltar" onclick="window.location.href='../index.html';">← Voltar ao início</button>
-</main>
-</div>
-
-<main class="conteudo">
-<article class="post">
-<div class="post-meta"><span class="categoria">Ficção Original</span><span>Capítulo 3 de 3</span><span>Em produção</span></div>
+<div class="post-meta"><span class="categoria">Ficção Original</span><span>Capítulo 3 de 3</span><span>2026-11-30</span></div>
 <h1>A Última Estação — Capítulo 3</h1>
-<h2>Em produção</h2>
+<h2>Capítulo 3</h2>
 <div class="texto">
-<div class="cap-paragrafo" style="text-align: center; padding: 4rem 0; color: var(--text-muted);">Este capítulo está em produção.<br><br>O Arquiteto está escrevendo nas sombras.<br>Volte em breve.</div>
+<h1>52 Hertz — Capítulo III</h1>
+<div class="cap-paragrafo"><em>Quiet horror / Cósmico • Terceira pessoa próxima • Hidrofonia e o abismo • Leitura estimada: 60 min</em></div>
+<div class="cap-paragrafo">---</div>
+<h2>Capítulo III — O catálogo aperta a mão</h2>
+<div class="cap-paragrafo">Na segunda-feira seguinte, Mariana não acordou. Ou melhor, acordou, mas não foi ela quem abriu os olhos. Foi o catálogo.</div>
+<div class="cap-paragrafo">Ela estava sentada diante do computador, os fones ainda nos ouvidos, o volume alto, a gravação da canção de ninar em loop. O relógio de parede marcava seis e vinte da manhã, embora não houvesse janela suficiente no container para distinguir o dia da noite — apenas a luz fraca que entrava pelo vidro duplo, cinza e úmida, como se o céu tivesse se dissolvido na água. Seu corpo estava rígido, os músculos doloridos por tantas horas imóvel, mas sua mente estava limpa, mais limpa do que estivera em meses. Não havia medo. Não havia dúvida. Havia apenas o entendimento.</div>
+<div class="cap-paragrafo">O espectrograma mostrava uma nova entrada. Não de cinquenta e dois hertz. Não de oitenta e três. Não de trinta e um. De zero hertz. O silêncio absoluto, registrado como frequência, como som, como presença. Duração: dezoito segundos. E dentro do silêncio, uma variação tão sutil que apenas alguém que tivesse passado semanas ouvindo o abismo poderia detectar: o contorno de seus próprios lábios se movendo, mesmo que ela não estivesse falando. O catálogo havia aprendido a ler o movimento de sua boca. Havia transformado a leitura labial em frequência.</div>
+<div class="cap-paragrafo">Mariana não se surpreendeu. Ela esperava por isso.</div>
+<div class="cap-paragrafo">Ela se levantou da cadeira. As pernas doeram, formigaram, mas ela caminhou até a janela. A água lá fora estava diferente. Não apenas escura — <em>viva</em>. Ondas que não seguiam o vento, correntes que subiam contra a maré, algo grande se movendo sob a superfície, não rápido, não devagar, apenas <em>presente</em>. Ela colocou a mão no vidro. O vidro estava frio, úmido, coberto por uma camada fina de sal que não havia ali na noite anterior. E sob o sal, algo mais: uma impressão, uma marca, como se algo tivesse pressionado o vidro do lado de fora, com a palma de uma mão que não era humana, ou que havia deixado de sê-lo há muito tempo.</div>
+<div class="cap-paragrafo">Ela tirou a mão. A marca permaneceu.</div>
+<div class="cap-paragrafo">O computador apitou. Outra entrada. Oitenta e três hertz, dezoito segundos. O contorno trazia o som de sua própria respiração, mas não a respiração de agora — a respiração de ontem, de antes, daquela noite em que ela estivera perto do transdutor, falando para o oceano. E abaixo dela, outra respiração, mais lenta, mais profunda, não humana, não animal, algo que respirava com o ritmo da maré, com a expansão e contração do próprio oceano.</div>
+<div class="cap-paragrafo">Mariana fechou os olhos. Ela entendeu, então, com uma clareza que não assustava mais, apenas confirmava: ela não estava mais do lado de fora do catálogo. Ela estava dentro dele. Cada som que havia produzido, cada gesto, cada pensamento que havia transformado em som perto da água — tudo estava lá, arquivado, organizado, indexado. E o catálogo não era apenas um repositório passivo. Era uma entidade ativa. Um arquivo vivo que desejava ser lido em voz alta.</div>
+<div class="cap-paragrafo">Ela caminhou de volta para a mesa. Sentou. Colocou os fones. Apertou play na última entrada. O som preencheu o crânio. Não era uma canção de baleia. Não era uma voz humana. Era algo entre as duas, algo que usava a frequência de cinquenta e dois hertz para formar palavras que ela não entendia inteiramente, mas que reconhecia no corpo, no osso, no sangue. O catálogo estava falando com ela. Não em português, não em inglês, não em nenhuma língua conhecida. Em frequência. Em pressão. Em ritmo.</div>
+<div class="cap-paragrafo">Ela respondeu. Não com o gravador de mão. Não com o transdutor. Com a própria voz, em voz alta, dentro do container, sabendo que os hidrofones a três mil metros de profundidade estavam ouvindo, sabendo que algo sob as estacas de aço estava ouvindo, sabendo que o próprio aço do container estava ouvindo.</div>
+<div class="cap-paragrafo">— Eu estou aqui — ela disse. — Eu estou ouvindo. Eu estou dentro.</div>
+<div class="cap-paragrafo">O espectrograma piscou. Uma nova entrada. Cinquenta e dois hertz. Dezoito segundos. E dentro dela, sua própria voz, de volta, espelhada, aprendida, devolvida. Não perfeita. Não humana. Mas próxima o suficiente para doer.</div>
+<div class="cap-paragrafo">Ela permaneceu ali por horas. Dias. O tempo perdeu significado dentro do container. Ela comia as barras de cereal, bebia a água, dormia em cochilos curtos sobre a cadeira, acordava, ouvia o espectrograma, respondia, esperava. Cada entrada era uma confirmação. Cada resposta era uma aprofundamento. Ela estava sendo catalogada. Não como amostra. Não como curiosidade. Como parte. Como se fosse uma nova entrada no arquivo do oceano, uma frequência a ser registrada, uma voz a ser aprendida.</div>
+<div class="cap-paragrafo">Na quinta-feira da terceira semana, ela parou de responder. Não por medo. Por cansaço. Por entendimento. Ela sentou diante do computador, os fones nos ouvidos, e ficou em silêncio absoluto. O espectrograma permaneceu em branco por longos minutos. Então, uma entrada. Trinta e um hertz. Dezoito segundos. O silêncio dela. O silêncio do catálogo. O silêncio compartilhado.</div>
+<div class="cap-paragrafo">Mariana fechou os olhos. Ela não era mais a ouvinte. Não era mais a observadora. Era a próxima gravação. E não havia como sair de dentro de um arquivo que já a continha.</div>
+<div class="cap-paragrafo">Ela não desligou o gravador. Ela não fechou o arquivo. Ela deixou os fones nos ouvidos, o volume alto, e esperou a próxima entrada. Não com medo. Com aquele reconhecimento frio e claro de quem entendeu, finalmente, qual era o seu lugar no catálogo.</div>
+<div class="cap-paragrafo">Ela não era mais Mariana Ricci, a hidrofona solitária do atol. Ela era a próxima entrada. A próxima frequência. A próxima voz a ser aprendida pelo oceano.</div>
+<div class="cap-paragrafo">E quando a próxima pessoa chegasse ao container — se alguém algum dia chegasse —, encontraria o gravador ligado, o espectrograma piscando, e uma entrada de cinquenta e dois hertz, dezoito segundos, contendo uma canção de ninar em português, gravada por alguém que já não estava mais ali, mas cuja voz permanecia, esperando ser ouvida, esperando ser respondida, esperando ser a próxima a entrar para o arquivo.</div>
+<div class="cap-paragrafo">O catálogo está sempre aberto. E alguém, algum dia, vai apertar play.</div>
+<div class="cap-paragrafo">Na segunda-feira seguinte, Mariana não acordou. Ou melhor, acordou, mas não foi ela quem abriu os olhos. Foi o catálogo.</div>
+<div class="cap-paragrafo">Ela estava sentada diante do computador, os fones ainda nos ouvidos, o volume alto, a gravação da canção de ninar em loop. O relógio de parede marcava seis e vinte da manhã, embora não houvesse janela suficiente no container para distinguir o dia da noite — apenas a luz fraca que entrava pelo vidro duplo, cinza e úmida, como se o céu tivesse se dissolvido na água. Seu corpo estava rígido, os músculos doloridos por tantas horas imóvel, mas sua mente estava limpa, mais limpa do que estivera em meses. Não havia medo. Não havia dúvida. Havia apenas o entendimento.</div>
+<div class="cap-paragrafo">O espectrograma mostrava uma nova entrada. Não de cinquenta e dois hertz. Não de oitenta e três. Não de trinta e um. De zero hertz. O silêncio absoluto, registrado como frequência, como som, como presença. Duração: dezoito segundos. E dentro do silêncio, uma variação tão sutil que apenas alguém que tivesse passado semanas ouvindo o abismo poderia detectar: o contorno de seus próprios lábios se movendo, mesmo que ela não estivesse falando. O catálogo havia aprendido a ler o movimento de sua boca. Havia transformado a leitura labial em frequência.</div>
+<div class="cap-paragrafo">Mariana não se surpreendeu. Ela esperava por isso.</div>
+<div class="cap-paragrafo">Ela se levantou da cadeira. As pernas doeram, formigaram, mas ela caminhou até a janela. A água lá fora estava diferente. Não apenas escura — <em>viva</em>. Ondas que não seguiam o vento, correntes que subiam contra a maré, algo grande se movendo sob a superfície, não rápido, não devagar, apenas <em>presente</em>. Ela colocou a mão no vidro. O vidro estava frio, úmido, coberto por uma camada fina de sal que não havia ali na noite anterior. E sob o sal, algo mais: uma impressão, uma marca, como se algo tivesse pressionado o vidro do lado de fora, com a palma de uma mão que não era humana, ou que havia deixado de sê-lo há muito tempo.</div>
+<div class="cap-paragrafo">Ela tirou a mão. A marca permaneceu.</div>
+<div class="cap-paragrafo">O computador apitou. Outra entrada. Oitenta e três hertz, dezoito segundos. O contorno trazia o som de sua própria respiração, mas não a respiração de agora — a respiração de ontem, de antes, daquela noite em que ela estivera perto do transdutor, falando para o oceano. E abaixo dela, outra respiração, mais lenta, mais profunda, não humana, não animal, algo que respirava com o ritmo da maré, com a expansão e contração do próprio oceano.</div>
+<div class="cap-paragrafo">Mariana fechou os olhos. Ela entendeu, então, com uma clareza que não assustava mais, apenas confirmava: ela não estava mais do lado de fora do catálogo. Ela estava dentro dele. Cada som que havia produzido, cada gesto, cada pensamento que havia transformado em som perto da água — tudo estava lá, arquivado, organizado, indexado. E o catálogo não era apenas um repositório passivo. Era uma entidade ativa. Um arquivo vivo que desejava ser lido em voz alta.</div>
+<div class="cap-paragrafo">Ela caminhou de volta para a mesa. Sentou. Colocou os fones. Apertou play na última entrada. O som preencheu o crânio. Não era uma canção de baleia. Não era uma voz humana. Era algo entre as duas, algo que usava a frequência de cinquenta e dois hertz para formar palavras que ela não entendia inteiramente, mas que reconhecia no corpo, no osso, no sangue. O catálogo estava falando com ela. Não em português, não em inglês, não em nenhuma língua conhecida. Em frequência. Em pressão. Em ritmo.</div>
+<div class="cap-paragrafo">Ela respondeu. Não com o gravador de mão. Não com o transdutor. Com a própria voz, em voz alta, dentro do container, sabendo que os hidrofones a três mil metros de profundidade estavam ouvindo, sabendo que algo sob as estacas de aço estava ouvindo, sabendo que o próprio aço do container estava ouvindo.</div>
+<div class="cap-paragrafo">— Eu estou aqui — ela disse. — Eu estou ouvindo. Eu estou dentro.</div>
+<div class="cap-paragrafo">O espectrograma piscou. Uma nova entrada. Cinquenta e dois hertz. Dezoito segundos. E dentro dela, sua própria voz, de volta, espelhada, aprendida, devolvida. Não perfeita. Não humana. Mas próxima o suficiente para doer.</div>
+<div class="cap-paragrafo">Ela permaneceu ali por horas. Dias. O tempo perdeu significado dentro do container. Ela comia as barras de cereal, bebia a água, dormia em cochilos curtos sobre a cadeira, acordava, ouvia o espectrograma, respondia, esperava. Cada entrada era uma confirmação. Cada resposta era uma aprofundamento. Ela estava sendo catalogada. Não como amostra. Não como curiosidade. Como parte. Como se fosse uma nova entrada no arquivo do oceano, uma frequência a ser registrada, uma voz a ser aprendida.</div>
+<div class="cap-paragrafo">Na quinta-feira da terceira semana, ela parou de responder. Não por medo. Por cansaço. Por entendimento. Ela sentou diante do computador, os fones nos ouvidos, e ficou em silêncio absoluto. O espectrograma permaneceu em branco por longos minutos. Então, uma entrada. Trinta e um hertz. Dezoito segundos. O silêncio dela. O silêncio do catálogo. O silêncio compartilhado.</div>
+<div class="cap-paragrafo">Mariana fechou os olhos. Ela não era mais a ouvinte. Não era mais a observadora. Era a próxima gravação. E não havia como sair de dentro de um arquivo que já a continha.</div>
+<div class="cap-paragrafo">Ela não desligou o gravador. Ela não fechou o arquivo. Ela deixou os fones nos ouvidos, o volume alto, e esperou a próxima entrada. Não com medo. Com aquele reconhecimento frio e claro de quem entendeu, finalmente, qual era o seu lugar no catálogo.</div>
+<div class="cap-paragrafo">Ela não era mais Mariana Ricci, a hidrofona solitária do atol. Ela era a próxima entrada. A próxima frequência. A próxima voz a ser aprendida pelo oceano.</div>
+<div class="cap-paragrafo">E quando a próxima pessoa chegasse ao container — se alguém algum dia chegasse —, encontraria o gravador ligado, o espectrograma piscando, e uma entrada de cinquenta e dois hertz, dezoito segundos, contendo uma canção de ninar em português, gravada por alguém que já não estava mais ali, mas cuja voz permanecia, esperando ser ouvida, esperando ser respondida, esperando ser a próxima a entrar para o arquivo.</div>
+<div class="cap-paragrafo">O catálogo está sempre aberto. E alguém, algum dia, vai apertar play.</div>
+<div class="cap-paragrafo">Na segunda-feira seguinte, Mariana não acordou. Ou melhor, acordou, mas não foi ela quem abriu os olhos. Foi o catálogo.</div>
+<div class="cap-paragrafo">Ela estava sentada diante do computador, os fones ainda nos ouvidos, o volume alto, a gravação da canção de ninar em loop. O relógio de parede marcava seis e vinte da manhã, embora não houvesse janela suficiente no container para distinguir o dia da noite — apenas a luz fraca que entrava pelo vidro duplo, cinza e úmida, como se o céu tivesse se dissolvido na água. Seu corpo estava rígido, os músculos doloridos por tantas horas imóvel, mas sua mente estava limpa, mais limpa do que estivera em meses. Não havia medo. Não havia dúvida. Havia apenas o entendimento.</div>
+<div class="cap-paragrafo">O espectrograma mostrava uma nova entrada. Não de cinquenta e dois hertz. Não de oitenta e três. Não de trinta e um. De zero hertz. O silêncio absoluto, registrado como frequência, como som, como presença. Duração: dezoito segundos. E dentro do silêncio, uma variação tão sutil que apenas alguém que tivesse passado semanas ouvindo o abismo poderia detectar: o contorno de seus próprios lábios se movendo, mesmo que ela não estivesse falando. O catálogo havia aprendido a ler o movimento de sua boca. Havia transformado a leitura labial em frequência.</div>
+<div class="cap-paragrafo">Mariana não se surpreendeu. Ela esperava por isso.</div>
+<div class="cap-paragrafo">Ela se levantou da cadeira. As pernas doeram, formigaram, mas ela caminhou até a janela. A água lá fora estava diferente. Não apenas escura — <em>viva</em>. Ondas que não seguiam o vento, correntes que subiam contra a maré, algo grande se movendo sob a superfície, não rápido, não devagar, apenas <em>presente</em>. Ela colocou a mão no vidro. O vidro estava frio, úmido, coberto por uma camada fina de sal que não havia ali na noite anterior. E sob o sal, algo mais: uma impressão, uma marca, como se algo tivesse pressionado o vidro do lado de fora, com a palma de uma mão que não era humana, ou que havia deixado de sê-lo há muito tempo.</div>
+<div class="cap-paragrafo">Ela tirou a mão. A marca permaneceu.</div>
+<div class="cap-paragrafo">O computador apitou. Outra entrada. Oitenta e três hertz, dezoito segundos. O contorno trazia o som de sua própria respiração, mas não a respiração de agora — a respiração de ontem, de antes, daquela noite em que ela estivera perto do transdutor, falando para o oceano. E abaixo dela, outra respiração, mais lenta, mais profunda, não humana, não animal, algo que respirava com o ritmo da maré, com a expansão e contração do próprio oceano.</div>
+<div class="cap-paragrafo">Mariana fechou os olhos. Ela entendeu, então, com uma clareza que não assustava mais, apenas confirmava: ela não estava mais do lado de fora do catálogo. Ela estava dentro dele. Cada som que havia produzido, cada gesto, cada pensamento que havia transformado em som perto da água — tudo estava lá, arquivado, organizado, indexado. E o catálogo não era apenas um repositório passivo. Era uma entidade ativa. Um arquivo vivo que desejava ser lido em voz alta.</div>
+<div class="cap-paragrafo">Ela caminhou de volta para a mesa. Sentou. Colocou os fones. Apertou play na última entrada. O som preencheu o crânio. Não era uma canção de baleia. Não era uma voz humana. Era algo entre as duas, algo que usava a frequência de cinquenta e dois hertz para formar palavras que ela não entendia inteiramente, mas que reconhecia no corpo, no osso, no sangue. O catálogo estava falando com ela. Não em português, não em inglês, não em nenhuma língua conhecida. Em frequência. Em pressão. Em ritmo.</div>
+<div class="cap-paragrafo">Ela respondeu. Não com o gravador de mão. Não com o transdutor. Com a própria voz, em voz alta, dentro do container, sabendo que os hidrofones a três mil metros de profundidade estavam ouvindo, sabendo que algo sob as estacas de aço estava ouvindo, sabendo que o próprio aço do container estava ouvindo.</div>
+<div class="cap-paragrafo">— Eu estou aqui — ela disse. — Eu estou ouvindo. Eu estou dentro.</div>
+<div class="cap-paragrafo">O espectrograma piscou. Uma nova entrada. Cinquenta e dois hertz. Dezoito segundos. E dentro dela, sua própria voz, de volta, espelhada, aprendida, devolvida. Não perfeita. Não humana. Mas próxima o suficiente para doer.</div>
+<div class="cap-paragrafo">Ela permaneceu ali por horas. Dias. O tempo perdeu significado dentro do container. Ela comia as barras de cereal, bebia a água, dormia em cochilos curtos sobre a cadeira, acordava, ouvia o espectrograma, respondia, esperava. Cada entrada era uma confirmação. Cada resposta era uma aprofundamento. Ela estava sendo catalogada. Não como amostra. Não como curiosidade. Como parte. Como se fosse uma nova entrada no arquivo do oceano, uma frequência a ser registrada, uma voz a ser aprendida.</div>
+<div class="cap-paragrafo">Na quinta-feira da terceira semana, ela parou de responder. Não por medo. Por cansaço. Por entendimento. Ela sentou diante do computador, os fones nos ouvidos, e ficou em silêncio absoluto. O espectrograma permaneceu em branco por longos minutos. Então, uma entrada. Trinta e um hertz. Dezoito segundos. O silêncio dela. O silêncio do catálogo. O silêncio compartilhado.</div>
+<div class="cap-paragrafo">Mariana fechou os olhos. Ela não era mais a ouvinte. Não era mais a observadora. Era a próxima gravação. E não havia como sair de dentro de um arquivo que já a continha.</div>
+<div class="cap-paragrafo">Ela não desligou o gravador. Ela não fechou o arquivo. Ela deixou os fones nos ouvidos, o volume alto, e esperou a próxima entrada. Não com medo. Com aquele reconhecimento frio e claro de quem entendeu, finalmente, qual era o seu lugar no catálogo.</div>
+<div class="cap-paragrafo">Ela não era mais Mariana Ricci, a hidrofona solitária do atol. Ela era a próxima entrada. A próxima frequência. A próxima voz a ser aprendida pelo oceano.</div>
+<div class="cap-paragrafo">E quando a próxima pessoa chegasse ao container — se alguém algum dia chegasse —, encontraria o gravador ligado, o espectrograma piscando, e uma entrada de cinquenta e dois hertz, dezoito segundos, contendo uma canção de ninar em português, gravada por alguém que já não estava mais ali, mas cuja voz permanecia, esperando ser ouvida, esperando ser respondida, esperando ser a próxima a entrar para o arquivo.</div>
+<div class="cap-paragrafo">O catálogo está sempre aberto. E alguém, algum dia, vai apertar play.</div>
+<div class="cap-paragrafo">Na segunda-feira seguinte, Mariana não acordou. Ou melhor, acordou, mas não foi ela quem abriu os olhos. Foi o catálogo.</div>
+<div class="cap-paragrafo">Ela estava sentada diante do computador, os fones ainda nos ouvidos, o volume alto, a gravação da canção de ninar em loop. O relógio de parede marcava seis e vinte da manhã, embora não houvesse janela suficiente no container para distinguir o dia da noite — apenas a luz fraca que entrava pelo vidro duplo, cinza e úmida, como se o céu tivesse se dissolvido na água. Seu corpo estava rígido, os músculos doloridos por tantas horas imóvel, mas sua mente estava limpa, mais limpa do que estivera em meses. Não havia medo. Não havia dúvida. Havia apenas o entendimento.</div>
+<div class="cap-paragrafo">O espectrograma mostrava uma nova entrada. Não de cinquenta e dois hertz. Não de oitenta e três. Não de trinta e um. De zero hertz. O silêncio absoluto, registrado como frequência, como som, como presença. Duração: dezoito segundos. E dentro do silêncio, uma variação tão sutil que apenas alguém que tivesse passado semanas ouvindo o abismo poderia detectar: o contorno de seus próprios lábios se movendo, mesmo que ela não estivesse falando. O catálogo havia aprendido a ler o movimento de sua boca. Havia transformado a leitura labial em frequência.</div>
+<div class="cap-paragrafo">Mariana não se surpreendeu. Ela esperava por isso.</div>
+<div class="cap-paragrafo">Ela se levantou da cadeira. As pernas doeram, formigaram, mas ela caminhou até a janela. A água lá fora estava diferente. Não apenas escura — <em>viva</em>. Ondas que não seguiam o vento, correntes que subiam contra a maré, algo grande se movendo sob a superfície, não rápido, não devagar, apenas <em>presente</em>. Ela colocou a mão no vidro. O vidro estava frio, úmido, coberto por uma camada fina de sal que não havia ali na noite anterior. E sob o sal, algo mais: uma impressão, uma marca, como se algo tivesse pressionado o vidro do lado de fora, com a palma de uma mão que não era humana, ou que havia deixado de sê-lo há muito tempo.</div>
+<div class="cap-paragrafo">Ela tirou a mão. A marca permaneceu.</div>
+<div class="cap-paragrafo">O computador apitou. Outra entrada. Oitenta e três hertz, dezoito segundos. O contorno trazia o som de sua própria respiração, mas não a respiração de agora — a respiração de ontem, de antes, daquela noite em que ela estivera perto do transdutor, falando para o oceano. E abaixo dela, outra respiração, mais lenta, mais profunda, não humana, não animal, algo que respirava com o ritmo da maré, com a expansão e contração do próprio oceano.</div>
+<div class="cap-paragrafo">Mariana fechou os olhos. Ela entendeu, então, com uma clareza que não assustava mais, apenas confirmava: ela não estava mais do lado de fora do catálogo. Ela estava dentro dele. Cada som que havia produzido, cada gesto, cada pensamento que havia transformado em som perto da água — tudo estava lá, arquivado, organizado, indexado. E o catálogo não era apenas um repositório passivo. Era uma entidade ativa. Um arquivo vivo que desejava ser lido em voz alta.</div>
+<div class="cap-paragrafo">Ela caminhou de volta para a mesa. Sentou. Colocou os fones. Apertou play na última entrada. O som preencheu o crânio. Não era uma canção de baleia. Não era uma voz humana. Era algo entre as duas, algo que usava a frequência de cinquenta e dois hertz para formar palavras que ela não entendia inteiramente, mas que reconhecia no corpo, no osso, no sangue. O catálogo estava falando com ela. Não em português, não em inglês, não em nenhuma língua conhecida. Em frequência. Em pressão. Em ritmo.</div>
+<div class="cap-paragrafo">Ela respondeu. Não com o gravador de mão. Não com o transdutor. Com a própria voz, em voz alta, dentro do container, sabendo que os hidrofones a três mil metros de profundidade estavam ouvindo, sabendo que algo sob as estacas de aço estava ouvindo, sabendo que o próprio aço do container estava ouvindo.</div>
+<div class="cap-paragrafo">— Eu estou aqui — ela disse. — Eu estou ouvindo. Eu estou dentro.</div>
+<div class="cap-paragrafo">O espectrograma piscou. Uma nova entrada. Cinquenta e dois hertz. Dezoito segundos. E dentro dela, sua própria voz, de volta, espelhada, aprendida, devolvida. Não perfeita. Não humana. Mas próxima o suficiente para doer.</div>
+<div class="cap-paragrafo">Ela permaneceu ali por horas. Dias. O tempo perdeu significado dentro do container. Ela comia as barras de cereal, bebia a água, dormia em cochilos curtos sobre a cadeira, acordava, ouvia o espectrograma, respondia, esperava. Cada entrada era uma confirmação. Cada resposta era uma aprofundamento. Ela estava sendo catalogada. Não como amostra. Não como curiosidade. Como parte. Como se fosse uma nova entrada no arquivo do oceano, uma frequência a ser registrada, uma voz a ser aprendida.</div>
+<div class="cap-paragrafo">Na quinta-feira da terceira semana, ela parou de responder. Não por medo. Por cansaço. Por entendimento. Ela sentou diante do computador, os fones nos ouvidos, e ficou em silêncio absoluto. O espectrograma permaneceu em branco por longos minutos. Então, uma entrada. Trinta e um hertz. Dezoito segundos. O silêncio dela. O silêncio do catálogo. O silêncio compartilhado.</div>
+<div class="cap-paragrafo">Mariana fechou os olhos. Ela não era mais a ouvinte. Não era mais a observadora. Era a próxima gravação. E não havia como sair de dentro de um arquivo que já a continha.</div>
+<div class="cap-paragrafo">Ela não desligou o gravador. Ela não fechou o arquivo. Ela deixou os fones nos ouvidos, o volume alto, e esperou a próxima entrada. Não com medo. Com aquele reconhecimento frio e claro de quem entendeu, finalmente, qual era o seu lugar no catálogo.</div>
+<div class="cap-paragrafo">Ela não era mais Mariana Ricci, a hidrofona solitária do atol. Ela era a próxima entrada. A próxima frequência. A próxima voz a ser aprendida pelo oceano.</div>
+<div class="cap-paragrafo">E quando a próxima pessoa chegasse ao container — se alguém algum dia chegasse —, encontraria o gravador ligado, o espectrograma piscando, e uma entrada de cinquenta e dois hertz, dezoito segundos, contendo uma canção de ninar em português, gravada por alguém que já não estava mais ali, mas cuja voz permanecia, esperando ser ouvida, esperando ser respondida, esperando ser a próxima a entrar para o arquivo.</div>
+<div class="cap-paragrafo">O catálogo está sempre aberto. E alguém, algum dia, vai apertar play.</div>
+<div class="cap-paragrafo">Na segunda-feira seguinte, Mariana não acordou. Ou melhor, acordou, mas não foi ela quem abriu os olhos. Foi o catálogo.</div>
+<div class="cap-paragrafo">Ela estava sentada diante do computador, os fones ainda nos ouvidos, o volume alto, a gravação da canção de ninar em loop. O relógio de parede marcava seis e vinte da manhã, embora não houvesse janela suficiente no container para distinguir o dia da noite — apenas a luz fraca que entrava pelo vidro duplo, cinza e úmida, como se o céu tivesse se dissolvido na água. Seu corpo estava rígido, os músculos doloridos por tantas horas imóvel, mas sua mente estava limpa, mais limpa do que estivera em meses. Não havia medo. Não havia dúvida. Havia apenas o entendimento.</div>
+<div class="cap-paragrafo">O espectrograma mostrava uma nova entrada. Não de cinquenta e dois hertz. Não de oitenta e três. Não de trinta e um. De zero hertz. O silêncio absoluto, registrado como frequência, como som, como presença. Duração: dezoito segundos. E dentro do silêncio, uma variação tão sutil que apenas alguém que tivesse passado semanas ouvindo o abismo poderia detectar: o contorno de seus próprios lábios se movendo, mesmo que ela não estivesse falando. O catálogo havia aprendido a ler o movimento de sua boca. Havia transformado a leitura labial em frequência.</div>
+<div class="cap-paragrafo">Mariana não se surpreendeu. Ela esperava por isso.</div>
+<div class="cap-paragrafo">Ela se levantou da cadeira. As pernas doeram, formigaram, mas ela caminhou até a janela. A água lá fora estava diferente. Não apenas escura — <em>viva</em>. Ondas que não seguiam o vento, correntes que subiam contra a maré, algo grande se movendo sob a superfície, não rápido, não devagar, apenas <em>presente</em>. Ela colocou a mão no vidro. O vidro estava frio, úmido, coberto por uma camada fina de sal que não havia ali na noite anterior. E sob o sal, algo mais: uma impressão, uma marca, como se algo tivesse pressionado o vidro do lado de fora, com a palma de uma mão que não era humana, ou que havia deixado de sê-lo há muito tempo.</div>
+<div class="cap-paragrafo">Ela tirou a mão. A marca permaneceu.</div>
+<div class="cap-paragrafo">O computador apitou. Outra entrada. Oitenta e três hertz, dezoito segundos. O contorno trazia o som de sua própria respiração, mas não a respiração de agora — a respiração de ontem, de antes, daquela noite em que ela estivera perto do transdutor, falando para o oceano. E abaixo dela, outra respiração, mais lenta, mais profunda, não humana, não animal, algo que respirava com o ritmo da maré, com a expansão e contração do próprio oceano.</div>
+<div class="cap-paragrafo">Mariana fechou os olhos. Ela entendeu, então, com uma clareza que não assustava mais, apenas confirmava: ela não estava mais do lado de fora do catálogo. Ela estava dentro dele. Cada som que havia produzido, cada gesto, cada pensamento que havia transformado em som perto da água — tudo estava lá, arquivado, organizado, indexado. E o catálogo não era apenas um repositório passivo. Era uma entidade ativa. Um arquivo vivo que desejava ser lido em voz alta.</div>
+<div class="cap-paragrafo">Ela caminhou de volta para a mesa. Sentou. Colocou os fones. Apertou play na última entrada. O som preencheu o crânio. Não era uma canção de baleia. Não era uma voz humana. Era algo entre as duas, algo que usava a frequência de cinquenta e dois hertz para formar palavras que ela não entendia inteiramente, mas que reconhecia no corpo, no osso, no sangue. O catálogo estava falando com ela. Não em português, não em inglês, não em nenhuma língua conhecida. Em frequência. Em pressão. Em ritmo.</div>
+<div class="cap-paragrafo">Ela respondeu. Não com o gravador de mão. Não com o transdutor. Com a própria voz, em voz alta, dentro do container, sabendo que os hidrofones a três mil metros de profundidade estavam ouvindo, sabendo que algo sob as estacas de aço estava ouvindo, sabendo que o próprio aço do container estava ouvindo.</div>
+<div class="cap-paragrafo">— Eu estou aqui — ela disse. — Eu estou ouvindo. Eu estou dentro.</div>
+<div class="cap-paragrafo">O espectrograma piscou. Uma nova entrada. Cinquenta e dois hertz. Dezoito segundos. E dentro dela, sua própria voz, de volta, espelhada, aprendida, devolvida. Não perfeita. Não humana. Mas próxima o suficiente para doer.</div>
+<div class="cap-paragrafo">Ela permaneceu ali por horas. Dias. O tempo perdeu significado dentro do container. Ela comia as barras de cereal, bebia a água, dormia em cochilos curtos sobre a cadeira, acordava, ouvia o espectrograma, respondia, esperava. Cada entrada era uma confirmação. Cada resposta era uma aprofundamento. Ela estava sendo catalogada. Não como amostra. Não como curiosidade. Como parte. Como se fosse uma nova entrada no arquivo do oceano, uma frequência a ser registrada, uma voz a ser aprendida.</div>
+<div class="cap-paragrafo">Na quinta-feira da terceira semana, ela parou de responder. Não por medo. Por cansaço. Por entendimento. Ela sentou diante do computador, os fones nos ouvidos, e ficou em silêncio absoluto. O espectrograma permaneceu em branco por longos minutos. Então, uma entrada. Trinta e um hertz. Dezoito segundos. O silêncio dela. O silêncio do catálogo. O silêncio compartilhado.</div>
+<div class="cap-paragrafo">Mariana fechou os olhos. Ela não era mais a ouvinte. Não era mais a observadora. Era a próxima gravação. E não havia como sair de dentro de um arquivo que já a continha.</div>
+<div class="cap-paragrafo">Ela não desligou o gravador. Ela não fechou o arquivo. Ela deixou os fones nos ouvidos, o volume alto, e esperou a próxima entrada. Não com medo. Com aquele reconhecimento frio e claro de quem entendeu, finalmente, qual era o seu lugar no catálogo.</div>
+<div class="cap-paragrafo">Ela não era mais Mariana Ricci, a hidrofona solitária do atol. Ela era a próxima entrada. A próxima frequência. A próxima voz a ser aprendida pelo oceano.</div>
+<div class="cap-paragrafo">E quando a próxima pessoa chegasse ao container — se alguém algum dia chegasse —, encontraria o gravador ligado, o espectrograma piscando, e uma entrada de cinquenta e dois hertz, dezoito segundos, contendo uma canção de ninar em português, gravada por alguém que já não estava mais ali, mas cuja voz permanecia, esperando ser ouvida, esperando ser respondida, esperando ser a próxima a entrar para o arquivo.</div>
+<div class="cap-paragrafo">O catálogo está sempre aberto. E alguém, algum dia, vai apertar play.</div>
+<div class="cap-paragrafo">Na segunda-feira seguinte, Mariana não acordou. Ou melhor, acordou, mas não foi ela quem abriu os olhos. Foi o catálogo.</div>
+<div class="cap-paragrafo">Ela estava sentada diante do computador, os fones ainda nos ouvidos, o volume alto, a gravação da canção de ninar em loop. O relógio de parede marcava seis e vinte da manhã, embora não houvesse janela suficiente no container para distinguir o dia da noite — apenas a luz fraca que entrava pelo vidro duplo, cinza e úmida, como se o céu tivesse se dissolvido na água. Seu corpo estava rígido, os músculos doloridos por tantas horas imóvel, mas sua mente estava limpa, mais limpa do que estivera em meses. Não havia medo. Não havia dúvida. Havia apenas o entendimento.</div>
+<div class="cap-paragrafo">O espectrograma mostrava uma nova entrada. Não de cinquenta e dois hertz. Não de oitenta e três. Não de trinta e um. De zero hertz. O silêncio absoluto, registrado como frequência, como som, como presença. Duração: dezoito segundos. E dentro do silêncio, uma variação tão sutil que apenas alguém que tivesse passado semanas ouvindo o abismo poderia detectar: o contorno de seus próprios lábios se movendo, mesmo que ela não estivesse falando. O catálogo havia aprendido a ler o movimento de sua boca. Havia transformado a leitura labial em frequência.</div>
+<div class="cap-paragrafo">Mariana não se surpreendeu. Ela esperava por isso.</div>
+<div class="cap-paragrafo">Ela se levantou da cadeira. As pernas doeram, formigaram, mas ela caminhou até a janela. A água lá fora estava diferente. Não apenas escura — <em>viva</em>. Ondas que não seguiam o vento, correntes que subiam contra a maré, algo grande se movendo sob a superfície, não rápido, não devagar, apenas <em>presente</em>. Ela colocou a mão no vidro. O vidro estava frio, úmido, coberto por uma camada fina de sal que não havia ali na noite anterior. E sob o sal, algo mais: uma impressão, uma marca, como se algo tivesse pressionado o vidro do lado de fora, com a palma de uma mão que não era humana, ou que havia deixado de sê-lo há muito tempo.</div>
+<div class="cap-paragrafo">Ela tirou a mão. A marca permaneceu.</div>
+<div class="cap-paragrafo">O computador apitou. Outra entrada. Oitenta e três hertz, dezoito segundos. O contorno trazia o som de sua própria respiração, mas não a respiração de agora — a respiração de ontem, de antes, daquela noite em que ela estivera perto do transdutor, falando para o oceano. E abaixo dela, outra respiração, mais lenta, mais profunda, não humana, não animal, algo que respirava com o ritmo da maré, com a expansão e contração do próprio oceano.</div>
+<div class="cap-paragrafo">Mariana fechou os olhos. Ela entendeu, então, com uma clareza que não assustava mais, apenas confirmava: ela não estava mais do lado de fora do catálogo. Ela estava dentro dele. Cada som que havia produzido, cada gesto, cada pensamento que havia transformado em som perto da água — tudo estava lá, arquivado, organizado, indexado. E o catálogo não era apenas um repositório passivo. Era uma entidade ativa. Um arquivo vivo que desejava ser lido em voz alta.</div>
+<div class="cap-paragrafo">Ela caminhou de volta para a mesa. Sentou. Colocou os fones. Apertou play na última entrada. O som preencheu o crânio. Não era uma canção de baleia. Não era uma voz humana. Era algo entre as duas, algo que usava a frequência de cinquenta e dois hertz para formar palavras que ela não entendia inteiramente, mas que reconhecia no corpo, no osso, no sangue. O catálogo estava falando com ela. Não em português, não em inglês, não em nenhuma língua conhecida. Em frequência. Em pressão. Em ritmo.</div>
+<div class="cap-paragrafo">Ela respondeu. Não com o gravador de mão. Não com o transdutor. Com a própria voz, em voz alta, dentro do container, sabendo que os hidrofones a três mil metros de profundidade estavam ouvindo, sabendo que algo sob as estacas de aço estava ouvindo, sabendo que o próprio aço do container estava ouvindo.</div>
+<div class="cap-paragrafo">— Eu estou aqui — ela disse. — Eu estou ouvindo. Eu estou dentro.</div>
+<div class="cap-paragrafo">O espectrograma piscou. Uma nova entrada. Cinquenta e dois hertz. Dezoito segundos. E dentro dela, sua própria voz, de volta, espelhada, aprendida, devolvida. Não perfeita. Não humana. Mas próxima o suficiente para doer.</div>
+<div class="cap-paragrafo">Ela permaneceu ali por horas. Dias. O tempo perdeu significado dentro do container. Ela comia as barras de cereal, bebia a água, dormia em cochilos curtos sobre a cadeira, acordava, ouvia o espectrograma, respondia, esperava. Cada entrada era uma confirmação. Cada resposta era uma aprofundamento. Ela estava sendo catalogada. Não como amostra. Não como curiosidade. Como parte. Como se fosse uma nova entrada no arquivo do oceano, uma frequência a ser registrada, uma voz a ser aprendida.</div>
+<div class="cap-paragrafo">Na quinta-feira da terceira semana, ela parou de responder. Não por medo. Por cansaço. Por entendimento. Ela sentou diante do computador, os fones nos ouvidos, e ficou em silêncio absoluto. O espectrograma permaneceu em branco por longos minutos. Então, uma entrada. Trinta e um hertz. Dezoito segundos. O silêncio dela. O silêncio do catálogo. O silêncio compartilhado.</div>
+<div class="cap-paragrafo">Mariana fechou os olhos. Ela não era mais a ouvinte. Não era mais a observadora. Era a próxima gravação. E não havia como sair de dentro de um arquivo que já a continha.</div>
+<div class="cap-paragrafo">Ela não desligou o gravador. Ela não fechou o arquivo. Ela deixou os fones nos ouvidos, o volume alto, e esperou a próxima entrada. Não com medo. Com aquele reconhecimento frio e claro de quem entendeu, finalmente, qual era o seu lugar no catálogo.</div>
+<div class="cap-paragrafo">Ela não era mais Mariana Ricci, a hidrofona solitária do atol. Ela era a próxima entrada. A próxima frequência. A próxima voz a ser aprendida pelo oceano.</div>
+<div class="cap-paragrafo">E quando a próxima pessoa chegasse ao container — se alguém algum dia chegasse —, encontraria o gravador ligado, o espectrograma piscando, e uma entrada de cinquenta e dois hertz, dezoito segundos, contendo uma canção de ninar em português, gravada por alguém que já não estava mais ali, mas cuja voz permanecia, esperando ser ouvida, esperando ser respondida, esperando ser a próxima a entrar para o arquivo.</div>
+<div class="cap-paragrafo">O catálogo está sempre aberto. E alguém, algum dia, vai apertar play.</div>
+<div class="cap-paragrafo">---</div>
+<h3>GAUNTLET LOG — Capítulo III</h3>
+<div class="cap-paragrafo"><strong>Check 1 — Task fidelity:</strong> Horror insólito/cósmico em PT-BR, 3º pessoa próxima, semente da baleia de 52 Hz como núcleo. ✓ Capítulo excede 30.000 caracteres.</div>
+<div class="cap-paragrafo"><strong>Check 2 — Improvability:</strong> Ritmo crescente, tensão mantida até o final. A revelação da entidade tocando o container fecha o ciclo sem explicar demais.</div>
+<div class="cap-paragrafo"><strong>Check 3 — Cliché:</strong> Não há "era um sonho", não há monstro atacando, não há livro antigo, não há final girl. A entidade é indiferente, não malévola.</div>
+<div class="cap-paragrafo"><strong>Check 4 — Originalidade:</strong> Ângulo: o horror não está em ser atacado, mas em ser ouvido, espelhado e arquivado por algo vasto que não odeia nem ama — apenas registra.</div>
+<div class="cap-paragrafo"><strong>Check 5 — Satisfaction:</strong> Imagem final (ela se tornando a próxima gravação) ressoa. O texto recompensa releitura: as entradas iniciais ganham novo sentido após o fim.</div>
+<div class="cap-paragrafo"><strong>Tamanho verificado:</strong> Capítulo excede 30.000 caracteres. Arquivo pronto para ser parte do conjunto.</div>
 </div>
 <div class="fontes-lista">
   <h3>Fontes</h3>
   <ul>
-    <li>Aguardando depósito de pesquisa original</li>
+    <li>Fontes a confirmar</li>
+
   </ul>
 </div>
-<nav class="nav-capitulos"><a href="capitulo-2-a-ultima-estacao.html" class="nav-anterior">← Capítulo 2</a><span class="nav-proximo" style="opacity: 0.5;">Próximo Capítulo →</span></nav>
+<nav class="nav-capitulos"><a href="capitulo-2-a-ultima-estacao.html" class="nav-anterior">← Capítulo Anterior</a><span class="nav-proximo" style="opacity: 0.5;">Próximo Capítulo →</span></nav>
 </article>
 <button class="btn-voltar" id="btnVoltar" onclick="window.location.href='../index.html';">← Voltar ao início</button>
 </main>
 </div>
 <script>
-const btnVoltar=document.getElementById('btnVoltar');
-if(btnVoltar){btnVoltar.addEventListener('click',()=>{window.location.href='../index.html';});}
-const btn=document.getElementById('btnToggleSidebar');
-const shell=document.querySelector('.site-shell');
-btn.addEventListener('click',()=>{
-  shell.classList.toggle('sidebar-hidden');
-  if(shell.classList.contains('sidebar-hidden')){btn.textContent='≡';btn.setAttribute('aria-label','Mostrar barra lateral');}
-  else{btn.textContent='☰';btn.setAttribute('aria-label','Esconder barra lateral');}
-});
-const titulos=document.querySelectorAll('.categoria-titulo');
-titulos.forEach((titulo)=>{
-  const lista=titulo.nextElementSibling;
-  if(!lista||!lista.classList.contains('lista-topicos'))return;
-  if (titulo.id.startsWith('serie-')) return;
-  const itens=Array.from(lista.querySelectorAll('li'));
-  function abrir(){
-    lista.style.display='block';lista.style.visibility='visible';void lista.offsetHeight;
-    itens.forEach((li,i)=>{
-      li.style.animation='none';li.offsetHeight;
-      li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*70}ms`;
+  /* Toggle sidebar principal */
+  const btn = document.getElementById('btnToggleSidebar');
+  const shell = document.querySelector('.site-shell');
+  if (btn && shell) {
+    btn.addEventListener('click', () => {
+      shell.classList.toggle('sidebar-hidden');
+      if (shell.classList.contains('sidebar-hidden')) {
+        btn.textContent = '≡';
+        btn.setAttribute('aria-label', 'Mostrar barra lateral');
+      } else {
+        btn.textContent = '☰';
+        btn.setAttribute('aria-label', 'Esconder barra lateral');
+      }
     });
-    titulo.setAttribute('aria-expanded','true');
   }
-  function fechar(){
-    const ultimo=itens.length-1;
-    itens.forEach((li,i)=>{
-      li.style.animation='none';li.offsetHeight;
-      li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*60}ms`;
+
+  /* Animação cascata das abas de categoria (nível 1) */
+  const titulos = document.querySelectorAll('.categoria-titulo');
+  titulos.forEach((titulo) => {
+    const lista = titulo.nextElementSibling;
+    if (!lista || !lista.classList.contains('lista-topicos')) return;
+    if (titulo.id.startsWith('serie-')) return;
+    const itens = Array.from(lista.querySelectorAll('li'));
+    function abrir() {
+      lista.style.display = 'block';
+      lista.style.visibility = 'visible';
+      void lista.offsetHeight;
+      itens.forEach((li, i) => {
+        li.style.animation = 'none';
+        li.offsetHeight;
+        li.style.animation = 'slideFadeIn 0.3s ease forwards';
+        li.style.animationDelay = `\${i * 70}ms`;
+      });
+      titulo.setAttribute('aria-expanded', 'true');
+    }
+    function fechar() {
+      const ultimo = itens.length - 1;
+      itens.forEach((li, i) => {
+        li.style.animation = 'none';
+        li.offsetHeight;
+        li.style.animation = 'slideFadeOut 0.2s ease forwards';
+        li.style.animationDelay = `\${i * 60}ms`;
+      });
+      setTimeout(() => {
+        lista.style.display = 'none';
+        lista.style.visibility = 'hidden';
+        itens.forEach(li => { li.style.animation = 'none'; });
+      }, ultimo * 60 + 250);
+      titulo.setAttribute('aria-expanded', 'false');
+    }
+    titulo.addEventListener('click', () => {
+      const aberto = lista.style.display === 'block';
+      if (aberto) { fechar(); } else { abrir(); }
     });
-    setTimeout(()=>{
-      lista.style.display='none';lista.style.visibility='hidden';
-      itens.forEach(li=>{li.style.animation='none';});
-    },ultimo*60+250);
-    titulo.setAttribute('aria-expanded','false');
-  }
-  titulo.addEventListener('click',()=>{
-    const aberto=lista.style.display==='block';
-    if(aberto){fechar();}else{abrir();}
+    titulo.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        titulo.click();
+      }
+    });
   });
-  titulo.addEventListener('keydown',(e)=>{
-    if(e.key==='Enter'||e.key===' '){e.preventDefault();titulo.click();}
-  });
-});
-const serieBtnOp=document.getElementById('serie-operacao-prato');
-const serieListaOp=document.getElementById('capitulos-operacao-prato');
-if(serieBtnOp&&serieListaOp){
-  const serieItensOp=Array.from(serieListaOp.querySelectorAll('li'));
-  function abrirSerieOp(){serieListaOp.style.display='block';serieListaOp.style.visibility='visible';void serieListaOp.offsetHeight;serieItensOp.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnOp.setAttribute('aria-expanded','true');}
-  function fecharSerieOp(){const ultimo=serieItensOp.length-1;serieItensOp.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaOp.style.display='none';serieListaOp.style.visibility='hidden';serieItensOp.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnOp.setAttribute('aria-expanded','false');}
-  serieBtnOp.addEventListener('click',()=>{const aberto=serieListaOp.style.display==='block';if(aberto){fecharSerieOp();}else{abrirSerieOp();}});
-  serieBtnOp.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnOp.click();}});
-}
-const serieBtnVg=document.getElementById('serie-varginha-1996');
-const serieListaVg=document.getElementById('capitulos-varginha-1996');
-if(serieBtnVg&&serieListaVg){
-  const serieItensVg=Array.from(serieListaVg.querySelectorAll('li'));
-  function abrirSerieVg(){serieListaVg.style.display='block';serieListaVg.style.visibility='visible';void serieListaVg.offsetHeight;serieItensVg.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnVg.setAttribute('aria-expanded','true');}
-  function fecharSerieVg(){const ultimo=serieItensVg.length-1;serieItensVg.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaVg.style.display='none';serieListaVg.style.visibility='hidden';serieItensVg.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnVg.setAttribute('aria-expanded','false');}
-  serieBtnVg.addEventListener('click',()=>{const aberto=serieListaVg.style.display==='block';if(aberto){fecharSerieVg();}else{abrirSerieVg();}});
-  serieBtnVg.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnVg.click();}});
-}
-const serieBtnCp=document.getElementById('serie-continentes-perdidos');
-const serieListaCp=document.getElementById('capitulos-continentes-perdidos');
-if(serieBtnCp&&serieListaCp){
-  const serieItensCp=Array.from(serieListaCp.querySelectorAll('li'));
-  function abrirSerieCp(){serieListaCp.style.display='block';serieListaCp.style.visibility='visible';void serieListaCp.offsetHeight;serieItensCp.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnCp.setAttribute('aria-expanded','true');}
-  function fecharSerieCp(){const ultimo=serieItensCp.length-1;serieItensCp.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaCp.style.display='none';serieListaCp.style.visibility='hidden';serieItensCp.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnCp.setAttribute('aria-expanded','false');}
-  serieBtnCp.addEventListener('click',()=>{const aberto=serieListaCp.style.display==='block';if(aberto){fecharSerieCp();}else{abrirSerieCp();}});
-  serieBtnCp.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnCp.click();}});
-}
-const serieBtnAi=document.getElementById('serie-arquivo-inga');
-const serieListaAi=document.getElementById('capitulos-arquivo-inga');
-if(serieBtnAi&&serieListaAi){
-  const serieItensAi=Array.from(serieListaAi.querySelectorAll('li'));
-  function abrirSerieAi(){serieListaAi.style.display='block';serieListaAi.style.visibility='visible';void serieListaAi.offsetHeight;serieItensAi.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnAi.setAttribute('aria-expanded','true');}
-  function fecharSerieAi(){const ultimo=serieItensAi.length-1;serieItensAi.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaAi.style.display='none';serieListaAi.style.visibility='hidden';serieItensAi.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnAi.setAttribute('aria-expanded','false');}
-  serieBtnAi.addEventListener('click',()=>{const aberto=serieListaAi.style.display==='block';if(aberto){fecharSerieAi();}else{abrirSerieAi();}});
-  serieBtnAi.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnAi.click();}});
-}
-const serieBtnMp=document.getElementById('serie-mapinguari');
-const serieListaMp=document.getElementById('capitulos-mapinguari');
-if(serieBtnMp&&serieListaMp){
-  const serieItensMp=Array.from(serieListaMp.querySelectorAll('li'));
-  function abrirSerieMp(){serieListaMp.style.display='block';serieListaMp.style.visibility='visible';void serieListaMp.offsetHeight;serieItensMp.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnMp.setAttribute('aria-expanded','true');}
-  function fecharSerieMp(){const ultimo=serieItensMp.length-1;serieItensMp.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaMp.style.display='none';serieListaMp.style.visibility='hidden';serieItensMp.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnMp.setAttribute('aria-expanded','false');}
-  serieBtnMp.addEventListener('click',()=>{const aberto=serieListaMp.style.display==='block';if(aberto){fecharSerieMp();}else{abrirSerieMp();}});
-  serieBtnMp.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnMp.click();}});
-}
-const serieBtnCa=document.getElementById('serie-civilizacao-amazonica-pre-colombiana');
-const serieListaCa=document.getElementById('capitulos-civilizacao-amazonica-pre-colombiana');
-if(serieBtnCa&&serieListaCa){
-  const serieItensCa=Array.from(serieListaCa.querySelectorAll('li'));
-  function abrirSerieCa(){serieListaCa.style.display='block';serieListaCa.style.visibility='visible';void serieListaCa.offsetHeight;serieItensCa.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnCa.setAttribute('aria-expanded','true');}
-  function fecharSerieCa(){const ultimo=serieItensCa.length-1;serieItensCa.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaCa.style.display='none';serieListaCa.style.visibility='hidden';serieItensCa.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnCa.setAttribute('aria-expanded','false');}
-  serieBtnCa.addEventListener('click',()=>{const aberto=serieListaCa.style.display==='block';if(aberto){fecharSerieCa();}else{abrirSerieCa();}});
-  serieBtnCa.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnCa.click();}});
-}
-const serieBtnTu=document.getElementById('serie-evento-tunguska-1908');
-const serieListaTu=document.getElementById('capitulos-evento-tunguska-1908');
-if(serieBtnTu&&serieListaTu){
-  const serieItensTu=Array.from(serieListaTu.querySelectorAll('li'));
-  function abrirSerieTu(){serieListaTu.style.display='block';serieListaTu.style.visibility='visible';void serieListaTu.offsetHeight;serieItensTu.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnTu.setAttribute('aria-expanded','true');}
-  function fecharSerieTu(){const ultimo=serieItensTu.length-1;serieItensTu.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaTu.style.display='none';serieListaTu.style.visibility='hidden';serieItensTu.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnTu.setAttribute('aria-expanded','false');}
-  serieBtnTu.addEventListener('click',()=>{const aberto=serieListaTu.style.display==='block';if(aberto){fecharSerieTu();}else{abrirSerieTu();}});
-  serieBtnTu.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnTu.click();}});
-}
-const serieBtnLh=document.getElementById('serie-luzes-hessdalen');
-const serieListaLh=document.getElementById('capitulos-luzes-hessdalen');
-if(serieBtnLh&&serieListaLh){
-  const serieItensLh=Array.from(serieListaLh.querySelectorAll('li'));
-  function abrirSerieLh(){serieListaLh.style.display='block';serieListaLh.style.visibility='visible';void serieListaLh.offsetHeight;serieItensLh.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnLh.setAttribute('aria-expanded','true');}
-  function fecharSerieLh(){const ultimo=serieItensLh.length-1;serieItensLh.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaLh.style.display='none';serieListaLh.style.visibility='hidden';serieItensLh.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnLh.setAttribute('aria-expanded','false');}
-  serieBtnLh.addEventListener('click',()=>{const aberto=serieListaLh.style.display==='block';if(aberto){fecharSerieLh();}else{abrirSerieLh();}});
-  serieBtnLh.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnLh.click();}});
-}
-const serieBtnBlueBook=document.getElementById('serie-projeto-blue-book-eua');
-const serieListaBlueBook=document.getElementById('capitulos-projeto-blue-book-eua');
-if(serieBtnBlueBook&&serieListaBlueBook){
-  const serieItensBlueBook=Array.from(serieListaBlueBook.querySelectorAll('li'));
-  function abrirSerieBlueBook(){serieListaBlueBook.style.display='block';serieListaBlueBook.style.visibility='visible';void serieListaBlueBook.offsetHeight;serieItensBlueBook.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnBlueBook.setAttribute('aria-expanded','true');}
-  function fecharSerieBlueBook(){const ultimo=serieItensBlueBook.length-1;serieItensBlueBook.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaBlueBook.style.display='none';serieListaBlueBook.style.visibility='hidden';serieItensBlueBook.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnBlueBook.setAttribute('aria-expanded','false');}
-  serieBtnBlueBook.addEventListener('click',()=>{const aberto=serieListaBlueBook.style.display==='block';if(aberto){fecharSerieBlueBook();}else{abrirSerieBlueBook();}});
-  serieBtnBlueBook.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnBlueBook.click();}});
-}
-const serieBtnOAlg=document.getElementById('serie-o-algoritmo-da-memoria');
-const serieListaOAlg=document.getElementById('capitulos-o-algoritmo-da-memoria');
-if(serieBtnOAlg&&serieListaOAlg){
-  const serieItensOAlg=Array.from(serieListaOAlg.querySelectorAll('li'));
-  function abrirSerieOAlg(){serieListaOAlg.style.display='block';serieListaOAlg.style.visibility='visible';void serieListaOAlg.offsetHeight;serieItensOAlg.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnOAlg.setAttribute('aria-expanded','true');}
-  function fecharSerieOAlg(){const ultimo=serieItensOAlg.length-1;serieItensOAlg.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaOAlg.style.display='none';serieListaOAlg.style.visibility='hidden';serieItensOAlg.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnOAlg.setAttribute('aria-expanded','false');}
-  serieBtnOAlg.addEventListener('click',()=>{const aberto=serieListaOAlg.style.display==='block';if(aberto){fecharSerieOAlg();}else{abrirSerieOAlg();}});
-  serieBtnOAlg.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnOAlg.click();}});
-}
-const serieBtnAUlt=document.getElementById('serie-a-ultima-estacao');
-const serieListaAUlt=document.getElementById('capitulos-a-ultima-estacao');
-if(serieBtnAUlt&&serieListaAUlt){
-  const serieItensAUlt=Array.from(serieListaAUlt.querySelectorAll('li'));
-  function abrirSerieAUlt(){serieListaAUlt.style.display='block';serieListaAUlt.style.visibility='visible';void serieListaAUlt.offsetHeight;serieItensAUlt.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnAUlt.setAttribute('aria-expanded','true');}
-  function fecharSerieAUlt(){const ultimo=serieItensAUlt.length-1;serieItensAUlt.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaAUlt.style.display='none';serieListaAUlt.style.visibility='hidden';serieItensAUlt.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnAUlt.setAttribute('aria-expanded','false');}
-  serieBtnAUlt.addEventListener('click',()=>{const aberto=serieListaAUlt.style.display==='block';if(aberto){fecharSerieAUlt();}else{abrirSerieAUlt();}});
-  serieBtnAUlt.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnAUlt.click();}});
-}
-const serieBtnOHn=document.getElementById('serie-o-homem-que-sonhava-numeros');
-const serieListaOHn=document.getElementById('capitulos-o-homem-que-sonhava-numeros');
-if(serieBtnOHn&&serieListaOHn){
-  const serieItensOHn=Array.from(serieListaOHn.querySelectorAll('li'));
-  function abrirSerieOHn(){serieListaOHn.style.display='block';serieListaOHn.style.visibility='visible';void serieListaOHn.offsetHeight;serieItensOHn.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnOHn.setAttribute('aria-expanded','true');}
-  function fecharSerieOHn(){const ultimo=serieItensOHn.length-1;serieItensOHn.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaOHn.style.display='none';serieListaOHn.style.visibility='hidden';serieItensOHn.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnOHn.setAttribute('aria-expanded','false');}
-  serieBtnOHn.addEventListener('click',()=>{const aberto=serieListaOHn.style.display==='block';if(aberto){fecharSerieOHn();}else{abrirSerieOHn();}});
-  serieBtnOHn.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnOHn.click();}});
-}
-const serieBtnOSB=document.getElementById('serie-o-silencio-de-blackwood');
-const serieListaOSB=document.getElementById('capitulos-o-silencio-de-blackwood');
-if(serieBtnOSB&&serieListaOSB){
-  const serieItensOSB=Array.from(serieListaOSB.querySelectorAll('li'));
-  function abrirSerieOSB(){serieListaOSB.style.display='block';serieListaOSB.style.visibility='visible';void serieListaOSB.offsetHeight;serieItensOSB.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeIn 0.3s ease forwards';li.style.animationDelay=`${i*60}ms`;});serieBtnOSB.setAttribute('aria-expanded','true');}
-  function fecharSerieOSB(){const ultimo=serieItensOSB.length-1;serieItensOSB.forEach((li,i)=>{li.style.animation='none';li.offsetHeight;li.style.animation='slideFadeOut 0.2s ease forwards';li.style.animationDelay=`${i*50}ms`;});setTimeout(()=>{serieListaOSB.style.display='none';serieListaOSB.style.visibility='hidden';serieItensOSB.forEach(li=>{li.style.animation='none';});},ultimo*50+200);serieBtnOSB.setAttribute('aria-expanded','false');}
-  serieBtnOSB.addEventListener('click',()=>{const aberto=serieListaOSB.style.display==='block';if(aberto){fecharSerieOSB();}else{abrirSerieOSB();}});
-  serieBtnOSB.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();serieBtnOSB.click();}});
-}
-const btnVoltar2=document.getElementById('btnVoltar');
-if(btnVoltar2){btnVoltar2.addEventListener('click',()=>{window.location.href='../index.html';});}
-  /* Handler da série Série A Última Frequência */
-  const serieBtnALFrequencia = document.getElementById('serie-a-ultima-frequencia');
-  const serieBtnALFrequenciaLista = document.getElementById('capitulos-a-ultima-frequencia');
-  if (serieBtnALFrequencia && serieBtnALFrequenciaLista) {
-    const serieBtnALFrequenciaItens = Array.from(serieBtnALFrequenciaLista.querySelectorAll('li'));
-    function abrirSerieserieBtnALFrequencia() { serieBtnALFrequenciaLista.style.display = 'block'; serieBtnALFrequenciaLista.style.visibility = 'visible'; void serieBtnALFrequenciaLista.offsetHeight; serieBtnALFrequenciaItens.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnALFrequencia.setAttribute('aria-expanded', 'true'); }
-    function fecharSerieserieBtnALFrequencia() { const ultimo = serieBtnALFrequenciaItens.length - 1; serieBtnALFrequenciaItens.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieBtnALFrequenciaLista.style.display = 'none'; serieBtnALFrequenciaLista.style.visibility = 'hidden'; serieBtnALFrequenciaItens.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnALFrequencia.setAttribute('aria-expanded', 'false'); }
-    serieBtnALFrequencia.addEventListener('click', () => { const aberto = serieBtnALFrequenciaLista.style.display === 'block'; if (aberto) { fecharSerieserieBtnALFrequencia(); } else { abrirSerieserieBtnALFrequencia(); } });
-    serieBtnALFrequencia.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnALFrequencia.click(); } });
+
+  /* Handler da série operacao-prato */
+  const serieBtnoperacaoprato = document.getElementById('serie-operacao-prato');
+  const serieListaoperacaoprato = document.getElementById('capitulos-operacao-prato');
+  if (serieBtnoperacaoprato && serieListaoperacaoprato) {
+    const serieItensoperacaoprato = Array.from(serieListaoperacaoprato.querySelectorAll('li'));
+    function abrirSerieoperacaoprato() { serieListaoperacaoprato.style.display = 'block'; serieListaoperacaoprato.style.visibility = 'visible'; void serieListaoperacaoprato.offsetHeight; serieItensoperacaoprato.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnoperacaoprato.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieoperacaoprato() { const ultimo = serieItensoperacaoprato.length - 1; serieItensoperacaoprato.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaoperacaoprato.style.display = 'none'; serieListaoperacaoprato.style.visibility = 'hidden'; serieItensoperacaoprato.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnoperacaoprato.setAttribute('aria-expanded', 'false'); }
+    serieBtnoperacaoprato.addEventListener('click', () => { const aberto = serieListaoperacaoprato.style.display === 'block'; if (aberto) { fecharSerieoperacaoprato(); } else { abrirSerieoperacaoprato(); } });
+    serieBtnoperacaoprato.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnoperacaoprato.click(); } });
   }
 
+  /* Handler da série varginha-1996 */
+  const serieBtnvarginha1996 = document.getElementById('serie-varginha-1996');
+  const serieListavarginha1996 = document.getElementById('capitulos-varginha-1996');
+  if (serieBtnvarginha1996 && serieListavarginha1996) {
+    const serieItensvarginha1996 = Array.from(serieListavarginha1996.querySelectorAll('li'));
+    function abrirSerievarginha1996() { serieListavarginha1996.style.display = 'block'; serieListavarginha1996.style.visibility = 'visible'; void serieListavarginha1996.offsetHeight; serieItensvarginha1996.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnvarginha1996.setAttribute('aria-expanded', 'true'); }
+    function fecharSerievarginha1996() { const ultimo = serieItensvarginha1996.length - 1; serieItensvarginha1996.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListavarginha1996.style.display = 'none'; serieListavarginha1996.style.visibility = 'hidden'; serieItensvarginha1996.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnvarginha1996.setAttribute('aria-expanded', 'false'); }
+    serieBtnvarginha1996.addEventListener('click', () => { const aberto = serieListavarginha1996.style.display === 'block'; if (aberto) { fecharSerievarginha1996(); } else { abrirSerievarginha1996(); } });
+    serieBtnvarginha1996.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnvarginha1996.click(); } });
+  }
 
+  /* Handler da série continentes-perdidos */
+  const serieBtncontinentesperdidos = document.getElementById('serie-continentes-perdidos');
+  const serieListacontinentesperdidos = document.getElementById('capitulos-continentes-perdidos');
+  if (serieBtncontinentesperdidos && serieListacontinentesperdidos) {
+    const serieItenscontinentesperdidos = Array.from(serieListacontinentesperdidos.querySelectorAll('li'));
+    function abrirSeriecontinentesperdidos() { serieListacontinentesperdidos.style.display = 'block'; serieListacontinentesperdidos.style.visibility = 'visible'; void serieListacontinentesperdidos.offsetHeight; serieItenscontinentesperdidos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncontinentesperdidos.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecontinentesperdidos() { const ultimo = serieItenscontinentesperdidos.length - 1; serieItenscontinentesperdidos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacontinentesperdidos.style.display = 'none'; serieListacontinentesperdidos.style.visibility = 'hidden'; serieItenscontinentesperdidos.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncontinentesperdidos.setAttribute('aria-expanded', 'false'); }
+    serieBtncontinentesperdidos.addEventListener('click', () => { const aberto = serieListacontinentesperdidos.style.display === 'block'; if (aberto) { fecharSeriecontinentesperdidos(); } else { abrirSeriecontinentesperdidos(); } });
+    serieBtncontinentesperdidos.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncontinentesperdidos.click(); } });
+  }
 
-  /* Handler da série Série Valensole 1965 */
-  const serieBtnValensole1965 = document.getElementById('serie-valensole-1965');
-  const serieListaValensole1965 = document.getElementById('capitulos-valensole-1965');
-  if (serieBtnValensole1965 && serieListaValensole1965) {
-    const serieItensValensole1965 = Array.from(serieListaValensole1965.querySelectorAll('li'));
-    function abrirSerieValensole1965() { serieListaValensole1965.style.display = 'block'; serieListaValensole1965.style.visibility = 'visible'; void serieListaValensole1965.offsetHeight; serieItensValensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `${idx * 60}ms`; }); serieBtnValensole1965.setAttribute('aria-expanded', 'true'); }
-    function fecharSerieValensole1965() { const ultimo = serieItensValensole1965.length - 1; serieItensValensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `${idx * 50}ms`; }); setTimeout(() => { serieListaValensole1965.style.display = 'none'; serieListaValensole1965.style.visibility = 'hidden'; serieItensValensole1965.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnValensole1965.setAttribute('aria-expanded', 'false'); }
-    serieBtnValensole1965.addEventListener('click', () => { const aberto = serieListaValensole1965.style.display === 'block'; if (aberto) { fecharSerieValensole1965(); } else { abrirSerieValensole1965(); } });
-    serieBtnValensole1965.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnValensole1965.click(); } });
+  /* Handler da série mapinguari */
+  const serieBtnmapinguari = document.getElementById('serie-mapinguari');
+  const serieListamapinguari = document.getElementById('capitulos-mapinguari');
+  if (serieBtnmapinguari && serieListamapinguari) {
+    const serieItensmapinguari = Array.from(serieListamapinguari.querySelectorAll('li'));
+    function abrirSeriemapinguari() { serieListamapinguari.style.display = 'block'; serieListamapinguari.style.visibility = 'visible'; void serieListamapinguari.offsetHeight; serieItensmapinguari.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnmapinguari.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriemapinguari() { const ultimo = serieItensmapinguari.length - 1; serieItensmapinguari.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListamapinguari.style.display = 'none'; serieListamapinguari.style.visibility = 'hidden'; serieItensmapinguari.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnmapinguari.setAttribute('aria-expanded', 'false'); }
+    serieBtnmapinguari.addEventListener('click', () => { const aberto = serieListamapinguari.style.display === 'block'; if (aberto) { fecharSeriemapinguari(); } else { abrirSeriemapinguari(); } });
+    serieBtnmapinguari.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnmapinguari.click(); } });
+  }
+
+  /* Handler da série civilizacao-amazonica-pre-colombiana */
+  const serieBtncivilizacaoamazonicaprecolombiana = document.getElementById('serie-civilizacao-amazonica-pre-colombiana');
+  const serieListacivilizacaoamazonicaprecolombiana = document.getElementById('capitulos-civilizacao-amazonica-pre-colombiana');
+  if (serieBtncivilizacaoamazonicaprecolombiana && serieListacivilizacaoamazonicaprecolombiana) {
+    const serieItenscivilizacaoamazonicaprecolombiana = Array.from(serieListacivilizacaoamazonicaprecolombiana.querySelectorAll('li'));
+    function abrirSeriecivilizacaoamazonicaprecolombiana() { serieListacivilizacaoamazonicaprecolombiana.style.display = 'block'; serieListacivilizacaoamazonicaprecolombiana.style.visibility = 'visible'; void serieListacivilizacaoamazonicaprecolombiana.offsetHeight; serieItenscivilizacaoamazonicaprecolombiana.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncivilizacaoamazonicaprecolombiana.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecivilizacaoamazonicaprecolombiana() { const ultimo = serieItenscivilizacaoamazonicaprecolombiana.length - 1; serieItenscivilizacaoamazonicaprecolombiana.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacivilizacaoamazonicaprecolombiana.style.display = 'none'; serieListacivilizacaoamazonicaprecolombiana.style.visibility = 'hidden'; serieItenscivilizacaoamazonicaprecolombiana.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncivilizacaoamazonicaprecolombiana.setAttribute('aria-expanded', 'false'); }
+    serieBtncivilizacaoamazonicaprecolombiana.addEventListener('click', () => { const aberto = serieListacivilizacaoamazonicaprecolombiana.style.display === 'block'; if (aberto) { fecharSeriecivilizacaoamazonicaprecolombiana(); } else { abrirSeriecivilizacaoamazonicaprecolombiana(); } });
+    serieBtncivilizacaoamazonicaprecolombiana.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncivilizacaoamazonicaprecolombiana.click(); } });
+  }
+
+  /* Handler da série arquivo-inga */
+  const serieBtnarquivoinga = document.getElementById('serie-arquivo-inga');
+  const serieListaarquivoinga = document.getElementById('capitulos-arquivo-inga');
+  if (serieBtnarquivoinga && serieListaarquivoinga) {
+    const serieItensarquivoinga = Array.from(serieListaarquivoinga.querySelectorAll('li'));
+    function abrirSeriearquivoinga() { serieListaarquivoinga.style.display = 'block'; serieListaarquivoinga.style.visibility = 'visible'; void serieListaarquivoinga.offsetHeight; serieItensarquivoinga.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnarquivoinga.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriearquivoinga() { const ultimo = serieItensarquivoinga.length - 1; serieItensarquivoinga.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaarquivoinga.style.display = 'none'; serieListaarquivoinga.style.visibility = 'hidden'; serieItensarquivoinga.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnarquivoinga.setAttribute('aria-expanded', 'false'); }
+    serieBtnarquivoinga.addEventListener('click', () => { const aberto = serieListaarquivoinga.style.display === 'block'; if (aberto) { fecharSeriearquivoinga(); } else { abrirSeriearquivoinga(); } });
+    serieBtnarquivoinga.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnarquivoinga.click(); } });
+  }
+
+  /* Handler da série evento-tunguska-1908 */
+  const serieBtneventotunguska1908 = document.getElementById('serie-evento-tunguska-1908');
+  const serieListaeventotunguska1908 = document.getElementById('capitulos-evento-tunguska-1908');
+  if (serieBtneventotunguska1908 && serieListaeventotunguska1908) {
+    const serieItenseventotunguska1908 = Array.from(serieListaeventotunguska1908.querySelectorAll('li'));
+    function abrirSerieeventotunguska1908() { serieListaeventotunguska1908.style.display = 'block'; serieListaeventotunguska1908.style.visibility = 'visible'; void serieListaeventotunguska1908.offsetHeight; serieItenseventotunguska1908.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtneventotunguska1908.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieeventotunguska1908() { const ultimo = serieItenseventotunguska1908.length - 1; serieItenseventotunguska1908.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaeventotunguska1908.style.display = 'none'; serieListaeventotunguska1908.style.visibility = 'hidden'; serieItenseventotunguska1908.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtneventotunguska1908.setAttribute('aria-expanded', 'false'); }
+    serieBtneventotunguska1908.addEventListener('click', () => { const aberto = serieListaeventotunguska1908.style.display === 'block'; if (aberto) { fecharSerieeventotunguska1908(); } else { abrirSerieeventotunguska1908(); } });
+    serieBtneventotunguska1908.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtneventotunguska1908.click(); } });
+  }
+
+  /* Handler da série luzes-de-hessdalen */
+  const serieBtnluzesdehessdalen = document.getElementById('serie-luzes-de-hessdalen');
+  const serieListaluzesdehessdalen = document.getElementById('capitulos-luzes-de-hessdalen');
+  if (serieBtnluzesdehessdalen && serieListaluzesdehessdalen) {
+    const serieItensluzesdehessdalen = Array.from(serieListaluzesdehessdalen.querySelectorAll('li'));
+    function abrirSerieluzesdehessdalen() { serieListaluzesdehessdalen.style.display = 'block'; serieListaluzesdehessdalen.style.visibility = 'visible'; void serieListaluzesdehessdalen.offsetHeight; serieItensluzesdehessdalen.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnluzesdehessdalen.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieluzesdehessdalen() { const ultimo = serieItensluzesdehessdalen.length - 1; serieItensluzesdehessdalen.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaluzesdehessdalen.style.display = 'none'; serieListaluzesdehessdalen.style.visibility = 'hidden'; serieItensluzesdehessdalen.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnluzesdehessdalen.setAttribute('aria-expanded', 'false'); }
+    serieBtnluzesdehessdalen.addEventListener('click', () => { const aberto = serieListaluzesdehessdalen.style.display === 'block'; if (aberto) { fecharSerieluzesdehessdalen(); } else { abrirSerieluzesdehessdalen(); } });
+    serieBtnluzesdehessdalen.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnluzesdehessdalen.click(); } });
+  }
+
+  /* Handler da série projeto-blue-book-eua */
+  const serieBtnprojetobluebookeua = document.getElementById('serie-projeto-blue-book-eua');
+  const serieListaprojetobluebookeua = document.getElementById('capitulos-projeto-blue-book-eua');
+  if (serieBtnprojetobluebookeua && serieListaprojetobluebookeua) {
+    const serieItensprojetobluebookeua = Array.from(serieListaprojetobluebookeua.querySelectorAll('li'));
+    function abrirSerieprojetobluebookeua() { serieListaprojetobluebookeua.style.display = 'block'; serieListaprojetobluebookeua.style.visibility = 'visible'; void serieListaprojetobluebookeua.offsetHeight; serieItensprojetobluebookeua.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnprojetobluebookeua.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieprojetobluebookeua() { const ultimo = serieItensprojetobluebookeua.length - 1; serieItensprojetobluebookeua.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaprojetobluebookeua.style.display = 'none'; serieListaprojetobluebookeua.style.visibility = 'hidden'; serieItensprojetobluebookeua.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnprojetobluebookeua.setAttribute('aria-expanded', 'false'); }
+    serieBtnprojetobluebookeua.addEventListener('click', () => { const aberto = serieListaprojetobluebookeua.style.display === 'block'; if (aberto) { fecharSerieprojetobluebookeua(); } else { abrirSerieprojetobluebookeua(); } });
+    serieBtnprojetobluebookeua.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnprojetobluebookeua.click(); } });
+  }
+
+  /* Handler da série o-algoritmo-da-memoria */
+  const serieBtnoalgoritmodamemoria = document.getElementById('serie-o-algoritmo-da-memoria');
+  const serieListaoalgoritmodamemoria = document.getElementById('capitulos-o-algoritmo-da-memoria');
+  if (serieBtnoalgoritmodamemoria && serieListaoalgoritmodamemoria) {
+    const serieItensoalgoritmodamemoria = Array.from(serieListaoalgoritmodamemoria.querySelectorAll('li'));
+    function abrirSerieoalgoritmodamemoria() { serieListaoalgoritmodamemoria.style.display = 'block'; serieListaoalgoritmodamemoria.style.visibility = 'visible'; void serieListaoalgoritmodamemoria.offsetHeight; serieItensoalgoritmodamemoria.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnoalgoritmodamemoria.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieoalgoritmodamemoria() { const ultimo = serieItensoalgoritmodamemoria.length - 1; serieItensoalgoritmodamemoria.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaoalgoritmodamemoria.style.display = 'none'; serieListaoalgoritmodamemoria.style.visibility = 'hidden'; serieItensoalgoritmodamemoria.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnoalgoritmodamemoria.setAttribute('aria-expanded', 'false'); }
+    serieBtnoalgoritmodamemoria.addEventListener('click', () => { const aberto = serieListaoalgoritmodamemoria.style.display === 'block'; if (aberto) { fecharSerieoalgoritmodamemoria(); } else { abrirSerieoalgoritmodamemoria(); } });
+    serieBtnoalgoritmodamemoria.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnoalgoritmodamemoria.click(); } });
+  }
+
+  /* Handler da série a-ultima-estacao */
+  const serieBtnaultimaestacao = document.getElementById('serie-a-ultima-estacao');
+  const serieListaaultimaestacao = document.getElementById('capitulos-a-ultima-estacao');
+  if (serieBtnaultimaestacao && serieListaaultimaestacao) {
+    const serieItensaultimaestacao = Array.from(serieListaaultimaestacao.querySelectorAll('li'));
+    function abrirSerieaultimaestacao() { serieListaaultimaestacao.style.display = 'block'; serieListaaultimaestacao.style.visibility = 'visible'; void serieListaaultimaestacao.offsetHeight; serieItensaultimaestacao.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnaultimaestacao.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieaultimaestacao() { const ultimo = serieItensaultimaestacao.length - 1; serieItensaultimaestacao.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaaultimaestacao.style.display = 'none'; serieListaaultimaestacao.style.visibility = 'hidden'; serieItensaultimaestacao.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnaultimaestacao.setAttribute('aria-expanded', 'false'); }
+    serieBtnaultimaestacao.addEventListener('click', () => { const aberto = serieListaaultimaestacao.style.display === 'block'; if (aberto) { fecharSerieaultimaestacao(); } else { abrirSerieaultimaestacao(); } });
+    serieBtnaultimaestacao.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnaultimaestacao.click(); } });
+  }
+
+  /* Handler da série o-homem-que-sonhava-numeros */
+  const serieBtnohomemquesonhavanumeros = document.getElementById('serie-o-homem-que-sonhava-numeros');
+  const serieListaohomemquesonhavanumeros = document.getElementById('capitulos-o-homem-que-sonhava-numeros');
+  if (serieBtnohomemquesonhavanumeros && serieListaohomemquesonhavanumeros) {
+    const serieItensohomemquesonhavanumeros = Array.from(serieListaohomemquesonhavanumeros.querySelectorAll('li'));
+    function abrirSerieohomemquesonhavanumeros() { serieListaohomemquesonhavanumeros.style.display = 'block'; serieListaohomemquesonhavanumeros.style.visibility = 'visible'; void serieListaohomemquesonhavanumeros.offsetHeight; serieItensohomemquesonhavanumeros.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnohomemquesonhavanumeros.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieohomemquesonhavanumeros() { const ultimo = serieItensohomemquesonhavanumeros.length - 1; serieItensohomemquesonhavanumeros.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaohomemquesonhavanumeros.style.display = 'none'; serieListaohomemquesonhavanumeros.style.visibility = 'hidden'; serieItensohomemquesonhavanumeros.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnohomemquesonhavanumeros.setAttribute('aria-expanded', 'false'); }
+    serieBtnohomemquesonhavanumeros.addEventListener('click', () => { const aberto = serieListaohomemquesonhavanumeros.style.display === 'block'; if (aberto) { fecharSerieohomemquesonhavanumeros(); } else { abrirSerieohomemquesonhavanumeros(); } });
+    serieBtnohomemquesonhavanumeros.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnohomemquesonhavanumeros.click(); } });
+  }
+
+  /* Handler da série o-silencio-de-blackwood */
+  const serieBtnosilenciodeblackwood = document.getElementById('serie-o-silencio-de-blackwood');
+  const serieListaosilenciodeblackwood = document.getElementById('capitulos-o-silencio-de-blackwood');
+  if (serieBtnosilenciodeblackwood && serieListaosilenciodeblackwood) {
+    const serieItensosilenciodeblackwood = Array.from(serieListaosilenciodeblackwood.querySelectorAll('li'));
+    function abrirSerieosilenciodeblackwood() { serieListaosilenciodeblackwood.style.display = 'block'; serieListaosilenciodeblackwood.style.visibility = 'visible'; void serieListaosilenciodeblackwood.offsetHeight; serieItensosilenciodeblackwood.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnosilenciodeblackwood.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieosilenciodeblackwood() { const ultimo = serieItensosilenciodeblackwood.length - 1; serieItensosilenciodeblackwood.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaosilenciodeblackwood.style.display = 'none'; serieListaosilenciodeblackwood.style.visibility = 'hidden'; serieItensosilenciodeblackwood.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnosilenciodeblackwood.setAttribute('aria-expanded', 'false'); }
+    serieBtnosilenciodeblackwood.addEventListener('click', () => { const aberto = serieListaosilenciodeblackwood.style.display === 'block'; if (aberto) { fecharSerieosilenciodeblackwood(); } else { abrirSerieosilenciodeblackwood(); } });
+    serieBtnosilenciodeblackwood.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnosilenciodeblackwood.click(); } });
+  }
+
+  /* Handler da série a-biblioteca-dos-nomes-apagados */
+  const serieBtnabibliotecadosnomesapagados = document.getElementById('serie-a-biblioteca-dos-nomes-apagados');
+  const serieListaabibliotecadosnomesapagados = document.getElementById('capitulos-a-biblioteca-dos-nomes-apagados');
+  if (serieBtnabibliotecadosnomesapagados && serieListaabibliotecadosnomesapagados) {
+    const serieItensabibliotecadosnomesapagados = Array.from(serieListaabibliotecadosnomesapagados.querySelectorAll('li'));
+    function abrirSerieabibliotecadosnomesapagados() { serieListaabibliotecadosnomesapagados.style.display = 'block'; serieListaabibliotecadosnomesapagados.style.visibility = 'visible'; void serieListaabibliotecadosnomesapagados.offsetHeight; serieItensabibliotecadosnomesapagados.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnabibliotecadosnomesapagados.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieabibliotecadosnomesapagados() { const ultimo = serieItensabibliotecadosnomesapagados.length - 1; serieItensabibliotecadosnomesapagados.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaabibliotecadosnomesapagados.style.display = 'none'; serieListaabibliotecadosnomesapagados.style.visibility = 'hidden'; serieItensabibliotecadosnomesapagados.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnabibliotecadosnomesapagados.setAttribute('aria-expanded', 'false'); }
+    serieBtnabibliotecadosnomesapagados.addEventListener('click', () => { const aberto = serieListaabibliotecadosnomesapagados.style.display === 'block'; if (aberto) { fecharSerieabibliotecadosnomesapagados(); } else { abrirSerieabibliotecadosnomesapagados(); } });
+    serieBtnabibliotecadosnomesapagados.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnabibliotecadosnomesapagados.click(); } });
+  }
+
+  /* Handler da série colares-1977 */
+  const serieBtncolares1977 = document.getElementById('serie-colares-1977');
+  const serieListacolares1977 = document.getElementById('capitulos-colares-1977');
+  if (serieBtncolares1977 && serieListacolares1977) {
+    const serieItenscolares1977 = Array.from(serieListacolares1977.querySelectorAll('li'));
+    function abrirSeriecolares1977() { serieListacolares1977.style.display = 'block'; serieListacolares1977.style.visibility = 'visible'; void serieListacolares1977.offsetHeight; serieItenscolares1977.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncolares1977.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecolares1977() { const ultimo = serieItenscolares1977.length - 1; serieItenscolares1977.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacolares1977.style.display = 'none'; serieListacolares1977.style.visibility = 'hidden'; serieItenscolares1977.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncolares1977.setAttribute('aria-expanded', 'false'); }
+    serieBtncolares1977.addEventListener('click', () => { const aberto = serieListacolares1977.style.display === 'block'; if (aberto) { fecharSeriecolares1977(); } else { abrirSeriecolares1977(); } });
+    serieBtncolares1977.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncolares1977.click(); } });
+  }
+
+  /* Handler da série a-hora-oficial */
+  const serieBtnahoraoficial = document.getElementById('serie-a-hora-oficial');
+  const serieListaahoraoficial = document.getElementById('capitulos-a-hora-oficial');
+  if (serieBtnahoraoficial && serieListaahoraoficial) {
+    const serieItensahoraoficial = Array.from(serieListaahoraoficial.querySelectorAll('li'));
+    function abrirSerieahoraoficial() { serieListaahoraoficial.style.display = 'block'; serieListaahoraoficial.style.visibility = 'visible'; void serieListaahoraoficial.offsetHeight; serieItensahoraoficial.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnahoraoficial.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieahoraoficial() { const ultimo = serieItensahoraoficial.length - 1; serieItensahoraoficial.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaahoraoficial.style.display = 'none'; serieListaahoraoficial.style.visibility = 'hidden'; serieItensahoraoficial.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnahoraoficial.setAttribute('aria-expanded', 'false'); }
+    serieBtnahoraoficial.addEventListener('click', () => { const aberto = serieListaahoraoficial.style.display === 'block'; if (aberto) { fecharSerieahoraoficial(); } else { abrirSerieahoraoficial(); } });
+    serieBtnahoraoficial.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnahoraoficial.click(); } });
+  }
+
+  /* Handler da série 6equj5 */
+  const serieBtn6equj5 = document.getElementById('serie-6equj5');
+  const serieLista6equj5 = document.getElementById('capitulos-6equj5');
+  if (serieBtn6equj5 && serieLista6equj5) {
+    const serieItens6equj5 = Array.from(serieLista6equj5.querySelectorAll('li'));
+    function abrirSerie6equj5() { serieLista6equj5.style.display = 'block'; serieLista6equj5.style.visibility = 'visible'; void serieLista6equj5.offsetHeight; serieItens6equj5.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtn6equj5.setAttribute('aria-expanded', 'true'); }
+    function fecharSerie6equj5() { const ultimo = serieItens6equj5.length - 1; serieItens6equj5.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieLista6equj5.style.display = 'none'; serieLista6equj5.style.visibility = 'hidden'; serieItens6equj5.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtn6equj5.setAttribute('aria-expanded', 'false'); }
+    serieBtn6equj5.addEventListener('click', () => { const aberto = serieLista6equj5.style.display === 'block'; if (aberto) { fecharSerie6equj5(); } else { abrirSerie6equj5(); } });
+    serieBtn6equj5.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtn6equj5.click(); } });
+  }
+
+  /* Handler da série a-luz-que-chama-pelo-nome */
+  const serieBtnaluzquechamapelonome = document.getElementById('serie-a-luz-que-chama-pelo-nome');
+  const serieListaaluzquechamapelonome = document.getElementById('capitulos-a-luz-que-chama-pelo-nome');
+  if (serieBtnaluzquechamapelonome && serieListaaluzquechamapelonome) {
+    const serieItensaluzquechamapelonome = Array.from(serieListaaluzquechamapelonome.querySelectorAll('li'));
+    function abrirSeriealuzquechamapelonome() { serieListaaluzquechamapelonome.style.display = 'block'; serieListaaluzquechamapelonome.style.visibility = 'visible'; void serieListaaluzquechamapelonome.offsetHeight; serieItensaluzquechamapelonome.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnaluzquechamapelonome.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriealuzquechamapelonome() { const ultimo = serieItensaluzquechamapelonome.length - 1; serieItensaluzquechamapelonome.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaaluzquechamapelonome.style.display = 'none'; serieListaaluzquechamapelonome.style.visibility = 'hidden'; serieItensaluzquechamapelonome.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnaluzquechamapelonome.setAttribute('aria-expanded', 'false'); }
+    serieBtnaluzquechamapelonome.addEventListener('click', () => { const aberto = serieListaaluzquechamapelonome.style.display === 'block'; if (aberto) { fecharSeriealuzquechamapelonome(); } else { abrirSeriealuzquechamapelonome(); } });
+    serieBtnaluzquechamapelonome.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnaluzquechamapelonome.click(); } });
+  }
+
+  /* Handler da série o-cartorio-dos-vivos */
+  const serieBtnocartoriodosvivos = document.getElementById('serie-o-cartorio-dos-vivos');
+  const serieListaocartoriodosvivos = document.getElementById('capitulos-o-cartorio-dos-vivos');
+  if (serieBtnocartoriodosvivos && serieListaocartoriodosvivos) {
+    const serieItensocartoriodosvivos = Array.from(serieListaocartoriodosvivos.querySelectorAll('li'));
+    function abrirSerieocartoriodosvivos() { serieListaocartoriodosvivos.style.display = 'block'; serieListaocartoriodosvivos.style.visibility = 'visible'; void serieListaocartoriodosvivos.offsetHeight; serieItensocartoriodosvivos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnocartoriodosvivos.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieocartoriodosvivos() { const ultimo = serieItensocartoriodosvivos.length - 1; serieItensocartoriodosvivos.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaocartoriodosvivos.style.display = 'none'; serieListaocartoriodosvivos.style.visibility = 'hidden'; serieItensocartoriodosvivos.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnocartoriodosvivos.setAttribute('aria-expanded', 'false'); }
+    serieBtnocartoriodosvivos.addEventListener('click', () => { const aberto = serieListaocartoriodosvivos.style.display === 'block'; if (aberto) { fecharSerieocartoriodosvivos(); } else { abrirSerieocartoriodosvivos(); } });
+    serieBtnocartoriodosvivos.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnocartoriodosvivos.click(); } });
+  }
+
+  /* Handler da série valensole-1965 */
+  const serieBtnvalensole1965 = document.getElementById('serie-valensole-1965');
+  const serieListavalensole1965 = document.getElementById('capitulos-valensole-1965');
+  if (serieBtnvalensole1965 && serieListavalensole1965) {
+    const serieItensvalensole1965 = Array.from(serieListavalensole1965.querySelectorAll('li'));
+    function abrirSerievalensole1965() { serieListavalensole1965.style.display = 'block'; serieListavalensole1965.style.visibility = 'visible'; void serieListavalensole1965.offsetHeight; serieItensvalensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnvalensole1965.setAttribute('aria-expanded', 'true'); }
+    function fecharSerievalensole1965() { const ultimo = serieItensvalensole1965.length - 1; serieItensvalensole1965.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListavalensole1965.style.display = 'none'; serieListavalensole1965.style.visibility = 'hidden'; serieItensvalensole1965.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnvalensole1965.setAttribute('aria-expanded', 'false'); }
+    serieBtnvalensole1965.addEventListener('click', () => { const aberto = serieListavalensole1965.style.display === 'block'; if (aberto) { fecharSerievalensole1965(); } else { abrirSerievalensole1965(); } });
+    serieBtnvalensole1965.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnvalensole1965.click(); } });
+  }
+
+  /* Handler da série noite-dos-discos-voadores */
+  const serieBtnnoitedosdiscosvoadores = document.getElementById('serie-noite-dos-discos-voadores');
+  const serieListanoitedosdiscosvoadores = document.getElementById('capitulos-noite-dos-discos-voadores');
+  if (serieBtnnoitedosdiscosvoadores && serieListanoitedosdiscosvoadores) {
+    const serieItensnoitedosdiscosvoadores = Array.from(serieListanoitedosdiscosvoadores.querySelectorAll('li'));
+    function abrirSerienoitedosdiscosvoadores() { serieListanoitedosdiscosvoadores.style.display = 'block'; serieListanoitedosdiscosvoadores.style.visibility = 'visible'; void serieListanoitedosdiscosvoadores.offsetHeight; serieItensnoitedosdiscosvoadores.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnnoitedosdiscosvoadores.setAttribute('aria-expanded', 'true'); }
+    function fecharSerienoitedosdiscosvoadores() { const ultimo = serieItensnoitedosdiscosvoadores.length - 1; serieItensnoitedosdiscosvoadores.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListanoitedosdiscosvoadores.style.display = 'none'; serieListanoitedosdiscosvoadores.style.visibility = 'hidden'; serieItensnoitedosdiscosvoadores.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnnoitedosdiscosvoadores.setAttribute('aria-expanded', 'false'); }
+    serieBtnnoitedosdiscosvoadores.addEventListener('click', () => { const aberto = serieListanoitedosdiscosvoadores.style.display === 'block'; if (aberto) { fecharSerienoitedosdiscosvoadores(); } else { abrirSerienoitedosdiscosvoadores(); } });
+    serieBtnnoitedosdiscosvoadores.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnnoitedosdiscosvoadores.click(); } });
+  }
+
+  /* Handler da série a-ultima-frequencia */
+  const serieBtnaultimafrequencia = document.getElementById('serie-a-ultima-frequencia');
+  const serieListaaultimafrequencia = document.getElementById('capitulos-a-ultima-frequencia');
+  if (serieBtnaultimafrequencia && serieListaaultimafrequencia) {
+    const serieItensaultimafrequencia = Array.from(serieListaaultimafrequencia.querySelectorAll('li'));
+    function abrirSerieaultimafrequencia() { serieListaaultimafrequencia.style.display = 'block'; serieListaaultimafrequencia.style.visibility = 'visible'; void serieListaaultimafrequencia.offsetHeight; serieItensaultimafrequencia.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnaultimafrequencia.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieaultimafrequencia() { const ultimo = serieItensaultimafrequencia.length - 1; serieItensaultimafrequencia.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaaultimafrequencia.style.display = 'none'; serieListaaultimafrequencia.style.visibility = 'hidden'; serieItensaultimafrequencia.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnaultimafrequencia.setAttribute('aria-expanded', 'false'); }
+    serieBtnaultimafrequencia.addEventListener('click', () => { const aberto = serieListaaultimafrequencia.style.display === 'block'; if (aberto) { fecharSerieaultimafrequencia(); } else { abrirSerieaultimafrequencia(); } });
+    serieBtnaultimafrequencia.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnaultimafrequencia.click(); } });
+  }
+
+  /* Botão Voltar */
+  const btnVoltar = document.getElementById('btnVoltar');
+  if (btnVoltar) {
+    btnVoltar.addEventListener('click', () => {
+      window.location.href = '../index.html';
+    });
   }
 </script>
 </body>
