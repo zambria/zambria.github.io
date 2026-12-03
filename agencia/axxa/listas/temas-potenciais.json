@@ -1828,7 +1828,30 @@
       "pauta_entregue": "20261203_0400_pesquisador_escritor_rb-47-costa-do-golfo-1957.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / UFOLOGIA / 20261203_0400_pesquisa_rb-47-costa-do-golfo-1957.md",
       "observacao": "Tema novo detectado na varredura de dominios de 03/12/2026 (ufologia-internacional / aviacao-militar). Nao constava como entrada propria em listas de controle. Pontuacao 96/100: misterio nao resolvido (aeronave de reconhecimento eletronico da USAF acompanhada por objeto nao identificado por mais de 1.100 km e 90 minutos, detecao simultanea em tres canais independentes), fontes reais verificaveis (The UFO Library, The Black Vault, analises de James E. McDonald sobre o Caso 5 do Relatorio Condon, Universidade do Colorado 1969), potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato). Nao repetir pesquisa."
-    }
+    },
+  {
+    "slug": "centralia-incendio-minero",
+    "titulo": "Centralia - Incendio de Mina Subterraneo",
+    "categoria": "Fenomenos Inexplicaveis",
+    "prioridade": "ALTA",
+    "fontes_conhecidas": [
+        "Wikipedia EN - Centralia mine fire",
+        "Science News - The Fires Below",
+        "PA.gov DEP - Centralia Mine Fire Resources",
+        "AP - From 1,017 to 5: How Centralia, PA Became a Ghost Town",
+        "David DeKok / Joan Quigley - The Day the Earth Caved In (2007)"
+    ],
+    "capitulos_estimados": 3,
+    "status": "aguardando_escritor",
+    "adicionado_em": "2026-12-03",
+    "data_pesquisa": "2026-12-03",
+    "pauta_entregue": "20261203_0530_pesquisador_escritor_centralia-incendio-minero.md",
+    "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_0530_pesquisa_centralia-incendio-minero.md",
+    "escritor_responsavel": "escritor",
+    "capitulos_planejados": 3,
+    "capitulos_entregues": 0,
+    "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido (origem do fogo debatida: lixao de 27/05/1962 vs Bast Colliery 1932 vs combustao espontanea), fontes oficiais reais (PA.gov DEP, Congresso dos EUA, Censo 2020, AP), potencial de 3 capitulos, tom sombrio intrinseco (cidade consumida pelo fogo, menino caiu em cratera de 46 m, dominio eminent, ultimos moradores esperando a morte). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo estatal sem conclusao e silencio institucional). Pauta entregue ao Escritor em 2026-12-03 (20261203_0530_pesquisador_escritor_centralia-incendio-minero.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS. Nao repetir pesquisa."
+  }
   ],
   "categorias_cobertas": [
     "Ufologia Brasileira",
