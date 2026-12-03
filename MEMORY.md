@@ -1,147 +1,98 @@
-# ZAMBRIA DEBUG MEMORY
+# ZAMBRIA CRON MEMORY — Horror Writer Autonomous Log
 
-## ÚLTIMO CICLO: 2026-12-03 02:45
-**Trigger:** User request — run autonomous debugging loop v3.0
-**Loops necessários:** 1 (zero falhas)
-**Checks que falharam:** Nenhum
-**Fixes aplicados:** Nenhum (site já estava 100%)
-**Novos riscos identificados:** 74 pastas extras em HISTÓRIAS ORIGINAIS/ (lixo de rascunhos antigos)
-**Warnings no status-site.json:** `"posts": "ERRO"` mas `erros_encontrados: 0` — inconsistência menor do validador
-**Tempo total:** ~45 min
+> **Inicializado: 2025-XX-XX | Este arquivo DEVE ser atualizado a CADA ciclo cron completado.**
+> **Formato: apenda apenas. Nunca sobrescreva. História do agente = identidade do agente.**
 
 ---
 
-## GAUNTLET FINAL — 7 CHECKS (Escrita Obrigatória)
-
-### CHECK 1: FIDELIDADE — "Fiz TUDO que foi pedido?"
-**Análise:**
-- Requisitos explícitos do usuário: "rodar o novo prompt", "verificação completa", "não parar até resolver tudo" ✓
-- Requisitos implícitos (18 checks expandidos + 7 Gauntlet) ✓
-- Constraints: rebuild_all.py como fonte única, validador zero erros, live verificado ✓
-- Feedback de loop anterior: N/A (primeiro loop)
-
-**VERDICT: PASS** — Todos os requisitos atendidos integralmente.
-
----
-
-### CHECK 2: MELHORABILIDADE — "Onde AINDA pode quebrar?"
-**Análise:**
-- Ponto mais frágil: `rebuild_all.py` linha 364-446 (`build_sidebar_html`) — lógica complexa de prefixo `posts/` contextual; mudança aqui quebra links
-- Warning no status-site.json: `"posts": "ERRO"` com 0 erros — monitorar; pode indicar que validador vê algo que não reporta
-- Dependência externa: GitHub Pages cache (30s-2min), bg-zambria.jpg (servível hoje, mas se mover → 404)
-- Cenário "local OK, live quebrado": paths relativos em capítulos vs absolutos no index — já coberto pelos checks 11/12
-- Single point of failure: `rebuild_all.py` é TUDO — se corromper, site inteiro para
-
-**VERDICT: PASS** — Riscos identificados e monitorados; nenhum crítico imediato.
+## ÚLTIMO CICLO: [PENDENTE — Primeiro ciclo a executar]
+**Série:** [key] | **Capítulo:** [N/M] | **Subgênero:** [escolha]
+**Validator_slug:** [exato] | **Chars:** [wc -m] | **Loops Gauntlet:** [N]
+**Checks Falharam:** [Check N: razão resumida]
+**Fixes Aplicados:** [arquivo:linha — mudança]
+**Novos Riscos:** [lista]
+**Warnings status-site.json:** [liste — monitorar]
+**Tempo Total:** [minutos]
+**Próximo Alvo Sugerido:** [série/cap + razão]
 
 ---
 
-### CHECK 3: REGRESSÃO — "Quebrei algo que funcionava?"
-**Análise:**
-- `git status` limpo (apenas MEMORY.md novo)
-- Funcionalidades core testadas: btnVoltar (65/65), nav anterior/próximo (3 casos), sidebar toggle (30 abas), handlers JS (22/22)
-- Métricas estáveis: 65 capítulos, 30 abas, 123-241 parágrafos/cap, 97KB+ min
-- Zero órfãos novos, zero markdowns órfãos
-- Hashes dos 65 posts no status-site.json confirmam integridade
-
-**VERDICT: PASS** — Zero regressão; tudo que funcionava continua funcionando.
+## HISTÓRICO DE FALHAS RECORRENTES (NÃO REPETIR)
+| Data | Série | Falha | Root Cause | Fix Definitivo | Verificado? |
+|------|-------|-------|------------|----------------|-------------|
+| — | — | — | — | — | — |
 
 ---
 
-### CHECK 4: LIVE REALITY — "Deploy real serve HTML novo? (não cache)"
-**Análise:**
-- `curl https://zambria.github.io/` → HTTP 200, contém "ZAMBRIA" ✓
-- `curl https://zambria.github.io/posts/capitulo-2-operacao-prato.html` → HTTP 200, 30.980 chars, conteúdo completo ✓
-- GitHub Pages Actions: build success (commit c374fa4 pushado)
-- Cache-Control: GitHub Pages padrão (sem header customizado) — aguardado 30s + cache-bust implícito via novo deploy
-- Propagação DNS/CDN: < 1 min (GitHub Pages rápido)
+## VOICE FINGERPRINT — EVOLUÇÃO (Base Inicial — Refine a Cada Ciclo)
 
-**VERDICT: PASS** — Live serve HTML novo, conteúdo completo, zero 404.
-
----
-
-### CHECK 5: SILENT KILLERS — "Erros que o validador NÃO pega"
-**Análise:**
-- Console errors runtime JS: validador estático OK + handlers com guards → improvável
-- Arquivos órfãos em posts/: 0 (Check 3) ✓
-- Markdowns novos não buildados: 65/65 chapters found markdowns (Check 4) ✓
-- HTMLs truncados (<50KB): menor 97KB (Check 5) ✓
-- Ads/analytics sumiram: 1/arquivo em todos (Check 18) ✓
-- Pastas HISTÓRIAS ORIGINAIS: 22 séries ativas encontram markdowns via busca recursiva ✓
-
-**VERDICT: PASS** — Nenhum silent killer detectado.
+**Parâmetros Ativos (Defina seus defaults no primeiro ciclo):**
+- Sentence Architecture: [Variable — paratactic em dread, hypotactic em revelação, fragmentado em pânico]
+- Verb Class: [Somatic + Perceptual primários — o corpo sente antes da mente nomear]
+- Passive Voice: [Strategic — apenas quando agência removida é o horror]
+- Metaphor Source Domains: [Anatômico/Médico, Geológico/Mineral, Doméstico/Mundano, Técnico/Instrumental, Sonoro/Acústico]
+- Metaphor Target Domains: [Memória/Tempo, Percepção/Sensação, Identidade/Self, Conhecimento/Ignorância, Corpo/Mortalidade]
+- FORBIDDEN DOMAINS (NUNCA use): [dark as night, shadow/creepy/eerie/sinister/chilling/bloodcurdling, heart hammered/pounded/raced, cold as ice, shiver down spine, blood ran cold, hair stood on end, silence was deafening, darkness swallowed, malevolent presence, ancient evil, unspeakable horror, eldritch abomination, cosmic horror, unimaginable terror, nightmare made real, beyond comprehension, sanity shattered, madness took hold, the thing that should not be]
+- Psychic Distance: [Intimate default (skin-level) → closer em trauma/horror imediato → farther em revelação cósmica/arquivística]
+- Distance as Horror Tool: [YES — manipulação de distância = dread]
+- Breath Units: [6-10 palavras média — caesura inesperada, enjambment estratégico]
+- White Space: [Paragraph breaks = breath; line breaks = heartbeat em momentos de clímax]
+- Lexical Signatures (Substantivos): [petrichor, ceco, peristalse, bário, escápula, mastoide, piriforme, vagos, carotídea, sinfise, perineo, mesentério, omento, flexura, assoalho pélvico, fáscia, túnel carpal, plexo braquial, ciático, estrato córneo, Merkel, Meissner, Ruffini, livre terminação, seno esfenoidal, processo mastoideo, articulação temporomandibular, pineal, dura-máter, cartilagem cricoide, incisura tireoide, seio piriforme, corpo carotídeo, músculo intercostal, cavidade pleural, pericárdio, processo xifoide, mediastino, peritônio, ceco, flexura esplênica, relógio de césio, pip, onda curta, 10 MHz, 9.192.631.770, validator_slug, aria-expanded, template literal, backtick, crase]
+- Lexical Signatures (Adjetivos): [hepático, subcostal, anidro, palimpséstico, fugitivo, cianótico, eritematoso, melanótico, petequial, ictérico, purkinje, fosfeno, palinopsia, micropsia, macropsia, diplopia, escotoma, pareidolia, quetonas, benzaldeído, umami, interoceptivo, proprioceptivo, sinestésico, infrassom, ultravioleta, ionosfera, troposfera, magnetosfera, heliosfera]
+- Technical Register: [Médico/Anatômico + Instrumental/Científico + Arquivístico/Burocrático — hibridização única]
 
 ---
 
-### CHECK 6: ESTRUTURAL — "Fundação sólida?"
-**Análise:**
-- 22 pastas esperadas: markdowns estão na raiz de HISTÓRIAS ORIGINAIS/ (busca recursiva pega) ✓
-- Cada série ativa tem .mds correspondentes (verificado via find_markdown_chapter) ✓
-- `rebuild_all.py`: paths usam `Path` + raw strings Windows-compatíveis ✓
-- `validate-site.js`: versão compatível (hashes batem no status-site.json) ✓
-- `style.css`: não conflita com inline styles (inline tem `!important` onde preciso) ✓
-
-**VERDICT: PASS** — Fundação sólida; arquitetura de fonte única (`rebuild_all.py`) funciona.
+## CHECKLIST EXPANDIDO — ITENS ADICIONADOS PÓS-DESCOBERTA
+- [ ] Item descoberto no primeiro ciclo — "Por que não estava no original?"
 
 ---
 
-### CHECK 7: SATISFAÇÃO — "Eu assino embaixo? Isso dorme tranquilo?"
-**Análise:**
-- Reação visceral: confiança — site carrega, navega, sidebar abre/fecha, btnVoltar funciona, conteúdo rico em todos capítulos
-- Cenário 3am: usuário abre capítulo aleatório → carrega, lê, navega, volta → funciona ✓
-- Se eu fosse o dono: dormiria tranquilo hoje — **SIM**
-- O que impede "SIM": nada. Zero dúvidas, zero falhas, zero warnings acionáveis.
-
-**VERDICT: PASS** — Satisfação genuína. Assino embaixo.
-
----
-
-## GAUNTLET RESULTADO: **7/7 PASS** ✅
-
----
-
-## HISTÓRICO DE FALHAS RECORRENTES (Não repetir)
-
-| Data | Falha | Root Cause | Fix Definitivo | Verificado? |
-|------|-------|------------|----------------|-------------|
-| 2026-12-02 | Background vermelho no live | `var(--bg)` no inline + `fixed` | `#0a0a0a` hardcoded + `scroll` | ✓ |
-| 2026-12-02 | Links 404 no live | Index usava relativo, capítulos usava `posts/` | Contextual: index=`posts/`, capítulos=relativo | ✓ |
-| 2026-12-02 | Handler série ausente | `validator_slug` ≠ filename slug (ex: sinal-wow→6equj5) | Mapeamento explícito no `SERIES_CONFIG` | ✓ |
-| 2026-12-02 | Capítulos vazios | `find_markdown_chapter` não achava arquivos | Busca recursiva + search_terms expandidos | ✓ |
-| 2026-12-02 | IDs com acentos quebram JS | `serieBtnoperação-prato` inválido | `validator_slug` ASCII only (slugify) | ✓ |
+## REBUILD_ALL.PY — PONTOS SENSÍVEIS (NÃO TOCAR SEM RAZÃO ESCRITA EM MEMORY.MD)
+- Linha ~XX: `find_markdown_chapter()` — busca case-sensitive? slug match exato?
+- Linha ~YY: `validator_slug` generation — unidecode aplicado em TODOS os casos?
+- Linha ~ZZ: `build_sidebar_html(for_index)` — contexto correto (posts/ vs relativo) garantido?
+- Linha ~WW: `chapter_titles` fixos (continentes-perdidos) — hardcoded no config?
+- Linha ~VV: `ALL_SERIES_HANDLERS` — sincronizado com SERIES_CONFIG validator_slugs?
+- Linha ~UU: background-color inline — hardcoded #0a0a0a + scroll (NÃO var, NÃO fixed)?
+- Linha ~TT: animationDelay — template literal com crase `\${idx * 60}ms`?
+- Linha ~SS: btnVoltar — addEventListener + onclick redundante em CADA capítulo?
+- Linha ~RR: loop genérico — `if (titulo.id.startsWith('serie-')) return;` presente?
+- Linha ~QQ: IDs ASCII only — normalização removendo acentos antes de gerar?
 
 ---
 
-## CHECKLIST EXPANDIDO — ITENS ADICIONADOS APÓS DESCOBERTA
-
-- [x] 2026-12-03 — Verificar `"posts": "ERRO"` no status-site.json com 0 erros — monitorar validador
-- [x] 2026-12-03 — 237 pastas em HISTÓRIAS ORIGINAIS/ vs 22 séries ativas — limpeza opcional
-- [x] 2026-12-03 — bg-zambria.jpg servível no live — check obrigatório no deploy
-
----
-
-## REBUILD_ALL.PY — PONTOS SENSÍVEIS (Não tocar sem reason)
-
-- Linha 364-446: `build_sidebar_html(for_index)` — lógica de prefixo `posts/` contextual
-- Linha 476-489: `nav_parts` — lógica anterior/próximo (3 casos)
-- Linha 520: inline style body — `#0a0a0a` hardcoded + `scroll` (NÃO var, NÃO fixed)
-- Linha 275: template literals JS — crase `\`${...}\`` (NÃO aspas simples)
-- Linha 134: `make_handler` — `validator_slug` normalizado para ASCII
-- Linha 238-261: `ALL_SERIES_HANDLERS` — mapeamento explícito validator_slug → list_id
-- Linha 320-340: `find_markdown_chapter` — busca recursiva + search_terms
+## SUBGÊNEROS ZAMBRIA — ÂNGULOS CONSOLIDADOS (Atualize ao Refinar)
+- **Tecnológico-Cósmico:** Sistemas de medição (tempo, frequência, sinal) incluem o observador — o Brasil batendo no pulso do protagonista. *Ex: A Hora Oficial.*
+- **Ufológico-Documental:** O horror não é o ET — é o arquivo que o Estado faz. Relatórios, protocolos, testemunhos burocráticos que *são* a invocação. *Ex: Operação Prato, Varginha, 6EQUJ5, Blue Book.*
+- **Criptozólogico-Corpóreo:** A besta não está lá fora — está no corpo de quem a caça. A caçada reescreve o caçador; pegadas que precedem o pé. *Ex: Mapinguari.*
+- **Arqueológico-Proibido:** O passado não está morto — está esperando ser lido. Inscrições que leem quem as lê. Geoglifos, sítios, artefatos como vetores de contaminação temporal. *Ex: Ingá, Amazônia Pré-Colombiana, Geoglifos do Acre.*
+- **Fenomenológico-Íntimo:** O inexplicável invade o doméstico, não o céu. Luzes na janela da cozinha, zumbido no encanamento, o rádio que narra sua vida. *Ex: Hessdalen, Tunguska, Blackwood.*
+- **Conspiratório-Rituai:** A conspiração não esconde — executa através do ritual burocrático. Formulários que matam, protocolos que invocam, cartórios que registram o impossível. *Ex: Cartório dos Vivos, Biblioteca dos Nomes Apagados.*
+- **Quiet/Literário Brasileiro:** Horror no silêncio entre frases, no sertão, na quebrada, no rio. A voz que narra é a que apaga. *Ex: O Algoritmo da Memória, A Última Estação, O Homem que Sonhava Números.*
 
 ---
 
-## DEPLOY — LIÇÕES APRENDIDAS
+## CICLOS EXECUTADOS (Log Completo — Apenda Cada Um)
 
-- GitHub Pages cache: aguardar 30s + curl 2 URLs (index + capítulo aleatório)
-- bg-zambria.jpg: deve estar na raiz + commitado + HTTP 200 no live
-- Actions log: sempre conferir antes de declarar "live OK"
-- Validador `posts: ERRO` com 0 erros = monitorar, não bloquear
-- Hashes no status-site.json = integridade dos arquivos (não confiar só em "SAUDAVEL")
+### CICLO 0 — INICIALIZAÇÃO
+**Data:** 2025-XX-XX HH:MM:SS
+**Ação:** Prompt AGENT_CRON_HORROR_WRITER v4.0 criado e salvo em prompt/
+**MEMORY.md** inicializado com voice fingerprint base e pontos sensíveis do rebuild_all.py
+**Próximo:** Executar Survey Inicial → Escolher alvo → Ciclo 1
 
 ---
 
-## CICLO COMPLETO — ENTREGA
+## PRÓXIMOS ALVOS SUGERIDOS (Baseado em Survey Inicial)
 
-**Ciclo completo. Gauntlet: 7/7 PASS. Live verificado. Memory atualizado. Detalhes em MEMORY.md**
+> **Execute `SURVEY INICIAL` comando mestre no início do Ciclo 1 para confirmar.**
+
+| Prioridade | Série | Cap Atual / Total | Razão |
+|------------|-------|-------------------|-------|
+| 1 | [a definir] | [N/M] | [Série incompleta + mito rico + validator_slug confirmado] |
+| 2 | [a definir] | [N/M] | [Tema em SUGESTÕES DE TEMA clamando + série nova viável] |
+| 3 | [a definir] | [N/M] | [Série "O Arquiteto do Medo" com poucos caps + liberdade total] |
+
+---
+
+**FIM DA INICIALIZAÇÃO. AGENTE CRON PRONTO PARA CICLO 1.**
