@@ -263,6 +263,15 @@ SERIES_CONFIG = {
         "other_series": "operacao-prato",
         "validator_slug": "pedra-da-gavea",
     },
+    "serrote-do-letreiro": {
+        "title": "Serrote do Letreiro",
+        "category": "Arqueologia Proibida",
+        "chapters": 1,
+        "folder": "serrote-do-letreiro",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "serrote-do-letreiro",
+    },
     "uap-itaborai-rj": {
         "title": "UAP Itaboraí",
         "category": "Ufologia (Brasil)",
@@ -344,6 +353,7 @@ ALL_SERIES_HANDLERS = [
     ("caso-guarapiranga-1988", "capitulos-caso-guarapiranga-1988", "caso-guarapiranga-1988"),
     ("ilha-da-trindade", "capitulos-ilha-da-trindade", "ilha-da-trindade"),
     ("pedra-da-gavea", "capitulos-pedra-da-gavea", "pedra-da-gavea"),
+    ("serrote-do-letreiro", "capitulos-serrote-do-letreiro", "serrote-do-letreiro"),
     ("uap-itaborai-rj", "capitulos-uap-itaborai", "uap-itaborai"),
     ("mascaras-de-chumbo", "capitulos-mascaras-de-chumbo", "mascaras-de-chumbo"),
     ("ubatuba-1957", "capitulos-o-fragmento-de-ubatuba", "o-fragmento-de-ubatuba"),
@@ -478,6 +488,7 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
             ("Civilização Amazônica Pré-Colombiana", "civilizacao-amazonica-pre-colombiana"),
             ("Arquivo Inga", "arquivo-inga"),
             ("Pedra da Gávea", "pedra-da-gavea"),
+            ("Serrote do Letreiro", "serrote-do-letreiro"),
         ]),
         ("Fenômenos Inexplicáveis", "fenomenos-inexplicaveis", [
             ("Evento Tunguska 1908", "evento-tunguska-1908"),

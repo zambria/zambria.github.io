@@ -103,6 +103,12 @@
         <li><a href="capitulo-3-pedra-da-gavea.html" class="ativo">Capítulo 3</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-serrote-do-letreiro" role="button" tabindex="0" aria-expanded="false">Série Serrote do Letreiro</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-serrote-do-letreiro" style="display: none">
+        <li><a href="capitulo-1-serrote-do-letreiro.html">Capítulo 1</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 <!-- Categoria: Fenômenos Inexplicáveis -->
@@ -795,6 +801,17 @@
     function fecharSeriepedradagavea() { const ultimo = serieItenspedradagavea.length - 1; serieItenspedradagavea.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListapedradagavea.style.display = 'none'; serieListapedradagavea.style.visibility = 'hidden'; serieItenspedradagavea.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnpedradagavea.setAttribute('aria-expanded', 'false'); }
     serieBtnpedradagavea.addEventListener('click', () => { const aberto = serieListapedradagavea.style.display === 'block'; if (aberto) { fecharSeriepedradagavea(); } else { abrirSeriepedradagavea(); } });
     serieBtnpedradagavea.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnpedradagavea.click(); } });
+  }
+
+  /* Handler da série serrote-do-letreiro */
+  const serieBtnserrotedoletreiro = document.getElementById('serie-serrote-do-letreiro');
+  const serieListaserrotedoletreiro = document.getElementById('capitulos-serrote-do-letreiro');
+  if (serieBtnserrotedoletreiro && serieListaserrotedoletreiro) {
+    const serieItensserrotedoletreiro = Array.from(serieListaserrotedoletreiro.querySelectorAll('li'));
+    function abrirSerieserrotedoletreiro() { serieListaserrotedoletreiro.style.display = 'block'; serieListaserrotedoletreiro.style.visibility = 'visible'; void serieListaserrotedoletreiro.offsetHeight; serieItensserrotedoletreiro.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnserrotedoletreiro.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieserrotedoletreiro() { const ultimo = serieItensserrotedoletreiro.length - 1; serieItensserrotedoletreiro.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaserrotedoletreiro.style.display = 'none'; serieListaserrotedoletreiro.style.visibility = 'hidden'; serieItensserrotedoletreiro.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnserrotedoletreiro.setAttribute('aria-expanded', 'false'); }
+    serieBtnserrotedoletreiro.addEventListener('click', () => { const aberto = serieListaserrotedoletreiro.style.display === 'block'; if (aberto) { fecharSerieserrotedoletreiro(); } else { abrirSerieserrotedoletreiro(); } });
+    serieBtnserrotedoletreiro.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnserrotedoletreiro.click(); } });
   }
 
   /* Handler da série uap-itaborai */
