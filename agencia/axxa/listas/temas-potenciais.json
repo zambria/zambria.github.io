@@ -1889,6 +1889,32 @@
     "capitulos_planejados": 5,
     "capitulos_entregues": 0,
     "observacao": "Pauta entregue ao Escritor em 2026-12-03 (20261203_0615_pesquisador_escritor_senhora-toxica-gloria-ramirez.md, thread_id pesquisa-senhora-toxica-gloria-ramirez-20261203). Seis fontes reais confirmadas (Wikipedia, Los Angeles Times 21/04/1994, New York Times 25/02/1994, Forensic Science International 1997 - Grant et al., NEJM 1994 - Osorio e Waller, Discover Magazine 31/03/1995). Padroes: Silencio Oficial, Arquivo Sem Conclusao. Tema novo detectado na varredura de dominios de 03/12/2026; nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Aguardando escrita. Nao repetir pesquisa."
+  },
+  {
+    "slug": "pes-costa-salish",
+    "titulo": "Pes da Costa Salish (Salish Sea) - Pes Humanos nas Praias da Columbia Britânica e Washington",
+    "categoria": "Fenomenos Inexplicaveis",
+    "prioridade": "ALTA",
+    "fontes_conhecidas": [
+      "Wikipedia - Salish Sea human foot discoveries (desde 20/08/2007, pelo menos 20 pés, BC e Washington)",
+      "National Geographic (Erika Engelhaupt, 19/03/2021) - explicação forense e decomposição, Laura Yazedjian (BC Coroners Service), Gail Anderson (Simon Fraser University)",
+      "Seattle Times - B.C. coroner matches pair of mystery feet (comunicado do Coroners Service, desarticulação natural)",
+      "BC Coroners Service - comparação de DNA com mais de 500 desaparecidos; Programa Nacional de DNA de Pessoas Desaparecidas do Canadá (2018)",
+      "DN Portugal / TVI / CBS News - cobertura internacional do fenômeno desde 2007"
+    ],
+    "capitulos_estimados": 3,
+    "pontuacao": 100,
+    "fontes_confirmadas": 5,
+    "potencial_series": 3,
+    "status": "aguardando_escritor",
+    "adicionado_em": "2026-12-03",
+    "data_pesquisa": "2026-12-03",
+    "pauta_entregue": "20261203_0700_pesquisador_escritor_pes-costa-salish.md",
+    "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_0700_pesquisa_pes-costa-salish.md",
+    "escritor_responsavel": "escritor",
+    "capitulos_planejados": 3,
+    "capitulos_entregues": 0,
+    "observacao": "Pauta entregue ao Escritor em 2026-12-03 (20261203_0700_pesquisador_escritor_pes-costa-salish.md, thread_id pesquisa-pes-costa-salish-20261203, prazo 2026-12-04T07:00:00-02:00). Cinco fontes reais confirmadas (Wikipedia, National Geographic 19/03/2021, Seattle Times, BC Coroners Service, DN/TVI/CBS). Fato central: desde 20/08/2007 pelo menos 20 pés humanos desarticulados apareceram em praias do Mar de Salish (Colúmbia Britânica, Canadá e Washington, EUA), quase sempre dentro de tênis e a maioria pés direitos, sem corpos acompanhando. BC Coroners Service descartou crime violento nos casos canadenses; DNA vinculou nove pés a sete desaparecidos; cinco pés da BC permanecem não identificados (dados de 2021); caso de julho de 2023 em Victoria, BC, em investigação ativa sob sigilo legal; homicídio não descartado em pelo menos um caso nos EUA. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida. Tema novo detectado na varredura de dominios de 03/12/2026; nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Aguardando escrita. Nao repetir pesquisa."
   }
   ],
   "categorias_cobertas": [

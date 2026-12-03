@@ -123,6 +123,7 @@
 | Data | Tema | Domínio | Score | Fontes | Status | Pauta Entregue | Série |
 |------|------|---------|-------|--------|--------|----------------|-------|
 | 2026-12-03 | desaparecimento-vacaria-rs | fenomenos-inexplicaveis | ~90 | 5 | aguardando_escritor | 20261203_0245_pesquisador_escritor_desaparecimento-vacaria-rs.md | desaparecimento-vacaria-rs |
+| 2026-12-03 | pes-costa-salish | fenomenos-inexplicaveis | 100 | 5 | aguardando_escritor | 20261203_0700_pesquisador_escritor_pes-costa-salish.md | pes-costa-salish |
 
 ### PADRÕES DETECTADOS ESTE CICLO
 - **Silêncio Oficial:** Desaparecimento Vacaria/RS — inquérito de 600+ páginas arquivado pelo MP e Justiça sem indiciamento; nenhuma resposta oficial sobre o destino das três vítimas.
@@ -145,7 +146,22 @@
 **Dominio Vencedor:** ufologia
 **Tema Escolhido:** arquivo-nacional-ovnis-2025
 **Score:** 96/100 | **Fontes:** 4 | **Padrões:** Silencio Oficial, Eco Temporal, Arquivo Sem Conclusao | **Conexões:** Operacao Prato (mesmos arquivos FAB/Arquivo Nacional, silencio institucional)
-**Checks Falharam:** nenhum
+**Checks Falhados:** nenhum
 **Fixes Aplicados:** relatorio bruto depositado em SUGESTOES DE TEMA / UFOLOGIA / 20261203_0500_pesquisa_arquivo-nacional-ovnis-2025.md; pauta entregue em caixa-de-mensagens/saida/20261203_0500_pesquisador_escritor_arquivo-nacional-ovnis-2025.md (thread_id pesquisa-arquivo-nacional-ovnis-2025-20261203, prazo 2026-12-04T05:00:00-02:00); tema registrado em temas-ja-pesquisados.json com status aguardando_escritor; serie adicionada em series-em-desenvolvimento.json (ativa)
 **Tempo Total:** ciclo cron unico
 **Proximo Alvo Sugerido:** retomar varredura de dominios; fila de potenciais permanece esgotada (todos aguardando_escritor)
+
+## CICLO 4 — EXECUTADO (Cron 2026-12-03)
+**Data/Hora:** 2026-12-03 07:00 -02:00
+**Dominio Vencedor:** fenomenos-inexplicaveis
+**Tema Escolhido:** pes-costa-salish
+**Score:** 100/100 | **Fontes:** 5 | **Padrões:** Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida | **Conexões:** Operacao Prato via arquivo estatal sem conclusão oficial e silencio institucional; desaparecimentos sem corpo (Sodder, Bennington, Vacaria, Yuba City Five)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** relatorio bruto depositado em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_0700_pesquisa_pes-costa-salish.md; pauta entregue em caixa-de-mensagens/saída/20261203_0700_pesquisador_escritor_pes-costa-salish.md (thread_id pesquisa-pes-costa-salish-20261203, prazo 2026-12-04T07:00:00-02:00); tema registrado em temas-potenciais.json, temas-ja-pesquisados.json (status aguardando_escritor) e series-em-desenvolvimento.json (serie ativa)
+**Tempo Total:** ciclo cron unico
+**Proximo Alvo Sugerido:** retomar varredura de dominios; fila de potenciais permanece esgotada (todos aguardando_escritor)
+
+### PADRÕES DETECTADOS ESTE CICLO
+- **Silêncio Oficial:** BC Coroners Service descartou crime violento nos casos canadenses; caso de julho/2023 em Victoria sob sigilo legal; homicídio não descartado em pelo menos um caso nos EUA.
+- **Arquivo Sem Conclusão:** cinco pés da BC permanecem não identificados (dados de 2021); corpos das vítimas nunca reencontrados.
+- **Testemunha Desaparecida:** vítimas cujos pés apareceram sem que os corpos fossem localizados; famílias sem corpo para enterrar.
