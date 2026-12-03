@@ -2671,10 +2671,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (conspiracos-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Plano de falsa bandeira do Departamento de Defesa dos EUA de 13/03/1962, aprovado pelos Joint Chiefs of Staff e assinado por Lyman L. Lemnitzer, enviado a Robert McNamara e recusado pela lideranca civil (Kennedy/McNamara); nunca executado; arquivo desclassificado apenas em 18/11/1997 pela Assassination Records Review Board (JFK Collection, National Archives, registro 202-10002-10104) e divulgado pela imprensa em 2001 (Body of Secrets, James Bamford; ABC News, 01/05/2001). Fontes reais: memorando NSA/GWU, ABC News 01/05/2001, National Archives ARRB 1997, Body of Secrets (2001). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo militar mantido em sigilo por decadas, revelacao por via externa e ausencia de responsabilizacao dos autores). Pauta entregue ao Escritor em 2026-12-03. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "rb-47-costa-do-golfo-1957",
+      "titulo": "Encontro RB-47 sobre a Costa do Golfo (1957)",
+      "categoria": "Ufologia Internacional / Aviação Militar",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0400_pesquisador_escritor_rb-47-costa-do-golfo-1957.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios de 03/12/2026 (ufologia-internacional / aviacao-militar). Nao constava como entrada propria em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (aeronave de reconhecimento eletronico da USAF acompanhada por objeto nao identificado por mais de 1.100 km e 90 minutos, com detecao simultanea em tres canais independentes: visual da tripulacao, equipamento ECM a bordo e radar de solo em Duncanville, Texas), fontes reais verificaveis (The UFO Library, The Black Vault, analises de James E. McDonald sobre o Caso 5 do Relatorio Condon, Universidade do Colorado 1969), potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-03 (20261203_0400_pesquisador_escritor_rb-47-costa-do-golfo-1957.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261203_0400_pesquisa_rb-47-costa-do-golfo-1957.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: arquivo militar sem conclusao oficial, objetos rastreados por radar, silencio institucional). Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T03:45:00-02:00",
+  "ultima_atualizacao": "2026-12-03T04:00:00-02:00",
   "versao": 1
 }

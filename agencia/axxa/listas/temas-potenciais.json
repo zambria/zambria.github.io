@@ -1808,6 +1808,26 @@
       "pauta_entregue": "20261203_0345_pesquisador_escritor_operacao-northwoods.md",
       "relatorio_bruto": "SUGESTOES DE TEMA / CONPIRACOES / 20261203_0345_pesquisa_operacao-northwoods.md",
       "observacao": "Tema novo detectado na varredura de dominios (conspiracos-historicas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Plano de falsa bandeira do Departamento de Defesa dos EUA de 13/03/1962, aprovado pelos Joint Chiefs of Staff e assinado por Lyman L. Lemnitzer, enviado a Robert McNamara e recusado pela lideranca civil; nunca executado; arquivo desclassificado apenas em 18/11/1997 pela ARRB e divulgado pela imprensa em 2001. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato). Pauta entregue ao Escritor em 2026-12-03. Nao repetir pesquisa."
+    },
+    {
+      "slug": "rb-47-costa-do-golfo-1957",
+      "titulo": "Encontro RB-47 sobre a Costa do Golfo (1957)",
+      "categoria": "Ufologia Internacional / Aviação Militar",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "The UFO Library - RB-47 Radar-Visual Encounter (detecao tripla: visual, equipamento ECM a bordo e radar de solo)",
+        "The Black Vault - The RB-47 UFO Encounter, July 17, 1957",
+        "James E. McDonald - UFO Encounter 1 (submissao ao Subcomite de OVNIs da AIAA, Caso 5 do Relatorio Condon)",
+        "James E. McDonald - The 1957 Gulf Coast RB-47 Incident (FSR, 1970)",
+        "University of Colorado - Scientific Study of Unidentified Flying Objects (Relatorio Condon, 1969), Caso 5"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-03",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0400_pesquisador_escritor_rb-47-costa-do-golfo-1957.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / UFOLOGIA / 20261203_0400_pesquisa_rb-47-costa-do-golfo-1957.md",
+      "observacao": "Tema novo detectado na varredura de dominios de 03/12/2026 (ufologia-internacional / aviacao-militar). Nao constava como entrada propria em listas de controle. Pontuacao 96/100: misterio nao resolvido (aeronave de reconhecimento eletronico da USAF acompanhada por objeto nao identificado por mais de 1.100 km e 90 minutos, detecao simultanea em tres canais independentes), fontes reais verificaveis (The UFO Library, The Black Vault, analises de James E. McDonald sobre o Caso 5 do Relatorio Condon, Universidade do Colorado 1969), potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato). Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1822,6 +1842,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-03T03:45:00-02:00",
+  "ultima_atualizacao": "2026-12-03T04:00:00-02:00",
   "versao": 1
 }
