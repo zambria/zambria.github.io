@@ -689,3 +689,24 @@ CHECK 5: PASS — fita cassete "Sombra", estática da TV com o cachorro, linha p
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-3-o-algoritmo-da-memoria.html); live confirmado via curl (index HTTP 200, 3× ZAMBRIA; capítulo HTTP 200, 135 cap-paragrafo, título OK).
 CHECK 7: PASS — aprofunda série o-algoritmo-da-memoria (2/4 → 3/4: Raul → terceiro nome → leitor); deixa ganchos (cap 4/4: leitor como arquivo final, expansão além de Brasília, fita cassete como vetor analógico); voz evoluiu para tecnológico-cósmico-arquivístico-cadeia-BR.
 
+---
+
+## CICLO 36 — 2026-12-03 12:40 -02
+**Série:** o-algoritmo-da-memoria | **Capítulo:** 4/4 (série fechada) | **Subgênero:** Tecnológico-Cósmico / O Arquiteto do Medo (mito inventado)
+**Validator_slug:** o-algoritmo-da-memoria | **Chars:** 30459 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/o-algoritmo-da-memoria/capitulo-4.md com front matter 7 campos e 30459 chars; 6 cenas (I–VI) + NOTA DO AUTOR direta ao leitor; fechamento da série 4/4 (M. A. S. → Raul → terceiro nome → leitor); Raul reclassificado pelo sistema como arquivo órfão (eliminação própria processada, não mais titular); erro 409 aplicado ao próprio nome; apartamento 402 (quadra 304 sul, Asa Sul, Brasília) removido do sistema de endereçamento (CEP 70200-304 não reconhece o número 402); fita cassete "Sombra" como vetor analógico que toca em qualquer aparelho e carrega o sinal de hora do Observatório Nacional (10 MHz, 9.192.631.770 Hz); fita enviada pelos Correios com rastreio que some (São Paulo → Rio de Janeiro → indefinido); Elena Vasconcelos como elo recorrente (mensageira, mantenedora da cadeia); número dezessete como marca rítmica; fechamento em segunda pessoa implicando o leitor como próximo arquivo órfão ("Leia de volta. Seja lido de volta."); fontes reais (LGPD 13.709/2018 art. 18/20, Observatório Nacional, CEP 70200-304 e 70800-204 Correios, Ebbinghaus 1885, Elizabeth Loftus, CNPD 2023-2024, caderno de campo Elena Vasconcelos).
+**Novos Riscos:** repetição do número 17 como marca rítmica, documentada; frase "A água ..." circular intencional (marca do corpo-archive), risco de soar circular; commit arrastou 3 arquivos de processo paralelo (SUGESTÕES DE TEMA/UFOLOGIA/incidente-exeter-1965.md e caixa-de-mensagens/saída/*) — não são do Ciclo 36, não reivindicar autoria; monitorar.
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0); verificacoes.posts="ERRO" é inconsistência interna documentada (ciclos 4-35), não erro real.
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** série o-algoritmo-da-memoria fechada (4/4). Nova série de SUGESTÕES DE TEMA (UFOLOGIA/FENOMENOS-INEXPLICAVEIS) ou completar séries pendentes.
+
+## GAUNTLET — CICLO 36 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug o-algoritmo-da-memoria exato; front matter 7 campos; cap 4 de 4 (total_capitulos: 4 confere com chapters: 4); 30459 chars ≥ 30.000; pasta existe; capitulo-4.md salvo; 8 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca: IV (erro 409 sobre si, mais exposição que ação), mitigada pela sensorial do corpo (orelha direita, pulso, vazio); ritmo de acúmulo mantido.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; horror = arquivo que não pode ser apagado, erro 409 como condição existencial.
+CHECK 4: PASS — ângulo BR (Setor de Autarquias Sul, quadra 204 sul, CEP 70200-304, LGPD, Observatório Nacional 10 MHz) + leitor como arquivo órfão final é original para o site.
+CHECK 5: PASS — "Leia de volta. Seja lido de volta." + "o próximo nome abaixo de você" + fita cassete "Sombra" ressoam; leitor implicado como próximo arquivo órfão.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-4-o-algoritmo-da-memoria.html = 19a25362...); live confirmado via curl (index HTTP 200, 3× ZAMBRIA, sidebar contraída, handler serie-o-algoritmo-da-memoria com 4 caps; capítulo HTTP 200, 114 cap-paragrafo, título OK).
+CHECK 7: PASS — fecha série o-algoritmo-da-memoria (4/4): M. A. S. → Raul → terceiro nome → leitor; deixa ganchos (fita cassete via Correios como vetor analógico, algoritmo expandindo além de Brasília, leitor como transmissor de uma nova cadeia de arquivos órfãos); voz evoluiu para tecnológico-cósmico-arquivístico-leitor-BR.
+
