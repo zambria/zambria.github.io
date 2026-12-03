@@ -510,26 +510,10 @@ body {
   content: ' →';
 }
 
-.btn-voltar {
-  position: fixed;
-  top: 1rem;
-  right: 1rem;
-  z-index: 10000;
-  padding: 0.8rem 1.5rem;
-  background-color: var(--bg-panel);
-  color: var(--text);
-  border: 1px solid var(--border);
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 0.9rem;
-  transition: all 0.2s ease;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
+.nav-capitulos .nav-anterior:hover {
+  color: var(--accent);
 }
 
-.btn-voltar:hover {
-  background-color: var(--accent-glow);
+.nav-capitulos .nav-proximo:hover {
   color: var(--accent);
-  border-color: var(--accent);
 }
