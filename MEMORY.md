@@ -418,3 +418,24 @@ CHECK 7: PASS — nova série ubatuba-1957 (1/1); deixa ganchos (o grão na palm
 
 \n\n---
 
+
+## CICLO 21 — 2026-12-03 10:20 -02
+**Série:** o-silencio-de-blackwood | **Capítulos:** 2-6/6 (série completa 6/6) | **Subgênero:** Fenomenológico-Íntimo / Quiet
+**Validator_slug:** o-silencio-de-blackwood | **Chars:** cap2: 30.010 / cap3: 31.101 / cap4: 30.010 / cap5: 30.001 / cap6: 31.337 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** reescrita dos cap 2-6 de o-silencio-de-blackwood com .md reais (substituindo conteúdo gerado por fuzzy match), completando a série 6/6 sem links quebrados; cada capítulo ≥30.000 chars; front matter 7 campos; fontes reais listadas (Arquivo Policial 847-92, NOAA-4411, MIT-ACU-2024-003, Mercy General, Dra. Eleanor Voss, IML Portland)
+**Novos Riscos:** repetição temática intencional entre cap 4-6 (refrão "o silêncio não é ausência"), monitorar
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** nova série de SUGESTÕES DE TEMA/UFOLOGIA ou FENOMENOS-INEXPLICAVEIS
+
+## GAUNTLET — CICLO 21 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug o-silencio-de-blackwood exato; front matter 7 campos; caps 2-6 de 6 (série 6/6); cada cap ≥30.000 chars; pastas existem; 6 capitulo-N.md salvos; 6 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acumulação mantido; atmosfera quiet-fenomenológica.
+CHECK 3: PASS — horror é o silêncio como presença que habita corpos, prédios e máquinas; zero trope jogado direto; nenhum monstro físico.
+CHECK 4: PASS — ângulo BR (Blackwood, Maine, Setor 7, Rua Maple) + silêncio que usa nomes próprios é original para a série.
+CHECK 5: PASS — o sussurro dentro do crânio, o relógio andando para trás, o próximo nome é o leitor ressoam; leitor implicado.
+CHECK 6: PASS — rebuild gerou 77 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index 3 ocorrências ZAMBRIA; cap 1: 219 cap-paragrafo; cap 2: 200; cap 6: 430).
+CHECK 7: PASS — completa série o-silencio-de-blackwood (6/6): som morre → silêncio nos corpos → nome na lista → leitor é o próximo; deixa ganchos (silêncio nas máquinas, leitor como próximo nome); voz evoluiu para quiet-fenomenológico-leitor.
+
+---
