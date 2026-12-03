@@ -2882,10 +2882,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-03 (20261203_0745_pesquisador_escritor_guerrilha-do-araguaia.md, thread_id pesquisa-guerrilha-do-araguaia-20261203). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261203_0745_pesquisa_guerrilha-do-araguaia.md. Quatro fontes reais confirmadas (Corte IDH caso Gomes Lund vs. Brasil, gov.br Memorias Reveladas/CNV Dossie Ditadura, relatorio final CNV 2014, Anistia Internacional Brasil). Fato central: entre 1972 e 1975, durante a ditadura militar, operacao de contra-insurgencia na regiao do Araguaia (Para) resultou no desaparecimento forcado de pelo menos 70 militantes; corpos nunca localizados; documentos militares omitidos ou classificados. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Local Proibido. Tema novo detectado na varredura de dominios de 03/12/2026; nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "submarino-uss-scorpion-1968",
+      "titulo": "Submarino USS Scorpion (SSN-589) - Desaparecimento no Atlantico (1968)",
+      "categoria": "Fenomenos Inexplicaveis / Operacoes Militares Secretas",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0830_pesquisador_escritor_submarino-uss-scorpion-1968.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / operacoes-militares-secretas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Perda do submarino nuclear em 22/05/1968 com 99 tripulantes, a 400 milhas nauticas a sudoeste dos Acores; causa nunca determinada oficialmente; tribunal de inquerito sem veredito definitivo; desclassificacao de documentos apenas em 1993. Pauta entregue ao Escritor em 2026-12-03 (20261203_0830_pesquisador_escritor_submarino-uss-scorpion-1968.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_0830_pesquisa_submarino-uss-scorpion-1968.md. Quatro fontes reais confirmadas (NHHC/Marinha dos EUA, Wikipedia, Naval History Memorial, Baltimore Sun 21/11/1993). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: silencio institucional, arquivo militar sem conclusao oficial, desaparecimento sem corpo). Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T07:45:00-02:00",
+  "ultima_atualizacao": "2026-12-03T08:30:00-02:00",
   "versao": 1
 }
