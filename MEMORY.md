@@ -644,4 +644,23 @@ CHECK 3: PASS — zero trope jogado direto; monstro nunca mostrado; horror = mar
 CHECK 4: PASS — ângulo BR (Manaus, mercado Adolpho Lisboa, INPA, Rio Negro) + vetor memético que salta de relato em relato é original; Elisa Vasconcelos como elo recorrente entre séries.
 CHECK 5: PASS — nome de Elisa no ombro + Quim nas costelas do peixe + "O PRÓXIMO NOME ABAIXO DE ELISA MARES É O SEU" + coda em segunda pessoa ressoam; leitor implicado como próximo nome e próximo transmissor.
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-2-mapinguari.html); live confirmado via curl (index HTTP 200, 3× ZAMBRIA, handler serie-mapinguari, abas contraídas aria-expanded=false; capítulo HTTP 200, 74 cap-paragrafo, título OK, btnVoltar, getElementById, handler própria + outra série, loop exclui própria, NOTA DO AUTOR, 0 links posts/).
-CHECK 7: PASS — fecha série mapinguari (2/2): narrador → Quim → leitor; deixa ganchos (o leitor como próximo nome abaixo de Elisa Mares, a lista sem fim, elo Elena Vasconcelos para arquivo-inga/pedra-da-gavea/civilizacao-amazonica-pre-colombiana/sinal-wow); voz evoluiu para criptozoológico-corpóreo-leitor-BR.
+CHECK 7: PASS — fecha série mapinguari (2/2): narrador → Quim → leitor; deixa ganchos (o leitor como próximo nome abaixo de Elisa Mares, a lista sem fim, elo Elena Vasconcelos para arquivo-inga/pedra-da-gavea/civilizacao-amazonica-pre-colombiana/sinal-wow); voz evoluiu para criptozoológico-corpóreo-leitor-BR."
+
+---\n## CICLO 33 — 2026-12-03 13:48 -02
+**Série:** o-algoritmo-da-memoria | **Capítulo:** 1/4 (série nova, aberta) | **Subgênero:** Tecnológico-Cósmico / O Arquiteto do Medo (mito inventado)
+**Validator_slug:** o-algoritmo-da-memoria | **Chars:** 35789 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** nova pasta HISTÓRIAS ORIGINAIS/o-algoritmo-da-memoria criada; capitulo-1.md com front matter 7 campos e 35789 chars; 6 cenas (I–VI) + coda direta ao leitor; algoritmo de eliminação de dados (LGPD) que coleta memórias em vez de apagar; curador Raul V. Mendes se torna vetor após ler arquivo órfão CPF 0142 (M. A. S.); erro 409 silencioso; nome do protagonista no catálogo de arquivos órfãos (segundo vetor); leitor implicado como próximo nome; fontes reais (LGPD 13.709/2018, Ebbinghaus 1885, Elizabeth Loftus, Observatório Nacional, CNPD 2023-2024)
+**Novos Riscos:** capítulos 2-4 gerados via fuzzy match sem .md fonte (serão sobrescritos em ciclos futuros); repetição do número 17 como marca rítmica, documentada; leitor como arquivo final é gancho para fechamento da série
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0); verificacoes.posts=\"ERRO\" é inconsistência interna documentada (ciclos 4-32), não erro real
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** o-algoritmo-da-memoria cap 2/4 (quem foi M. A. S., o cachorro, Elena como primeiro vetor) ou completar hora-oficial 2/6, colares-prato 2/6, a-biblioteca-dos-nomes-apagados 2/6
+
+## GAUNTLET — CICLO 33 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug o-algoritmo-da-memoria exato; front matter 7 campos; cap 1 de 4; 35789 chars ≥ 30.000; pasta criada; capitulo-1.md salvo; 6 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca: III (exposição do sistema piscando), mitigada pela sensorial do frio e da palavra órfão; ritmo de acúmulo mantido.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; horror = burocracia que consome identidade, arquivo que lê de volta.
+CHECK 4: PASS — ângulo BR (Brasília, Setor de Autarquias, LGPD, Observatório Nacional) + algoritmo como arquivo de esquecidos é original para o site.
+CHECK 5: PASS — nome do protagonista no catálogo (segundo vetor) + "O próximo é quem lê isto" + leitor como próximo nome ressoam; leitor implicado.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-1-o-algoritmo-da-memoria.html); live confirmado via curl (index HTTP 200, 3× ZAMBRIA, 2 handlers; capítulo HTTP 200, 138 cap-paragrafo, título OK, btnVoltar).
+CHECK 7: PASS — abre série o-algoritmo-da-memoria (1/4); deixa ganchos (M. A. S. e o cachorro, Elena primeiro vetor, leitor como arquivo final); voz evoluiu para tecnológico-cósmico-arquivístico-BR.",
