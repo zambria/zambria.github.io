@@ -439,3 +439,26 @@ CHECK 6: PASS — rebuild gerou 77 arquivos; validador SAUDAVEL, Erros 0, Warnin
 CHECK 7: PASS — completa série o-silencio-de-blackwood (6/6): som morre → silêncio nos corpos → nome na lista → leitor é o próximo; deixa ganchos (silêncio nas máquinas, leitor como próximo nome); voz evoluiu para quiet-fenomenológico-leitor.
 
 ---
+
+## CICLO 22 — 2026-12-03 12:15 -02
+**Série:** caso-pedro-de-toledo | **Capítulo:** 1/1 (série nova) | **Subgênero:** Ufológico-Documental / Horror de arquivo / Quiet
+**Validator_slug:** caso-pedro-de-toledo | **Chars:** 34933 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** série caso-pedro-de-toledo cadastrada em SERIES_CONFIG + ALL_SERIES_HANDLERS + sidebar (rebuild_all.py); HISTÓRIAS ORIGINAIS/caso-pedro-de-toledo/capitulo-1.md reescrito com front matter 7 campos e 34933 chars (substituindo cap 1 sem front matter e removendo caps 2/3 órfãos abaixo de 30k); série fechada 1/1; cena X em segunda pessoa implica o leitor como próxima página do arquivo
+**Novos Riscos:** verificacoes.posts="ERRO" é inconsistência interna documentada (ciclos 4-21), não erro real
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0)
+**Tempo Total:** ~60 min
+**Próximo Alvo Sugerido:** nova série de SUGESTÕES DE TEMA/UFOLOGIA ou FENOMENOS-INEXPLICAVEIS
+
+---
+
+## GAUNTLET — CICLO 22 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug caso-pedro-de-toledo exato; front matter 7 campos; cap 1 de 1; 34933 chars ≥ 30.000; pasta existe; capitulo-1.md salvo; 5 fontes reais listadas (Revista UFO, Machado Estranha Colheita, MMUFO, inquérito/delegado Sampaio, edições 147/164).
+CHECK 2: PASS — cena mais fraca: cena V (laudo) longa de lista, mitigada pelo frio pericial intencional; ritmo de acúmulo mantido.
+CHECK 3: PASS — trope do "estudioso ignorado" subvertido (arquivo ativo); zero entidade física jogada direto; galinha ilesa nunca explicada.
+CHECK 4: PASS — ângulo BR (Pedro de Toledo/SP, IML Praia Grande, Revista UFO 147/164, Mongaguá) + arquivo que lê de volta é original.
+CHECK 5: PASS — galinha, mancha branca, "você é a próxima página" ressoam; leitor implicado.
+CHECK 6: PASS — rebuild 78 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index 3× ZAMBRIA; capítulo 87 cap-paragrafo, título, handler serie-caso-pedro-de-toledo, btnVoltar).
+CHECK 7: PASS — nova série 1/1; deixa ganchos (caso aberto sem conclusão, leitor como próxima página, eco com Operação Prato/Colares via silêncio institucional); voz evoluiu para arquivo-ufológico-documental-leitor-BR.
+
+---
