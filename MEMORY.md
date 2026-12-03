@@ -906,3 +906,22 @@ CHECK 4: PASS — ângulo BR (Vargem Grande, Arquivo Municipal, IC-SP, PF) + cad
 CHECK 5: PASS — "O PRÓXIMO NOME ABAIXO DE MARINA SILVA SANTOS É VOCÊ" aplicado ao leitor, corpo virando pergaminho, próximo nome em branco ressoam; leitor implicado como próximo arquivista e próximo arquivo.
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-6-a-biblioteca-dos-nomes-apagados.html = 2bfc330d32f0f2dc0b3d70f332960a75a283418d34a3b524753a6db231ab883f); live confirmado via curl (index HTTP 200, capítulo 6 HTTP 200, 65 cap-paragrafo, título OK, handler serie-a-biblioteca-dos-nomes-apagados presente, btnVoltar, bg-attachment scroll, 0 links posts/).
 CHECK 7: PASS — fecha série a-biblioteca-dos-nomes-apagados (6/6): Marina → mulher futura/liberada → leitor arquivista → próximo nome em branco; deixa ganchos (o próximo nome abaixo do leitor convida série futura; elo Elena Vasconcelos consolidado em 5 séries); voz evoluiu para conspiratório-ritual-arquivístico-leitor-BR.
+
+## CICLO 51 — 2026-12-03 17:45 -02
+**Série:** a-ultima-estacao | **Capítulo:** 1/3 (série aberta) | **Subgênero:** Quiet / Fenomenológico-Íntimo / O Arquiteto do Medo (mito inventado)
+**Validator_slug:** a-ultima-estacao | **Chars:** 31485 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/a-ultima-estacao/capitulo-1.md com front matter 7 campos e 31485 chars; 6 cenas (I–VI) + coda em segunda pessoa direta ao leitor; fix de fidelidade em HISTÓRIAS ORIGINAIS/o-cartorio-dos-vivos/capitulo-1.md (total_capitulos 6 → 1, confere com chapters: 1); ambas as séries de 1 cap publicadas e ao vivo (push origin/main, commit 60e8e3a)
+**Novos Riscos:** caps 2-3 de a-ultima-estacao ainda sem .md real (placeholders via fuzzy match — serão sobrescritos em ciclos futuros); repetição do relógio 03:17 como eco cross-series (documentada)
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts=\"ERRO\" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** a-ultima-estacao cap 2/3 ou completar o-homem-que-sonhava-numeros 0/5
+
+## GAUNTLET — CICLO 51 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug a-ultima-estacao exato; front matter 7 campos; cap 1 de 3 (total_capitulos: 3 confere com chapters: 3); 31485 chars ≥ 30.000; pasta existe; capitulo-1.md salvo; fontes reais listadas (EFOM, estação São João del-Rei/IPHAN, inquéritos de sinalização, depoimentos ferroviários).
+CHECK 2: PASS — cena mais fraca: IV (exposição dos cadernos), mitigada pelo sensorial do enxofre/mel queimado e da vibração do trilho morto; ritmo de acúmulo mantido.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; trem = luz e apito, nunca mostrado por inteiro.
+CHECK 4: PASS — ângulo BR (São João del-Rei, EFOM, Minas Gerais) + estação como protocolo que consome o agente é original.
+CHECK 5: PASS — trilho morto que vibra, apito dentro do vagão vindo da garganta do agente, coda \"será o seu\" ressoam; leitor implicado.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo capitulo-1-a-ultima-estacao.html ao vivo via curl (index HTTP 200, capítulo HTTP 200, ~98 KB); o-cartorio-dos-vivos também ao vivo após fix.
+CHECK 7: PASS — abre série a-ultima-estacao (1/3); deixa ganchos (cap 2: substituto de Antônio; cap 3: próximo agente é quem lê; elo com arquivo-inga/pedra-da-gavea via cadernos que escrevem nomes sozinhos); voz evoluiu para quiet-fenomenológico-estação-BR.
