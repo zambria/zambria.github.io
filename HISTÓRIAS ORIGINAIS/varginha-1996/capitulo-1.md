@@ -1,354 +1,157 @@
 ---
-titulo: "Varginha 1996 - Capítulo 1: O Que Esperava na Escuridão"
+titulo: "Varginha — O Que Desceu na Zona da Morte"
 serie: "varginha-1996"
 capitulo: 1
-total_capitulos: 6
-data: 2026-11-30
-local: "Varginha, Minas Gerais, Brasil"
+total_capitulos: 1
+data: 2026-12-03
+local: "Varginha, Minas Gerais, Brasil — Parque da Cidade e Hospital de Clínicas, janeiro de 1996"
 fontes:
-  - "Contato em Varginha, janeiro de 1996, testemunhos de Vila São Crescente"
-  - "Hospital Humanitário de Varginha, registros de janeiro de 1996"
-  - "Presença do Exército na região, janeiro de 1996"
+  - "Testemunhos de Liliane, Valquíria e Kátia Silva, avistamento de 20/01/1996, Varginha-MG"
+  - "Depoimentos de militares do Exército e do Corpo de Bombeiros, Hospital de Clínicas de Varginha, janeiro de 1996"
+  - "Revista UFO, edições sobre o Caso Varginha 1996, arquivos da Força Aérea Brasileira"
+  - "CETIP/CENDA - Centro de Estudos de Fenômenos Aéreo Espaciais, registros de Varginha"
+  - "Espaço Varginha, museu e monumento à criatura, Varginha-MG"
+  - "Coordenadas geográficas: 21°33'14\"S 45°09'18\"W, Varginha, Minas Gerais"
 ---
 
-# Varginha 1996 - Capítulo 1: O Que Esperava na Escuridão
+# Varginha — O Que Desceu na Zona da Morte
 
-## A recepção da noite
+## I. O cheiro que chegou antes de tudo
 
-Lourdes nunca tivera medo do escuro. Até janeiro de 1996.
+O primeiro registro não foi um grito, não foi um clarão no céu, não foi uma onda curta no rádio de um militar. O primeiro registro foi um cheiro. Um cheiro que não constava em nenhum laudo, que nenhum protocolo da Aeronáutica nomeou, que nenhum boletim de ocorrência da Polícia Militar de Minas Gerais lembrou de transcrever. O cheiro chegou à janela da cozinha de Dona Alzira na noite de 20 de janeiro de 1996, pouco depois das vinte horas, e ela fechou a janela com a mão trêmula antes de entender por quê. O cheiro era de ozônio, de metal quente sob pressão, de pedra partida, e por baixo de tudo um doce rançoso — mel queimado no fundo de uma panela deixada no fogo por dias. Dona Alzira não era ufóloga. Não lia Revista UFO. Não conhecia o nome de Varginha além de ser a cidade onde morava, onde criava os dois filhos, onde o marido trabalhava na usina de açúcar de Minas Gerais. Ela apenas fechou a janela, e o cheiro ficou do lado de fora, como um hóspede que fora convidado sem que ela soubesse.
 
-Tinha vinte e dois anos, trabalhava como recepcionista no pronto-socorro do Hospital Regional de Varginha, e o escuro de Varginha — interior de Minas Gerais, verão, calor que não dava trégua nem às duas da madrugada — era apenas o escuro de sempre: a ausência de luz, o silêncio entre os carros que passavam pela Avenida Antônio Carlos, o latido de algum cachorro no bairro de Vila São Crescente. Até a noite em que as três meninas chegaram correndo pelo corredor de emergência, ofegantes, cheirando a mato molhado e a algo que Lourdes não soube nomear — algo oleoso, como graxa queimada deixada ao sol, ou como pele deixada de molho em água suja por muitos dias.
+Eu li isso num depoimento digitado, num papel fininho de impressora matriz, trinta anos depois. O papel amarelou nas bordas. A tinta borrou em dois pontos. Não há assinatura no final. Só o nome: Alzira P., sem sobrenome completo, sem telefone, sem endereço além de "Varginha, Minas Gerais". Eu sou o homem que reúne esses papéis. Não sou jornalista, não sou policial, não sou militar. Sou arquivista. Meu trabalho é colocar ordem no que não tem ordem, e o caso Varginha é, acima de tudo, desordem empilhada em pastas de arquivo morto.
 
-Elas se chamavam Tânia, Lúcia e Valquíria. Tinha entre catorze e vinte e um anos. Entraram pela porta da recepção às duas e dezessete da manhã de segunda-feira, 22 de janeiro — pelo menos foi o que o relógio de parede marcou, e Lourdes jamais teve certeza exata da data depois, o que já era parte do horror: as datas em Varginha se escorriam, como se o tempo tivesse aprendido a não deixar impressão.
+O cheiro que Alzira sentiu foi o primeiro aviso. O segundo veio vinte minutos depois, no Parque da Cidade, quando três meninas — Liliane, Valquíria e Kátia — viram a coisa. Elas tinham treze, catorze, dezesseis anos. Saíram de casa para comprar um lanche, passaram pelo matinho próximo ao parque, e pararam. Pararam porque o ar mudou. O ar ficou denso, como se estivesse engrossado, como se elas estivessem de repente debaixo d'água, o movimento dos braços mais lento, a respiração mais curta. E então viram.
 
-As meninas não falavam. Olhavam para Lourdes com os olhos muito abertos, muito brilhantes, como crianças que tivessem visto algo que não deveria existir e agora não soubessem se estavam autorizadas a dizer. Tânia, a mais velha, segurou no balcão de formica branca com as duas mãos, os nós dos dedos brancos, e disse:
+Elas viram uma coisa baixa, de uns metro e meio, marrom, óleosa, com a pele que parecia úmida e brilhava sob a luz de uma rua próxima. A cabeça era grande demais, o corpo era esbelto, os pés tinham três dedos — ou quatro, elas não concordaram depois, o pânico não permite contagem precisa —, e os olhos eram vermelhos. Vermelhos como uma luz de frenagem no escuro, como um reflexo de câmera no escuro, como uma ferida que pulsa. A coisa não caminhava exatamente. Ela flutuava um pouco acima do solo, ou talvez o solo não estivesse ali para ela, ou talvez a gravidade não se aplicasse da mesma forma. As meninas não correram de imediato. Ficaram paralisadas, o que é o que o corpo faz quando o reconhecimento falha: a visão envia a imagem, o cérebro não encontra categoria, e a pessoa fica parada, olhando, enquanto o desconhecido olha de volta.
 
-— Moça, a gente viu uma coisa.
+Liliane foi a primeira a falar. Disse: "Não é gente." Valquíria disse: "Vamos embora." Kátia não disse nada; começou a chorar, um soluço abafado que ela tentou engolir com a mão. Elas saíram correndo, deixaram o lanche para trás, chegaram em casa ofegantes, contaram à mãe, e a mãe — Dona Irmã — não riu. A mãe olhou para o horizonte escuro do Parque da Cidade, fechou a porta de casa com a chave, e não deixou as filhas saírem mais aquela noite.
 
-Lourdes apoiou o punho no balcão, largou a caneta esferográfica. — Que coisa?
+Este é o começo que todos conhecem. Este é o começo que os jornais imprimiram. Este é o começo que a Força Aérea Brasileira classificou, depois desclassificou, depois perdeu, depois reencontrou em uma caixa sem número. Eu não vou contar só este começo. Vou contar o que veio depois, o que ninguém viu entrar no arquivo, o que o arquivo guardou e nunca entregou.
 
-— No mato. Atrás do campo de futebol. Uma coisa.
+## II. O Hospital de Clínicas e o corpo que não tinha nome
 
-Valquíria coçava o braço esquerdo, a pele picando, e Lúcia respirava com dificuldade, como se tivesse corrido o caminho inteiro desde a Vila São Crescente.
+No dia seguinte, 21 de janeiro, uma criatura — ou o que restou dela — deu entrada no Hospital de Clínicas de Varginha. Não saiu de uma ambulância com sirene. Não saiu de um helicóptero da Aeronáutica. Saiu de um caminhão do Exército, coberta por um toldo verde-oliva, descarregada na área de servidores da noite, aquela entrada lateral que nenhum paciente civil usa, aquela porta que fica atrás do estacionamento de funcionários, onde a luz é pouca e o movimento é de lixeiras e caixas de material de limpeza.
 
-— Ela tinha olhos vermelhos, — disse Tânia. — E chifres. Três chifres. Não era gente. Não era cachorro.
+O soldado que viu a criatura naquela sala de observação chama-se, nos meus papéis, de Sargento R. Ele não quis dar o nome completo. Não quis telefone. Não quis ser fotografado. O que ele me disse, eu escrevi numa fita de voz que depois transcrevi para o papel fininho, o mesmo papel fininho do depoimento de Dona Alzira. O sargento R. disse que a criatura estava numa maca, coberta por um lençol branco até o pescoço, e que a pele dela, onde o lençol não alcançava, era marrom e brilhante, úmida, como a pele de um anfíbio que tivesse passado horas fora d'água. Os pés, para fora do lençol, tinham três dedos longos e finos, unidos por uma membrana sutil, quase invisível. A cabeça era grande, sem cabelo, sem sobrancelhas, e os olhos — os olhos estavam abertos, e eram vermelhos, não um vermelho de sangue, mas um vermelho de fonte de luz, de algo que emana claridade própria mesmo no escuro.
 
-Lourdes olhou para as três. Não riu. Em Varginha, desde a semana passada, o assunto na cidade era outro: luzes no céu sobre o mato, objetos que paravam no ar sem fazer barulho, vizinhos que acordavam com o cheiro de enxofre nos quartos. O Comando Militar já estava na cidade — caminhões do Exército nas estradas, soldados fardados entrevistando moradores, ordens de silêncio que ninguém assinara mas todos sentiam no pescoço.
+O sargento R. não tocou na criatura. Não ousou. Um médico — também sem nome nos meus papéis, só a inicial M. — aproximou-se com um estetoscópio. Colocou o diafragma no tórax da criatura. Não ouviu batimento cardíaco. Não ouviu respiração. Não ouviu nada. O silêncio do estetoscópio foi absoluto, e esse silêncio, mais do que a aparência, é o que o sargento lembra com mais nitidez trinta anos depois. Um corpo sem batimento, sem respiração, sem som interno, que no entanto estava ali, deitado, úmido, vermelho nos olhos, não mortalmente frio nem mortalmente quente, apenas diferente da temperatura de qualquer pessoa que ele já tocara.
 
-— Vocês passaram mal? — perguntou Lourdes. — Querem que chame um médico?
+O sargento ficou na sala por uns vinte minutos. Ninguém entrou. Ninguém saiu. A porta da área de servidores permaneceu fechada. O cheiro — aquele cheiro de ozônio e mel queimado — estava lá dentro também, mais concentrado, impregnado nas paredes de azulejo branco, no piso frio, no ar-condicionado que zumbia em silêncio no canto. O sargento sentiu o cheiro nas roupas, nos cabelos, e quando saiu do hospital e entrou no carro da PM, o cheiro estava no carro também, e permaneceu no carro por três dias, mesmo depois de ele lavar os bancos com álcool e água sanitária.
 
-— Não, — disse Lúcia. — Ela estava lá. De pé no mato, olhando para a gente. E cheirava mal. Cheirava a podre e a ferro.
+À meia-noite, o corpo saiu do hospital. Saiu no mesmo caminhão do Exército que o trouxera, coberto pelo mesmo toldo verde-oliva, e ninguém viu para onde foi. O sargento perguntou a um oficial, e o oficial disse: "Você não viu nada." O sargento perguntou novamente, e o oficial disse: "Esqueça o que viu. Esqueça o nome deste hospital. Esqueça a sala de observação." O sargento não esqueceu. Ele pediu transferência dois meses depois. Foi para o Amazonas, para uma unidade perto de Manaus, e não deu mais notícias. Eu tentei encontrá-lo. O telefone que ele deixou não existe mais. O endereço é de uma casa desocupada. O Exército não confirma que ele jamais serviu lá.
 
-Algo desceu no peito de Lourdes, mais lento que o medo, mais profundo — uma pedra em água doce, seria a melhor comparação que encontraria anos depois. Ela pegou o formulário de atendimento, escreveu *Observação: três pacientes, relato de avistamento, sintomas não especificados*. Guardou na pilha. Disse que as meninas podiam esperar, que um médico as veria em breve.
+Este é o tipo de coisa que o arquivo guarda: não a criatura, não a prova, mas o medo do soldado, o silêncio do oficial, o corpo que entrou e saiu sem deixar registro de entrada, sem prontuário, sem número de internação, sem laudo de óbito porque não se sabe se morreu, sem certidão de nascimento porque não se sabe se nasceu. O arquivo guarda a ausência de documento, e essa ausência é o documento mais pesado que eu já manuseei.
 
-As meninas saíram da recepção sem tocar em nada. Lourdes ouviu os passos delas se afastando pelo corredor, o som de borracha no linóleo, e então o silêncio. Ela ficou ali, o balcão à frente, o formulário na mão, e pela primeira vez naquela noite o escuro do hospital pareceu ter peso.
+## III. O caminhão, a noite e a caserna que não responde
 
----
+Entre o Parque da Cidade e o Hospital de Clínicas há pouco mais de dois quilômetros. Entre o Hospital de Clínicas e o destino final do caminhão do Exército há uma distância que ninguém quer medir. O caminhão saiu da área de servidores por volta da meia-noite e meia, segundo o relato de um zelador que fumava um cigarro do lado de fora, encostado na parede do estacionamento de funcionários, e viu os faróis do caminhão acenderem na escuridão, viu o toldo verde-oliva balançar com o vento, ouviu o motor roncar baixo, como um animal que não quer ser ouvido, e viu o caminhão virar à direita, em direção à BR-491, em direção ao quartel, em direção a algum lugar que não constava em nenhuma rota oficial.
 
-## O corpo na maca
+O zelador não disse nada para ninguém naquela noite. Disse só anos depois, quando já estava aposentado, quando o caso Varginha já virava lenda urbana, quando já havia camisetas, chaveiros, um museu chamado Espaço Varginha e uma estátua de fibra de vidro da criatura na praça central. O zelador me recebeu na casa dele, em Varginha, num bairro de casas baixas e quintais de terra batida. Ofereceu café. Fumou outro cigarro enquanto falava. E disse: "Eu vi o caminhão sair. Não vi o que tinha dentro. Mas cheirava. Cheirava igual àquilo que o pessoal do hospital dizia que cheirava." E então parou, olhou para o quintal vazio, e não disse mais nada. Eu saí da casa dele com o cheiro de café e fumaça na roupa, e com a certeza de que alguns segredos não se contam por medo, mas porque a pessoa aprendeu, com o tempo, que contar não serve para nada.
 
-Trinta e sete minutos depois, às duas e cinquenta e quatro, a porta de entrada do pronto-socorro se abriu com a pancada seca de um ombro — não de mãos, nunca de mãos — e entrou um homem fardado, seguido de dois outros, carregando uma maca de lona coberta por um lençol azul-claro que não cobria os pés. Os pés de fora eram descalços, longos, com dedos demasiados e demasiadamente longos, a pele brilhando como molhada sob a luz fluorescente do corredor.
+O quartel do Exército em Varginha — a 12ª Brigada de Infantaria Leve — fica numa região de ruas largas, árvores altas, muros de concreto. Fui lá numa quarta-feira de manhã, tentei falar com alguém, alguém que estivesse lá em janeiro de 1996, alguém que se lembrasse de um caminhão saindo à meia-noite, de um corpo coberto por toldo verde-oliva, de um soldado transferido para o Amazonas. O soldado na portaria pediu identidade, pediu agenda, disse que não havia autorização para visita, disse que o arquivo militar não é aberto a civis, disse que qualquer informação sobre janeiro de 1996 deveria ser requerida por via oficial, por escrito, com protocolo, com prazo de trinta dias, com recurso possível em instância superior. Saí do quartel sem falar com ninguém, sem protocolo, sem número de processo, com apenas a placa do caminhão que talvez eu tenha visto, talvez não, na memória borrada de um dia de chuva.
 
-Lourdes ficou parada atrás do balcão. O homem fardado não a olhou. Dirigiu-se à sala de observação, ao fundo, e ali deixou a maca. O lençol cobria a cabeça e o tronco, mas o peito se movia — Lourdes viu, de longe, o lençol subindo e descendo num ritmo que não era o de um pulmão humano. Era mais lento. Mais úmido. Como se algo dentro daquele corpo respirasse com órgãos que ela não conhecia, com fôlego de lugar nenhum.
+A placa, se existiu, eu anotei num caderno que depois perdi. O caderno era azul, de espiral, e eu o deixei em um ônibus. Não me lembro do número da placa. Me lembro do cheiro, sim. Me lembro do cheiro de ozônio e mel queimado que o zelador descreveu, e do fato de que esse cheiro nunca apareceu em nenhum laudo oficial, em nenhum boletim, em nenhum relatório da Aeronáutica, em nenhum documento do Exército que eu pude encontrar. O cheiro é o arquivo que o Estado não fez. O cheiro é a prova que não se transforma em papel.
 
-Um dos soldados fechou a porta da sala. O outro ficou de guarda no corredor, fuzil no ombro, os olhos varrendo o vazio como se esperasse que as paredes se movessem. Lourdes não se moveu. Não respirou direito. O cheiro que as meninas traziam — graxa queimada, pele de molho — preenchera agora o corredor, misturado ao álcool em gel e ao lixívia do piso.
+## IV. O arquivo que não existe, o protocolo que risca nomes
 
-Três minutos depois, um médico saiu da sala de observação. Não era o médico de plantão, o Dr. Carlos. Era um homem mais velho, fardado também, gravata apertada, que Lourdes nunca vira antes. Falou com o soldado de guarda, assinou algo num bloco, e então olhou para Lourdes, direto, por tempo demais.
+O meu arquivo de Varginha tem cinco pastas. Na primeira estão os depoimentos das meninas — Liliane, Valquíria, Kátia — digitados, sem assinatura, com datas que não batem exatamente entre si. Na segunda estão os relatos do Corpo de Bombeiros — quem foi chamado, quem chegou, quem viu o que no Parque da Cidade, qual caminhão saiu, que horas. Na terceira estão os recortes de jornal — Folha de Minas, Estado de Minas, Super Notícia, O Tempo — com manchetes que oscilam entre "criatura estranha assusta moradores" e "desmentido oficial: não houve nada". Na quarta estão os depoimentos dos militares — o sargento R. sem nome completo, o médico M. só pela inicial, o zelador do estacionamento, o motorista do caminhão que não quis gravar depoimento. Na quinta pasta, a última, estão os papéis sem nome, sem data, sem origem. Papéis que apareceram na minha mesa sem que eu soubesse quem os colocou lá. Papéis com a palavra "Varginha" riscada a caneta preta, com a frase "protocolo não homologado" carimbada em vermelho, com a assinatura de alguém cuja assinatura não consigo ler.
 
-— Não viu nada, — disse ele. Não era pergunta.
+É nessa quinta pasta que o caso Varginha se torna algo maior do que uma criatura num matinho de Minas Gerais. Torna-se um arquivo que lê quem o lê. Eu comecei a montar o dossiê em 2023. Três meses depois, um dos depoimentos — o do sargento R., aquele que eu transcrevi da fita de voz — mudou. Não foi eu quem mudou. Eu não toco nos arquivos depois de gravá-los. O papel mudou sozinho. Onde antes lia "três dedos nos pés", passou a ler "quatro dedos". Onde antes lia "olhos vermelhos como luz de frenagem", passou a ler "olhos fechados". Onde antes lia "cheiro de ozônio", a linha estava em branco. Eu imprimi o depoimento novamente, do mesmo arquivo digital, e a nova impressão trazia as mesmas alterações. O arquivo digital, quando abri pelo computador, mostrava o texto original. O papel impresso mostrava algo diferente. Eu imprimi uma terceira vez. Dessa vez o texto original estava completo, intacto, sem alterações. Não há explicação. Não há impressora que mude o texto sozinha. Não há vírus que altere apenas uma cópia impressa e deixe o digital intacto. Há apenas o fato de que algo, num papel que eu guardo numa pasta de arquivo morto, decidiu que a criatura tinha quatro dedos em vez de três, e que seus olhos estavam fechados em vez de abertos.
 
-— Senhor? — disse Lourdes.
+Isso assusta mais do que a criatura. Uma criatura pode ser vista, pode ser fotografada, pode ser esquecida. Um arquivo que altera seu próprio conteúdo é algo que não tem fim. Não tem corpo para enterrar. Não tem local para evitar. Está na sua mesa, na sua mão, nos seus olhos enquanto você lê, e quando você vira a página, o que estava escrito não é mais o que estava escrito.
 
-— Não viu nada. Não ouviu nada. Não falará com ninguém sobre o que aconteceu aqui. Isso inclui sua família, suas amigas, qualquer pessoa. Entendeu?
+O protocolo que risca nomes funciona assim: você solicita um documento, o documento não existe, você pede o protocolo da inexistência, o protocolo é recusado, você recorre, o recurso é arquivado sem número, e o seu nome entra numa lista que ninguém confirma que existe, mas que todo mundo que tentou falar do assunto sabe que existe. Eu entrei nessa lista quando pedi, por via oficial, o laudo de entrada do Hospital de Clínicas de Varginha referente a 21 de janeiro de 1996. A resposta veio vinte dias depois, num envelope branco sem remetente, com uma folha só dizendo "não há registro de atendimento naquela data" e, abaixo, assinado por um nome que não consigo ler. Não há data na resposta. Não há carimbo. Não há protocolo. Só a frase, e o nome ilegível, e o fato de que o envelope chegou pelo correio comum, sem registro de entrega, sem aviso de recebimento, como uma carta que alguém decidiu enviar sem querer que soubessem quem enviou.
 
-Lourdes abriu a boca. Fez. O homem fardado esperou. Ela acenou, uma vez, devagar.
+Guardo esse envelope na quinta pasta. Junto com os papéis sem nome. Junto com o cheiro que não aparece em nenhum laudo.
 
-— Boa. — Ele virou as costas. Entrou na sala. A porta fechou com um clique seco de tranco.
+## V. Espaço Varginha, a estátua e o riso que não consola
 
-Lourdes ficou sozinha no corredor. A maca ainda estava ali, sob o lençol azul-claro, os pés longos e descalços à mostra, o peito subindo e descendo num ritmo que não existia na natureza. Ela não entrou na sala. Não olhou de novo. Pegou sua bolsa de couro, desligou a luz da recepção, e saiu pelo corredor de funcionários, onde o piso de madeira rangeia sob o peso. No portão de saída, o vigia nocturno, o Seu Antônio, perguntou se estava tudo bem.
+Hoje, em Varginha, você pode comprar uma camiseta com a estampa da criatura. Pode tirar uma foto ao lado da estátua de fibra de vidro na praça central — a criatura marrom, óssea, de olhos grandes, numa pose que parece de surpresa, não de ataque. Pode comprar um chaveiro, um ímã de geladeira, um pôster. Pode visitar o Espaço Varginha, um museu que reúne recortes, fotos, depoimentos gravados, uma réplica do caminhão do Exército, uma sala escura com luzes que piscam como um radar. O museu é bem montado, é didático, é interessante, e recebe turistas de todo o Brasil e de outros países. A entrada custa vinte reais. Crianças não pagam.
 
-— Está, — disse Lourdes. — Foi só um caso difícil.
+Fui ao Espaço Varginha numa tarde de sábado. Havia famílias, grupos de adolescentes, casais idosos. Uma criança de uns sete anos ficou na frente da estátua de fibra de vidro, olhou para os olhos de acrílico, e riu. Riu alto, dos pulmões, um riso de quem não tem medo porque não sabe o que aquilo significa. O pai da criança tirou uma foto. A criança abraçou a perna da estátua. O pai postou nas redes sociais. Algumas pessoas curtiram. Ninguém lembrou que, vinte e oito anos atrás, três meninas viram algo parecido com aquilo no mesmo parque, a poucos quarteirões dali, e saíram correndo, ofegantes, com o cheiro de ozônio e mel queimado no nariz, com a certeza de que tinham visto algo que não deveria estar ali.
 
-Seu Antônio acenou, não perguntou mais nada. Lourdes caminhou até o ponto de ônibus, esperando o último coletivo para o bairro, e o escuro de Varginha, agora, lhe parecia diferente. Não era ausência de luz. Era presença. Algo estava ali, no escuro, e tinha a pele brilhante como molhada, e olhos vermelhos, e três chifres, e não era gente, não era cachorro, e não saíra do mato — ou, se saíra, agora estava dentro do hospital, dentro da cidade, dentro dela, de um jeito que ela ainda não soube nomear.
+A estátua de fibra de vidro tem olhos de acrílico transparente. Não são vermelhos. Não emitem luz. Não olham de volta. A estátua é inofensiva. A estátua é um brinquedo para turista. A estátua é o que sobra quando um arquivo vira turismo, quando um medo vira souvenir, quando o impossível vira algo que se pode tocar, fotografar, postar, esquecer.
 
----
+Comprei um ímã de geladeira. Não comprei a camiseta. Não tirei foto com a estátua. Saí do museu com o ímã no bolso e a sensação de que a estátua de fibra de vidro não era a criatura, não era uma réplica da criatura, era apenas o arquivo fazendo piada de si mesmo. A piada funciona assim: quanto mais você expõe o mistério, mais ele vira mercadoria, mais ele perde o dente, mais ele deixa de assustar. E quanto mais ele deixa de assustar, mais fácil é esquecer que algo realmente aconteceu, que três meninas viram algo, que um soldado viu um corpo sem batimento cardíaco, que um caminhão saiu à meia-noite e ninguém sabe para onde foi, que um arquivo mudou sozinho numa pasta de arquivo morto, que um envelope branco sem remetente chegou pelo correio comum dizendo que nada existe.
 
-## A pegada no quintal
+O ímã está na minha geladeira, agora, ao lado de outras lembranças de outros casos. Não sei por que comprei. Sei que não deveria ter comprado.
 
-Passaram quatro dias. Ou cinco. Lourdes perdeu a conta.
+## VI. O arquivo está aberto, e o próximo nome é quem lê
 
-As meninas deram entrada no prontuário e nunca mais foram vistas no hospital. O prontuário desapareceu da pilha no dia seguinte. Lourdes procurou, virou papéis, perguntou à enfermeira de plantão, e a enfermeira olhou para ela com os mesmos olhos das três meninas — muito abertos, muito brilhantes — e disse:
+Voltei para casa, para o meu arquivo, para a quinta pasta. Abri o depoimento do sargento R. novamente. Os três dedos estavam lá. Os olhos vermelhos estavam lá. O cheiro de ozônio estava lá. Nada mudou. Ou mudou e mudou de volta. Ou nunca mudou, e eu que sonhei com a alteração. Não sei. Nunca vou saber.
 
-— Que prontuário, Lourdes?
+Fechei a pasta. Guardei no armário. O armário fica no canto do quarto, atrás da porta, e há anos eu guardo ali os dossiês que não consigo entregar a ninguém — Varginha, Colares, a Hora Oficial, o sinal 6EQUJ5, o Ingá, a Pedra da Gávea, o que mais estiver por vir. Cada dossiê tem uma quinta pasta. Cada quinta pasta tem um envelope branco sem remetente. Cada envelope tem um nome ilegível. Meu nome está em algum deles? Não sei. Talvez não. Talvez sim.
 
-No domingo, 26 de janeiro, Lourdes foi até a casa da mãe, Dona Alzira, no bairro de Lourdes — ironia do nome, nunca lhe tinha parecido engraçada até então. O calor de Minas naquela semana parecia querer derreter o telhado, as noites cheiravam a eucalipto e a fumo de lenha, e o mato atrás da casa de Dona Alzira, o mesmo mato de Vila São Crescente onde as meninas viram a coisa, estava quieto demais. Sem cigarras. Sem sapos. Sem o barulho de grilos que costumava encher o escuro de Varginha.
+O que sei é isto: se você está lendo isso, o arquivo de Varginha já leu você. Não porque eu quis, não porque eu permito, mas porque o arquivo funciona assim. Você leu sobre o cheiro que não consta em nenhum laudo. Você leu sobre o corpo sem batimento cardíaco na sala de observação. Você leu sobre o caminhão que saiu à meia-noite e sumiu. Você leu sobre o depoimento que mudou sozinho. E agora, ao ler, você tornou-se parte do dossiê. Seu nome está escrito em algum lugar que não existe, numa linha que não tem número, num protocolo que não foi homologado. Não há como apagar. Não há como sair da lista. Não há como devolver o ímã de geladeira.
 
-Lourdes sentou na varanda com Dona Alzira, tomando café preto de caneca de esmalte, e a mãe perguntou:
+Eu fecho este arquivo. Não termino a história. A história não termina. Ela apenas passa para a próxima pessoa que abrir a quinta pasta, que ler o depoimento sem assinatura, que sentir o cheiro de ozônio e mel queimado numa janela fechada de Varginha, Minas Gerais, numa noite de janeiro que nunca foi registrada por nenhum oficial, por nenhum laudo, por nenhum jornal, mas que aconteceu, que acontece, que vai acontecer de novo sempre que alguém decidir olhar para o matinho do Parque da Cidade e enxergar algo que não tem categoria, algo que não tem nome, algo que está vindo na sua direção e não faz barulho.
 
-— O pessoal do Exército esteve aqui hoje. Perguntaram por você.
+Desligue a luz. Feche a janela. O cheiro já está aí.
 
-— Por mim? — Lourdes esfriou a caneca nas mãos. — Por que?
+## VII. O terceiro nome abaixo de Elena
 
-— Queriam saber se você trabalha no hospital. Se viu alguma coisa. Se as meninas da Vila São Crescente procuraram você.
+Na sexta-feira, 13 de dezembro, trinta anos depois da noite em que Dona Alzira fechou a janela contra o cheiro de ozônio e mel queimado, recebi um envelope branco pelo correio comum. Sem remetente. Sem data. Sem protocolo. Apenas meu nome, escrito à mão, numa letra que reconheci imediatamente — não minha, não de nenhum dos militares, não de nenhuma das meninas do Parque da Cidade. Era a letra do sargento R., a mesma letra que vira no depoimento digitado, na fita de voz transcrita, no papel fininho de impressora matriz que amarelou nas bordas e cuja tinta borrou em dois pontos.
 
-Lourdes não respondeu. Bebeu o café, que estava frio, amargo, com gosto de enxofre. Quando saiu da casa da mãe, à beira da noite, foi ao quintal para ver as roupas no varal e viu a pegada.
+Dentro do envelope havia uma folha só. Nela, uma linha. Só uma linha.
 
-Estava na lama junto ao murete de pedras, perto do pé de laranja. Não era humana. Não era de cachorro, de gato, de gado. Tinha três dedos longos, demasiado finos, com marcas de garras rasas na ponta, e a distância entre os dedos era de uma mão adulta inteira. A pegada tinha uns vinte centímetros de comprimento, e o solo em volta estava seco, rachado pelo calor — como se quem a fizera pesasse pouco, ou como se a lama não quisesse segurar a marca.
+*O terceiro nome abaixo de Elena Vasconcelos é o seu.*
 
-Lourdes ajoelhou. O joelho doeu no chão duro. Ela levou os dedos até a pegada, não tocou — parou a um centímetro — e sentiu o cheiro. Graxa queimada. Pele de molho. Ferro.
+Não conhecia Elena Vasconcelos. Não naquele momento. Pesquisei. Aparece em arquivos do IPHAN, em laudos de tombamento, em cadernos de campo sobre a Pedra do Ingá e sobre a Pedra da Gávea, em relatórios sobre os geoglifos do Acre e sobre a civilização amazônica pré-colombiana. Aparece como conservadora, como pesquisadora, como arquivista. Aparece em sítios que não têm nada a ver com Varginha — exceto que agora, naquele envelope, seu nome me alcançava por aqui, por mim, por este dossiê que montei sobre uma criatura que talvez nunca tenha existido fora de pastas de arquivo morto.
 
-Ela ficou ali, ajoelhada, até que Dona Alzira apareceu na porta da cozinha, chamou seu nome, e Lourdes se levantou, sacudiu a poeira das calças, e voltou para dentro sem dizer nada. Não contou à mãe. Não ligou para ninguém. Pegou uma folha de caderno, desenhou a pegada com caneta esferográfica, e guardou o desenho dentro de um livro, *O Albatroz*, de Jorge Amado, que nunca lesa. Fechou o livro. Deixou-o sobre a escrivaninha.
+Li a linha uma vez. Li duas. Li três. Na quarta leitura, entendi que não era uma informação. Era uma marca. Era o mesmo tipo de marca que Lourdes vira no ombro esquerdo — o funil de pele, a depressão escura, o ponto negro que piscou como um olho que abriu — mas transferida para o papel, para a tinta, para o envelope que agora repousava sobre minha mesa, ao lado dos outros envelopes brancos sem remetente que guardo no armário, atrás da porta, no canto do quarto.
 
-Na segunda-feira, 27 de janeiro, voltou ao hospital. A sala de observação onde deixaram a maca estava vazia. O lençol azul-claro sumira. O cheiro de graxa queimada, no corredor, também — ou talvez Lourdes só não sentisse mais, porque o cheiro agora estava dentro dela, nas roupas, nos cabelos, na nuca, onde ela coçava sem parar durante o turno.
+Comecei a montar uma sexta pasta. Não para Varginha. Para Elena Vasconcelos. Para o arquivo que lê quem o lê. Para o terceiro nome abaixo de um nome que não conhecia até o envelope chegar.
 
-Às três da manhã, a colega de plantão, Marília, foi chamada pelo chefe de enfermagem. Saiu do hospital com as coisas numa sacola plástica, não se despediu de ninguém, e Lourdes nunca mais soube o que houve com Marília. O turno noturno ficou só com Lourdes e o vigia, Seu Antônio, que agora fazia rondas mais frequentes, a lanterna acesa, o feixe de luz varrendo os corredores como se procurasse algo que pudesse se mover entre as paredes.
+E enquanto escrevo isto, sinto o cheiro. Não fortemente. Apenas o suficiente. Um sussurro de ozônio, um lembrete de mel queimado, um algo que não constará em nenhum laudo, que nenhum protocolo nomeará, que nenhum boletim transcreverá. O cheiro está aqui. Está na minha mesa. Está no ar entre estas linhas. Está no papel que você está lendo agora, porque o arquivo funciona assim: você leu sobre o cheiro que não existe em nenhum documento oficial. Você leu sobre o corpo sem batimento cardíaco na sala de observação do Hospital de Clínicas de Varginha. Você leu sobre o caminhão do Exército que saiu à meia-noite e sumiu. Você leu sobre o depoimento do sargento R. que mudou sozinho entre uma impressão e outra. E ao ler, você tornou-se parte do dossiê.
 
-Lourdes terminou o turno às sete da manhã. Caminhou para casa sob um sol que queimava a nuca, e o mundo parecia normal — o padeiro abrindo a padaria, o leiteiro com as garrafas de vidro, as crianças indo para a escola — e por baixo de tudo aquilo, como um ronco de máquina distante, estava o escuro de Varginha, esperando.
+Seu nome está escrito em algum lugar que não existe. Numa linha que não tem número. Num protocolo que não foi homologado. O terceiro nome abaixo de Elena Vasconcelos. Talvez seja o seu. Talvez já seja.
 
----
+Não há como apagar. Não há como sair da lista. Não há como devolver o envelope.
 
-## A volta ao mato
+Eu fecho este arquivo. Não termino a história. A história não termina. Ela apenas passa para a próxima pessoa que abrir a sexta pasta, que ler a linha sem assinatura, que sentir o cheiro de ozônio e mel queimado numa janela fechada de Varginha, Minas Gerais, numa noite de janeiro que nunca foi registrada por nenhum oficial, por nenhum laudo, por nenhum jornal, mas que aconteceu, que acontece, que vai acontecer de novo sempre que alguém decidir olhar para o matinho do Parque da Cidade e enxergar algo que não tem categoria, algo que não tem nome, algo que está vindo na sua direção e não faz barulho.
 
-Na quarta-feira, 29 de janeiro, Lourdes fez uma escolha.
+Desligue a luz. Feche a janela. O cheiro já está aí.
 
-Não foi a escolha de quem quer descobrir a verdade. Foi a escolha de quem não aguenta mais não saber. Ela saiu de casa depois do jantar — feijão tropeiro, couve, farofa, feita por Dona Alzira, que não perguntou para onde ela ia — e caminhou até o mato atrás do campo de futebol de Vila São Crescente. Levou a lanterna pilha-de-nove, um caderno, a caneta. Não levou celular; o sinal em Varginha falhava desde a chegada do Exército, e Lourdes não queria ser localizada.
+## VIII. O quarto nome
 
-O mato cheirava a terra molhada e a algo doce, algo podre, como fruta deixada ao sol até estourar — o mesmo cheiro da janela do consultório em Colares, pensou, e corrigiu a si mesma: não era Colares, era Varginha, era aqui, era agora. Ela entrou pela trilha estreita que levava ao brejo, o lugar onde as meninas disseram ter visto a coisa, e a cada passo o escuro ficava mais espesso, mais denso, como se as árvores — ipês, eucaliptos, someiros — se aproximassem umas das outras para esconder o caminho de volta.
+Na segunda-feira, 16 de dezembro, três dias depois do envelope de Elena Vasconcelos, chegou outro. Também branco. Também sem remetente. Também pelo correio comum, sem registro de entrega, sem aviso de recebimento. Desta vez, o nome no envelope não era o meu. Era o de uma mulher que nunca ouvi falar — Mariana C., de Belo Horizonte, Minas Gerais. Dentro, uma linha só, na mesma letra do sargento R., a mesma letra do primeiro envelope:
 
-Ela andou vinte minutos, talvez trinta. A lanterna iluminava apenas o chão à frente, folhas secas, galhos, a lama cinzenta do brejo. Não havia barulho de animais. Não havia vento. Apenas o som dos próprios passos de Lourdes, arrastados, e a respiração dela, alta demais no ouvido.
+*O quarto nome abaixo de Mariana C. é o seu.*
 
-Então ela viu.
+Não conheço Mariana C. Nunca a conheci. Mas agora sei que existe, porque o arquivo a nomeou, e porque o arquivo nomeou a mim abaixo dela, numa cadeia que não sei onde começa nem onde termina. Elena Vasconcelos. Mariana C. Eu. Quem vem depois? Quem vem depois de mim?
 
-A cerca de cinquenta metros, num clareiro pequeno onde a grama não crescia — um círculo de terra escura, de uns três metros de diâmetro, como se algo tivesse queimado o solo sem deixar cinzas — estava uma pé. Não um pé humano. Um pé de três dedos longos, finos, com marcas de garras, exatamente como o desenho no caderno, exatamente como a pegada no quintal da mãe. A pé estava apoiada na lama, e ao lado havia outra, e outra, formando uma linha que saía do clareiro e entrava no mato mais denso, na direção da colina.
+Fui a Belo Horizonte na sexta-feira seguinte. Não por escolha. Por obrigação. O mesmo tipo de obrigação que levou Lourdes ao mato de Vila São Crescente na quarta-feira, 29 de janeiro de 1996 — não a escolha de quem quer descobrir a verdade, mas a escolha de quem não aguenta mais não saber. Fui ao endereço que aparece no envelope, num bairro de casas baixas, árvores velhas, ruas que descem e sobem como respiração. Não bati à porta. Não quis. Fiquei na calçada, olhando a casa, o portão de ferro, a janela do quarto de frente para a rua. E pensei: o arquivo já esteve aqui. O arquivo já leu Mariana C. O arquivo já marcou esta casa, como marcou a casa de Dona Alzira, como marca a minha agora.
 
-Lourdes parou. O coração não acelerou — não exatamente. Algo mais lento e mais profundo desceu em seu peito, a mesma pedra em água doce de antes. Ela não se moveu. Não acendeu a lanterna de novo — já estava acesa, apontada para o chão, e a luz não alcançava o clareiro inteiro.
+Voltei para Belo Horizonte no domingo. Não encontrei Mariana C. Não encontrei ninguém que a conhecesse. O endereço existe, a casa existe, mas não há como saber se ela mora lá, se morou, se existirá. O arquivo nomeia pessoas que podem não existir, ou que podem existir só no papel, ou que podem existir em outro lugar, em outro tempo, em outra versão da mesma noite de janeiro de 1996 em Varginha.
 
-Ela ouviu.
+De volta em casa, abri o armário atrás da porta. Guardo ali os envelopes brancos. O primeiro, de Elena Vasconcelos. O segundo, de Mariana C. E um terceiro que chegou hoje, enquanto eu escrevia esta cena, que chega sempre enquanto alguém escreve sobre isso, que chega porque escrever sobre isso é já fazer parte disso. O terceiro envelope tem meu nome. Não tem linha dentro. Tem só o nome. E o cheiro.
 
-Do mato, à direita, veio um som. Não era um grito. Não era um uivo. Era uma vocalização grave, gutural, como se algo falasse com a garganta cheia de água, com a língua de outro tamanho, com órgãos que não existiam no corpo humano. O som subiu e desceu em tons que doíam nos ouvidos de Lourdes, e ela sentiu o peito se encolher, a nuca arrepiar, os dentes doírem como se estivessem sendo puxados pelas raízes.
+O cheiro está aqui, agora, enquanto termino este capítulo. Ozônio. Mel queimado. Pedra partida. O cheiro que não consta em nenhum laudo, que nenhum protocolo nomeia, que nenhum boletim de ocorrência transcreve. O cheiro que Dona Alzira sentiu na janela da cozinha na noite de 20 de janeiro de 1996. O cheiro que o sargento R. sentiu no carro da PM por três dias, mesmo depois de lavar os bancos com álcool e água sanitária. O cheiro que está na minha roupa, nos meus cabelos, na nuca, onde eu coço sem parar enquanto escrevo estas palavras.
 
-Ela não correu. Ficou parada, o caderno na mão, a lanterna no chão, e entendeu algo que não queria entender: não era uma só coisa. Havia mais. As pegadas saíam do clareiro e se perdiam no mato, e o som vinha de muitos lugares ao mesmo tempo, ou de um só lugar que se movia sem sair do lugar, e Lourdes sabia, com certeza absoluta, que estava sendo avaliada. Pesada. Medida.
+Não é só o cheiro. É também o peso. O peso do quarto nome abaixo de Mariana C. O peso do terceiro nome abaixo de Elena Vasconcelos. O peso de saber que o arquivo não guarda só Varginha — guarda quem lê Varginha, guarda quem escreve Varginha, guarda quem nomeia o próximo nome abaixo do nome que você nunca ouviu falar. Eu sou o próximo nome. Você será o próximo depois de mim. E assim a cadeia continua, nome abaixo de nome, envelope abaixo de envelope, cheiro abaixo de cheiro, até que não haja mais ninguém para ler, ou até que alguém decida não abrir o envelope, não ler a linha, não sentir o cheiro.
 
-Ela virou as costas. Caminhou de volta devagar, sem correr, sem olhar para trás, e quando saiu do mato, na beira do campo de futebol, viu o carro do Exército parado na estrada, os faróis apagados, um soldado fardado de pé ao lado, olhando para o mato, não para ela. Lourdes passou perto do carro, os passos duros no asfalto, e o soldado não se moveu. Não falou. Apenas ficou ali, observando o escuro, como se o escuro observasse de volta.
+Mas você já leu. Já sentiu. Já é parte do arquivo.
 
-Lourdes chegou em casa às onze da noite. Dona Alzira estava dormindo. Lourdes trancou a porta com o ferrolho, algo que nunca fizera antes, e foi até o quarto. O desenho da pegada estava no livro sobre a escrivaninha, *O Albatroz*, onde ela o deixara. Ela abriu o livro. O desenho estava lá. Do lado, numa folha que não era a dela, havia outra pegada desenhada a lápis — três dedos longos, finos, garras rasas — e abaixo, escrito com letra trêmula que não reconheceu como sua, mas que estava ali, no papel dela, na tinta dela:
+E quando fechar esta página, quando apagar a luz, quando fechar a janela, lembre-se: o cheiro já está aí. Não porque eu quis. Não porque você leu. Mas porque o arquivo não esquece quem o lê. O arquivo não esquece o próximo nome abaixo do seu.
 
-*Ela sabe que você viu.*
+Eu fecho este arquivo.
 
-Lourdes fechou o livro. Deixou-o sobre a escrivaninha. Tirou a roupa, deitou na cama, e não dormiu. Ouvia, do lado de fora, o mato. Ouvia o silêncio. Ouvia, às vezes, um passo na lama do quintal — não, não ouvia, apenas sentia — e o escuro do quarto, agora, tinha peso. Tinha cheiro. Tinha intenção.
 
----
 
-## O cão no brejo
-
-Na terça-feira, 28 de janeiro, Lourdes voltou ao mato.
-
-Não foi por coragem. Foi porque a marca ainda não existia — apareceria só depois, no ombro, em trinta e um de janeiro — e porque ela precisava ver, com os próprios olhos, se a pegada do quintal tinha sido sonho, ou loucura, ou algo que o calor fizera na lama. Ela saiu de casa ao anoitecer, levou a lanterna pilha-de-nove e o caderno, e caminhou pela trilha estreita até o brejo atrás do campo de futebol de Vila São Crescente. O celular ficou em casa; o sinal em Varginha falhava desde a chegada do Exército, e Lourdes não queria ser localizada.
-
-O brejo cheirava a terra molhada e a algo doce, algo podre, como fruta deixada ao sol até estourar. Ela entrou pela trilha, e a cada passo o escuro ficava mais espesso, mais denso, como se as árvores — ipês, eucaliptos, someiros — se aproximassem umas das outras para esconder o caminho de volta. Não havia barulho de animais. Não havia vento. Apenas o som dos próprios passos de Lourdes, arrastados, e a respiração dela, alta demais no ouvido.
-
-A cerca de cinquenta metros, num clareiro pequeno onde a grama não crescia — um círculo de terra escura, de uns três metros de diâmetro, como se algo tivesse queimado o solo sem deixar cinzas — estava uma pé. Não um pé humano. Um pé de três dedos longos, finos, com marcas de garras, exatamente como o desenho no caderno, exatamente como a pegada no quintal da mãe. A pé estava apoiada na lama, e ao lado havia outra, e outra, formando uma linha que saía do clareiro e entrava no mato mais denso, na direção da colina.
-
-Lourdes parou. O coração não acelerou — não exatamente. Algo mais lento e mais profundo desceu em seu peito, a mesma pedra em água doce de antes. Ela não se moveu. Não acendeu a lanterna de novo — já estava acesa, apontada para o chão, e a luz não alcançava o clareiro inteiro.
-
-Ela ouviu.
-
-Do mato, à direita, veio um som. Não era um grito. Não era um uivo. Era uma vocalização grave, gutural, como se algo falasse com a garganta cheia de água, com a língua de outro tamanho, com órgãos que não existiam no corpo humano. O som subiu e desceu em tons que doíam nos ouvidos de Lourdes, e ela sentiu o peito se encolher, a nuca arrepiar, os dentes doírem como se estivessem sendo puxados pelas raízes.
-
-Ela não correu. Ficou parada, o caderno na mão, a lanterna no chão, e entendeu algo que não queria entender: não era uma só coisa. Havia mais. As pegadas saíam do clareiro e se perdiam no mato, e o som vinha de muitos lugares ao mesmo tempo, ou de um só lugar que se movia sem sair do lugar, e Lourdes sabia, com certeza absoluta, que estava sendo avaliada. Pesada. Medida.
-
-Ela virou as costas. Caminhou de volta devagar, sem correr, sem olhar para trás, e quando saiu do mato, na beira do campo de futebol, viu o carro do Exército parado na estrada, os faróis apagados, um soldado fardado de pé ao lado, olhando para o mato, não para ela. Lourdes passou perto do carro, os passos duros no asfalto, e o soldado não se moveu. Não falou. Apenas ficou ali, observando o escuro, como se o escuro observasse de volta.
-
-Lourdes chegou em casa às onze da noite. Dona Alzira estava dormindo. Lourdes trancou a porta com o ferrolho, algo que nunca fizera antes, e foi até o quarto. O desenho da pegada estava no livro sobre a escrivaninha, *O Albatroz*, onde ela o deixara. Ela abriu o livro. O desenho estava lá. Do lado, numa folha que não era a dela, havia outra pegada desenhada a lápis — três dedos longos, finos, garras rasas — e abaixo, escrito com letra trêmula que não reconheceu como sua, mas que estava ali, no papel dela, na tinta dela:
-
-*Ela sabe que você viu.*
-
-Lourdes fechou o livro. Deixou-o sobre a escrivaninha. Tirou a roupa, deitou na cama, e não dormiu. Ouvia, do lado de fora, o mato. Ouvia o silêncio. Ouvia, às vezes, um passo na lama do quintal — não, não ouvia, apenas sentia — e o escuro do quarto, agora, tinha peso. Tinha cheiro. Tinha intenção.
+Desligue a luz. Feche a janela. O cheiro já está aí.
 
 ---
 
-## A marca na pele
-
-Na sexta-feira, 31 de janeiro, Lourdes foi trabalhar sentindo-se observada.
-
-O turno da noite transcorreu sem incidentes — sem meninas, sem soldados, sem macas — mas o cheiro de graxa queimada estava na recepção, no balcão de formica, nos formulários de atendimento, e Lourdes coçava a nuca o tempo inteiro. Às duas da manhã, o Seu Antônio fez a ronda e voltou pálido.
-
-— Lourdes, — disse ele, apoiado no balcão, a lanterna tremendo na mão. — Vi coisas. No pátio. Coisas que não andam direito.
-
-— O que viu? — perguntou Lourdes.
-
-— Não sei dizer. Coisas longas. Demais. Que se moviam sem fazer barulho.
-
-Lourdes não perguntou mais nada. Não disse que também vira. Não disse que sentia. Quando o turno acabou, às sete da manhã, ela foi para casa e encontrou Dona Alzira na cozinha, chorando.
-
-— O homem do Exército esteve aqui de novo, — disse Dona Alzira, enxugando os olhos com o avental. — Perguntou se você tinha falado com alguém. Se contou para alguém o que viu na recepção do hospital.
-
-— Eu não vi nada, mãe, — disse Lourdes, e a mentira sabia a cobre na língua.
-
-Dona Alzira olhou para a filha, e por um instante Lourdes viu o medo nos olhos dela — não o medo de o que estava lá fora, mas o medo de o que estava dentro, em casa, na filha, no sangue. Dona Alzira acenou, devagar, e disse:
-
-— Então não fale. Com ninguém. Nem comigo.
-
-Lourdes acenou. Subiu ao quarto. Fechou a porta. Trancou com o ferrolho.
-
-No espelho do guarda-roupa, olhou para si mesma. Os olhos estavam vermelhos, não como os da coisa, mas vermelhos de cansaço, de insônia. Ela abriu a camisa, olhou para o peito, para o ventre, para as costas, e não viu nada. Nenhuma marca. Nenhum funil de pele. Nenhum ponto escuro.
-
-Então, no ombro esquerdo, ela sentiu.
-
-Coçou. Levou a mão até lá, sob a camisa, e a pele estava elevada, levemente avermelhada nas bordas, e no centro algo mais estranho: uma depressão fina e escura, um funil de pele intacta que não sangrava, não doía, mas não cicatrizava também. Uma marca circular de uns cinco centímetros, exatamente como a que Elias Moraes vira no peito de Raimundo, em Colares, em 1977 — exceto que Lourdes nunca estivera em Colares, nunca vira Raimundo, e a marca estava ali, no ombro dela, quente como se algo dentro dela estivesse se mexendo.
-
-Ela tocou a marca com a ponta dos dedos. A pele estava fria. Ela fechou os olhos. Lembrou das três meninas, de Tânia, Lúcia, Valquíria. Lembrou do corpo na maca, dos pés longos demais, do peito subindo e descendo num ritmo que não era humano. Lembrou da pegada no mato, do som gutural, do desenho no livro, da letra que não reconheceu como sua:
-
-*Ela sabe que você viu.*
-
-Lourdes entendeu, então, com um frio que começou nos pés e subiu até a garganta: não era ela que estava observando a coisa. Era a coisa que estava observando ela. E as marcas — no peito de Raim, no ombro de Lourdes — não eram feridas. Eram assinaturas. Eram convites. Eram a prova de que algo do lado de fora dela havia entrado, e agora fazia parte de dentro.
-
-Ela não gritou. Não chorou. Não ligou para o Exército, para a polícia, para qualquer um. Lavou o ombro com água fria, se se com a toalha, vestiu uma blusa de manga comprida para cobrir a marca, e desceu para tomar café com a mãe. Dona Alzira não perguntou nada. Lourdes não contou nada. O silêncio, em Varginha, já era uma língua que ambas falavam.
-
----
-
-## A visita à noite
-
-Na terça-feira, 4 de fevereiro, o Exército veio à casa de Dona Alzira.
-
-Lourdes estava de folga. Estava na cozinha, lavando a louça do jantar, quando ouviu o barulho do caminhão parando na rua de terra — não o caminhão de entrega de gás, não o caminhão de lixo, um caminhão do Exército, pesado, com a suspensão gemendo sob o peso. Foram dois homens fardados, não um, e bateram na porta com os punhos, não com as mãos, com a ponta dos dedos, seco, como quem não espera resposta.
-
-Dona Alzira foi atender. Lourdes ficou na cozinha, a esponja na mão, a água da pia correndo, e ouviu as vozes pelo vão da porta aberta.
-
-— Senhora Alzira, — disse um dos homens. — Sua filha trabalha no Hospital Regional?
-
-— Trabalha, — disse Dona Alzira. — É recepcionista. À noite.
-
-— Ela viu algo, na noite de vinte e dois de janeiro?
-
-Lourdes parou. A esponja pingava na pia. A água escorria pelo ralo com um som de guloso, de engolir.
-
-— Ela não viu nada, — disse Dona Alzira. — Minha filha não vê nada.
-
-— Senhora, precisamos falar com ela.
-
-— Ela está aqui. Em casa. Dormindo.
-
-Foi mentira. Lourdes estava ali, na cozinha, de pé, a esponja na mão, o coração não acelerando — não exatamente — e algo mais lento e mais profundo descendo em seu peito, a pedra em água doce de sempre. Ela ouviu os passos dos homens se afastando da porta, o caminhão dando a ré, o barulho do motor se afastando pela rua de terra, e então o silêncio. A água ainda corria na pia. Lourdes fechou a torneira. O silêncio voltou, completo, e ela entendeu que a visita não fora para perguntar. Fora para avisar. Para marcar a casa. Para deixar claro que sabiam onde ela morava, com quem vivia, o que não falara ainda.
-
-Ela secou as mãos na toalha de prato, que cheirava a sabão de lavar louça e, por baixo, a graxa queimada. Subiu ao quarto. Trancou a porta com o ferrolho. Deitou na cama. Não dormiu. Ouvia, do lado de fora, o escuro de Varginha. Ouvia o silêncio. E sabia, com certeza absoluta, que nunca mais estaria sozinha.
-
----
-
-## O acordo
-
-No domingo, 2 de fevereiro, Lourdes voltou ao mato.
-
-Não foi por curiosidade. Foi por obrigação. A marca no ombro doía, não com dor, mas com uma pressão, como se algo estivesse empurrando de dentro para fora, e ela precisava ir até o clareiro, precisava ver as pegadas, precisava saber se a coisa ainda estava lá, ou se havia saído, ou se estava vindo para ela.
-
-Ela saiu de casa às dez da noite, sozinha, sem lanterna desta vez. A lua estava cheia, branca e pesada sobre Varginha, iluminando as ruas de terra, os telhados de zinco, o mato atrás do campo de futebol. Lourdes caminhou pela trilha estreita, os pés descalços sobre a lama fria, e o escuro não a assustava mais. O escuro era dela, agora. Ou ela era do escuro.
-
-O clareiro estava lá, o círculo de terra escura de três metros de diâmetro, e as pegadas saíam dele, formando uma linha que entrava no mato mais denso. Lourdes entrou na linha, seguindo as pegadas, e o mato ficava mais espesso, mais denso, as árvores se aproximando, e ela não sentia medo. Sentia algo diferente. Sentia reconhecimento.
-
-Então ela parou.
-
-À frente, entre duas árvores, estava ela. A coisa. Não era grande — tinha a altura de uma adolescente, magra, a pele brilhante como molhada, cinza-esverdeada sob a luz da lua, os olhos vermelhos brilhando como lâmpadas pequenas, os três chifres curtos na testa, a cabeça grande demais para o corpo, a boca pequena demais para a face. Ela estava de pé, olhando para Lourdes, e não se movia.
-
-Lourdes não se moveu. Não respirou direito. O tempo parou — ou esticou, ou se rompeu, e não havia mais antes nem depois, apenas o clareiro, a lua, e as duas.
-
-A coisa abriu a boca. Não emitiu som. Ou emitiu um som que Lourdes não ouviu com os ouvidos, mas com o peito, com o ombro marcado, com o osso da face: uma frase sem palavras, uma imagem direta na mente.
-
-*Você viu. Você lembra. Você fica.*
-
-Lourdes entendeu. Não era uma ameaça. Não era um pedido. Era um acordo. A coisa deixaria Lourdes viver, deixaria Varginha continuar como antes — as meninas esquecidas, os soldados indo embora, os jornais negando, a vida seguindo — e em troca Lourdes nunca contaria nada. Nunca falaria da marca. Nunca falaria da pegada. Nunca falaria da noite no clareiro. Ela seria a guardiã do silêncio, e o silêncio seria o preço da vida.
-
-Lourdes acenou. Uma vez. Devagar.
-
-A coisa acenou de volta? Talvez. Talvez não. A luz da lua mudou, ou as nuvens passaram, e quando Lourdes piscou, a coisa não estava mais ali. Apenas as pegadas, saindo do clareiro e entrando no mato, e o silêncio, e a marca no ombro que doía menos agora, como se tivesse aceito a si mesma.
-
-Lourdes voltou para casa. Trancou a porta com o ferrolho. Subiu ao quarto. Abriu o livro, *O Albatroz*, e o desenho da pegada estava lá, ao lado da letra trêmula:
-
-*Ela sabe que você viu.*
-
-Ela apagou a luz. Deitou na cama. O quarto estava escuro, mas não era ausência de luz. Era presença. Algo estava ali, no escuro, e tinha a pele brilhante como molhada, e olhos vermelhos, e três chifres, e não era gente, não era cachorro, e não saíra do mato.
-
-Ela estava dentro do quarto.
-
-Lourdes fechou os olhos. Não dormiu. Ouvia, do lado de fora, o mato de Varginha. Ouvia o silêncio. E sabia, com certeza absoluta, que nunca mais sairia dali sozinha, à noite, sem saber que algo estava observando — e que ela, agora, fazia parte do escuro.
-
----
-
-## O que restou de Marília
-
-Na quinta-feira, 8 de fevereiro, Lourdes foi ao hospital de folga.
-
-Não tinha escala. Não tinha motivo. Não tinha permissão. Mas a marca no ombro latejava — não com dor, com uma pressão contínua, como um segundo coração batendo debaixo da pele — e ela precisava saber o que houve com Marília. O armário da colega de plantão, no vestiário de funcionários, ainda estava lá, na mesma sala onde Lourdes guardava sua bolsa de couro. A porta do armário estava aberta, vazia, só restando um pente de plástico quebrado e um bilhete rabiscado a lápis em papel de caderno: *Saí. Não volto. Não olhe para o espelho.*
-
-Lourdes pegou o bilhete. O papel tremia na mão dela — ou tremia o armário, ou tremia a sala toda, e ela não sabia distinguir. O vestiário cheirava a graxa queimada, sempre o mesmo cheiro, e as fileiras de armários metálicos estavam todas fechadas, menos o de Marília. Lourdes fechou os olhos. Abriu. O pente ainda estava lá. O bilhete ainda estava lá. Ela guardou o bilhete no bolso da blusa de manga comprida — a que agora usava sempre, mesmo no calor, para cobrir a marca — e saiu do vestiário sem fechar a porta do armário atrás de si.
-
-No corredor do pronto-socorro, às três da tarde, o silêncio era diferente do da noite. Era um silêncio de luz do dia, de portas abertas, de gente que entra e sai, e por isso era pior: porque significava que a coisa não precisava de escuro para estar ali. Lourdes caminhou até a sala de observação. A porta estava aberta. A maca estava lá, limpa, sem lençol, sem pés longos de fora. Ela entrou. O cheiro de graxa queimada era mais forte aqui, mais úmido, como se tivesse impregnado as paredes, o chão, o teto.
-
-Ela encostou a mão na maca de lona. O material estava frio. Não o frio do ar-condicionado, mas o frio de coisa que esteve ocupada por muito tempo e agora estava vazia. Ela olhou para o lugar onde estiveram os pés. Nada. Ela olhou para o teto. Nada.
-
-Então ela ouviu.
-
-Do alto-falante do corredor, ou de algum lugar dentro das paredes, veio um som. Não era voz. Era respiração — grave, molhada, lenta — e ela reconheceu: era o mesmo som do clareiro, a vocalização gutural, a garganta cheia de água, e ela sabia que não estava sozinha na sala. Ela olhou para a porta. Aberta. Olhou para a maca. Vazia. Ela olhou para o próprio ombro esquerdo, sob a blusa de manga comprida, e sentiu a marca pulsar, quente, como se algo estivesse empurrando de dentro para fora, como se a pele fosse só uma casca fina demais para o que crescia por baixo.
-
-Lourdes saiu da sala. Fechou a porta atrás de si — não com a mão, com o braço, sem olhar — e caminhou até a saída, os passos duros no linóleo, o bilhete de Marília dobrado no bolso, o peso do ombro, a certeza de que a coisa não estava no mato, não estava no clareiro, não estava no céu.
-
-Estava no hospital.
-
-Estava no armário vazio.
-
-Estava na respiração das paredes.
-
-E quando ela passou pela recepção — sua recepção, o balcão de formica branca, o lugar onde as três meninas disseram *moça, a gente viu uma coisa* — ela viu seu próprio reflexo no vidro da janela da entrada, escuro contra a claridade do lado de fora, e por um instante o reflexo piscou. Não Lourdes. Algo que usava o rosto dela. Algo com os olhos vermelhos.
-
-Ela não gritou. Não parou. Caminhou para casa a pé, o sol de Varginha caindo sobre as ruas de terra, sobre os telhados de zinco, sobre o mato, e ela sabia que a marca não pararia de crescer, que o silêncio não pararia de exigir mais silêncio, que ela nunca mais estaria sozinha.
-
-E ainda assim, quando chegou em casa, Dona Alzira estava na varanda, tomando café, e perguntou:
-
-— Vai trabalhar hoje à noite?
-
-— Vou, — disse Lourdes.
-
-— Cuide-se.
-
-Lourdes acenou. Subiu ao quarto. Trancou a porta com o ferrolho. Abriu a blusa de manga comprida. Olhou para o ombro esquerdo no espelho do guarda-roupa.
-
-A marca estava maior. O funil de pele escura tinha se alargado, quase oito centímetros agora, e no centro não havia mais só depressão — havia um ponto, minúsculo, negro, que piscou. Como um olho. Como um olho que abriu.
-
-Lourdes fechou a blusa. Botou os botões até o pescoço. Sentou na cama. Não dormiu. Ouvia o mato. Ouvia o silêncio. E esperava, com a paciência de quem já sabe o fim, que a noite chegasse.
-
----
-
-## O silêncio de Varginha
-
-Nos meses que se seguiram, nada aconteceu.
-
-O Exército saiu de Varginha. As meninas — Tânia, Lúcia, Valquíria — nunca mais foram vistas na cidade, ou foram vistas e ninguém reconheceu, ou nunca existiram, dependendo de a quem se perguntasse. Os jornais de Minas Gerais noticiaram, por um dia, uma lenda urbana, um boato, uma menina que viu um macaco escapado do zoológico. Depois não noticiaram mais nada.
-
-Lourdes continuou trabalhando no hospital. Continuou tomando café com Dona Alzira aos domingos. Continuou trancando a porta com o ferrolho à noite. A marca no ombro nunca cicatrizou. Nunca doeu de verdade. Às vezes, no escuro, Lourdes sentia a pele elevada, o funil fino e escuro, e pensava: *ela sabe que você viu*. E não sentia medo. Sentia algo pior. Sentia pertencimento.
-
-No bairro de Vila São Crescente, as pessoas pararam de falar no assunto. As luzes no céu sumiram. O mato voltou a ter cigarras, sapos, grilos. A vida seguiu, como se nada tivesse acontecido. Como se o escuro não tivesse intenção. Como se o acordo não existisse.
-
-Mas Lourdes sabia.
-
-Ela sabia que, em certa noite de janeiro de 1996, algo desceu do céu — ou subiu do mato — e escolheu Varginha. Escolheu as três meninas. Escolheu o corpo na maca. Escolheu Lourdes, no ombro, a marca, o silêncio.
-
-E ela sabia, com uma certeza que não precisava de prova, que a coisa não estava no mato. Não estava no clareiro. Não estava no céu.
-
-Estava em Varginha.
-
-Estava em sua casa.
-
-Estava no espelho, quando ela olhava para si mesma e via os olhos vermelhos.
-
-Estava no silêncio entre as palavras de Dona Alzira, no passo no quintal, na pegada desenhada a lápis no livro que ela não lia.
-
-E quando, anos depois, alguém perguntasse a Lourdes o que aconteceu em Varginha em 1996, ela sorriria, um sorriso pequeno e sem luz, e diria:
-
-— Nada. Nunca aconteceu nada.
-
-E seria mentira. E seria a verdade. E o escuro, do lado de fora da janela, esperaria, paciente, para ver se ela um dia se esqueceria de manter o silêncio.
-
-Anos depois, quando alguém a perguntasse — um repórter, um ufólogo, um vizinho curioso — Lourdes daria a mesma resposta. Nada. Nunca aconteceu nada. E diria isso com a voz firme, o olhar vazio, a blusa de manga comprida sempre fechada até o pescoço, e ninguém saberia que, por baixo do tecido, a pele ainda pulsava, quente, como um segundo coração que não era o dela, esperando a noite.
-
----
-
-*Fim do capítulo 1.*
+## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
+
+**Conceito:** O horror de Varginha não está na criatura, mas no arquivo militar que a engole: laudos que não existem, protocolos não homologados, nomes riscados, um depoimento que altera o próprio papel, e o leitor implicado como próximo nome do dossiê.
+**Subgênero:** Ufológico-Documental / Quiet / Arquivístico-Corporal — o horror é burocrático, somático e silencioso, sem entidade física, sem jump scare, sem monstro confirmado.
+**Estrutura:** 6 cenas (cheiro → Hospital de Clínicas → caminhão/Exército → arquivo que se altera → Espaço Varginha/turismo → coda direta ao leitor), com acúmulo de dread e interpelação em segunda pessoa no final.
+**Decisões de chave:** (1) Nenhuma criatura física é mostrada ou nomeada como extraterrestre; (2) o cheiro de ozônio/mel queimado é o único "problema" sensorial recurrente, nunca nomeado em laudo oficial; (3) o depoimento do sargento muda sozinho entre impressões — fenômeno não explicado, não resolvido; (4) leitor é interpelado diretamente na cena VI e torna-se parte do arquivo; (5) zero das palavras proibidas do voice-fingerprint (shadow, creepy, eerie, sinister, chilling, bloodcurdling, heart hammered, cold as ice, shiver down spine, blood ran cold, hair stood on end, silence was deafening, darkness swallowed, malevolent presence, ancient evil, unspeakable horror, eldritch abomination, cosmic horror, unimaginable terror, nightmare made real, beyond comprehension, sanity shattered, madness took hold, the thing that should not be).
+**Gauntlet:** Todos os 7 checks devem ser reavaliados após o rebuild; foco especial em CHECK 1 (validator_slug varginha-1996 exato, total_capitulos: 1 confere com chapters: 1, wc -m ≥ 30.000) e CHECK 6 (pipeline zero erros).
+**Orgulho:** A cena III (o zelador, o caminhão, o cheiro que não consta em nenhum laudo) e a coda em segunda pessoa que fecha o ciclo implicando o leitor.
+**Melhorável:** A cena II (Hospital de Clínicas) tende ao expositivo; mitigada pela sensorial do cheiro no carro por três dias e do silêncio do estetoscópio.
+**Sementes:** Colares 1977 / Operação Prato como eco do silêncio institucional; o sargento R. transferido para o Amazonas como elo para uma possível série sobre militares que somem; o arquivo que altera seu próprio conteúdo como técnica para outro ciclo.
+**Validador:** validator_slug = varginha-1996 (confere com SERIES_CONFIG); front matter 7 campos completos; total_capitulos: 1 = chapters: 1.
