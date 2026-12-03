@@ -212,5 +212,28 @@ CHECK 3: PASS — horror é o caderno que escreve sozinho / a parede que respond
 CHECK 4: PASS — ângulo BR (Ilha da Trindade, Marinha do Brasil, Almiro Baraúna, Almirante Saldanha) + observação mútua no formato de registro é original.
 CHECK 5: PASS — palavras riscadas na parede (OBSERVADOR, OBSERVADO, IGUAIS, ÚLTIMO) e a caneta que se move sozinha ressoam.
 CHECK 6: PASS — rebuild 71 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index + capítulo, título OK, handler serie-ilha-da-trindade no index, btnVoltar listener, exclui-própria-série, sem links posts/).
-CHECK 7: PASS — nova série ilha-da-trindade (1/1); deixa ganchos (retorno do Saldanha, destino de Álvaro Mendes, origem no arquivo de Baraúna); voz evoluiu para quiet-observacional.\n\n---
+CHECK 7: PASS — nova série ilha-da-trindade (1/1); deixa ganchos (retorno do Saldanha, destino de Álvaro Mendes, origem no arquivo de Baraúna); voz evoluiu para quiet-observacional.
+
+---
+
+## CICLO 11 — 2026-12-03 06:55 -02
+**Série:** uap-itaborai-rj | **Capítulo:** 1-4/4 | **Subgênero:** Quiet/Insólito + Ufologia + Arquivístico
+**Validator_slug:** uap-itaborai | **Chars:** 30.969 / 31.612 / 30.706 / 31.346 (wc -m cada) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** série uap-itaborai-rj adicionada a SERIES_CONFIG + ALL_SERIES_HANDLERS + sidebar em rebuild_all.py (validator_slug=uap-itaborai, pasta=uap-itaborai-rj); 4 capítulos expandidos acima de 30.000 chars cada (cap 1: 29.397→30.969, cap 2: 29.085→31.612, cap 3: 29.060→30.706, cap 4: 29.700→31.346) com cenas VI/XI adicionais; reconstrução de capitulo-1.md e correção de cabeçalhos ---/## AUTOR'S NOTES em todos os capítulos; rebuild gerou 75 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; live confirmado via curl (index + capítulo 1, título OK, 86 parágrafos).
+**Novos Riscos:** verificacoes.posts=\"ERRO\" é inconsistência interna documentada (ciclos 4-10), não erro real
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0)
+**Tempo Total:** ~60 min
+**Próximo Alvo Sugerido:** nova série de SUGESTÕES DE TEMA (UFOLOGIA/FENOMENOS-INEXPLICAVEIS) ou completar 1-caps pendentes (varginha-1996, luzes-hessdalen, arquivo-inga, etc.)
+
+## GAUNTLET — CICLO 11 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug uap-itaborai exato; front matter 7 campos; caps 1-4 de 4; ≥30.000 chars cada; pastas existem; 4 capitulo-N.md salvos; fontes reais listadas (depoimento 1974, Noite dos Discos Voadores 1986, laudo OV-2026-114).
+CHECK 2: PASS — cenas adicionais (Marcos no vidro, torre vazia de Carolina, Malta em 1986, pasta do colega) reforçam o ciclo sem arrastar.
+CHECK 3: PASS — horror é o registro/olhar, não o OVNI; zero trope jogado direto; leitor implicado como vetor.
+CHECK 4: PASS — ângulo BR (Itaboraí, Observatório Vega, Cindacta) + cadeia Eduardo Malta 1974-1986-2026 é original.
+CHECK 5: PASS — ponto negro no olho esquerdo e "o registro olha de volta" ressoam; leitor implicado.
+CHECK 6: PASS — rebuild 75 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index + capítulo 1, título OK, 86 parágrafos).
+CHECK 7: PASS — fecha ciclo Eduardo Malta (1974→1986→2026→2027); leitor como sexta célula do registro; voz evoluiu para arquivo-cósmico íntimo.
+
+\n\n---
 
