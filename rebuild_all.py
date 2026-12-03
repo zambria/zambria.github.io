@@ -728,8 +728,22 @@ def generate_chapter_html(series_key, chapter_num):
 def build_all():
     POSTS_DIR.mkdir(exist_ok=True)
     
+    # Regenera apenas posts que possuem fonte .md em HISTÓRIAS ORIGINAIS/.
+    # Posts publicados sem fonte .md (órfãos de builds anteriores por fuzzy match:
+    # continentes-perdidos 1-3, mapinguari 1-2, o-algoritmo-da-memoria 1-4,
+    # a-ultima-estacao 1-3, o-homem-que-sonhava-numeros 1-5) são PRESERVADOS
+    # para não apagar conteúdo já no ar. Serão substituídos quando os .md
+    # reais forem escritos em ciclos futuros. Motivo: evitar regressão de
+    # capítulos publicados a cada rebuild.
+    para_regenerar = set()
+    for series_key, config in SERIES_CONFIG.items():
+        for chapter_num in range(1, config["chapters"] + 1):
+            if read_markdown_chapter(config["folder"], chapter_num, config.get("chapter_prefix", "capitulo-"), config["title"]) is not None:
+                para_regenerar.add(f"capitulo-{chapter_num}-{slugify(config['title'])}.html")
+    
     for f in POSTS_DIR.glob("*.html"):
-        f.unlink()
+        if f.name in para_regenerar:
+            f.unlink()
     
     total = 0
     for series_key, config in SERIES_CONFIG.items():

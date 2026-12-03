@@ -1929,8 +1929,14 @@
         "Wikipedia EN - executado 07/05/1896, Castelo do Assassinato com armadilhas, quartos secretos, camara de gas e forno crematório"
       ],
       "capitulos_estimados": 4,
-      "status": "pendente",
+      "status": "aguardando_escritor",
       "adicionado_em": "2026-12-03",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0845_pesquisador_escritor_hh-holmes-castelo-assassinato.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "relatorio_bruto": "SUGESTÕES DE TEMA / CONPIRACOES / 20261203_0845_pesquisa_hh-holmes-castelo-assassinato.md",
       "observacao": "Tema novo detectado na varredura de dominios (conspiracos-historicas / crime historico). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (numero real de vitimas nunca estabelecido; 27 confessados, 133 dito ao advogado, 200+ estimado em revistas dos anos 1940), fontes reais verificaveis (jornal Philadelphia Inquirer, HeinOnline, bolsa forense Concordia, registro do julgamento de 1897), potencial de 4 capitulos, tom sombrio intrinseco (predio projetado para matar, camara de gas, forno crematorio, engano sistematico). Padroes: Arquivo Sem Conclusao, Silencio Oficial (vitimas nunca contabilizadas), Eco Temporal (feira mundial como isca). Pauta entregue em caixa-de-mensagens/saida/; relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES. Nao repetir pesquisa."
     }
   ],
