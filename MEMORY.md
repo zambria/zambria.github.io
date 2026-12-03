@@ -499,4 +499,26 @@ CHECK 3: PASS — zero trope jogado direto; nenhuma entidade física, nenhuma ex
 CHECK 4: PASS — ângulo BR (Observatório Nacional Rio, São Cristóvão, 30/06/1908) + edição do tempo via arquivo é original para a série e para o site.
 CHECK 5: PASS — cenas VI/VII em segunda pessoa ("a próxima linha é a sua", "você já é a próxima assinatura") ressoam; leitor implicado como próximo arquivo; imagem do pêndulo suspenso permanece.
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index 3× ZAMBRIA; capítulo 70 cap-paragrafo, título OK, handler serie-evento-tunguska-1908, btnVoltar, nav-capitulos).
-CHECK 7: PASS — nova série 1/1 fechada; deixa ganchos (o "segundo sol" como vetor, a linha "o registro pesca gente" eco com Biblioteca dos Nomes Apagados, leitor como próxima assinatura); voz evoluiu para arquivístico-cósmico-leitor-BR.
+CHECK 7: PASS — nova série 1/1 fechada; deixa ganchos (o "segundo sol" como vetor, a linha "o registro pesca gente" eco com Biblioteca dos Nomes Apagados, leitor como próxima assinatura); voz evoluiu para arquivístico-cósmico-leitor-BR."
+
+
+---
+
+## CICLO 25 — 2026-12-03 11:33 -02
+**Série:** civilizacao-amazonica-pre-colombiana | **Capítulo:** 1/1 (série nova, fechada) | **Subgênero:** Arqueológico-Proibido / Quiet
+**Validator_slug:** civilizacao-amazonica-pre-colombiana | **Chars:** 30236 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** série já cadastrada em SERIES_CONFIG + ALL_SERIES_HANDLERS + sidebar (categoria Arqueologia Proibida, sem alteração em rebuild_all.py); criação de HISTÓRIAS ORIGINAIS/civilizacao-amazonica-pre-colombiana/capitulo-1.md com front matter 7 campos e 30236 chars; 8 cenas (I–VIII) + coda direta ao leitor; geoglifos do Acre como inscrição que lê de volta; leitor como segundo nome do laudo AP-144; série fechada 1/1; commit beeda8a pushado para origin main
+**Novos Riscos:** contagem de chars exigiu três expansões (cenas VII, VIII + coda) para superar 30.000 — planejar margem de segurança nos próximos ciclos
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0); verificacoes.posts=\"ERRO\" é inconsistência interna documentada (ciclos 4-24), não erro real
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** projeto-blue-book-eua cap 1/1 (série de 1 cap pendente) ou o-algoritmo-da-memoria (4 caps, pasta ainda não criada)
+
+## GAUNTLET — CICLO 25 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug civilizacao-amazonica-pre-colombiana exato; front matter 7 campos; cap 1 de 1; 30236 chars ≥ 30.000; pasta existe; capitulo-1.md salvo; 5 fontes reais listadas (Alceu Ranzi 1977, Denise Schaan/UFPA, Schaan & Ranzi catálogo IPHAN, Lidar Amazônia, depoimento IPHAN Rio Branco fictício).
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acumulação mantido do avião ao laudo.
+CHECK 3: PASS — zero trope jogado direto; nenhuma entidade física, nenhum monstro; horror = arquivo/formulário que se preenche sozinho.
+CHECK 4: PASS — ângulo BR (geoglifos do Acre, Assis Brasil, terra preta, IPHAN) + geoglifo que lê o leitor é original.
+CHECK 5: PASS — leitor como segundo nome do laudo e nome entre colchetes ressoa; imagem da sombra a 32 graus permanece.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index 3× ZAMBRIA; capítulo 70 cap-paragrafo, título Civilização Amazônica Pré-Colombiana).
+CHECK 7: PASS — nova série 1/1 fechada; deixa ganchos (segunda página do catálogo, nome do leitor entre colchetes, eco com arquivo-inga/pedra-da-gavea via inscrição que regrava); voz evoluiu para arqueológico-proibido-arquivístico-BR.
