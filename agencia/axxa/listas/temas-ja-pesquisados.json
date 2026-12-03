@@ -3122,10 +3122,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios de 03/12/2026 (arqueologia-proibida / artefato-anomalo). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao estimada 93/100: mistério nao resolvido (autoria e intencao dos crânios de tamanho real nunca estabelecidas; historia da descoberta em Lubaantun sem registros; compra documentada na Sotheby's 15/10/1943 nao conhecida durante decadas), fontes reais verificaveis (Wikipedia Crystal skull, Smithsonian Magazine/Jane Walsh, Science News/JAS 2008 Walsh-Sax, British Museum E_Am1898-1), potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-03 (20261203_1615_pesquisador_escritor_cracas-de-cristal-lubaantun.md). Relatorio bruto em SUGESTOES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261203_1615_pesquisa_cracas-de-cristal-lubaantun.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Artefato Anomalo, Eco Temporal (conexao com Operacao Prato via arquivo institucional sem conclusao oficial e silencio sobre o verdadeiro autor). Conexao com OOPArts e Disco de Festo — objetos sem voz e sem autor. Nao repetir pesquisa."
+    },
+    {
+      "slug": "submarino-ara-san-juan-2017",
+      "titulo": "Submarino ARA San Juan - Desaparecimento no Atlantico Sul (2017)",
+      "categoria": "Fenomenos Inexplicaveis / Operacao Naval",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_1616_pesquisador_escritor_submarino-ara-san-juan-2017.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios de 03/12/2026 (fenomenos-inexplicaveis / operacao naval). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 96/100: misterio nao resolvido (causa da perda nunca confirmada oficialmente; som hidroacustico sem origem identificada; corpos nunca recuperados; inquérito sem conclusao definitiva), fontes reais verificaveis (DW 23/11/2017, UOL 23/11/2017, comunicado CTBTO via imprensa, Wikipedia PT ARA San Juan S-42), potencial de 4 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-03 (20261203_1616_pesquisador_escritor_submarino-ara-san-juan-2017.md, thread_id pesquisa-submarino-ara-san-juan-2017-20261203). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_1616_pesquisa_submarino-ara-san-juan-2017.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida, Eco Temporal (conexao com Operacao Prato: arquivo militar sem conclusao oficial e silencio institucional). Submarino S-42, 44 tripulantes, ultimo contato 15/11/2017 na rota Ushuaia-Mar del Plata; casco localizado em 17/11/2018 a 907 m pelo Ocean Infinity. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T16:15:00-02:00",
+  "ultima_atualizacao": "2026-12-03T16:16:00-02:00",
   "versao": 1
 }
