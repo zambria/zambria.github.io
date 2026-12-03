@@ -2,7 +2,7 @@
 titulo: "O Cartório dos Vivos — Capítulo 1: O Alvará que Chegou Cedo Demais"
 serie: "o-cartorio-dos-vivos"
 capitulo: 1
-total_capitulos: 6
+total_capitulos: 1
 data: 2026-11-30
 local: "Cartório de Registro Civil, Santa Clara do Sul, interior de Minas Gerais, Brasil"
 fontes:
