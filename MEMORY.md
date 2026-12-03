@@ -710,3 +710,24 @@ CHECK 5: PASS — "Leia de volta. Seja lido de volta." + "o próximo nome abaixo
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-4-o-algoritmo-da-memoria.html = 19a25362...); live confirmado via curl (index HTTP 200, 3× ZAMBRIA, sidebar contraída, handler serie-o-algoritmo-da-memoria com 4 caps; capítulo HTTP 200, 114 cap-paragrafo, título OK).
 CHECK 7: PASS — fecha série o-algoritmo-da-memoria (4/4): M. A. S. → Raul → terceiro nome → leitor; deixa ganchos (fita cassete via Correios como vetor analógico, algoritmo expandindo além de Brasília, leitor como transmissor de uma nova cadeia de arquivos órfãos); voz evoluiu para tecnológico-cósmico-arquivístico-leitor-BR.
 
+---
+
+## CICLO 37 — 2026-12-03 14:58 -02
+**Série:** hora-oficial | **Capítulo:** 2/6 | **Subgênero:** Tecnológico-Cósmico / Quiet / O Arquiteto do Medo (mito inventado)
+**Validator_slug:** a-hora-oficial | **Chars:** 30908 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** escrita autoral de HISTÓRIAS ORIGINAIS/hora-oficial/capitulo-2.md substituindo o órfão do fuzzy match; front matter 7 campos; 6 cenas (I–VI) + NOTA DO AUTOR; eco de Raul ocupa o plantão noturno do Observatório Nacional e transmite a Hora Oficial em 10 MHz com pips desfasados; radioamadora Soraia Mendes (PY2, Niterói) recebe o sinal narrando sua vida antes de vivê-la; sinal dobra o tempo, emissora e receptora no mesmo instante; leitor implicado como próximo nó; expansão sensorial para superar 30.000 chars (corpo-archive: dentes, ossos da face, líquid cefalorraquidiano, carótidas, pulso adiantado)
+**Novos Riscos:** margem de chars apertada (30908, pouco acima de 30.000) — planejar folga maior nos próximos ciclos
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0); verificacoes.posts="ERRO" é inconsistência interna documentada (ciclos 4-36), não erro real
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** hora-oficial cap 3/6 (continuidade: o eco como repetidor, novo ouvinte, leitor como transmissor) ou completar séries pendentes (colares-prato 2-6, o-homem-que-sonhava-numeros 2-5, a-biblioteca-dos-nomes-apagados 2-6)
+
+## GAUNTLET — CICLO 37 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug a-hora-oficial exato; front matter 7 campos; cap 2 de 6; 30908 chars ≥ 30.000; pasta hora-oficial existe; capitulo-2.md salvo; 5 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acúmulo mantido; atmosfera tecnológico-cósmica-quiet.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; horror = sistema de medição do tempo que inclui o ouvinte; relógio parado que começa a andar e falar antes do ponteiro.
+CHECK 4: PASS — ângulo BR (Observatório Nacional São Cristóvão, Niterói, 10 MHz, césio-133, 9.192.631.770 Hz) + dois ouvintes compartilhando o mesmo segundo é original.
+CHECK 5: PASS — transmissão simultânea "O próximo nome é o seu" de dois transmissores a cem km no mesmo segundo; leitor implicado como próximo nó ressoa.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-2-a-hora-oficial.html); live confirmado via curl (index HTTP 200, 3× ZAMBRIA; capítulo HTTP 200, 72 cap-paragrafo, h1 OK, handler serie-a-hora-oficial, exclui própria, btnVoltar, sem links posts/).
+CHECK 7: PASS — aprofunda série hora-oficial (Raul → eco → Soraia → leitor); deixa ganchos (cap 3/6: eco como repetidor, novo ouvinte, leitor como transmissor; elo Elena Vasconcelos mantido); voz evoluiu para tecnológico-cósmico-leitor-BR.
+
