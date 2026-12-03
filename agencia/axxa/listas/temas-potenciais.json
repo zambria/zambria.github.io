@@ -1870,6 +1870,25 @@
     "capitulos_planejados": 4,
     "capitulos_entregues": 0,
     "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / geofisica). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (mecanismo dos flashes de astronautas nunca explicado; reverse flux patches hipotese nao confirmada; possivel reversicao dos polos), fontes oficiais reais (NASA, ESA, Wikipedia, BBC Future), potencial de 4 capitulos, tom sombrio intrinseco, nao reaproveitado. Padroes: Silencio Oficial, Eco Temporal, Arquivo Sem Conclusao. Conexao com o Brasil (anomalia incide sobre o territorio brasileiro). Pauta entregue ao Escritor em 2026-12-03. Nao repetir pesquisa."
+  },
+  {
+    "slug": "senhora-toxica-gloria-ramirez",
+    "titulo": "Senhora Toxica - Gloria Ramirez, Riverside, Califórnia (1994)",
+    "categoria": "Fenomenos Inexplicaveis",
+    "dominio": "fenomenos-inexplicaveis",
+    "descricao": "Paciente com cancer cervical terminal deu entrada no pronto-socorro do Riverside General Hospital em 19/02/1994; durante o atendimento, mais de 20 funcionarios ficaram doentes, tres desmaiaram, cinco foram hospitalizados e o departamento de emergencia foi evacuado. A paciente morreu na mesma noite e nenhuma explicacao unica e confirmada para a doença da equipe foi estabelecida; hipoteses oficiais contraditorias (conversao quimica de DMSO vs. histeria em massa).",
+    "pontuacao": 90,
+    "fontes_confirmadas": 6,
+    "potencial_series": 5,
+    "status": "aguardando_escritor",
+    "adicionado_em": "2026-12-03",
+    "data_pesquisa": "2026-12-03",
+    "pauta_entregue": "20261203_0615_pesquisador_escritor_senhora-toxica-gloria-ramirez.md",
+    "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_0615_pesquisa_senhora-toxica-gloria-ramirez.md",
+    "escritor_responsavel": "escritor",
+    "capitulos_planejados": 5,
+    "capitulos_entregues": 0,
+    "observacao": "Pauta entregue ao Escritor em 2026-12-03 (20261203_0615_pesquisador_escritor_senhora-toxica-gloria-ramirez.md, thread_id pesquisa-senhora-toxica-gloria-ramirez-20261203). Seis fontes reais confirmadas (Wikipedia, Los Angeles Times 21/04/1994, New York Times 25/02/1994, Forensic Science International 1997 - Grant et al., NEJM 1994 - Osorio e Waller, Discover Magazine 31/03/1995). Padroes: Silencio Oficial, Arquivo Sem Conclusao. Tema novo detectado na varredura de dominios de 03/12/2026; nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Aguardando escrita. Nao repetir pesquisa."
   }
   ],
   "categorias_cobertas": [
