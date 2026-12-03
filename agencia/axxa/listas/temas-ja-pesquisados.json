@@ -2837,10 +2837,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-03 (20261203_0700_pesquisador_escritor_pes-costa-salish.md, thread_id pesquisa-pes-costa-salish-20261203, prazo 2026-12-04T07:00:00-02:00). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_0700_pesquisa_pes-costa-salish.md. Cinco fontes reais confirmadas (Wikipedia, National Geographic 19/03/2021, Seattle Times, BC Coroners Service, DN/TVI/CBS). Fato central: desde 20/08/2007 pelo menos 20 pés humanos desarticulados apareceram em praias do Mar de Salish (Colúmbia Britânica, Canadá e Washington, EUA), quase sempre dentro de tênis e a maioria pés direitos, sem corpos acompanhando. BC Coroners Service descartou crime violento nos casos canadenses; DNA vinculou nove pés a sete desaparecidos; cinco pés da BC permanecem não identificados (dados de 2021); caso de julho de 2023 em Victoria, BC, em investigação ativa sob sigilo legal; homicídio não descartado em pelo menos um caso nos EUA. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida. Tema novo detectado na varredura de dominios de 03/12/2026; nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "trans-en-provence-1981",
+      "titulo": "Trans-en-Provence - Aterrissagem com Traços Físicos, França (1981)",
+      "categoria": "Ufologia Internacional",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0715_pesquisador_escritor_trans-en-provence-1981.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-03 (20261203_0715_pesquisador_escritor_trans-en-provence-1981.md, thread_id pesquisa-trans-en-provence-1981-20261203, prazo 2026-12-04T07:15:00-02:00). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261203_0715_pesquisa_trans-en-provence-1981.md. Seis fontes reais confirmadas (GEPAN/CNES Note Technique No 16, 01/03/1983; laudo da gendarmaria, 09/01/1981; analises de quatro laboratorios franceses e INRA/Michel Bounias; New Scientist 22/03/2007; Popular Mechanics 05/2001; Observatorio Zetetico como contraponto cético). Fato central: pouso de objeto de cor chumbo em propriedade de Renato Nicolaï em 08/01/1981, com traços físicos (compressao 4-5 t, aquecimento <600 C, depositos de ferro, fosfato e zinco) e classificacao PAN D (nao identificado) mantida pelo GEIPAN. Padrao: Silencio Oficial. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T06:30:00-02:00",
+  "ultima_atualizacao": "2026-12-03T07:15:00-02:00",
   "versao": 1
 }

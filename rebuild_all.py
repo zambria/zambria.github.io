@@ -281,6 +281,15 @@ SERIES_CONFIG = {
         "other_series": "operacao-prato",
         "validator_slug": "mascaras-de-chumbo",
     },
+    "ubatuba-1957": {
+        "title": "O Fragmento de Ubatuba",
+        "category": "Ufologia (Brasil)",
+        "chapters": 1,
+        "folder": "ubatuba-1957",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "o-fragmento-de-ubatuba",
+    },
 }
 
 # Map filename slug to series key and validator_slug
@@ -319,6 +328,7 @@ ALL_SERIES_HANDLERS = [
     ("pedra-da-gavea", "capitulos-pedra-da-gavea", "pedra-da-gavea"),
     ("uap-itaborai-rj", "capitulos-uap-itaborai", "uap-itaborai"),
     ("mascaras-de-chumbo", "capitulos-mascaras-de-chumbo", "mascaras-de-chumbo"),
+    ("ubatuba-1957", "capitulos-o-fragmento-de-ubatuba", "o-fragmento-de-ubatuba"),
 ]
 
 def make_handler(validator_slug, list_id):
@@ -459,6 +469,7 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
             ("Ilha da Trindade", "ilha-da-trindade"),
             ("UAP Itaboraí", "uap-itaborai"),
             ("Máscaras de Chumbo", "mascaras-de-chumbo"),
+            ("O Fragmento de Ubatuba", "o-fragmento-de-ubatuba"),
         ]),
         ("O Arquiteto do Medo", "arquiteto-do-medo", [
             ("O Algoritmo da Memória", "o-algoritmo-da-memoria"),

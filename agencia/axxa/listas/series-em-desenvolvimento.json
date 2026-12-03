@@ -2589,5 +2589,16 @@
     "proximo_capitulo_previsto": null,
     "status": "ativa",
     "data_inicio": "2026-12-03"
+  },
+  "trans-en-provence-1981": {
+    "serie": "trans-en-provence-1981",
+    "categoria": "ufologia",
+    "total_capitulos_estimados": 3,
+    "capitulos_publicados": 0,
+    "capitulos_em_escrita": 0,
+    "ultimo_capitulo": null,
+    "proximo_capitulo_previsto": null,
+    "status": "ativa",
+    "data_inicio": "2026-12-03"
   }
 }
