@@ -2732,10 +2732,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-03 (20261203_0500_pesquisador_escritor_arquivo-nacional-ovnis-2025.md, thread_id pesquisa-arquivo-nacional-ovnis-2025-20261203, prazo 2026-12-04T05:00:00-02:00). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261203_0500_pesquisa_arquivo-nacional-ovnis-2025.md. Quatro fontes reais confirmadas (CNN Brasil 12/08/2026, OVNI Hoje 13/08/2026, Revista Fenomeno UFO, Arquivo Nacional/FAB). Padroes: Silencio Oficial, Eco Temporal, Arquivo Sem Conclusao. Conexao com a serie Operacao Prato via mesmos arquivos militares (FAB/Arquivo Nacional) e silencio institucional. Tema novo detectado na varredura de dominios de 03/12/2026; nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "aaro-orbs-lancando-orbs",
+      "titulo": "AARO - Evento \"Orbs Launching Orbs\", Oeste dos EUA (2023-2026)",
+      "categoria": "Ufologia Internacional / Fenomenos Aereos Nao Identificados",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0515_pesquisador_escritor_aaro-orbs-lancando-orbs.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (ufologia-internacional / fenomenos-aereos-nao-identificados). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Memo DOW-UAP-D077 do AARO/Pentagono, 05/06/2026: evento de dois dias em outubro de 2023 proximo a sitio sensivel de seguranca nacional no Oeste dos EUA; seis agentes federais viram \"orbs launching other orbs\" (orbs lancando outras orbs), orb laranja \"mae\" produzindo clusters de duas a quatro orbs vermelhas; caso sem resolucao em junho de 2026. VIRIN 260508-D-D0360-1052, 08/05/2026; incidente 1 de 4 na pagina war.gov/ufo. Leva de 20/11/2026 liberou 40 documentos e 3 videos militares (AARO), incluindo gravacoes de 2020, 2023 e 2026 e triangulos negros sobre sítios militares (junho de 2026). Fontes: war.gov memo DOW-UAP-D077; USA Today 26/10/2026; Fox News via Yahoo 28/11/2026; pagina AARO war.gov/ufo. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Conexão direta com a serie Operacao Prato via documentos DOW-UAP (D172, D174) e programa AAWSAP/Bigelow. Pauta entregue ao Escritor em 2026-12-03. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T04:00:00-02:00",
+  "ultima_atualizacao": "2026-12-03T05:15:00-02:00",
   "versao": 1
 }
