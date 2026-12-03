@@ -2056,9 +2056,15 @@
       "pontuacao": 94,
       "fontes_confirmadas": 5,
       "potencial_series": 3,
-      "status": "pendente",
+      "status": "aguardando_escritor",
       "adicionado_em": "2026-12-03",
-      "observacao": "Tema novo detectado em varredura de domínio (fenomenos-inexplicaveis / historico). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido, causas nunca comprovadas (ergotismo, histeria de massa, psicose coletiva), fontes reais verificaveis (Wikipedia PT, BBC News Brasil, John Waller, portal Nocturna), potencial de 3 capitulos, tom sombrio intrinseco (dançar até morrer, silencio dos arquivos sobre as vítimas). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Pauta a entregar em caixa-de-mensagens/saída/."
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_1700_pesquisador_escritor_peste-dancante-estrasburgo-1518.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_1700_pesquisa_peste-dancante-estrasburgo-1518.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado em varredura de domínio (fenomenos-inexplicaveis / historico). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido, causas nunca comprovadas (ergotismo, histeria de massa, psicose coletiva), fontes reais verificaveis (Wikipedia PT, BBC News Brasil, John Waller/The Lancet, National Geographic, Britannica, Anomaly Registry), potencial de 3 capitulos, tom sombrio intrinseco (dançar até morrer, silencio dos arquivos sobre as vítimas). Pauta entregue ao Escritor em 2026-12-03 (20261203_1700_pesquisador_escritor_peste-dancante-estrasburgo-1518.md, thread_id pesquisa-peste-dancante-estrasburgo-1518-20261203, prazo 2026-12-04T17:00:00-02:00). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_1700_pesquisa_peste-dancante-estrasburgo-1518.md. Conexao de Eco Temporal com a serie Operacao Prato via arquivo sem conclusao oficial e silencio institucional sobre o destino das vítimas. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
