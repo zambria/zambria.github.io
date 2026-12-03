@@ -1041,4 +1041,25 @@ CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump 
 CHECK 4: PASS — ângulo BR (Perdizes, São Paulo, DDD 11, ANATEL, Rua Guaicurus/Rua Turiassú) + nomes que aparecem em branco porque alguém leu é original para a série e para o site.
 CHECK 5: PASS — seiscentos milissegundos de atraso, múltiplas respirações devolvidas, número próprio tocando na central, leitor implicado como próximo nó na coda ressoam.
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hash 8f2c6a1e...; live confirmado via curl (index HTTP 200, 3× ZAMBRIA; capítulo HTTP 200, 94 cap-paragrafo).
-CHECK 7: PASS — aprofunda série o-homem-que-sonhava-numeros (3/5 → 4/5); deixa ganchos (cap 5/5: o número do leitor aparece na cadeia; 2933-4411 sem dono até alguém ler; o anel nunca termina); voz evoluiu para tecnológico-cósmico-espiral-BR.
+CHECK 7: PASS — aprofunda série o-homem-que-sonhava-numeros (3/5 → 4/5); deixa ganchos (cap 5/5: o número do leitor aparece na cadeia; 2933-4411 sem dono até alguém ler; o anel nunca termina); voz evoluiu para tecnológico-cósmico-espiral-BR."
+
+---
+
+## CICLO 58 — 2026-12-03 22:18 -02
+**Série:** o-homem-que-sonhava-numeros | **Capítulo:** 5/5 (FECHAMENTO DA SÉRIE) | **Subgênero:** Tecnológico-Cósmico / O Arquiteto do Medo (mito inventado)
+**Validator_slug:** o-homem-que-sonhava-numeros | **Chars:** 36528 (wc -m, total) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/o-homem-que-sonhava-numeros/capitulo-5.md com front matter 7 campos e 36528 chars; 7 cenas (I–VII) + coda em segunda pessoa; Daniel rastreia o sexto nó 5588 até Rua Turiassú 612, apartamento 14, encontra a dona do sexto nome; 2933-4411 ganha dono (alguém leu); 4455-6677 e 7788-9900 surgem em branco; Daniel deixa seu caderno na papelaria da Rua Fradique Couture com a frase "o próximo nome abaixo de você é você", tornando o leitor o oitavo nó; fecha atendendo o próprio número 11 3344-5566 às 03:17; 03:17 eco cross-series (colares-prato, hora-oficial, biblioteca-dos-nomes-apagados, a-ultima-estacao); fontes reais listadas (ANATEL plano de numeração DDD 11, Observatório Nacional césio-133 9.192.631.770 Hz, Telefônica/Oi numeração geográfica, Receita Federal CPF, topografia Perdizes SP, atraso de eco em linhas analógicas); rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo capitulo-5-o-homem-que-sonhava-numeros.html hash 71fe6db7...; commit 0ff181f pushado para origin main; live: index HTTP 200 (3× ZAMBRIA), capítulo 5 HTTP 200 (72 cap-paragrafo, título OK).
+**Novos Riscos:** série fechada 5/5, não há cap 6; repetição intencional de 03:17 e dos números novos entre cenas (marca corpo-archive, documentada); leitor como oitavo nó é fechamento da série — qualquer continuação exige nova série.
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real).
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** nova série de SUGESTÕES DE TEMA (UFOLOGIA/FENOMENOS-INEXPLICAVEIS) ou completar 1-caps pendentes (a-luz-que-chama-pelo-nome 0/1, o-cartorio-dos-vivos 0/1, noite-dos-discos-voadores 0/1, a-ultima-frequencia 0/1).
+
+## GAUNTLET — CICLO 58 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug o-homem-que-sonhava-numeros exato; front matter 7 campos; cap 5 de 5 (total_capitulos: 5 confere com chapters: 5); 36528 chars ≥ 30.000; pasta existe; capitulo-5.md salvo; 6 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca: V (acúmulo de números novos), mitigada pela progressão sensorial (vibração/pulso/carótida/cóclea); ritmo mantido; atmosfera tecnológico-cósmica-espiral.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; horror = protocolo de numeração que inclui o observador; número que discada de volta; leitor como oitavo nó.
+CHECK 4: PASS — ângulo BR (Vila Madalena, Perdizes, Rua Fradique Couture, DDD 11, ANATEL) + leitor como nó da cadeia é original para a série e para o site.
+CHECK 5: PASS — leitor como oitavo nome, cadeia que não fecha, 03:17, próprio número tocando no próprio celular ressoam; leitor implicado como próximo transmissor.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (71fe6db7...); live confirmado via curl (index HTTP 200, 3× ZAMBRIA; capítulo 5 HTTP 200, 72 cap-paragrafo).
+CHECK 7: PASS — fecha série o-homem-que-sonhava-numeros (5/5): Daniel → leitor (oitavo nó); deixa ganchos (espiral não para: 4455-6677, 7788-9900 ativos; papelaria da Rua Fradique Couture como ponto de troca; voz evoluiu para tecnológico-cósmico-leitor-BR).
