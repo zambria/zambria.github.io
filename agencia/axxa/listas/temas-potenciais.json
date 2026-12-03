@@ -1706,6 +1706,27 @@
       "pauta_entregue": "20261202_2015_pesquisador_escritor_vampiro-highgate.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / SOBRENATURAL / 20261202_2015_pesquisa_vampiro-highgate.md",
       "observacao": "Tema novo detectado na varredura de dominios de 02/12/2026 (sobrenatural-documentado). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao estimada 95/100: misterio nao resolvido, fontes reais verificaveis, potencial de 5 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-02. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusão, Eco Temporal (conexao com Operacao Prato). Nao repetir pesquisa."
+    },
+    {
+      "slug": "cartas-de-circleville",
+      "titulo": "Cartas de Circleville - Correspondencia Anonima e Morte Sem Resolucao",
+      "categoria": "Fenomenos Inexplicaveis / Crime Nao Resolvido",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Mental Floss - Unknown Sender: The Mystery of the Circleville Letters",
+        "Unsolved.com - Poison Pen Murder (Circleville letter writer)",
+        "Cold Case Index - Circleville Letters 1976",
+        "Citizen Banned - OSA Case File 089: The Circleville Letters",
+        "Morbid Index - The Circleville Letters Explained",
+        "CBS 48 Hours - revisao de 2021 com Mary Ellen O'Toole e Beverley East"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-02",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_2245_pesquisador_escritor_cartas-de-circleville.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_2245_pesquisa_cartas-de-circleville.md",
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / crime-nao-resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pauta entregue ao Escritor em 2026-12-02. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1720,6 +1741,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-02T12:00:00-02:00",
+  "ultima_atualizacao": "2026-12-02T22:45:00-02:00",
   "versao": 1
 }

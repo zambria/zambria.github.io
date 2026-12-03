@@ -2489,10 +2489,40 @@
       "capitulos_planejados": 4,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios de 02/12/2026 (conspiracao historica / crime nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json nem em review/ficcoes/. Pontuacao 100/100: misterio nao resolvido (identidade nunca estabelecida, caso nunca oficialmente encerrado), fontes reais verificaveis (Arquivos Nacionais do Reino Unido MEPO 3/141 e MEPO 3/142, perfil do FBI/NCAVC de 06/07/1988 por SSA John E. Douglas, Britannica/History.com com datas dos cinco assassinatos), potencial de 4 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-02 (20261202_2030_pesquisador_escritor_estripador-de-whitechapel.md, thread_id pesquisa-estripador-de-whitechapel-20261202). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261202_2030_pesquisa_estripador-de-whitechapel.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal. Conexao com a serie Operacao Prato via arquivo institucional sem conclusao oficial e silencio institucional. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "gareth-williams-espiao-na-bolsa",
+      "titulo": "Gareth Williams - O Espiao na Bolsa (MI6/GCHQ, 2010)",
+      "categoria": "Conspiracos Historicos / Servico de Inteligencia",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_2230_pesquisador_escritor_gareth-williams-espiao-na-bolsa.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios de 02/12/2026; nao consta em temas-ja-pesquisados.json nem em temas-potenciais.json. Tres fontes reais verificadas (Wikipedia, BBC News 28/10/2010, Channel 4 News 02/05/2012). Padroes: Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida. Matematico do GCHQ em segundacao ao MI6 encontrado morto em 23/08/2010 dentro de saco fechado com cadeado na banheira do flat em Pimlico, Londres; morte estimada c. 16/08/2010. Coroner apontou provavelmente homicidio ilegal sem provas suficientes; Policia Metropolitana encerrou como acidente em 11/2013; revisao de 2024 sem novas conclusoes. Trabalho para o MI6 coberto por certificado de imunidade de interesse publico (William Hague); nove pendrives esquecidos 21 meses; laptop sumido. Conexao Eco Temporal com a serie Operacao Prato (arquivos institucionais sem conclusao oficial, silencio de agencias, testemunha central que nao pode falar). Pauta entregue ao Escritor em 2026-12-02. Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261202_2230_pesquisa_gareth-williams-espiao-na-bolsa.md. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "cartas-de-circleville",
+      "titulo": "Cartas de Circleville - Correspondencia Anonima e Morte Sem Resolucao",
+      "categoria": "Fenomenos Inexplicaveis / Crime Nao Resolvido",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-02",
+      "pauta_entregue": "20261202_2245_pesquisador_escritor_cartas-de-circleville.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / crime-nao-resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (autor das cartas nunca identificado; caso oficialmente fechado sem conclusao sobre as cartas), fontes reais verificaveis (Mental Floss, Unsolved.com, Cold Case Index, Citizen Banned, Morbid Index, CBS 48 Hours 2021), potencial de 3 capitulos, tom sombrio intrinseco (cartas anonimas com intimidade de vizinho, armadilha de fogo, morte classificada como acidente, escritor na cadeia e as cartas continuando). Pauta entregue ao Escritor em 2026-12-02 (20261202_2245_pesquisador_escritor_cartas-de-circleville.md). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261202_2245_pesquisa_cartas-de-circleville.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Testemunha Desaparecida, Eco Temporal (conexao com Operacao Prato via arquivo policial sem conclusao oficial e silencio institucional sobre o verdadeiro autor). Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T18:30:00-02:00",
+  "ultima_atualizacao": "2026-12-02T22:45:00-02:00",
   "versao": 1
 }
