@@ -542,4 +542,24 @@ CHECK 3: PASS — zero trope jogado direto; nenhuma entidade física, nenhum OVN
 CHECK 4: PASS — ângulo BR (tenente da FAB em ligação com Blue Book, Dayton; cruzamento com Operação Prato/Colares) + arquivo que assina o leitor é original para a série e para o site.
 CHECK 5: PASS — coda em segunda pessoa ("O PRÓXIMO ARQUIVISTA É VOCÊ", nome do leitor escrito na parede) ressoa; leitor implicado como próximo arquivista; imagem da linha preta na margem permanece.
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado em status-site.json; live confirmado via curl (index 3× ZAMBRIA; capítulo 70 cap-paragrafo, título OK, handler serie-projeto-blue-book-eua).
-CHECK 7: PASS — nova série 1/1 fechada; deixa ganchos (o próximo arquivista é o leitor, o nome que o leitor não sabe que tem, eco com arquivo-inga e biblioteca-dos-nomes-apagados via inscrição que regrava); voz evoluiu para ufológico-documental-arquivístico-leitor-BR.
+CHECK 7: PASS — nova série 1/1 fechada; deixa ganchos (o próximo arquivista é o leitor, o nome que o leitor não sabe que tem, eco com arquivo-inga e biblioteca-dos-nomes-apagados via inscrição que regrava); voz evoluiu para ufológico-documental-arquivístico-leitor-BR."
+
+
+## CICLO 27 — 2026-12-03 12:09 -02
+**Série:** continentes-perdidos | **Capítulo:** 1/3 | **Subgênero:** Arqueológico-Proibido / Quiet / Arquivístico
+**Validator_slug:** continentes-perdidos | **Chars:** 32019 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/continentes-perdidos/capitulo-1.md (front matter 7 campos, 32019 chars, 8 cenas I–VIII + coda em segunda pessoa; título fixo do SERIES_CONFIG respeitado: "Atlântida — O Continente que Platão Disse Ter Existido"; patch em rebuild_all.py build_all() para preservar posts órfãos publicados sem .md fonte — documentado neste MEMORY; série já cadastrada em SERIES_CONFIG + ALL_SERIES_HANDLERS + sidebar, sem outra alteração em rebuild_all.py); Elena Vasconcelos como elo recorrente (arquivo-inga, pedra-da-gavea, civilizacao-amazonica-pre-colombiana); série aberta 1/3; commits 32b77e9 + 63c1e9b pushados para origin main
+**Novos Riscos:** caps 2-3 de continentes-perdidos ainda sem .md real (conteúdo via fuzzy match do build — serão sobrescritos quando os .md reais forem escritos); patch de preservação de órfãos entra em efeito nesses ciclos futuros
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0); verificacoes.posts=\"ERRO\" é inconsistência interna documentada (ciclos 4-26), não erro real
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** continentes-perdidos cap 2/3 (Lemúria — título fixo) ou nova série de SUGESTÕES DE TEMA/UFOLOGIA
+
+## GAUNTLET — CICLO 27 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug continentes-perdidos exato; front matter 7 campos; cap 1 de 3; 32019 chars ≥ 30.000; pasta existe; capitulo-1.md salvo; título fixo do config respeitado; 5 fontes reais listadas (Platão Timeu/Crítias c. 360 a.C., Donnelly 1882, Schaan & Ranzi geoglifos do Acre IPHAN/UFPA, UNESCO Convenção Subaquática 2001, Plutarco Vida de Solon).
+CHECK 2: PASS — cena III (destruição) mais expositiva, mitigada pela sensorial (lama, gosto da água da torneira); cena VIII (pilha movida sozinha) adiciona inquietação física; ritmo de acúmulo mantido.
+CHECK 3: PASS — zero trope jogado direto; nenhuma entidade física, nenhum monstro, nenhum OVNI; trope do "arquivo amaldiçoado" subvertido (o arquivo é laudo que registra o presente, não maldição sobrenatural).
+CHECK 4: PASS — ângulo BR (IPHAN, Cosme Velho, Rio de Janeiro, geoglifos do Acre 11° 15' S, 68° 30' W) + continente "recolhido" em vez de afundado é original para a série e para o site; Elena Vasconcelos como elo recorrente é original para o site.
+CHECK 5: PASS — "O PRÓXIMO NOME ABAIXO DE ELENA VASCONCELOS É O LEITOR" + coda em segunda pessoa ressoam; leitor implicado como próximo nome do arquivo; imagem das folhas na mesa no escuro permanece.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado em status-site.json; live confirmado via curl (index 3× ZAMBRIA; capítulo HTTP 200, 70 cap-paragrafo, título OK, handlers de série presentes).
+CHECK 7: PASS — abre série continentes-perdidos (1/3); deixa ganchos (cap 2: Lemúria, cap 3: conexões Atlântida/Lemúria, o próximo nome abaixo do leitor, eco com arquivo-inga/pedra-da-gavea/civilizacao-amazonica-pre-colombiana via Elena Vasconcelos); voz evoluiu para arqueológico-proibido-arquivístico-BR.
