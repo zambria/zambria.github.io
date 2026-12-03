@@ -166,6 +166,12 @@
         <li><a href="capitulo-1-o-fragmento-de-ubatuba.html">Capítulo 1</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-caso-pedro-de-toledo" role="button" tabindex="0" aria-expanded="false">Série Caso Pedro de Toledo</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-caso-pedro-de-toledo" style="display: none">
+        <li><a href="capitulo-1-caso-pedro-de-toledo.html">Capítulo 1</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 <!-- Categoria: O Arquiteto do Medo -->
@@ -855,6 +861,17 @@ Causa: acidente vascular cerebral</div>
     function fecharSerieofragmentodeubatuba() { const ultimo = serieItensofragmentodeubatuba.length - 1; serieItensofragmentodeubatuba.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaofragmentodeubatuba.style.display = 'none'; serieListaofragmentodeubatuba.style.visibility = 'hidden'; serieItensofragmentodeubatuba.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnofragmentodeubatuba.setAttribute('aria-expanded', 'false'); }
     serieBtnofragmentodeubatuba.addEventListener('click', () => { const aberto = serieListaofragmentodeubatuba.style.display === 'block'; if (aberto) { fecharSerieofragmentodeubatuba(); } else { abrirSerieofragmentodeubatuba(); } });
     serieBtnofragmentodeubatuba.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnofragmentodeubatuba.click(); } });
+  }
+
+  /* Handler da série caso-pedro-de-toledo */
+  const serieBtncasopedrodetoledo = document.getElementById('serie-caso-pedro-de-toledo');
+  const serieListacasopedrodetoledo = document.getElementById('capitulos-caso-pedro-de-toledo');
+  if (serieBtncasopedrodetoledo && serieListacasopedrodetoledo) {
+    const serieItenscasopedrodetoledo = Array.from(serieListacasopedrodetoledo.querySelectorAll('li'));
+    function abrirSeriecasopedrodetoledo() { serieListacasopedrodetoledo.style.display = 'block'; serieListacasopedrodetoledo.style.visibility = 'visible'; void serieListacasopedrodetoledo.offsetHeight; serieItenscasopedrodetoledo.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncasopedrodetoledo.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecasopedrodetoledo() { const ultimo = serieItenscasopedrodetoledo.length - 1; serieItenscasopedrodetoledo.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacasopedrodetoledo.style.display = 'none'; serieListacasopedrodetoledo.style.visibility = 'hidden'; serieItenscasopedrodetoledo.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncasopedrodetoledo.setAttribute('aria-expanded', 'false'); }
+    serieBtncasopedrodetoledo.addEventListener('click', () => { const aberto = serieListacasopedrodetoledo.style.display === 'block'; if (aberto) { fecharSeriecasopedrodetoledo(); } else { abrirSeriecasopedrodetoledo(); } });
+    serieBtncasopedrodetoledo.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncasopedrodetoledo.click(); } });
   }
 
   /* Botão Voltar */

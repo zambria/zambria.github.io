@@ -290,6 +290,15 @@ SERIES_CONFIG = {
         "other_series": "operacao-prato",
         "validator_slug": "o-fragmento-de-ubatuba",
     },
+    "caso-pedro-de-toledo": {
+        "title": "Caso Pedro de Toledo",
+        "category": "Ufologia (Brasil)",
+        "chapters": 1,
+        "folder": "caso-pedro-de-toledo",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "caso-pedro-de-toledo",
+    },
 }
 
 # Map filename slug to series key and validator_slug
@@ -329,6 +338,7 @@ ALL_SERIES_HANDLERS = [
     ("uap-itaborai-rj", "capitulos-uap-itaborai", "uap-itaborai"),
     ("mascaras-de-chumbo", "capitulos-mascaras-de-chumbo", "mascaras-de-chumbo"),
     ("ubatuba-1957", "capitulos-o-fragmento-de-ubatuba", "o-fragmento-de-ubatuba"),
+    ("caso-pedro-de-toledo", "capitulos-caso-pedro-de-toledo", "caso-pedro-de-toledo"),
 ]
 
 def make_handler(validator_slug, list_id):
@@ -470,6 +480,7 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
             ("UAP Itaboraí", "uap-itaborai"),
             ("Máscaras de Chumbo", "mascaras-de-chumbo"),
             ("O Fragmento de Ubatuba", "o-fragmento-de-ubatuba"),
+            ("Caso Pedro de Toledo", "caso-pedro-de-toledo"),
         ]),
         ("O Arquiteto do Medo", "arquiteto-do-medo", [
             ("O Algoritmo da Memória", "o-algoritmo-da-memoria"),

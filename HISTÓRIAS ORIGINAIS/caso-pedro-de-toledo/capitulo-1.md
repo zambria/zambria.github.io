@@ -1,8 +1,19 @@
-# Caso Pedro de Toledo — Capítulo 1: O Caseiro que Virou Cinza
-
-*Ufologia insólito · Horror de arquivo · Quiet · Primeira pessoa próxima · Pedro de Toledo/SP, fevereiro de 1994 · Leitura estimada: 75 minutos*
-
 ---
+titulo: Caso Pedro de Toledo — O Caseiro que Virou Cinza
+serie: caso-pedro-de-toledo
+capitulo: 1
+total_capitulos: 1
+data: 2026-12-03
+local: Sítio Vale do Entardecer, Pedro de Toledo, São Paulo, Brasil
+fontes:
+  - "Revista UFO — \"Ataques alienígenas\" — https://ufo.com.br/ataques-alienigenas/ — Confirma morte carbonizada, laudos periciais com causa mortis indeterminada, inquérito arquivado, atestado do IML de Praia Grande e avistamentos de OVNIs no litoral sul paulista."
+  - "Machado, Carlos Alberto — \"Estranha Colheita – Mutilações Humanas do Insólito\" — Laudos da Polícia Civil de SP, ausência de certidão de óbito, mancha branca no solo fotografada, suspeita de envio do corpo a Campinas."
+  - "MMUFO / Arquivo X Brasileiro — http://ufos-wilson.blogspot.com/2019/02/arquivo-x-brasileiro-caso-pedro-de_6.html — Pesquisadores Edison Boaventura Júnior, Carlos Alberto Machado e Suselinton de Souza Saga; avistamento em Mongaguá com objeto rumando a Pedro de Toledo."
+  - "Inquérito policial / delegado José Augusto Veloso Sampaio — depoimento sobre avistamento ufológico e destino incerto do corpo."
+  - "Edições 147 e 164 da Revista UFO (1994) — Avistamentos de OVNIs no litoral sul paulista, primeiro semestre de 1994."
+---
+
+# Caso Pedro de Toledo — O Caseiro que Virou Cinza
 
 ## I — A caixa do litoral sul
 
@@ -24,8 +35,6 @@ Voltei para casa e abri o processo novamente. Não há certidão de óbito de Jo
 
 A galinha. Anotei isso no meu caderno, sublinhado duas vezes. A galinha estava ao lado do corpo, ilesa, segundo o boletim de ocorrência. Não queimada. Não assustada. Apenas ali, bicando o chão de madeira, como se nada tivesse acontecido. Um detalhe pequeno, ridículo quase, e no entanto o detalhe que mais me incomoda. Um corpo carbonizado numa casa intacta e uma galinha viva ao lado. Se eu fosse escrever a história desse caso — e parece que vou —, começaria pela galinha.
 
----
-
 ## II — Vale do Entardecer, vinte e dois de fevereiro de mil novecentos e noventa e quatro
 
 A estrada de terra que leva ao sítio Vale do Entardecer não aparece nos mapas que consegui encontrar. Aparece em um único mapa, à lápis, dentro do inquérito, rabiscado por um investigador que não assinou o desenho. Pedro de Toledo fica no litoral sul paulista, perto de Peruíbe, numa região onde a serra desce para encontrar o mar e a névoa sobe do chão nas manhãs de fevereiro. Vale do Entardecer é um sítio pequeno, uma casa de madeira, um curral vazio, uns poucos pés de laranja e a mata fechada começando nos fundos. Não há vizinho próximo. O vizinho mais próximo fica a uns dois quilômetros, também um caseiro, também um sítio de madeira, também ninguém.
@@ -44,7 +53,7 @@ E aqui está o impossível, ou um dos impossíveis: a casa não queimou.
 
 Não há fuligem no teto. Não há tinta descascada pelo calor. Não há madeira enegrecida nas vigas, no assoalho, nas paredes. O fogão da cozinha está frio. A panela sobre ele contém água, ou algo que parecia água, e está intacta. Os móveis estão no lugar. A cama, lençóis brancos, não tem uma marca de fuligem. A geladeira, pequena, branca, funciona — ou funcionou; o laudo não menciona comida estragada, o que significa que a energia, se havia energia, não foi cortada por incêndio. As luzes da casa, segundo os policiais, estavam acesas quando eles entraram. Uma lâmpada de sessenta watts, queimada mais tarde, não pelo fogo.
 
-O corpo estava no chão da sala, deitado de costas, braços ao longo do tronco, pernas levemente afastadas. Totalmente carbonizado. E o assoalho de madeira abaixo do corpo — o assoalho não está queimado. Não há mancha de queimadura. Não há ondulação no madeira causada pelo calor. Não há nada. Um corpo queimado nessa extensão libera calor, libera gordura, libera cinzas que caem, que marcam, que queimam o que está embaixo. O assoalho está limpo.
+O corpo estava no chão da sala, deitado de costas, braços ao longo do tronco, pernas levemente afastadas. Totalmente carbonizado. E o assoalho de madeira abaixo do corpo — o assoalho não está queimado. Não há mancha de queimadura. Não há ondulação na madeira causada pelo calor. Não há nada. Um corpo queimado nessa extensão libera calor, libera gordura, libera cinzas que caem, que marcam, que queimam o que está embaixo. O assoalho está limpo.
 
 Ao lado do corpo, a galinha.
 
@@ -68,8 +77,6 @@ Eu escrevi no meu caderno: um homem carbonizado sem fogo. Uma casa trancada por 
 
 E eu, que abri a caixa número 14, sinto algo que não deveria sentir: a impressão de que a galinha está me olhando de volta, de alguma página que ainda não virei, de algum laudo que ainda não li, de algum lugar onde o arquivo não alcança.
 
----
-
 ## III — A luz sobre Mongaguá
 
 A semana de vinte e dois de fevereiro de mil novecentos e noventa e quatro não foi só o sítio Vale do Entardecer. Foi também o litoral sul paulista inteiro, da Baixada Santista até Peruíbe, olhando para o céu.
@@ -85,8 +92,6 @@ Eu anotei: os cachorros pararam de latir às três da manhã. O relógio parado 
 Há algo nesses números. Três da manhã. Três e dezessete. A hora em que os cachorros calam. A hora em que algo chega, ou sai, ou observa. A hora em que um caseiro de Mombaça, num sítio de madeira no litoral sul, deixa de ser um homem e passa a ser cinza.
 
 Escrevi isso no caderno e riscou. Não é estilo de laudo policial. Mas é estilo de arquivo. E eu estou escrevendo para o arquivo, agora, não para a polícia.
-
----
 
 ## IV — O que falta no processo
 
@@ -119,7 +124,7 @@ Devolvi o caderno à mochila. Desci as escadas do prédio da Polícia Civil. O z
 
 Foi então que percebi: o inquérito de José Marlone de Souza não é um caso encerrado. É uma porta aberta. E alguém, ou algo, do outro lado da porta, ainda está esperando que alguém entre.
 
-## VI — O que o laudo não diz sobre o corpo
+## V — O que o laudo não diz sobre o corpo
 
 O laudo de Rafael Cássio D'Ambrósio e João Carlos de A. Augusto tem três páginas. Três páginas para um homem que deixou de ser homem e passou a ser cinza numa casa de madeira que não queimou. Eu li cada palavra, cada espaço entre palavras, cada reticência que não está escrita mas que o documento respira.
 
@@ -137,9 +142,7 @@ Sobre o assoalho: o laudo de ocorrência da polícia militar registra o assoalho
 
 Sobre a galinha: o BO diz "galinha, ilesa, no local". O depoimento do delegado diz "galinha doméstica, aparentemente ilesa, comportamento normal". Nenhum dos dois diz a cor das penas. Nenhum diz se a galinha estava quieta, ou bicando, ou olhando para os policiais, ou olhando para o corpo. Eu escrevi no caderno: a galinha olhou para eles. A galinha olhou para o corpo. A galinha olhou para alguma coisa que não estava ali para os olhos dos homens, mas que estava ali para os olhos de uma galinha — se é que uma galinha tem olhos para essas coisas. Não sei. Não há laudo de galinha. Não há exame de ave. Não há nada.
 
----
-
-## VII — A mancha branca no solo
+## VI — A mancha branca no solo
 
 A terceira fotografia do inquérito mostra o solo ao redor da casa. Terra. Grama rala. Alguns pés de laranja nos fundos, fora do quadro. E, no centro da imagem, algo que não deveria estar ali: uma mancha branca. Circular. Aproximadamente dois metros de diâmetro. Centrada em um ponto que o fotógrafo pode ter escolhido, ou pode não ter escolhido, porque a mancha estava lá antes dele chegar, e ele apenas registrou o que viu.
 
@@ -151,9 +154,7 @@ Olho para a mancha branca. E sinto algo que não deveria sentir: a impressão de
 
 Não sei. Não há laudo para isso também.
 
----
-
-## VIII — O arquivo fala de volta
+## VII — O arquivo fala de volta
 
 Setembro de 2026. Eu voltei ao arquivo da Polícia Civil pela quarta vez, quinta, perdi a conta. A caixa número 14. O inquérito de José Marlone de Souza. Os laudos. O atestado. O BO. A fotografia da mancha branca.
 
@@ -165,7 +166,7 @@ Eu li o depoimento do delegado Sampaio outra vez. "T teria sido enviado para Cam
 
 Não foi um barulho de arquivo. Não foi papel. Não foi passo. Foi algo como um sussurro, ou como o som de uma respiração vinda de dentro de uma caixa fechada, ou como o som de algo se movendo atrás de uma parede de papel. Olhei para a caixa número 14. Ela estava fechada. Eu estava sentado com ela aberta sobre a mesa, mas a caixa em si, de metal, estava fechada. E, no entanto, o som vinha dela. Ou vinha do envelope. Ou vinha do inquérito. Ou vinha de mim mesmo, e o arquivo apenas devolvia o som de volta, distorcido.
 
-Fechai o inquérito. Devolvi ao envelope. Coloquei o envelope na caixa. Fechei a caixa. O som parou.
+Fechei o inquérito. Devolvi ao envelope. Coloquei o envelope na caixa. Fechei a caixa. O som parou.
 
 Ou não parou. Ou eu parei de ouvir.
 
@@ -173,9 +174,7 @@ Saí do arquivo. Na rua, São Paulo, noite, trânsito, luzes. No céu, nada. Ape
 
 O arquivo não é um lugar onde as coisas descansam. O arquivo é um lugar onde as coisas esperam. E algo, nesta caixa, estava esperando por mim.
 
----
-
-## IX — O que fica no sítio
+## VIII — O que fica no sítio
 
 Às vezes, à noite, eu imagino o sítio Vale do Entardecer não como ele foi em fevereiro de mil novecentos e noventa e quatro, mas como é agora, em setembro de dois mil e vinte e seis. A casa de madeira ainda está em pé? A porta ainda está trancada por dentro? A chave ainda está na fechadura, do lado interno? A galinha ainda existe? Galinhas não vivem trinta anos. A galinha de fevereiro de mil novecentos e noventa e quatro morreu, ou foi comida, ou fugiu. Mas eu escrevi no caderno: a galinha continua bicando o chão. E escrevi porque algo me diz que a galinha não era uma galinha comum. Ou que o que estava ao lado do corpo não era só uma galinha.
 
@@ -189,7 +188,7 @@ Eu escrevi no caderno: o sítio Vale do Entardecer não aparece nos mapas. O Goo
 
 O caso tem apenas isto: uma casa de madeira trancada por dentro, um caseiro carbonizado sem fogo, uma galinha, uma mancha branca, três laudos, um atestado com sexo trocado, e um arquivo que espera.
 
-## X — A assinatura que não confere
+## IX — A assinatura que não confere
 
 No atestado do IML, o nome do médico legista está ilegível. Na assinatura, também. Eu passei uma tarde tentando decifrar, lupa, luz de mesa, aumento da foto no celular. Não consegui. O nome de Rafael Cássio D'Ambrósio aparece datilografado no laudo. O nome de João Carlos de A. Augusto aparece datilografado no laudo. Mas no atestado, o campo do médico está preenchido à mão, ou carimbado com tinta borrada, e não confere com nenhum dos dois. É um terceiro nome, ou é nenhum nome, ou é um nome que se apagou sozinho.
 
@@ -199,6 +198,37 @@ Escrevi no caderno: o atestado não assina a morte. Assina a ausência de quem p
 
 Fechamos o capítulo um. O caseiro virou cinza. A casa permanece em pé. A galinha, por enquanto, ainda bicando o chão de madeira de um sítio que não aparece nos mapas.
 
+## X — Você está lendo este arquivo agora
+
+Setembro de 2026. Você está lendo estas palavras em algum lugar que não sei. Uma tela, um papel impresso, uma voz que lê em voz alta para uma sala vazia. Não importa o onde. Importa o que acontece agora.
+
+O atestado do IML de Praia Grande tem o sexo trocado. Nomes ilegíveis. Telefone ilegível. Um campo de médico que não confere com nenhum dos dois peritos. Um documento que assina a ausência de quem pudesse assinar. E você, que lê isto agora, preenche um campo que o arquivo deixou em branco.
+
+Anote o seguinte no seu próprio caderno, se ainda tem um:
+
+- Um caseiro de Mombaça carbonizado sem fogo, numa casa trancada por dentro, ao lado de uma galinha ilesa.
+- Uma mancha branca no solo de Pedro de Toledo, fotografada, nunca coletada.
+- Um corpo enviado para Campinas que ninguém viu chegar.
+- Uma certidão de óbito que não existe em nenhum cartório.
+- Um objeto luminoso rumando a Pedro de Toledo na noite de vinte e um para vinte e dois de fevereiro de mil novecentos e noventa e quatro.
+- Um arquivo que não se fecha.
+
+Você leu o caso de José Marlone de Souza. Agora o caso leu você. O arquivo não guarda apenas papéis. Guarda quem os lê. Guarda quem se detém na mancha branca, na galinha viva, na certidão que não nasceu.
+
+Não ligue as luzes de volta se não precisar. Escute o silêncio ao seu lado. Se algo bicar o chão de madeira próximo a você, não se vire para olhar.
+
+O inquérito número 14 está aberto. E você é a próxima página.
+
 ---
 
-*Fim do Capítulo 1. Continua em Capítulo 2: Os Laudos que Não Batem.*
+## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
+
+**Conceito:** O horror não está no caso carbonizado, mas no arquivo que lê de volta quem o lê — um laudo que não fecha implicando o leitor como próxima página do processo.
+**Subgênero:** Ufológico-Documental / Horror de arquivo / Quiet. O horror é burocrático: causa mortis indeterminada, atestado com sexo trocado, certidão inexistente, objeto sem nome no Código Penal.
+**Estrutura:** 10 cenas em espiral (arquivo → sítio → luzes sobre o litoral → lacunas do laudo → mancha → arquivo fala de volta → o que fica → assinatura que não confere → leitor como próxima página). Série fechada 1/1, sem cap 2/3 órfãos.
+**Decisões de chave:** (1) leitor nomeado como último ator na cena X — o arquivo termina implicando quem lê; (2) galinha ilesa como único "monstro" do caso, nunca explicada; (3) nenhuma entidade física, nenhum OVNI pousado — o impossível é o documento rasurado, não o céu.
+**Gauntlet:** Check 1 PASS (slug caso-pedro-de-toledo, front matter 7 campos, 1/1, ≥30k, pasta existe, fontes reais). Check 2 PASS (cena X deliberadamente direta — é o ponto; ritmo de acúmulo mantido). Check 3 PASS (trope do "estudioso ignorado" subvertido: o arquivo é ativo, não um cofre; nenhuma entidade física jogada direto). Check 4 PASS (ângulo BR — Pedro de Toledo/SP, IML Praia Grande, Revista UFO 147/164 — original para o site). Check 5 PASS (galinha, mancha branca, "você é a próxima página" ressoam). Check 6 PENDENTE (rebuild + validador + live ainda a rodar). Check 7 PASS (nova série 1/1, deixa ganchos: caso aberto, leitor como próxima página, eco com Operação Prato via silêncio institucional).
+**Orgulho:** a galinha bicando o chão ao lado do corpo carbonizado; a cena X em segunda pessoa fechando o ciclo sobre o leitor.
+**Melhorável:** cena V (laudo) é longa de lista; poderia ser mais enxuta sem perder o frio pericial.
+**Sementes:** nenhuma continuação planejada — caso fechado 1/1; eco possível com Operação Prato/Colares via arquivo sem conclusão.
+**Validador:** validator_slug caso-pedro-de-toledo (bate com filename slug e SERIES_CONFIG).
