@@ -2081,6 +2081,26 @@
       "pauta_entregue": "20261203_1745_pesquisador_escritor_lago-toplitz-nazi.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / CONPIRACOES / 20261203_1745_pesquisa_lago-toplitz-nazi.md",
       "observacao": "Tema novo detectado na varredura de dominios de 03/12/2026. Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (ouro e arquivos secretos do RSHA nunca recuperados; fundo do lago nunca mapeado por proibicao oficial austriaca desde 1963), fontes reais verificaveis (Historic Mysteries, Atlas des Tresors, Operacao Bernhard, Wikipédia PT Bernhard Kruger, DAWN 2003 Hans Fricke), potencial de 3 capitulos, tom sombrio intrinseco. Padroes: Silencio Oficial, Local Proibido, Eco Temporal (conexao com Operacao Prato). Pauta entregue ao Escritor em 2026-12-03. Nao repetir pesquisa."
+    },
+    {
+      "slug": "operacao-gladio",
+      "titulo": "Operacao Gladio - Rede Stay-Behind da NATO e o Estado Secreto",
+      "categoria": "Conspiracoes Historicas",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Wikipedia PT - Operacao Gladio",
+        "Wikipedia EN - Vincenzo Vinciguerra",
+        "it.wikipedia - Organizacao Gladio",
+        "EUR-Lex CELEX 51990IP2021 - Resolucao Parlamento Europeu",
+        "Daniele Ganser - NATO's Secret Armies (2005)"
+      ],
+      "capitulos_estimados": 4,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-03",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_1930_pesquisador_escritor_operacao-gladio.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / CONPIRACOES / 20261203_1930_pesquisa_operacao-gladio.md",
+      "observacao": "Tema novo detectado na varredura de dominios (conspiracos-historicas / operacoes-militares-secretas). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json nem em review/ficcoes/. Rede stay-behind da OTAN/CIA/MI6 criada no inicio da Guerra Fria para resistencia secreta na Italia contra eventual invasao sovietica; revelada oficialmente em 24/10/1990 pelo premier Giulio Andreotti. Vinculada ao massacre de Peteano (31/05/1972) e depoimento de Vincenzo Vinciguerra (1984) ao juiz Felice Casson. Resolucao do Parlamento Europeu (Dez/1990) condenou as redes clandestinas. Padroes: Silencio Oficial, Testemunha Desaparecida, Eco Temporal, Local Proibido. Fontes reais: pt.wikipedia Operacao Gladio; en.wikipedia Vincenzo Vinciguerra; it.wikipedia Organizacao Gladio; EUR-Lex CELEX 51990IP2021; Daniele Ganser (2005). Pauta entregue ao Escritor em 2026-12-03. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
