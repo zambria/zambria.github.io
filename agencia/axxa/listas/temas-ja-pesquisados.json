@@ -3077,10 +3077,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios de 2026-12-03 (conspiracos). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido (desaparecidos, arquivo incompleto), fontes reais verificaveis (Departamento de Estado/EUA FRUS telegrama 24/03/1977; CNV/Memorias Reveladas documentos 1-5, reuniao Santiago outubro 1975; Arquivos do Terror descobertos 22/12/1992 por Martin Almada e juiz Jose Agustin Fernandez; National Security Archive documentos CIA/FBI e esquadrao Teseo; julgamento Plan Condor 2016), potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-03 (20261203_1400_pesquisador_escritor_operacao-condor.md, thread_id pesquisa-operacao-condor-20261203). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261203_1400_pesquisa_operacao-condor.md. Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Arquivo Sem Conclusao, Eco Temporal. Conexao com a serie Operacao Prato via arquivo institucional sem conclusao oficial e silencio sobre os desaparecidos. Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "boate-kiss-santa-maria",
+      "titulo": "Incendio na Boate Kiss - Santa Maria, RS (2013)",
+      "categoria": "Conspiracos Historicas / Tragedia Documentada",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_1515_pesquisador_escritor_boate-kiss-santa-maria.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios de 03/12/2026 (conspiracos-historicas / tragedia documentada). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Incendio em 27/01/2013 as 2h30 (UTC-2) na Boate Kiss, Rua dos Andradas 1925, Centro, Santa Maria-RS: artefato pirotecnico da banda Gurizada Fandangueira acendeu espuma acustica inflamavel no forro; 242 mortos (235 na noite + 7 apos) e 636 feridos, maioria por asfixia por cianeto e monoxido de carbono. Inquerito Policial 94/2013/150501 (1a DP Santa Maria, delegado Marcelo Arigony); Laudo IGP 12268/2013 (foco no palco, corpo ignescente sobre material combustivel); laudos de extintores 29979/2013; alvara vencido desde 08/2012 e segunda via falsa emitida por bombeiros (fraude processual); MP denunciou 8 pessoas em 02/04/2013 (4 por homicidio doloso qualificado + 623 tentadas; 2 bombeiros fraude processual; 2 falso testemunho). Juri de dezembro de 2021 condenou 4 reus; TJRS anulou o julgamento; novo juri sem data; prescricao extinguiu punicoes de bombeiros (Justica Militar 03/06/2015; TJRS 18/09/2020). Prefeito Cezar Schirmer arquivado pelo TJRS em 18/06/2013. Lei 13.425/2017 (Lei Kiss) como unico legado legislativo. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato: arquivo estatal sem conclusao, silencio institucional sobre responsabilidade real). Pauta entregue em caixa-de-mensagens/saida/; relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261203_1515_pesquisa_boate-kiss-santa-maria.md. Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T14:30:00-02:00",
+  "ultima_atualizacao": "2026-12-03T15:15:00-02:00",
   "versao": 1
 }
