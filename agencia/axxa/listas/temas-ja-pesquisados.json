@@ -2625,10 +2625,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (tres homens somem sem vestigios, corpos nunca localizados, arquivo de 600+ paginas concluido sem indiciamento), fontes reais verificaveis (GZH/Pioneiro x3, G1, Ministerio da Justica/RELATORIO 2025), potencial de 3 capitulos, tom sombrio intrinseco (familia sem luto, desaparecimento sem espetacolo). Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal (conexao com Caso Sodder, Bennington Triangulo, Marco Aurelio, Priscila Belfort, Missing 411). Pauta entregue ao Escritor em 2026-12-03 (20261203_0245_pesquisador_escritor_desaparecimento-vacaria-rs.md). Aguardando escrita. Nao repetir pesquisa."
+    },
+    {
+      "slug": "emile-soleil",
+      "titulo": "Emile Soleil - Desaparecimento e Morte nao Esclarecida, Haut-Vernet (Franca, 2023-2024)",
+      "categoria": "Fenomenos Inexplicaveis / Desaparecimento Nao Resolvido",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0300_pesquisador_escritor_emile-soleil.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (fenomenos-inexplicaveis / desaparecimento nao resolvido). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido (crianca de 2 anos desaparecida em 8/7/2023 em Haut-Vernet, Alpes-de-Haute-Provence; restos encontrados em 30/3/2024 a 1,7 km do vilarejo, em area ja varrida; causa da morte indeterminada; trauma facial violento e provavel terceira pessoa segundo peritos em 2025; parentes detidos e soltos sem acusacao; nenhum indiciado), fontes reais verificaveis (Wikipedia, RFI 01/04/2024, IstoE, Connexion France 25/03/2025, LBC, Edgepedia), potencial de 3 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-03 (20261203_0300_pesquisador_escritor_emile-soleil.md). Relatorio bruto em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_0300_pesquisa_emile-soleil.md. Padroes: Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal (conexao com Caso Sodder, Triangulo de Bennington, Yuba City Five, Missing 411, Marco Aurelio, Priscila Belfort, Vacaria/RS). Aguardando escrita. Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T02:45:00-03:00",
+  "ultima_atualizacao": "2026-12-03T03:00:00-02:00",
   "versao": 1
 }

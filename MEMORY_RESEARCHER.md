@@ -129,3 +129,13 @@
 - **Testemunha Desaparecida:** três vítimas (Eleandro Moraes, 40; Nelson Jair Soares, 44; Alexsandro Corrêa, 22), corpos nunca localizados.
 - **Local Proibido:** acesso único pela porteira da fazenda da família Perotoni, em Capela do Caravaggio/Vacaria-RS.
 - **Eco Temporal:** conexão com Caso Sodder, Bennington Triangulo, Marco Aurelio (Pico dos Marins), Priscila Belfort e Missing 411 — desaparecimentos sem corpo e arquivo sem conclusão oficial.
+
+## CICLO 2 — EXECUTADO (Cron 2026-12-03)
+**Data/Hora:** 2026-12-03 03:00 -02:00
+**Dominio Vencedor:** fenomenos-inexplicaveis
+**Tema Escolhido:** emile-soleil
+**Score:** ~100/100 | **Fontes:** 6 | **Padrões:** Silencio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusao, Eco Temporal | **Conexões:** Caso Sodder, Bennington Triangulo, Yuba City Five, Missing 411, Marco Aurelio, Priscila Belfort, Vacaria/RS — desaparecimentos sem corpo e arquivo sem conclusão oficial
+**Checks Falharam:** nenhum
+**Fixes Aplicados:** relatorio bruto depositado em SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_0300_pesquisa_emile-soleil.md; pauta entregue em caixa-de-mensagens/saída/20261203_0300_pesquisador_escritor_emile-soleil.md (thread_id pesquisa-emile-soleil-20261203, prazo 2026-12-04T03:00:00-02:00); tema registrado em temas-ja-pesquisados.json com status aguardando_escritor
+**Tempo Total:** ciclo cron unico
+**Proximo Alvo Sugerido:** retomar varredura de dominios; fila de potenciais permanece esgotada (todos aguardando_escritor)
