@@ -462,3 +462,22 @@ CHECK 6: PASS — rebuild 78 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; 
 CHECK 7: PASS — nova série 1/1; deixa ganchos (caso aberto sem conclusão, leitor como próxima página, eco com Operação Prato/Colares via silêncio institucional); voz evoluiu para arquivo-ufológico-documental-leitor-BR.
 
 ---
+
+## CICLO 23 — 2026-12-03 09:00 -02
+**Série:** caso-vilas-boas-1957 | **Capítulo:** 1/1 (série nova) | **Subgênero:** Ufológico-Documental / Quiet / Corpo-Arquivo
+**Validator_slug:** caso-vilas-boas-1957 | **Chars:** 30605 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** série caso-vilas-boas-1957 cadastrada em SERIES_CONFIG + ALL_SERIES_HANDLERS + sidebar (rebuild_all.py); HISTÓRIAS ORIGINAIS/caso-vilas-boas-1957/capitulo-1.md escrito com front matter 7 campos e 30605 chars; série fechada 1/1; cena VI em segunda pessoa implica o leitor como próximo abduzido; irmão Sebastião como testemunha silenciosa amplia o arquivo além de um só corpo
+**Novos Riscos:** verificacoes.posts="ERRO" é inconsistência interna documentada (ciclos 4-22), não erro real
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** nova série de SUGESTÕES DE TEMA/UFOLOGIA ou FENOMENOS-INEXPLICAVEIS
+
+## GAUNTLET — CICLO 23 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug caso-vilas-boas-1957 exato; front matter 7 campos; cap 1 de 1; 30605 chars ≥ 30.000; pasta existe; capitulo-1.md salvo; 6 fontes reais listadas (Folha de Minas/O Cruzeiro 1958, Revista UFO, laudo médico não divulgado, coordenadas Triângulo Mineiro, APRO, depoimento Sebastião Vilas-Boas).
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acumulação mantido; atmosfera ufológico-documental-quiet.
+CHECK 3: PASS — horror é a marca no braço e o arquivo que lê de volta, não monstro; zero trope jogado direto; nenhuma entidade física detalhada; fêmea de pele branca ambígua, nunca nomeada.
+CHECK 4: PASS — ângulo BR (São Francisco de Sales/MG, Triângulo Mineiro, Folha de Minas, O Cruzeiro) + arquivo como transmissor que implica o leitor é original.
+CHECK 5: PASS — cena VI em segunda pessoa direta ao leitor ("você é o próximo a ser arado") ressoa; leitor implicado como próximo nó da corrente; imagem da marca que lateja permanece.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index 3× ZAMBRIA; capítulo 79 cap-paragrafo, título Caso Vilas-Boas 1957, 64 getElementById).
+CHECK 7: PASS — nova série 1/1; deixa ganchos (leitor como próximo arquivo, transmissão memética de abduções, Sebastião como testemunha, eco com Operação Prato/Colares via silêncio institucional); voz evoluiu para ufológico-documental-corpo-arquivo-leitor-BR.
