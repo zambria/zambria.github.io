@@ -196,6 +196,21 @@ O arco começa, novamente, a crescer. O registro, cada vez mais espesso, cada ve
 
 Não desligue a luz. Não olhe para o espelho. Não feche os olhos. O ponto negro já está lá.
 
+## XI — A pasta que o colega abriu
+
+O colega do arquivo que entrou no apartamento de Renata Moraes com a chave do síndico nunca abriu as três pastas manila — 1974, 1986, 2026 — que encontrou na prateleira. Ou assim disse. Devolveu tudo ao síndico. Não disse nada a ninguém.
+
+Mas, naquela noite, em sua própria casa, ele abriu a pasta de 1974. O depoimento do guarda noturno Eduardo Malta, Baía de Guanabara. Luz estacionária, sem som, sem rastro. "A luz o observara de volta." Na margem, escrita à caneta — não por Renata, não por Eduardo, não sabe quem —, uma palavra: "está nos olhos".
+
+Ele não devia ter aberto. Não devia ter lido. Não devia ter visto a assinatura com o tremor que reconheceu como seu próprio tremor. O colega fechou a pasta. Deixou-a sobre a mesa. Foi ao banheiro. O espelho acima da pia, embaçado. Limpar o vidro com a mão. Ver o rosto. E, no centro do olho esquerdo, um ponto negro. Piscando. Devagar.
+
+Ele não havia lido o depoimento de 1974 antes daquele momento. Não conhecia Renata. Não sabia de Itaboraí. Mas havia aberto a pasta. E, tendo aberto, ele estava no registro também.
+
+O servidor central do Observatório Vega, naquela mesma noite, registrou um novo acesso. Usuário: desconhecido. Quadro: 20261117_033212.jpg. Horário: três horas e trinta e dois minutos. Alguém usava um nome que não existia. Ou algo que, tendo lido o depoimento de 1974, agora usava aquele nome para entrar no servidor e olhar o arco.
+
+O monitor 2 da estação Vênus 2 continua lá. Vazio. Sem técnico. E, em sua superfície preta, reflete o quadrante nordeste do céu de Itaboraí. Um ponto fraco, nas mesmas coordenadas, começando a crescer.
+
+
 ---
 
 ## AUTOR'S NOTES

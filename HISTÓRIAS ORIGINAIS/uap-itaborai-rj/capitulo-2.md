@@ -202,6 +202,27 @@ No prédio ao lado do de Carolina Valles, o homem que encontrara o disco rígido
 
 O arco começa, novamente, a crescer. E o registro espera o próximo nome. Talvez o seu. Talvez já seja o seu.
 
+## VI — A torre vazia
+
+Antes de parar de ir ao trabalho, Carolina fizera uma coisa que ninguém sabia. No sábado, vinte e oito de novembro, dirigiu até Itaboraí. Subiu a estrada de terra até o platô de terra batida onde a torre de concreto de três andares se erguia, escura, silenciosa. Usou a chave — não a dela, que nunca tivera uma, mas a que encontrara na gaveta do coordenador, deixada ali por alguém que não deveria tê-la deixado.
+
+Entrou. A estação estava vazia. As luzes apagadas. O ar-condicionado zumbindo, sozinho, sem companhia. Subiu para a sala de controle. Ligou a luz. Sentou na cadeira de couro rachado — não a de Eduardo Malta, que havia desaparecido, mas a do técnico de plantão que nunca existira.
+
+Ligou o computador. Abriu o software de redução de imagens. Navegou até o quadro 20261117_033212.jpg. O arco estava ali. O núcleo escuro estava ali.
+
+Ela não deu zoom. Não ficou olhando por minutos. Levantou-se, caminhou até o monitor 2, colocou o rosto a poucos centímetros da tela preta. Viu seu reflexo. Viu, no centro do seu olho esquerdo na tela, um ponto negro. Piscando. Devagar. Como uma pálpebra que não era a dela.
+
+Não era a dela. Era do arco. Era do registro. Era de tudo o que ela olhara e não conseguira não olhar.
+
+Carolina afastou a cabeça da tela. O ponto negro permaneceu no centro do seu olho esquerdo, agora não mais na tela, mas no seu olho de verdade. Ela piscou. O ponto não piscou com ele. O ponto permaneceu fixo, estável, como se tivesse encontrado o lugar que procurava.
+
+Não saiu daquela noite. Não desligou o computador. Não apagou a luz. Ficou sentada na cadeira de couro rachado, ouvindo o ar-condicionado zumbir sozinho, o próprio coração, o próprio sangue, o silêncio que agora tinha peso. Às três horas e trinta e dois minutos, o computador de gravação registrou um novo quadro. 20261117_033212.jpg. O arco. O núcleo escuro. E, no reflexo da tela preta do monitor 2, o ponto negro no centro do olho esquerdo de Carolina, não piscando, fixo, chegado.
+
+Na manhã seguinte, um colega foi à estação. Encontrou a porta trancada. A sala vazia. O computador ligado. O monitor 2 exibindo o arco. E, no reflexo, o rosto de Carolina — mas o ponto negro no centro do seu olho esquerdo, não piscando, fixo, chegado.
+
+O colega não tocou em nada. Não escreveu nada. Saiu da estação. Mas, naquela noite, em sua própria casa, diante do computador pessoal, a tela preta em modo de espera, no reflexo viu o próprio rosto. E, no centro do seu olho esquerdo, um ponto negro. Piscando. Devagar.
+
+
 ---
 
 ## AUTOR'S NOTES

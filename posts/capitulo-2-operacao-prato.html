@@ -145,6 +145,15 @@
         <li><a href="capitulo-1-ilha-da-trindade.html">Capítulo 1</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-uap-itaborai" role="button" tabindex="0" aria-expanded="false">Série UAP Itaboraí</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-uap-itaborai" style="display: none">
+        <li><a href="capitulo-1-uap-itaborai.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-uap-itaborai.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-uap-itaborai.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-uap-itaborai.html">Capítulo 4</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 <!-- Categoria: O Arquiteto do Medo -->
@@ -702,6 +711,17 @@
     function fecharSeriepedradagavea() { const ultimo = serieItenspedradagavea.length - 1; serieItenspedradagavea.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListapedradagavea.style.display = 'none'; serieListapedradagavea.style.visibility = 'hidden'; serieItenspedradagavea.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnpedradagavea.setAttribute('aria-expanded', 'false'); }
     serieBtnpedradagavea.addEventListener('click', () => { const aberto = serieListapedradagavea.style.display === 'block'; if (aberto) { fecharSeriepedradagavea(); } else { abrirSeriepedradagavea(); } });
     serieBtnpedradagavea.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnpedradagavea.click(); } });
+  }
+
+  /* Handler da série uap-itaborai */
+  const serieBtnuapitaborai = document.getElementById('serie-uap-itaborai');
+  const serieListauapitaborai = document.getElementById('capitulos-uap-itaborai');
+  if (serieBtnuapitaborai && serieListauapitaborai) {
+    const serieItensuapitaborai = Array.from(serieListauapitaborai.querySelectorAll('li'));
+    function abrirSerieuapitaborai() { serieListauapitaborai.style.display = 'block'; serieListauapitaborai.style.visibility = 'visible'; void serieListauapitaborai.offsetHeight; serieItensuapitaborai.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnuapitaborai.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieuapitaborai() { const ultimo = serieItensuapitaborai.length - 1; serieItensuapitaborai.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListauapitaborai.style.display = 'none'; serieListauapitaborai.style.visibility = 'hidden'; serieItensuapitaborai.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnuapitaborai.setAttribute('aria-expanded', 'false'); }
+    serieBtnuapitaborai.addEventListener('click', () => { const aberto = serieListauapitaborai.style.display === 'block'; if (aberto) { fecharSerieuapitaborai(); } else { abrirSerieuapitaborai(); } });
+    serieBtnuapitaborai.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnuapitaborai.click(); } });
   }
 
   /* Botão Voltar */

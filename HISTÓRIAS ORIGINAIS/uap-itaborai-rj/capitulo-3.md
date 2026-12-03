@@ -198,6 +198,25 @@ O silêncio começa, novamente, a crescer. E o registro espera o próximo nome. 
 
 Não abra a gaveta. Não leia o laudo. Não escreva à caneta na margem. Não olhe para o espelho. O ponto negro já está lá, esperando piscar. E, quando piscar, o silêncio estará dentro de você também. E o arquivo continuará crescendo, gaveta após gaveta, servidor após servidor, olho após olho, até que não reste mais ninguém que não tenha olhado. E então, finalmente, o silêncio não será mais silêncio. Será uma voz. Será o ponto negro, piscando, em todos os olhos ao mesmo tempo. E você, que está lendo, já é um desses olhos. E já não pode deixar de olhar. O ponto no centro do seu olho esquerdo, agora, não piscam mais. Está fixo. Chegado. Como se tivesse encontrado o lugar que procurava. E como se já tivesse sido visto. E como se, finalmente, tivesse chegado a hora de ser registrado. E como se, a partir de agora, você pertencesse ao arquivo. E como se, daqui em diante, toda vez que alguém lesse o seu nome, o ponto negro piscasse também no olho esquerdo dessa pessoa. E como se, daqui em diante, você nunca mais pudesse parar de olhar. E como se, daqui em diante, o arquivo estivesse sempre aberto, esperando, no centro do seu olho esquerdo.
 
+## VI — O nome no registro de 1986
+
+Na sexta-feira, dezenove de dezembro, antes de o gabinete suspender o caso, o funcionário sem nome fez uma última busca no arquivo do Cindacta. Não por "luz" ou "arco". Por "Malta".
+
+Encontrou.
+
+No relatório de interceptação de caças sobre o Rio de Janeiro, dezenove de maio de mil novecentos e oitenta e seis: "Testemunha civil, Eduardo Malta, observou o fenômeno da Praia do Flamengo, das vinte e duas horas às vinte e três horas. Descreveu luz estacionária, sem som, núcleo escuro no centro. Não houve contato direto."
+
+Eduardo Malta. Em mil novecentos e oitenta e seis. Quarenta anos antes de Itaboraí. O mesmo nome. Em três datas. Em três órgãos. Em nenhum banco de dados funcional.
+
+O funcionário fechou o relatório de 1986. Abriu o laudo OV-2026-114. Na margem, à caneta: "está nos olhos". O nome Eduardo Malta não aparecia em nenhum dos dois documentos. E, no entanto, agora aparecia em ambos — porque o funcionário o leu, e tendo lido, o nome entrou no registro também.
+
+Escreveu no caderno que não deveria existir: "1986. 2026. Malta está em ambos. O ciclo é mais antigo que o protocolo."
+
+Na segunda-feira, vinte e um de dezembro, o gabinete ligou. Caso suspenso. Destrua cópias. O funcionário foi à gaveta. O laudo estava lá. O documento de 1986 estava lá. Rasgou nada. Guardou tudo. Trancou. Mas, naquela noite, em casa, a tela preta em modo de espera. No reflexo, o seu rosto. E, no centro do olho esquerdo, um ponto negro. Piscando. Devagar.
+
+Ele não havia visto o arco. Não conhecia Itaboraí. Mas havia lido o nome Malta em um relatório de 1986. E, tendo lido, ele estava no registro também.
+
+
 ---
 
 ## AUTOR'S NOTES

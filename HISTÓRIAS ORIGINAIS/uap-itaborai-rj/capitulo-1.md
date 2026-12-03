@@ -180,6 +180,22 @@ O colega entrou com a chave do síndico. O apartamento estava vazio. A cadeira d
 
 Naquela noite, o servidor central do Observatório Vega continuou gravando o feed da estação Vênus 2, mesmo vazia. E no disco de backup, na pasta 2026-11, o arquivo 20261117_033212.jpg permanecia, inalterado. O arco. O núcleo escuro. O vazio no centro do céu de Itaboraí. Começando, novamente, a crescer.
 
+## VI — O ponto no vidro do colega
+
+Marcos saiu da estação Vênus 2 às quatro da tarde de dezoito de novembro, devolveu a chave reserva ao armário da sede e não mencionou o arco a ninguém. Não escreveu nada no livro de ocorrências. Não ligou para o diretor. Não contou a Eduardo — que não estava lá para ser contado.
+
+Chegou em casa, em Fortaleza, às sete da noite. Jantou sozinho, assistiu a um telejornal que não falava de Itaboraí, deitou-se às dez horas. Acordou às três horas e trinta e dois minutos. Não por barulho. Por algo mais próximo de um chamado.
+
+Foi até a sala onde ficava o computador pessoal, a tela preta em modo de espera. Sentou. Esperou. No reflexo do vidro escuro, viu o próprio rosto — e, no centro do olho esquerdo, um ponto negro. Piscando. Devagar. Como uma pálpebra que não era a dele.
+
+Ele não fechou o olho. Não conseguiu. O ponto piscou novamente. E, quando piscou, Marcos viu o arco. Não na tela. Dentro do escuro do seu próprio olho. O vazio no centro do céu de Itaboraí, três horas e trinta e dois minutos de dezessete de novembro, agora também no centro de Marcos.
+
+Ele não era técnico da Estação Vênus 2. Não havia assinado nenhum laudo. Não conhecia Eduardo Malta. Nunca estivera em Itaboraí. Mas havia entrado na estação. E, ao entrar, ao ver o monitor 2 com o arco no reflexo, ele olhou. E, tendo olhado, Marcos também estava no registro.
+
+Naquela noite, o servidor central do Observatório Vega continuou gravando o feed da estação vazia. E, em qualquer tela preta, em qualquer vidro escuro, o ponto começava, novamente, a crescer.
+
+
+
 ---
 
 ## AUTOR'S NOTES
