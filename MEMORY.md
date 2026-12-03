@@ -481,3 +481,22 @@ CHECK 4: PASS — ângulo BR (São Francisco de Sales/MG, Triângulo Mineiro, Fo
 CHECK 5: PASS — cena VI em segunda pessoa direta ao leitor ("você é o próximo a ser arado") ressoa; leitor implicado como próximo nó da corrente; imagem da marca que lateja permanece.
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index 3× ZAMBRIA; capítulo 79 cap-paragrafo, título Caso Vilas-Boas 1957, 64 getElementById).
 CHECK 7: PASS — nova série 1/1; deixa ganchos (leitor como próximo arquivo, transmissão memética de abduções, Sebastião como testemunha, eco com Operação Prato/Colares via silêncio institucional); voz evoluiu para ufológico-documental-corpo-arquivo-leitor-BR.
+
+## CICLO 24 — 2026-12-03 11:25 -02
+**Série:** evento-tunguska-1908 | **Capítulo:** 1/1 (série nova, fechada) | **Subgênero:** Arquivístico-Cósmico / Quiet / Fenomenológico-Íntimo
+**Validator_slug:** evento-tunguska-1908 | **Chars:** 30636 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** HISTÓRIAS ORIGINAIS/evento-tunguska-1908/capitulo-1.md escrito com front matter 7 campos e 30636 chars; série já cadastrada em SERIES_CONFIG + ALL_SERIES_HANDLERS + sidebar (não houve alteração em rebuild_all.py); 7 cenas (I–VII) em forma de diário de 1908 + coda em segunda pessoa; leitor implicado como próxima assinatura do livro de ponto do Observatório Nacional; série fechada 1/1; commit 7dbaed8 pushado para origin main
+**Novos Riscos:** verificacoes.posts=\"ERRO\" é inconsistência interna documentada (ciclos 4-23), não erro real
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** nova série de SUGESTÕES DE TEMA/FENOMENOS-INEXPLICAVEIS ou completar séries de 1 cap pendentes (civilizacao-amazonica-pre-colombiana, projeto-blue-book-eua, o-algoritmo-da-memoria)
+
+## GAUNTLET — CICLO 24 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug evento-tunguska-1908 exato; front matter 7 campos; cap 1 de 1; 30636 chars ≥ 30.000; pasta existe; capitulo-1.md salvo; 5 fontes reais listadas (Kulik 1921-1930, noites brilhantes 1908, microbarômetros globais, Observatório Nacional RJ 1827, relógio de pêndulo astronômico 1908).
+CHECK 2: PASS — cena mais fraca: cena III (microbarógrafo) mais descritiva, mitigada pela sensorial do ozônio/maresia; ritmo de acumulação mantido.
+CHECK 3: PASS — zero trope jogado direto; nenhuma entidade física, nenhuma explosão no Brasil; trope do "diário que prevê o futuro" subvertido (o registro antecede o leitor, não o prevê).
+CHECK 4: PASS — ângulo BR (Observatório Nacional Rio, São Cristóvão, 30/06/1908) + edição do tempo via arquivo é original para a série e para o site.
+CHECK 5: PASS — cenas VI/VII em segunda pessoa ("a próxima linha é a sua", "você já é a próxima assinatura") ressoam; leitor implicado como próximo arquivo; imagem do pêndulo suspenso permanece.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index 3× ZAMBRIA; capítulo 70 cap-paragrafo, título OK, handler serie-evento-tunguska-1908, btnVoltar, nav-capitulos).
+CHECK 7: PASS — nova série 1/1 fechada; deixa ganchos (o "segundo sol" como vetor, a linha "o registro pesca gente" eco com Biblioteca dos Nomes Apagados, leitor como próxima assinatura); voz evoluiu para arquivístico-cósmico-leitor-BR.
