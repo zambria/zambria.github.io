@@ -2534,10 +2534,25 @@
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Tema novo detectado na varredura de dominios (arqueologia-proibida). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Estrutura de pedra desconhecida na Cordilheira do Tigre, Mendoza, Argentina (~3.000m altitude), descoberta via Google Earth em maio de 2025 por Carlos Gobbi, verificada em 14/02/2026, expedicao arqueologica internacional prevista para dezembro de 2026. Idade, funcao e construtores nao identificados. Sem paralelos na regiao. Cinco fontes reais confirmadas (Olhar Digital, EL PAÍS, O Globo, Heritage Daily, Exame). Padroes: Silencio Oficial, Eco Temporal, Local Proibido. Pauta entregue ao Escritor em 2026-12-03 (20261203_0000_pesquisador_escritor_geoglifo-cordilheira-tigre-mendoza.md). Relatorio bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261203_0000_pesquisa_geoglifo-cordilheira-tigre-mendoza.md. Nao repetir pesquisa."
+    },
+    {
+      "slug": "incidente-ohare-2006",
+      "titulo": "Incidente de O'Hare 2006",
+      "categoria": "Ufologia Internacional",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "aguardando_escritor",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0015_pesquisador_escritor_incidente-ohare-2006.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios de 03/12/2026 (ufologia internacional / aviacao comercial). Nao constava em listas de controle. Pontuacao alta: misterio nao resolvido (causa nunca determinada; buraco nas nuvens sem explicacao oficial), fontes reais verificaveis (Wikipedia, WTTW Chicago Mysteries, Global UFO Archive/ufouap.net), potencial de 3 capitulos, tom sombrio intrinseco, nao reaproveitado. Pauta entregue ao Escritor em 2026-12-03. Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261203_0015_pesquisa_incidente-ohare-2006.md. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato). Nao repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-02T22:45:00-02:00",
+  "ultima_atualizacao": "2026-12-03T00:15:00-02:00",
   "versao": 1
 }
