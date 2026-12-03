@@ -2567,5 +2567,16 @@
     "proximo_capitulo_previsto": null,
     "status": "ativa",
     "data_inicio": "2026-12-03"
+  },
+  "grusch-audiencias-congresso-eua-uap-2023": {
+    "serie": "grusch-audiencias-congresso-eua-uap-2023",
+    "categoria": "ufologia",
+    "total_capitulos_estimados": 4,
+    "capitulos_publicados": 0,
+    "capitulos_em_escrita": 0,
+    "ultimo_capitulo": null,
+    "proximo_capitulo_previsto": null,
+    "status": "ativa",
+    "data_inicio": "2026-12-03"
   }
 }
