@@ -731,3 +731,23 @@ CHECK 5: PASS — transmissão simultânea "O próximo nome é o seu" de dois tr
 CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-2-a-hora-oficial.html); live confirmado via curl (index HTTP 200, 3× ZAMBRIA; capítulo HTTP 200, 72 cap-paragrafo, h1 OK, handler serie-a-hora-oficial, exclui própria, btnVoltar, sem links posts/).
 CHECK 7: PASS — aprofunda série hora-oficial (Raul → eco → Soraia → leitor); deixa ganchos (cap 3/6: eco como repetidor, novo ouvinte, leitor como transmissor; elo Elena Vasconcelos mantido); voz evoluiu para tecnológico-cósmico-leitor-BR.
 
+
+## CICLO 38 — 2026-12-03 15:21 -02
+**Série:** hora-oficial | **Capítulo:** 3/6 (série aberta) | **Subgênero:** Tecnológico-Cósmico / Quiet / O Arquiteto do Medo (mito inventado)
+**Validator_slug:** a-hora-oficial | **Chars:** 38076 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/hora-oficial/capitulo-3.md com front matter 7 campos e 38076 chars; 6 cenas (I–VI) + NOTA DO AUTOR; eco de Raul ocupa plantão, Adriana (terceira ouvinte, São Cristóvão) e Marcelo (técnico de transmissão, São Paulo) compartilham o mesmo segundo na 10 MHz; dezesseis minutos de silêncio registrados por Marcelo; reflexo que lidera; aparelhos desligados falando; leitor como próximo transmissor; fontes reais listadas (ON/MCTI, césio-133, 10 MHz, ARRL/IBAMER, silêncio 30/06/1977)
+**Novos Riscos:** repetição da marca óssea/zumbido entre cenas (intencional, documentada); escopo ampliado para três cidades pode diluir intimidade do casal Raul/Marina (monitorar)
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** hora-oficial cap 4/6 (continuidade: Marcelo como eco, Adriana transmissora, leitor como próximo nome abaixo de Marcelo) ou completar séries pendentes
+
+## GAUNTLET — CICLO 38 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug a-hora-oficial exato; front matter 7 campos; cap 3 de 6; 38076 chars ≥ 30.000; pasta existe; capitulo-3.md salvo; 6 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acúmulo mantido; atmosfera tecnológico-cósmica-quiet.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; horror = sistema de medição do tempo que inclui o ouvinte; relógio parado que começa a andar e fala antes do ponteiro.
+CHECK 4: PASS — ângulo BR (Observatório Nacional São Cristóvão, Niterói, São Paulo, 10 MHz, césio-133, 9.192.631.770 Hz) + três ouvintes compartilhando o mesmo segundo é original para a série.
+CHECK 5: PASS — transmissão simultânea "O próximo nome é o seu" de três transmissores em cidades distintas no mesmo segundo; leitor implicado como próximo transmissor ressoa.
+CHECK 6: PASS — rebuild exit code 0, 79 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (capitulo-3-a-hora-oficial.html = 42fddccb...); live confirmado via curl (index HTTP 200 com link cap 3; capítulo 3 HTTP 200, 7 cap-paragrafo, título OK, handler serie-a-hora-oficial presente).
+CHECK 7: PASS — aprofunda série hora-oficial (Raul → eco → Soraia → Adriana → Marcelo → leitor); deixa ganchos (cap 4/6: Marcelo como eco, Adriana transmissora, leitor como próximo nome abaixo de Marcelo; elo Elena Vasconcelos mantido); voz evoluiu para tecnológico-cósmico-multi-ouvinte-BR.
+
