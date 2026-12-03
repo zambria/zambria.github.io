@@ -2046,6 +2046,19 @@
       "pauta_entregue": "20261203_1616_pesquisador_escritor_submarino-ara-san-juan-2017.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / FENOMENOS-INEXPLICAVEIS / 20261203_1616_pesquisa_submarino-ara-san-juan-2017.md",
       "observacao": "Tema novo detectado na varredura de dominios de 03/12/2026 (fenomenos-inexplicaveis / operacao naval). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: misterio nao resolvido, fontes oficiais reais, potencial de 4 capitulos, tom sombrio intrinseco. Pauta entregue ao Escritor em 2026-12-03. Nao repetir pesquisa."
+    },
+    {
+      "slug": "peste-dancante-estrasburgo-1518",
+      "titulo": "Peste Dancante de Estrasburgo - Coreomania de 1518",
+      "categoria": "Fenomenos Inexplicaveis",
+      "dominio": "fenomenos-inexplicaveis",
+      "descricao": "Surto de coreomania em Estrasburgo, Alsacia, entre julho e setembro de 1518. Uma mulher (posteriormente nomeada Frau Troffea por fontes posteriores) iniciou uma danca frenetica na rua e nao parou; dezenas, depois centenas, se juntaram e dançaram por semanas sem música nem descanso. Vários relatos falam de colapsos e mortes por exaustao, ataque cardíaco ou derrame, nao confirmados por fontes contemporaneas. Causa nunca estabelecida.",
+      "pontuacao": 94,
+      "fontes_confirmadas": 5,
+      "potencial_series": 3,
+      "status": "pendente",
+      "adicionado_em": "2026-12-03",
+      "observacao": "Tema novo detectado em varredura de domínio (fenomenos-inexplicaveis / historico). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao alta: mistério nao resolvido, causas nunca comprovadas (ergotismo, histeria de massa, psicose coletiva), fontes reais verificaveis (Wikipedia PT, BBC News Brasil, John Waller, portal Nocturna), potencial de 3 capitulos, tom sombrio intrinseco (dançar até morrer, silencio dos arquivos sobre as vítimas). Relatorio bruto em SUGESTOES DE TEMA / FENOMENOS-INEXPLICAVEIS. Pauta a entregar em caixa-de-mensagens/saída/."
     }
   ],
   "categorias_cobertas": [
