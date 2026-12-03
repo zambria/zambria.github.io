@@ -1747,6 +1747,28 @@
       "pauta_entregue": "20261203_0000_pesquisador_escritor_geoglifo-cordilheira-tigre-mendoza.md",
       "relatorio_bruto": "SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261203_0000_pesquisa_geoglifo-cordilheira-tigre-mendoza.md",
       "observacao": "Tema novo detectado na varredura de dominios (arqueologia-proibida). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Estrutura de pedra desconhecida na Cordilheira do Tigre, Mendoza, Argentina (~3.000m altitude), descoberta via Google Earth em maio de 2025 por Carlos Gobbi, verificada em 14/02/2026, expedicao arqueologica internacional prevista para dezembro de 2026. Idade, funcao e construtores nao identificados. Sem paralelos na regiao. Pontuacao alta: mistério nao resolvido, fontes reais verificaveis (Olhar Digital, EL PAÍS, O Globo, Heritage Daily, Exame), potencial de 3 capitulos, tom sombrio intrinseco. Padroes: Silencio Oficial, Eco Temporal, Local Proibido. Pauta entregue ao Escritor em 2026-12-03. Nao repetir pesquisa."
+    },
+    {
+      "slug": "fantasma-de-maules-le-loyon",
+      "titulo": "Le Loyon - O Fantasma de Maules",
+      "categoria": "Sobrenatural Documentado",
+      "prioridade": "ALTA",
+      "fontes_conhecidas": [
+        "Le Matin - «Le Loyon» ne fait rire personne, 30/08/2013",
+        "Le Matin - Le Loyon a décidé de «se suicider», 26/11/2013",
+        "Daily Mail - Police hunt 'terrifying' figure ... for TEN YEARS, 11/09/2013",
+        "Wikipedia EN - Le Loyon / Ghost of Maules"
+      ],
+      "capitulos_estimados": 3,
+      "status": "aguardando_escritor",
+      "adicionado_em": "2026-12-03",
+      "data_pesquisa": "2026-12-03",
+      "pauta_entregue": "20261203_0245_pesquisador_escritor_fantasma-de-maules-le-loyon.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / SOBRENATURAL / 20261203_0245_pesquisa_fantasma-de-maules-le-loyon.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "Tema novo detectado na varredura de dominios (sobrenatural-documentado). Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json. Pontuacao 97/100: mistério nao resolvido (identidade nunca revelada, corpo nunca encontrado, carta de despedida nunca autenticada), fontes reais verificaveis (Le Matin, Daily Mail, boletim municipal de Sâles), potencial de 3 capitulos, tom sombrio intrinseco. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Eco Temporal (conexao com Operacao Prato via arquivo policial sem conclusao e silencio institucional). Pauta entregue ao Escritor em 2026-12-03. Nao repetir pesquisa."
     }
   ],
   "categorias_cobertas": [
@@ -1761,6 +1783,6 @@
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-02T22:45:00-02:00",
+  "ultima_atualizacao": "2026-12-03T02:45:00-02:00",
   "versao": 1
 }
