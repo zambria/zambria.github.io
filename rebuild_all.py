@@ -227,6 +227,15 @@ SERIES_CONFIG = {
         "other_series": "operacao-prato",
         "validator_slug": "a-ultima-frequencia",
     },
+    "forte-itaipu-1957": {
+        "title": "Forte Itaipu 1957",
+        "category": "Ufologia (Brasil)",
+        "chapters": 1,
+        "folder": "forte-itaipu-1957",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "forte-itaipu-1957",
+    },
 }
 
 # Map filename slug to series key and validator_slug
@@ -259,6 +268,7 @@ ALL_SERIES_HANDLERS = [
     ("valensole-1965", "capitulos-valensole-1965", "valensole-1965"),
     ("noite-dos-discos-voadores", "capitulos-noite-dos-discos-voadores", "noite-dos-discos-voadores"),
     ("a-ultima-frequencia", "capitulos-a-ultima-frequencia", "a-ultima-frequencia"),
+    ("forte-itaipu-1957", "capitulos-forte-itaipu-1957", "forte-itaipu-1957"),
 ]
 
 def make_handler(validator_slug, list_id):
@@ -392,6 +402,7 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
         ]),
         ("Ufologia Internacional", "ufologia-internacional", [
             ("Projeto Blue Book EUA", "projeto-blue-book-eua"),
+            ("Forte Itaipu 1957", "forte-itaipu-1957"),
         ]),
         ("O Arquiteto do Medo", "arquiteto-do-medo", [
             ("O Algoritmo da Memória", "o-algoritmo-da-memoria"),

@@ -125,6 +125,12 @@
         <li><a href="capitulo-1-projeto-blue-book-eua.html">Capítulo 1</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-forte-itaipu-1957" role="button" tabindex="0" aria-expanded="false">Série Forte Itaipu 1957</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-forte-itaipu-1957" style="display: none">
+        <li><a href="capitulo-1-forte-itaipu-1957.html">Capítulo 1</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 <!-- Categoria: O Arquiteto do Medo -->
@@ -750,6 +756,17 @@ fontes:
     function fecharSerieaultimafrequencia() { const ultimo = serieItensaultimafrequencia.length - 1; serieItensaultimafrequencia.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaaultimafrequencia.style.display = 'none'; serieListaaultimafrequencia.style.visibility = 'hidden'; serieItensaultimafrequencia.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnaultimafrequencia.setAttribute('aria-expanded', 'false'); }
     serieBtnaultimafrequencia.addEventListener('click', () => { const aberto = serieListaaultimafrequencia.style.display === 'block'; if (aberto) { fecharSerieaultimafrequencia(); } else { abrirSerieaultimafrequencia(); } });
     serieBtnaultimafrequencia.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnaultimafrequencia.click(); } });
+  }
+
+  /* Handler da série forte-itaipu-1957 */
+  const serieBtnforteitaipu1957 = document.getElementById('serie-forte-itaipu-1957');
+  const serieListaforteitaipu1957 = document.getElementById('capitulos-forte-itaipu-1957');
+  if (serieBtnforteitaipu1957 && serieListaforteitaipu1957) {
+    const serieItensforteitaipu1957 = Array.from(serieListaforteitaipu1957.querySelectorAll('li'));
+    function abrirSerieforteitaipu1957() { serieListaforteitaipu1957.style.display = 'block'; serieListaforteitaipu1957.style.visibility = 'visible'; void serieListaforteitaipu1957.offsetHeight; serieItensforteitaipu1957.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnforteitaipu1957.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieforteitaipu1957() { const ultimo = serieItensforteitaipu1957.length - 1; serieItensforteitaipu1957.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaforteitaipu1957.style.display = 'none'; serieListaforteitaipu1957.style.visibility = 'hidden'; serieItensforteitaipu1957.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnforteitaipu1957.setAttribute('aria-expanded', 'false'); }
+    serieBtnforteitaipu1957.addEventListener('click', () => { const aberto = serieListaforteitaipu1957.style.display === 'block'; if (aberto) { fecharSerieforteitaipu1957(); } else { abrirSerieforteitaipu1957(); } });
+    serieBtnforteitaipu1957.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnforteitaipu1957.click(); } });
   }
 
   /* Botão Voltar */

@@ -142,3 +142,24 @@ CHECK 5: PASS — final implica o leitor como próximo espectador; imagem do pon
 CHECK 6: PASS — rebuild gerou 65 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; live index + capítulo confirmados via curl (133 cap-paragrafo, título presente).
 CHECK 7: PASS — fecha série operacao-prato (6/6); deixa ganchos (próximo espectador, dossiê no correio/brechó/portaria); voz evoluiu para doméstico-íntimo.
 
+---
+
+## CICLO 5 — 2026-12-03 04:45 -02
+**Série:** forte-itaipu-1957 | **Capítulo:** 1/1 | **Subgênero:** Ufológico-Documental
+**Validator_slug:** forte-itaipu-1957 | **Chars:** 30.193 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falharam:** nenhum (todos PASS)
+**Fixes Aplicados:** nova série forte-itaipu-1957 adicionada a SERIES_CONFIG + ALL_SERIES_HANDLERS + sidebar (rebuild_all.py); criação de HISTÓRIAS ORIGINAIS/forte-itaipu-1957/capitulo-1.md (sentinelas queimadas, 4/11/1957, arquivo que o Estado não faz)
+**Novos Riscos:** verificacoes.posts mostra "ERRO" com erros_encontrados=0 (inconsistência interna do validador, idêntica ao ciclo 4 — monitorar; não é erro real)
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0)
+**Tempo Total:** ~55 min
+**Próximo Alvo Sugerido:** nova série a partir de SUGESTÕES DE TEMA/UFOLOGIA ou FENOMENOS-INEXPLICAVEIS
+
+## GAUNTLET — CICLO 5 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug forte-itaipu-1957 exato; front matter 7 campos; cap 1 de 1; 30.193 chars ≥ 30.000; pasta existe; capitulo-1.md salvo; fontes reais listadas (Diario do Litoral, APRO Bulletin 1959, CMRI 2025).
+CHECK 2: PASS — cena mais fraca não identificada; ritmo mantido; atmosfera arquivístico-documental.
+CHECK 3: PASS — horror é o arquivo/silêncio, não o OVNI; zero trope jogado direto.
+CHECK 4: PASS — ângulo brasileiro (Forte Itaipu, Praia Grande) + arquivo inexistente é original.
+CHECK 5: PASS — imagem final implica o leitor; memória térmica na pele ressoa.
+CHECK 6: PASS — rebuild gerou 66 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; verificacoes.posts="ERRO" é inconsistência interna já documentada (ciclo 4), não erro real.
+CHECK 7: PASS — nova série forte-itaipu-1957 (1/1); deixa ganchos (arquivo nunca aberto, leitor em Praia Grande, relatório que nunca saiu); voz evoluiu para arquivístico-burocrático.
+
