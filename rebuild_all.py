@@ -245,6 +245,15 @@ SERIES_CONFIG = {
         "other_series": "operacao-prato",
         "validator_slug": "caso-guarapiranga-1988",
     },
+    "ilha-da-trindade": {
+        "title": "Ilha da Trindade",
+        "category": "Ufologia (Brasil)",
+        "chapters": 1,
+        "folder": "ilha-da-trindade",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "ilha-da-trindade",
+    },
     "pedra-da-gavea": {
         "title": "Pedra da Gávea",
         "category": "Arqueologia Proibida",
@@ -288,6 +297,7 @@ ALL_SERIES_HANDLERS = [
     ("a-ultima-frequencia", "capitulos-a-ultima-frequencia", "a-ultima-frequencia"),
     ("forte-itaipu-1957", "capitulos-forte-itaipu-1957", "forte-itaipu-1957"),
     ("caso-guarapiranga-1988", "capitulos-caso-guarapiranga-1988", "caso-guarapiranga-1988"),
+    ("ilha-da-trindade", "capitulos-ilha-da-trindade", "ilha-da-trindade"),
     ("pedra-da-gavea", "capitulos-pedra-da-gavea", "pedra-da-gavea"),
 ]
 
@@ -426,6 +436,7 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
         ("Ufologia Internacional", "ufologia-internacional", [
             ("Projeto Blue Book EUA", "projeto-blue-book-eua"),
             ("Forte Itaipu 1957", "forte-itaipu-1957"),
+            ("Ilha da Trindade", "ilha-da-trindade"),
         ]),
         ("O Arquiteto do Medo", "arquiteto-do-medo", [
             ("O Algoritmo da Memória", "o-algoritmo-da-memoria"),

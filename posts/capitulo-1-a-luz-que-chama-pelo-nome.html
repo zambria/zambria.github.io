@@ -139,6 +139,12 @@
         <li><a href="capitulo-1-forte-itaipu-1957.html">Capítulo 1</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-ilha-da-trindade" role="button" tabindex="0" aria-expanded="false">Série Ilha da Trindade</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-ilha-da-trindade" style="display: none">
+        <li><a href="capitulo-1-ilha-da-trindade.html">Capítulo 1</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 <!-- Categoria: O Arquiteto do Medo -->
@@ -764,6 +770,17 @@
     function fecharSeriecasoguarapiranga1988() { const ultimo = serieItenscasoguarapiranga1988.length - 1; serieItenscasoguarapiranga1988.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacasoguarapiranga1988.style.display = 'none'; serieListacasoguarapiranga1988.style.visibility = 'hidden'; serieItenscasoguarapiranga1988.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncasoguarapiranga1988.setAttribute('aria-expanded', 'false'); }
     serieBtncasoguarapiranga1988.addEventListener('click', () => { const aberto = serieListacasoguarapiranga1988.style.display === 'block'; if (aberto) { fecharSeriecasoguarapiranga1988(); } else { abrirSeriecasoguarapiranga1988(); } });
     serieBtncasoguarapiranga1988.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncasoguarapiranga1988.click(); } });
+  }
+
+  /* Handler da série ilha-da-trindade */
+  const serieBtnilhadatrindade = document.getElementById('serie-ilha-da-trindade');
+  const serieListailhadatrindade = document.getElementById('capitulos-ilha-da-trindade');
+  if (serieBtnilhadatrindade && serieListailhadatrindade) {
+    const serieItensilhadatrindade = Array.from(serieListailhadatrindade.querySelectorAll('li'));
+    function abrirSerieilhadatrindade() { serieListailhadatrindade.style.display = 'block'; serieListailhadatrindade.style.visibility = 'visible'; void serieListailhadatrindade.offsetHeight; serieItensilhadatrindade.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnilhadatrindade.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieilhadatrindade() { const ultimo = serieItensilhadatrindade.length - 1; serieItensilhadatrindade.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListailhadatrindade.style.display = 'none'; serieListailhadatrindade.style.visibility = 'hidden'; serieItensilhadatrindade.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnilhadatrindade.setAttribute('aria-expanded', 'false'); }
+    serieBtnilhadatrindade.addEventListener('click', () => { const aberto = serieListailhadatrindade.style.display === 'block'; if (aberto) { fecharSerieilhadatrindade(); } else { abrirSerieilhadatrindade(); } });
+    serieBtnilhadatrindade.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnilhadatrindade.click(); } });
   }
 
   /* Handler da série pedra-da-gavea */

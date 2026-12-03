@@ -6,9 +6,10 @@ total_capitulos: 1
 data: 2026-11-30
 local: "Ilha da Trindade, Arquipélago de Trindade e Martim Vaz, Atlântico Sul, a cerca de 1.100 km da costa do Espírito Santo, Brasil"
 fontes:
-  - "OVNIs sobre Ilha da Trindade, janeiro de 1958, Marinha do Brasil"
-  - "Fotografias de Almiro Barauna, 16 de janeiro de 1958"
-  - "NRP Almirante Saldanha, relatório de bordo, janeiro de 1958"
+  - "Wikipedia — \"Caso da Ilha da Trindade\" (pt.wikipedia.org/wiki/Caso_da_Ilha_da_Trindade) — data (16/01/1958), navio NRP Almirante Saldanha, fotógrafo Almiro Baraúna, posição da Marinha e do Projeto Blue Book"
+  - "UFOEAP — Relatório NICAP com cópia no arquivo da CIA (ufoeuap.com.br/casos/ilha-da-trindade-fotos-almirante-saldanha-1958/) — exames da Marinha e da Cruzeiro do Sul não encontraram indício de fraude, mas não autenticaram o objeto"
+  - "UAP Trail — \"Trindade Island: Almiro Baraúna's photographs\" (uaptrail.com/case/trindade-1958/) — descrição das quatro fotografias e disputa sobre autenticidade"
+  - "Revista O Cruzeiro — reportagem de 3 de maio de 1958 — publicação original das imagens de Almiro Baraúna"
 ---
 
 # Trindade, 1958 — O Registro do Observador
