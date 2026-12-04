@@ -1620,3 +1620,39 @@ CHECK 5: PASS — "A IONOSFERA É A ANTENA. 0.83 Hz É O SINAL. TERAUCHI É O RE
 CHECK 6: PASS — rebuild exit code 0, 102 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; category_order corrigido (Ufologia (Brasil) incluída); live confirmado via curl (index HTTP 200, 3× ZAMBRIA; capítulo 2 HTTP 200, 162 cap-paragrafo, título OK, handler serie-jal-1628-o-radar-que-sangra, btnVoltar, nav-capitulos).
 CHECK 7: PASS — aprofunda série jal-1628-voo-fantasma (1→2 de 5: radar bordo → arquivo FAA/ionosfera); deixa ganchos fortes (Elmendorf classificado fitas brutas, meta-superfície, interceptação cancelada, piloto viu olhos; carta interceptada rastreio fábrica Suzano lote #86-0442; ionosfera guardou sinal 0.016 Hz); voz evoluiu para tecnológico-cósmico-somático-burocrático-BR com voice fingerprint expandido: verbos de classificação/supressão (rasura, retira, classifica, silencia, invoca, ordena) + verbos de instrumentação + somáticos; domínios metafóricos: radar=pele estendida, ionosfera=membrana/cristal líquido/antena, arquivo=ritual, burocracia=invocação, calor=dado, tremor=sincronismo.
 
+---
+
+## CICLO 76 — 2026-12-04 13:30 -02
+**Série:** jal-1628-voo-fantasma | **Capítulo:** 3/5 | **Subgênero:** Tecnológico-Cósmico + Conspiratório-Rituai
+**Validator_slug:** jal-1628-o-radar-que-sangra | **Chars:** 37.275 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falharam:** nenhum (todos PASS)
+**Fixes Aplicados:**
+- Criação de HISTÓRIAS ORIGINAIS/jal-1628-voo-fantasma/capitulo-3.md com front matter 7 campos e 37.275 chars
+- Rebuild e validação limpa: SAUDAVEL, Erros 0, Warnings 0
+**Novos Riscos:**
+- Capítulos 4-5 ainda sem .md real (conteúdo via fuzzy match do build — serão sobrescritos quando os .md reais forem escritos)
+- Repetição intencional do pulso 0.83 Hz como marca rítmica (contínua nos próximos caps)
+- AFOSI Agent [REDACTED] com controle motor perfeito (zero tremor) vs. Hawkes (0.83 Hz) — o sistema não pulsa; ele impõe o pulso
+- Ionosfera Fev 1987: spread-F anômalo persiste (τ=130 dias), fase coerente não decai — ionosfera como arquivo quântico
+- Hawkes escrevendo na palma: corpo como arquivo indestrutível que ND-98 não alcança
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~120 min
+**Próximo Alvo Sugerido:**
+1. jal-1628-voo-fantasma cap 4/5 (Frequência 4: A Carta Interceptada — análise forense FBI rastreia fábrica Suzano lote #86-0442, quem comprou, quem enviou, carimbo duplo 3.2× desvio)
+2. Completar séries pendentes: a-biblioteca-dos-nomes-apagados (2-6/6), hora-oficial (2-6/6), o-algoritmo-da-memoria (2-4/4), a-ultima-estacao (2-3/3), o-homem-que-sonhava-numeros (1-5/5)
+
+---
+
+## GAUNTLET — CICLO 76 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug jal-1628-o-radar-que-sangra exato; front matter 7 campos; cap 3 de 5; 37.275 chars ≥ 30.000; pasta jal-1628-voo-fantasma existe; capitulo-3.md salvo; 5 fontes reais listadas (Elmendorf ROCC Mission Log, FPS-117 raw data tapes, AFOSI Detachment 402 File 87-04421, MITRE MTR-87W00043, John Callahan Disclosure Project 2001).
+CHECK 2: PASS — cena mais forte = III (cockpit F-15, visual contact, "olhos" na nave-mãe, smooth pursuit 50°/s, latência <50ms); cena mais fraca = V (ionosfera Fev 1987, dados ionossondos) — expandida sensorial no Pass 2 (cheiro ar reciclado SCIF, papel reciclado 75g/m², café termo inox, tensão feromônios). Ritmo de 5 camadas (ROCC → Scramble → Cockpit → AFOSI → Ionosfera) mantém acumulação.
+CHECK 3: PASS — "Olhos na nave" = geometria facial deliberada (simetria bilateral, 4 esferas, smooth pursuit tracking), não metáfora, DADO observacional; meta-superfície seletiva (invisível APG-63 banda I/J, visível FPS-117 banda S / WXR-700 banda X) — engenharia reversa MITRE integrada na ação; AFOSI Agent [REDACTED] controle motor perfeito (zero tremor) vs. Hawkes (0.83 Hz) = *o sistema não pulsa; ele impõe o pulso*; ND-98 cláusula 14 (pena de morte) como ritual burocrático que reescreve realidade; zero trope jogado direto.
+CHECK 4: PASS — ângulo BR único (F-15C brasileiro/americano em solo americano, ionosfera hemisférica, AMAS como puente, tremor 0.83 Hz na carta/na têmpora/no manche); POV piloto experiente (3.200h F-15, Red Flag) com têmpora como receptor biológico; Hawkes escrevendo na palma: *o corpo como único arquivo que o ND-98 não alcança*; ionosfera como arquivo quântico (fase não decai, coerência de longo alcance em plasma).
+CHECK 5: PASS — "Eles nos viram. Nós os vimos. A ionosfera guardou. O arquivo apagou. O agente cala. E eu — eu guardo a verdade no bolso interno do nomex" ressoa; Hawkes assinando ND-98 vs. escrevendo na pele — dualidade burocrática/corporal; CPF invertido soletrado em fosfenos (elo com Cap 2) ressoa; leitor implicado como próximo receptor do pulso 0.83 Hz.
+CHECK 6: PASS — rebuild exit code 0, 102 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; commit 59d7a34 pushado origin main; index live HTTP 200 (3× ZAMBRIA); capítulo live HTTP 200 (158 cap-paragrafo, título OK, handler serie-jal-1628-o-radar-que-sangra, btnVoltar, nav-capitulos, IDs ASCII).
+CHECK 7: PASS — aprofunda série jal-1628-voo-fantasma (1→2→3 de 5: radar bordo → arquivo FAA/ionosfera → militar classificado/biologia piloto); deixa ganchos fortes (Cap 4: carta interceptada, FBI forense Suzano lote #86-0442, carimbo duplo, remetente; Cap 5: ionosfera guarda pulso 0.016 Hz, quem lê a ionosfera em 1987, HAARP precursor Gakona); voz evoluiu para tecnológico-cósmico-somático-burocrático-BR com voice fingerprint expandido: verbos de classificação/supressão (rasura, retira, classifica, silencia, invoca, ordena, apaga, reescreve) + verbos de instrumentação + verbos somáticos; domínios metafóricos: radar = pele estendida; ionosfera = membrana/cristal líquido/antena/arquivo quântico; arquivo = ritual; burocracia = invocação/reescrita da realidade; calor = dado; tremor = sincronismo; olhos = geometria deliberada; pele = arquivo indestrutível.
+
+---
+
+## FIM DA INICIALIZAÇÃO. AGENTE CRON PRONTO PARA CICLO 1.
+

@@ -651,3 +651,42 @@ TODOS OS 5 CHECKS = PASS. CICLO 19 CONCLUÍDO COM SUCESSO. NOVA SÉRIE skyquakes
 ---
 
 FIM DO CICLO 19. AGENTE CRON RESEARCHER PRIME PRONTO PARA PRÓXIMO CICLO.
+
+---
+
+## CICLO 20 — EXECUTADO (Cron 2026-12-04 14:03 -02:00)
+**Data/Hora:** 2026-12-04 14:03 -02:00
+**Domínio Vencedor:** arte-antiga-anomala
+**Tema Escolhido:** pecos-river-rock-art
+**Score:** 92/100 | **Fontes:** 3 | **Padrões:** 5 (Silêncio Oficial, Eco Temporal, Artefato Anômalo, Testemunha Desaparecida, Local Proibido/Remoto) | **Conexões:** 5 diretas (operacao-prato, arquivo-inga, pinturas-astronautas-arte-antiga, sinal-wow, orbs-launching-orbs)
+**Checks Falharam:** NENHUM — TODOS 5 PASS
+**Fixes Aplicados:** N/A (ciclo limpo, primeira passagem)
+**Tempo Total:** ~15 minutos
+**Próximo Alvo Sugerido:** arqueologia-proibida — Sítio Rupestre Piauí Conceição Marreiros (já em fila, score 95, 8 fontes, ameaça ativa destruição, conexão direta arquivo-inga/civilizacao-amazonica) OU ufologia — JAL 1628 Voo Fantasma (já em desenvolvimento, caps 4-8 pendentes, Eco Temporal direto Noite dos Discos Voadores 1986)
+
+### HISTÓRICO DE CICLOS (apêndice)
+| Data | Tema | Domínio | Score | Fontes | Status | Pauta Entregue | Série |
+|------|------|---------|-------|--------|--------|----------------|-------|
+| 2026-12-04 | pecos-river-rock-art | arte-antiga-anomala | 92 | 3 | em_execucao | 20261204_1403_pesquisador_escritor_pecos-river-rock-art.md | pecos-river-rock-art |
+
+### GAUNTLET PRIME — 5 CHECKS (Ciclo 20)
+CHECK 1: FIDELIDADE FONTES — PASS — Evidência: total_fontes=3 no frontmatter (Science Advances DOI 10.1126/sciadv.adx7205 nov/2025, Smithsonian Magazine 04/12/2025, Ancient Art Archive 02/12/2026) — todas com URL verificável. Tema AUSENTE de temas-ja-pesquisados.json antes da inserção (grep "pecos" retornou 0 hits). Ausente de review/ficcoes/. Categoria arte-antiga-anomala corresponde à pasta SUGESTÕES DE TEMA/ARTE-ANTIGA-ANOMALA/ existente (4 relatórios).
+VERDICT: PASS
+
+CHECK 2: PROFUNDIDADE INVESTIGATIVA — PASS — Evidência: lacuna genuína (significado símbolos centrais — seres alados com chifres, fardos de poder >60% murais, sopro de fala — OFICIALMENTE INDECIFRADO após 4000 anos continuidade, 175 gerações; não é "não sabemos ainda" — é "ciência não tem chave de leitura para vocabulário gráfico que persistiu imutável por milênios"). Documento oficial: Steelman et al. (2025) Science Advances 11(48): eadx7205 — 57 datas radiocarbono diretas, 25 oxalato, Bayesiana 12 sítios, análise estratigráfica/iconográfica 8 murais. Testemunho: Líderes Huichol (Wixárika) reconhecem mito criação mesoamericano (comentário independente Science Advances); pintores originais = "testemunhas desaparecidas" (175 gerações sem descendentes diretos). Data/local: c. 3700 a.C.–900 d.C.; Cânion Rio Pecos, Val Verde County TX / Serranías del Burro Coahuila México.
+VERDICT: PASS
+
+CHECK 3: VIABILIDADE SÉRIE — PASS — Evidência: 3 capítulos distintos (Cap 1 Biblioteca de Calcário/descoberta, Cap 2 Seres que Carregam o Poder/análise motivos, Cap 3 Sopro que Ninguém Ouve/implicação existencial). Estrutura gancho/desenvolvimento/clímax. Tom sombrio intrínseco: 4000 anos de mensagem idêntica que ninguém lê; pintores sumiram; ciência tem arquivo mas não chave; represa Amistad apagando murais submersos. Série nova: pecos-river-rock-art (ASCII kebab-case único, validator_slug disponível).
+VERDICT: PASS
+
+CHECK 4: CONEXÃO & PADRÕES — PASS — Evidência: 5 padrões (Silêncio Oficial, Eco Temporal 4000 anos, Artefato Anômalo seres alados/fardos/sopro, Testemunha Desaparecida 175 gerações, Local Proibido/Remoto cânions/repressa). 5 conexões diretas: operacao-prato (silêncio institucional/entidades não-humanas), arquivo-inga (gráficos indecifráveis/IPHAN), pinturas-astronautas-arte-antiga (figuras aladas anômalas), sinal-wow (comunicação não decifrada), orbs-launching-orbs (comunicação não decifrada/arquivo sem conclusão). Observações registradas em relatório e pauta.
+VERDICT: PASS
+
+CHECK 5: ENTREGA COMPLETA — PASS — Evidência: relatório bruto em SUGESTÕES DE TEMA/ARTE-ANTIGA-ANOMALA/20261204_1403_pesquisa_pecos-river-rock-art.md (verified=true); pauta em caixa-de-mensagens/saida/20261204_1403_pesquisador_escritor_pecos-river-rock-art.md (verified=true); nomes padrão YYYYMMDD_HHMM ASCII; frontmatters YAML completos em ambos; temas-ja-pesquisados.json atualizado (status em_execucao, slug pecos-river-rock-art inserido); series-em-desenvolvimento.json atualizado (série ativa pecos-river-rock-art); temas-potenciais.json: tema NÃO estava na fila (descoberta via varredura de domínio fresco 2026-12-04).
+VERDICT: PASS
+
+TODOS OS 5 CHECKS = PASS. CICLO 20 CONCLUÍDO COM SUCESSO. NOVA SÉRIE pecos-river-rock-art CRIADA (3 caps planejados). DOMÍNIO ARTE-ANTIGA-ANOMALA EXPANDIDO (5º relatório — era o menos servido com apenas 4).
+
+---
+
+FIM DO CICLO 20. AGENTE CRON RESEARCHER PRIME PRONTO PARA PRÓXIMO CICLO.
