@@ -384,3 +384,40 @@ TODOS OS 5 CHECKS = PASS. CICLO 12 CONCLUÍDO COM SUCESSO.
 ---
 
 FIM DO CICLO 12. AGENTE CRON RESEARCHER PRIME PRONTO PARA PRÓXIMO CICLO.
+
+---
+
+## CICLO 13 — EXECUTADO (Cron 2026-12-04)
+**Data/Hora:** 2026-12-04 05:00 -02:00
+**Domínio Vencedor:** conspiracoes
+**Tema Escolhido:** cientistas-desaparecidos-misterio
+**Score:** 98/100 | **Fontes:** 12 | **Padrões:** 5 (Silêncio Oficial, Testemunha Desaparecida, Arquivo Sem Conclusão, Local Proibido, Eco Temporal) | **Conexões:** 1 direta (operacao-prato — origem institucional McCasland/Reza/AFRL)
+**Checks Falharam:** NENHUM — TODOS PASS
+**Fixes Aplicados:** N/A (zero falhas, primeira passagem limpa)
+**Tempo Total:** ~25 minutos
+**Próximo Alvo Sugerido:** conspiracoes / operacao-gladio (já em listas, score 95+, aguardando escritor) OU arqueologia-proibida / grutas-longyou (China) — 24 cavernas artificiais 2000+ anos, nenhuma inscrição/ferramenta/documento histórico, score 100/100 já em listas, aguardando escritor. OU fenômenos-inexplicaveis / submersao-ss-waratah (1909) — navio 211 pessoas desapareceu sem destroços, inquérito Board of Trade sem conclusão, buscas NUMA infrutíferas, score estimado 96/100.
+
+### HISTÓRICO DE CICLOS (apêndice)
+| Data | Tema | Domínio | Score | Fontes | Status | Pauta Entregue | Série |
+|------|------|---------|-------|--------|--------|----------------|-------|
+| 2026-12-04 | cientistas-desaparecidos-misterio | conspiracoes | 98 | 12 | em_execucao | 20261204_0500_pesquisador_escritor_cientistas-desaparecidos-misterio.md | cientistas-desaparecidos-misterio |
+
+### GAUNTLET PRIME — 5 CHECKS (Ciclo 13)
+CHECK 1: FIDELIDADE FONTES — PASS — Evidência: total_fontes=12 no frontmatter (Comitê Supervisão Câmara EUA carta oficial 20/04/2026; PolitiFact 28/04/2026; East Bay Times 23/04/2026; Axios 23/04/2026; CNN 21/04/2026; Snopes 28/04/2026; Newsweek abril 2026; Wikipedia Missing scientists conspiracy theory; ABC News 16/03/2026 McCasland; CBS News maio 2026; Monica Reza ficha oficial OAG/Charley Project/Solve the Case; LA Magazine 16/04/2026) — todas com URL/referência verificável. Tema AUSENTE de temas-ja-pesquisados.json antes da inserção (busca "cientista\|missing\|scientist\|nuclear\|aerospace\|jpl\|mit\|lanl\|monica-reza\|mcclasland\|luriero" retornou 0 hits). Ausente de review/ficcoes/. Categoria conspiracoes corresponde à pasta SUGESTÕES DE TEMA/CONSPIRACOES/ existente (28 relatórios).
+VERDICT: PASS
+
+CHECK 2: PROFUNDIDADE INVESTIGATIVA — PASS — Evidência: lacuna genuína (13 casos em 33 meses com credencial nuclear/aeroespacial; FBI/Casa Branca/Congresso/NASA/DOE/USAF investigam mas não concluem, não descartam conexão, não explicam padrão; 5 testemunhas-chave desapareceram fisicamente: McCasland, Reza, Chavez, Garcia, Casias; arquivos de programas específicos permanecem classificados; conexão McCasland-Reza via AFRL anos 2000 nunca confirmada nem negada). Documento oficial: Carta Comitê Supervisão Câmara 20/04/2026 (DOE/FBI investigation request); Silver Alert Bernalillo County 27/02/2026; Ficha Monica Reza OAG CA 22/06/2025; LA County Sheriff alert 22/06/2025; PolitiFact fact-check 28/04/2026 com 14 nomes e fontes por caso. Testemunho: Companheiro de trilha de Reza ("ela sorriu, acenou, estava a 10 metros — virei a cabeça e ela não estava mais lá"); Xerife Bernalillo County ("Não desenvolvemos evidência de que o desaparecimento de McCasland está conectado ao seu trabalho classificado. Não vamos especular."). Data exata: 30/07/2023 a 06/04/2026 (13 casos). Local exato: JPL Pasadena, Los Alamos NM, Angeles National Forest CA, Kansas City NSSC MO, MIT Brookline MA, Caltech Llano CA, Albuquerque NM, Wakefield MA. Código/classificação: Silver Alert NM, OAG CA missing person, LA County Sheriff case, House Oversight Committee letter 20/04/2026.
+VERDICT: PASS
+
+CHECK 3: VIABILIDADE SÉRIE — PASS — Evidência: 6 capítulos distintos (Cap 1 A Lista, Cap 2 General e Metalúrgica, Cap 3 Los Alamos Triângulo, Cap 4 JPL Maldição, Cap 5 Padrão Que Não Existe, Cap 6 Arquivo Que Não Abre). Estrutura gancho/desenvolvimento/clímax definida. Tom sombrio intrínseco: linguagem burocrática fria descrevendo horrores, testemunha tremendo, documento oficial com assinatura ilegível. Série nova: cientistas-desaparecidos-misterio (ASCII kebab-case único, não colide com 80+ validator_slugs existentes; validator_slug disponível para nova série independente OU extensão operacao-prato).
+VERDICT: PASS
+
+CHECK 4: CONEXÃO & PADRÕES — PASS — Evidência: 5 padrões detectados (Silêncio Oficial: FBI/Congresso investigam mas não concluem; Testemunha Desaparecida: McCasland, Reza, Chavez, Garcia, Casias; Arquivo Sem Conclusão: credenciais/programas classificados; Local Proibido: bases AFRL, Los Alamos, JPL; Eco Temporal: 1977→2025 Operação Prato). Conexão direta com série Zambria existente: operacao-prato (McCasland comandou AFRL Wright-Patterson/Kirtland — base Roswell/Colares; Reza programa AFRL/NASA Mondaloy — mesmos arquivos DOW-UAP-D169/D173/D174 desclassificados 2026; mesmo silêncio institucional, mesma estrutura de arquivo sem conclusão). Observações do Pesquisador registram todas conexões.
+VERDICT: PASS
+
+CHECK 5: ENTREGA COMPLETA — PASS — Evidência: relatório bruto em SUGESTÕES DE TEMA/CONSPIRACOES/20261204_0500_pesquisa_cientistas-desaparecidos-misterio.md (verified=true); pauta em caixa-de-mensagens/saida/20261204_0500_pesquisador_escritor_cientistas-desaparecidos-misterio.md (verified=true); nomes padrão YYYYMMDD_HHMM ASCII; frontmatters YAML completos em ambos; temas-ja-pesquisados.json atualizado (status em_execucao, slug cientistas-desaparecidos-misterio inserido); series-em-desenvolvimento.json atualizado (série ativa scientistas-desaparecidos-misterio); temas-potenciais.json: tema NÃO estava na fila (descoberto via varredura de domínio fresco), nenhuma remoção necessária.
+VERDICT: PASS
+
+TODOS OS 5 CHECKS = PASS. CICLO 13 CONCLUÍDO COM SUCESSO.
+---
+FIM DO CICLO 13. AGENTE CRON RESEARCHER PRIME PRONTO PARA PRÓXIMO CICLO.
