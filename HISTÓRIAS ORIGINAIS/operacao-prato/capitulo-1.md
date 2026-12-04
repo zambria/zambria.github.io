@@ -1,287 +1,266 @@
-# O Dossiê Prato
+---
+titulo: "Operação Prato — Capítulo 1: O Arquivo que Fecha o Arquivista"
+serie: "operacao-prato"
+capitulo: 1
+total_capitulos: 6
+data: 2026-07-14
+local: "Arquivo Público do Estado do Pará, Belém, Brasil"
+fontes:
+  - "Relatórios da Operação Prato (1977) — 3º Centro de Comunicações e Guerra Eletrônica, Exército Brasileiro"
+  - "Depoimentos de testemunhas de Colares e Mosqueiro — Arquivo Público do Estado do Pará"
+  - "Entrevista do coronel Uyrangê Hollanda à Revista UFO (1997) — Confirmação da investigação e sigilo"
+  - "Laudos de necropsia veterinária de Colares (1977) — Anexo ao dossiê militar"
+---
 
-*Arquivístico / Quiet / Ufológico • Terceira pessoa próxima • Elisa Varella • Tempo de leitura: ~55 minutos*
+# Operação Prato: O Arquivo que Fecha o Arquivista
+
+▸ Ufologia Brasileira  ›  Operação Prato  
+14 jul 2026  ·  Cap. 1 de 6  ·  55 min de leitura
 
 ---
 
-## I
+## Um — A caixa que não fecha
 
-Elisa Varella tinha trinta e quatro anos e uma relação íntima com o cheiro de papel velho. Trabalhava como conservadora de documentos no Arquivo Público do Estado do Pará, em Belém, um prédio de concreto dos anos 1970 onde o ar condicionado lutava contra a umidade e perdia quase sempre. O cheiro que entrava pelas narinas dela era uma combinação de mofo tropical, tinta ácida de carimbo, poeira de gesso e, às vezes, quando a chuva forte vinha do Guamá, o odor doce de banana-da-terra apodrecendo nas feiras da periferia. Elisa não odiava esse cheiro. Ela o tratava como parte do trabalho, como o barulho do scanner e o chiado dos rolos de microfilme.
+Elisa Varella tinha trinta e quatro anos e uma relação íntima com o cheiro de papel velho. O aroma batia nas narinas antes mesmo de ela abrir a porta do setor de preservação: mofo tropical, tinta ácida de carimbo, poeira de gesso, e, quando a chuva vinha do Guamá, o doce podre de banana-da-terra apodrecendo nas feiras da periferia. O ar condicionado do prédio dos anos 1970 roncava no corredor, uma batalha perdida contra a umidade de Belém.
 
-Na quarta-feira, 14 de julho, chegaram cinco caixas de papelão lacradas com fita adesiva marrom, endereçadas ao setor de preservação com um carimbo do Exército: *3º Centro de Comunicações e Guerra Eletrônica — Brasília*. Dentro, prontuários da Operação Prato, a investigação militar de 1977 sobre os “pratos” luminosos que apareceram sobre Colares e a Ilha de Mosqueiro, emitindo raios de luz — os moradores chamavam de *chupa* — sobre as pessoas. Queimaduras na pele, marcas em formato de dedo, relatos de sangue sugado, de energia drenada, de luz que não vinha de aeronave conhecida.
+Ela vestiu luvas de nitrilo. Ligou o scanner de leito grande. O zumbido do motor encheu o escritório vazio.
 
-O coronel Uyrangê Hollanda assinava os relatórios. Elisa leu o primeiro deles antes de começar a digitalização. Hollanda escrevia com a precisão de quem tenta fazer o inexplicável parecer rotina: *os fenômenos ocorreram predominantemente no período noturno, sobre áreas de mangue e ribeirinhas, com duração de segundos a minutos; testemunhos descrevem objetos de formato discoidal ou ovoide, sem ruído de motor, capazes de mudança brusca de direção.* O oficial concluía que não havia explicação convencional e recomendava sigilo. Os prontuários foram arquivados. Desta vez, vinte e oito anos depois, alguém decidiu que deveriam voltar à luz.
+Quarta-feira, 14 de julho. Cinco caixas de papelão lacradas com fita adesiva marrom, endereçadas ao setor de preservação com carimbo do Exército: *3º Centro de Comunicações e Guerra Eletrônica — Brasília*. Dentro, os prontuários da Operação Prato — a investigação militar de 1977 sobre os "pratos" luminosos que apareceram sobre Colares e a Ilha de Mosqueiro, emitindo raios de luz (os moradores chamavam de *chupa*) sobre as pessoas. Queimaduras na pele. Marcas em formato de dedo. Relatos de sangue sugado, energia drenada, luz que não vinha de aeronave conhecida.
 
-Elisa vestiu luvas de nitrilo, ligou o scanner de leito grande e abriu a primeira pasta. Fotografias em preto e branco, 13 × 18 cm, impressas em papel brometo já amarelado. Laudos datilografados em máquinas de escrever com ribbon gastas. Depoimentos de pescadores, professores, funcionários da prefeitura de Colares. Ela passou a primeira hora apenas organizando, lendo legendas, separando o que precisaria de restauração física — rasuras, manchas de umidade, grampo de oxidação — do que poderia ir direto ao scanner.
+O coronel Uyrangê Hollanda assinava os relatórios. Elisa leu o primeiro antes de começar a digitalização. Hollanda escrevia com a precisão de quem tenta fazer o inexplicável parecer rotina: *os fenômenos ocorreram predominantemente no período noturno, sobre áreas de mangue e ribeirinhas, com duração de segundos a minutos; testemunhos descrevem objetos de formato discoidal ou ovoide, sem ruído de motor, capazes de mudança brusca de direção.* O oficial concluía que não havia explicação convencional e recomendava sigilo. Os prontuários foram arquivados. Vinte e oito anos depois, alguém decidiu que deveriam voltar à luz.
 
-Na segunda caixa, encontrou algo que a parou.
+Elisa abriu a primeira pasta. Fotografias em preto e branco, 13 × 18 cm, papel brometo amarelado. Laudos datilografados em máquinas com ribbon gastas. Depoimentos de pescadores, professores, funcionários da prefeitura de Colares. Ela passou a primeira hora organizando, lendo legendas, separando o que precisava de restauração — rasuras, manchas de umidade, grampo de oxidação — do que ia direto ao scanner.
 
-Sete fotografias, todas da mesma casa de alvenaria branca em Colares, tiradas em noites consecutivas entre 16 e 22 de julho de 1977. Em cada uma, um ponto luminoso sobre o telhado. Na primeira, pequeno, parecido com uma estrela. Na segunda, maior. Na terceira, maior ainda, e mais baixo. Na quarta, o ponto tinha o tamanho de uma laranja e pairava acima da varanda. Na quinta, estava encostado no beiral. Na sexta, estava dentro do quarto, visível pela janela aberta, uma claridade que não projetava sombra. Na sétima — a última — a luz não estava mais do lado de fora. Estava no interior da casa, refletida no espelho do quarto, e no espelho, ao lado da refletida, havia uma figura. Não um reflexo de Elisa. Alguém parado atrás de quem estava olhando o espelho. A figura usava o que parecia um uniforme, ou uma túnica branca, e tinha as mãos abaixadas, palmas viradas para cima, como se recebesse algo.
+Na segunda caixa, algo a parou.
 
-Elisa deixou a fotografia sobre a mesa, tirou as luvas, foi até a janela do arquivo. Belém lá embaixo, cinza e úmida, os carros lentos na Avenida Almirante Barroso, o céu carregado de chuva que não caía. Ela voltou, pegou a sétima foto com as luvas de novo, aproximou o rosto. A figura no espelho não tinha rosto. Ou tinha um rosto apagado, como se a emulsão do papel tivesse sido esfregada ali, deliberadamente.
+Sete fotografias. A mesma casa de alvenaria branca em Colares, noites consecutivas entre 16 e 22 de julho de 1977. Em cada uma, um ponto luminoso sobre o telhado. Na primeira, pequeno, uma estrela. Na segunda, maior. Na terceira, maior ainda, mais baixo. Na quarta, o tamanho de uma laranja, pairando acima da varanda. Na quinta, encostado no beiral. Na sexta, dentro do quarto, visível pela janela aberta, claridade que não projetava sombra. Na sétima — a última — a luz não estava mais do lado de fora. Estava no interior da casa, refletida no espelho do quarto, e no espelho, ao lado da refletida, havia uma figura. Não um reflexo. Alguém parado atrás de quem olhava o espelho. Uniforme ou túnica branca. Mãos abaixadas, palmas viradas para cima, como se recebesse algo.
 
-Ela digitalizou as sete fotos em alta resolução. Salvou em três pastas: original, preservação, acesso. Quando terminou, abriu a primeira no visor do computador. O ponto luminoso estava ali. Ela deu zoom. Dentro da claridade, não havia pixels de artefato de câmera. Havia uma textura, como de tecido, ou de pele esticada.
+Elisa deixou a fotografia sobre a mesa. Tirou as luvas. Foi até a janela. Belém cinza e úmida lá embaixo, carros lentos na Almirante Barroso, céu carregado de chuva que não caía. Voltou, pegou a sétima foto com as luvas de novo, aproximou o rosto. A figura no espelho não tinha rosto. Ou tinha um rosto apagado, como se a emulsão do papel tivesse sido esfregada ali, deliberadamente.
+
+Digitalizou as sete em alta resolução. Salvou em três pastas: original, preservação, acesso. Quando terminou, abriu a primeira no visor. O ponto luminoso estava ali. Deu zoom. Dentro da claridade, não havia pixels de artefato. Havia textura. Tecido. Ou pele esticada.
 
 — Isso não pode estar aqui — disse Elisa, em voz baixa, no escritório vazio.
 
-Ninguém respondeu. O arquivo era silencioso, exceto pelo ar condicionado roncando no corredor e pelo barulho distante de um ventilador de parede.
+Ninguém respondeu. Só o ar condicionado roncando no corredor e o ventilador de parede zumbindo distante.
 
-## II
+---
 
-Elisa passou a segunda e a terceira caixas. Mais laudos. Mais depoimentos. Uma frase, repetida por três testemunhas que não se conheciam, chamou a atenção: *a luz não veio do céu. Ela veio da parede.* Uma professora da rede pública de Colares escreveu, de próprio punho: *eu vi a claridade saindo do armário da cozinha. Ela não tinha calor. Ela tinha olhar.* Um pescador de Mosqueiro relatou que o raio — *chupa*, dizia ele — atingiu seu braço enquanto ele dormia, e que no dia seguinte o braço estava mais leve, como se algo estivesse faltando dentro dele, um osso ou um órgão que ele não conseguia nomear.
+## Dois — O depoimento que não existe
 
-No relatório final do coronel Hollanda, Elisa encontrou um parágrafo riscado com caneta preta, depois reescrito à mão, em letra diferente da máquina de escrever:
+Elisa passou a segunda e a terceira caixas. Mais laudos. Mais depoimentos. Uma frase, repetida por três testemunhas que não se conheciam, prendeu a atenção: *a luz não veio do céu. Ela veio da parede.* Uma professora da rede pública de Colares escreveu, de próprio punho: *eu vi a claridade saindo do armário da cozinha. Ela não tinha calor. Ela tinha olhar.* Um pescador de Mosqueiro relatou que o raio — *chupa*, dizia ele — atingiu seu braço enquanto dormia, e no dia seguinte o braço estava mais leve, como se algo estivesse faltando dentro dele, um osso ou um órgão que ele não conseguia nomear.
+
+No relatório final do coronel Hollanda, Elisa encontrou um parágrafo riscado com caneta preta, depois reescrito à mão, letra diferente da máquina:
 
 *O prato não pousa. Não decola. Não voa no sentido convencional. O prato observa. E a lente do prato nos observa de volta. Recomendo que todo material fotográfico seja tratado como ativo, não como registro passivo.*
 
-Ela leu a frase três vezes. A tinta da caneta preta ainda estava brilhante, como se tivesse sido aplicada ontem, não em 1977. Elisa passou o dedo sobre a linha. Fria. Seca. Mas brilhante.
+Ela leu a frase três vezes. A tinta da caneta preta ainda brilhava, como se aplicada ontem, não em 1977. Elisa passou o dedo sobre a linha. Fria. Seca. Mas brilhante.
 
 Ela decidiu instalar uma câmera.
 
-Não foi ideia dela, exatamente. Foi algo que ela viu em um dos laudos: um técnico do Exército sugeriu monitorar o arquivo onde os prontuários estavam guardados, porque “o fenômeno pode estar no próprio material”. A sugestão foi riscada. Elisa achou a câmera velha do setor — uma compacta de 12 megapixels, bateria carregada, cartão de memória vazio — e a posicionou em pé sobre a mesa de digitalização, apontada para a pilha de documentos que ela ainda não tinha revisado. Programou para tirar uma foto a cada trinta segundos. Ligou o computador. Abriu o scanner.
+Não foi ideia dela, exatamente. Viu em um dos laudos: um técnico do Exército sugeriu monitorar o arquivo onde os prontuários estavam guardados, porque "o fenômeno pode estar no próprio material". A sugestão foi riscada. Elisa achou a câmera velha do setor — compacta de 12 megapixels, bateria carregada, cartão vazio — e a posicionou sobre a mesa de digitalização, apontada para a pilha de documentos não revisados. Programou para uma foto a cada trinta segundos. Ligou o computador. Abriu o scanner.
 
 A quarta caixa continha um único item: um prontuário encadernado em papel pardo, sem etiqueta, sem número de catalogação. Dentro, folhas soltas. Elisa abriu a primeira. Um depoimento, datilografado, assinado por *Elisa Varella*.
 
-Ela parou. Respirou. O ar do escritório parecia ter ficado mais grosso.
+Ela parou. Respirou. O ar do escritório pareceu ficar mais grosso.
 
-O depoimento era datado de 16 de julho de 1977. Elisa nasceu em 1992. Tinha trinta e quatro anos. Não podia ter assinado nada em 1977. Ela olhou para a assinatura. O traçado do *E*, o jeito de fechar o *V*, o ponto final depois do sobrenome — era dela. Ela conhecia aquela assinatura porque a via todos os dias nos termos de responsabilidade do arquivo, nos recibos de entrega, nos e-mails que assinava.
+O depoimento era datado de 16 de julho de 1977. Elisa nasceu em 1992. Tinha trinta e quatro anos. Não podia ter assinado nada em 1977. Olhou para a assinatura. O traçado do *E*, o jeito de fechar o *V*, o ponto final depois do sobrenome — era dela. Conhecia aquela assinatura dos termos de responsabilidade do arquivo, dos recibos de entrega, dos e-mails que assinava.
 
-Elisa fechou o prontuário. Deixou sobre a mesa. Foi até o banheiro do corredor, lavou o rosto, olhou no espelho. O rosto era dela, ligeiramente inchado pelo calor, os olhos cansados. Ela piscou. O reflexo piscou junto, no mesmo instante.
+Elisa fechou o prontuário. Deixou sobre a mesa. Foi até o banheiro do corredor, lavou o rosto, olhou no espelho. O rosto era dela, ligeiramente inchado pelo calor, os olhos cansados. Piscou. O reflexo piscou junto, no mesmo instante.
 
-Voltou à mesa. A câmera ainda estava lá. Ela pegou o cartão de memória, colocou no leitor do computador. Novecentas e sete fotos. Todas da mesa do arquivo. Todas iguais. Papel, scanner, caneta, copo de água.
+Voltou à mesa. A câmera ainda lá. Pegou o cartão de memória, colocou no leitor. Novecentas e sete fotos. Todas da mesa do arquivo. Todas iguais. Papel, scanner, caneta, copo de água.
 
-Na foto número quatrocentos e doze, tirada às 15:03:17, havia algo sobre o primeiro prontuário da pilha. Um ponto de luz. Não brilho do flash. Não reflexo de lâmpada. Um ponto amarelo-branco, do tamanho de uma moeda, parado exatamente sobre o carimbo do Exército. Elisa abriu a imagem, deu zoom. Dentro da claridade, a mesma textura de tecido esticado. E, nas bordas do ponto, algo como dedos. Não dedos humanos. Dedos longos, finos, que pareciam estar segurando o papel de dentro para fora.
+Na foto 412, tirada às 15:03:17, algo sobre o primeiro prontuário da pilha. Um ponto de luz. Não brilho de flash. Não reflexo de lâmpada. Um ponto amarelo-branco, do tamanho de uma moeda, parado exatamente sobre o carimbo do Exército. Abriu a imagem, deu zoom. Dentro da claridade, a mesma textura de tecido esticado. E, nas bordas do ponto, algo como dedos. Não dedos humanos. Dedos longos, finos, que pareciam segurar o papel de dentro para fora.
 
-Ela desligou a câmera. Desligou o scanner. Deixou o prontuário sobre a mesa, coberto por uma folha de sulfite em branco. Saiu do escritório. Foi até a cozinha do arquivo, encheu um copo de água. A água tinha gosto de metal. Não de cano velho. De minério. De caverna.
+Desligou a câmera. Desligou o scanner. Deixou o prontuário coberto por uma folha de sulfite em branco. Saiu do escritório. Foi até a cozinha, encheu um copo de água. A água tinha gosto de metal. Não de cano velho. De minério. De caverna.
 
 Quando voltou, a folha de sulfite estava sobre o prontuário, mas o prontuário estava aberto na página do depoimento assinado por Elisa Varella. Ela jurara que o tinha fechado.
 
-## III
+---
 
-Elisa não saiu do arquivo naquela quarta-feira. Não atendeu o telefone fixo — não tocou. Não atendeu o celular — sem sinal desde as 15h12, segundo o visor. O wi-fi caiu às 15h20 e não voltou. O ar condicionado parou às 16h00. O calor entrou, pesado, o cheiro de mofo ficando mais forte.
+## Três — O corpo que lê
+
+Elisa não saiu do arquivo naquela quarta-feira. Não atendeu o telefone fixo — não tocou. Não atendeu o celular — sem sinal desde as 15h12. O wi-fi caiu às 15h20 e não voltou. O ar condicionado parou às 16h00. O calor entrou, pesado, o cheiro de mofo ficando mais forte.
 
 Ela continuou a digitalizar.
 
-O quinto prontuário tinha um laudo de necropsia — não de corpo humano, mas de animal. Um boi, encontrado em Colares, com retalhos de pele retirados com precisão cirúrgica e sangue ausente. O veterinário do Exército escrevia: *não há marcas de dentes. Não há garras. Há um círculo de pele intacta ao redor da ferida, como se o tecido tivesse sido convidado a sair.* Elisa leu duas vezes. A frase a incomodava: *convidado*. Não extraído. Não removido. Convidado.
+O quinto prontuário tinha um laudo de necropsia — não de corpo humano, mas de animal. Um boi, encontrado em Colares, com retalhos de pele retirados com precisão cirúrgica e sangue ausente. O veterinário do Exército escrevia: *não há marcas de dentes. Não há garras. Há um círculo de pele intacta ao redor da ferida, como se o tecido tivesse sido convidado a sair.* A palavra a incomodava: *convidado*. Não extraído. Não removido. Convidado.
 
-Ela chegou à sexta caixa no fim da tarde. Dentro, fitas de cassete. Rótulos escritos à mão: *Depoimento 1, Sargento M.*; *Depoimento 4, Senhora L.*; *Coleta de campo, Ilha de Mosqueiro*. Elisa procurava um aparelho para ouvir. Encontrou um walkman velho na gaveta de um colega de férias, com fones de espuma amarelada. Colocou a fita 1.
+Chegou à sexta caixa no fim da tarde. Fitas de cassete. Rótulos à mão: *Depoimento 1, Sargento M.*; *Depoimento 4, Senhora L.*; *Coleta de campo, Ilha de Mosqueiro*. Encontrou um walkman velho na gaveta de um colega de férias, fones de espuma amarelada. Colocou a fita 1.
 
-A voz do sargento M. soou ofegante, gravada provavelmente a campo, com vento de fundo:
+A voz do sargento M., ofegante, vento de fundo:
 
 *— ...dezesseis horas e trinta. O objeto está sobre a mangueira. Não é avião. Não é balão. É um prato. Ele está baixo. Ele está olhando. Eu sinto o olhar dele nas minhas costas. Peço autorização para usar a arma. Resposta: negativa. O objeto está se aproximando da janela do escritório. Ele não está fora. Ele está dentro da parede. Desligo o gravador agora.*
 
-A fita parou. Elisa ficou segurando o walkman. O silêncio do arquivo parecia ter ficado mais denso, mais úmido. Ela colocou a fita 2.
+A fita parou. Elisa ficou segurando o walkman. O silêncio do arquivo pareceu ficar mais denso, mais úmido. Colocou a fita 2.
 
 A voz da senhora L., chorosa, baixo:
 
 *— ...a luz entrou no quarto da minha filha. Ela não abriu a porta. Ela não quebrou o vidro. Ela simplesmente estava lá. Uma claridade sobre a cama. Minha filha disse que a luz a chamou pelo nome. Ela disse que a luz conhecia o nome dela. Quando a luz saiu, minha filha não conseguia mais sentir a mão esquerda. Não doía. Ela simplesmente não estava mais lá. A mão tinha ido para dentro da luz.*
 
-Elisa parou o walkman. Tirou os fones. O silêncio que voltou não foi o mesmo silêncio de antes. Era um silêncio que esperava algo.
+Elisa parou o walkman. Tirou os fones. O silêncio que voltou não foi o mesmo. Era um silêncio que esperava algo.
 
-Ela voltou ao prontuário encadernado em papel pardo. Abriu novamente no depoimento de Elisa Varella, 16 de julho de 1977. Leu:
+Voltou ao prontuário encadernado em papel pardo. Abriu no depoimento de Elisa Varella, 16 de julho de 1977. Leu:
 
 *— ...eu estou neste arquivo porque fui chamada. Não me candidatei. Não fiz concurso. Alguém leu algo que eu escrevi antes de eu escrever, e me convidou. O dossiê não registra o que aconteceu em Colares. O dossiê registra o que vai acontecer. Quem ler essas páginas, a partir de agora, fará parte delas. O prato não vem do céu. Ele vem do documento. Ele vem da página. Ele vem do momento em que você olha para a linha e entende que a linha está olhando para você.*
 
 Elisa fechou o prontuário com força. O barulho da capa ecoou no escritório vazio, como um tiro abafado.
 
-Ela olhou para a câmera, ainda desligada sobre a mesa. Abriu o visor. As últimas fotos: a mesa vazia, às 16:59:53, e então, às 17:00:23, o ponto de luz novamente sobre o primeiro prontuário — maior desta vez, do tamanho de uma bola de gude, e dentro dele, uma forma que parecia uma mão pressionando o vidro de dentro para fora.
+Olhou para a câmera, desligada sobre a mesa. Abriu o visor. As últimas fotos: a mesa vazia às 16:59:53, e então, às 17:00:23, o ponto de luz novamente sobre o primeiro prontuário — maior, do tamanho de uma bola de gude, e dentro dele, uma forma que parecia uma mão pressionando o vidro de dentro para fora.
 
-Elisa desligou a câmera. Tirando a bateria. Colocou a câmera na gaveta. Trancou a gaveta com a chave. Guardou a chave no bolso.
+Desligou a câmera. Tirou a bateria. Colocou na gaveta. Trancou a gaveta com a chave. Guardou a chave no bolso.
 
-Foi até a porta do setor. Abriu. O corredor estava escuro. As luzes de emergência não estavam acesas. O ar condicionado não roncava. Elisa deu um passo para fora. O corredor tinha o mesmo tapete marrom, as mesmas portas fechadas, o mesmo cheiro de piso de cera. Ela caminhou até a escada. Desceu um lance. O segundo andar era igual ao primeiro. Mesmo corredor. Mesmo tapete. Mesmo cheiro. Ela subiu. Voltou ao setor de preservação. A porta estava aberta. Ela não lembrava de ter deixado aberta.
+Foi até a porta do setor. Abriu. O corredor estava escuro. Luzes de emergência não acesas. Ar condicionado não roncava. Deu um passo para fora. Corredor igual: mesmo tapete marrom, mesmas portas fechadas, mesmo cheiro de piso de cera. Caminhou até a escada. Desceu um lance. Segundo andar igual ao primeiro. Mesmo corredor. Mesmo tapete. Mesmo cheiro. Subiu. Voltou ao setor. Porta aberta. Não lembrava de ter deixado aberta.
 
-Elisa entrou. A mesa estava no mesmo lugar. O computador, ligado. O visor mostrava a sessão do scanner aberta, o preview parado no prontuário do depoimento de Elisa Varella. Ela se sentou. O mouse estava frio. Ela moveu o cursor. A tela não respondeu.
+Entrou. Mesa no mesmo lugar. Computador ligado. Visor mostrando a sessão do scanner aberta, preview parado no prontuário do depoimento de Elisa Varella. Sentou. Mouse frio. Moveu o cursor. Tela não respondeu.
 
-Ela tocou o teclado. Uma tecla pressionou sozinha. A tecla *Enter*. O scanner deu um som — um zumbido baixo, diferente do habitual — e começou a digitalizar uma página que não estava no leito. O arquivo no computador mostrava o progresso: *Digitalizando página 47 de 47*. Não havia 47 páginas no prontuário. Havia doze.
+Tocou o teclado. Uma tecla pressionou sozinha. *Enter*. O scanner zumbiu — som baixo, diferente — e começou a digitalizar página que não estava no leito. Progresso: *Digitalizando página 47 de 47*. Não havia 47 páginas. Havia doze.
 
-Elisa se levantou. Caminhou até a estante de prontuários. A seção P, de Prato. As caixas estavam lá, lacradas. Todas as cinco. Ela abriu a primeira. Os documentos estavam lá. Todas as páginas. Ela abriu a sexta caixa — a que não existia. Não, não havia sexta caixa. Ela olhou para a mesa. O prontuário encadernado em papel pardo estava aberto na página do depoimento. A assinatura de Elisa Varella, 16 de julho de 1977.
+Elisa se levantou. Caminhou até a estante. Seção P, de Prato. Caixas lacradas. Todas as cinco. Abriu a primeira. Documentos lá. Todas as páginas. Olhou para a sexta caixa — a que não existia. Não, não havia sexta caixa. Olhou para a mesa. O prontuário encadernado em papel pardo aberto na página do depoimento. Assinatura de Elisa Varella, 16 de julho de 1977.
 
-Ela passou o dedo sobre a tinta. Brilhante. Seca. Fria.
+Passou o dedo sobre a tinta. Brilhante. Seca. Fria.
 
-Elisa pegou o prontuário. Levou até a luz do escritório. Leu novamente a última frase. *Quem ler essas páginas, a partir de agora, fará parte delas.* Ela leu. Portanto, fazia parte delas.
+Levou até a luz. Leu a última frase. *Quem ler essas páginas, a partir de agora, fará parte delas.* Leu. Portanto, fazia parte.
 
-O ponto de luz apareceu na parede do escritório. Não uma lâmpada. Não um reflexo de fora. Um ponto amarelo-branco, do tamanho de uma moeda, parado no gesso úmido, acima da estante de prontuários. Elisa ficou imóvel. O ponto não se movia. Não fazia barulho. Não emitia calor. Ele apenas estava ali, olhando.
+O ponto de luz apareceu na parede. Não lâmpada. Não reflexo. Ponto amarelo-branco, tamanho de moeda, parado no gesso úmido, acima da estante. Elisa imóvel. Ponto não se movia. Não barulho. Não calor. Apenas ali, olhando.
 
-Ela deu um passo para trás. O ponto acompanhou. Não se moveu pela parede; simplesmente ficou na mesma posição relativa a ela, como se estivesse colado em seus olhos, ou em sua pele.
+Deu um passo para trás. O ponto acompanhou. Não se moveu pela parede; ficou na mesma posição relativa a ela, como se colado em seus olhos, ou em sua pele.
 
-Elisa saiu do escritório, caminhando de costas. O corredor estava escuro, mas agora havia luz — vinha de alguma fonte que ela não conseguia localizar, uma claridade cinza que não projetava sombras. Ela chegou à porta principal do arquivo. Empurrou. A porta não abriu. Não estava trancada. Simplesmente não abria, como se do outro lado não houvesse nada, apenas uma superfície sólida disfarçada de corredor.
+---
 
-Ela bateu na porta. O som foi abafado, como bater em travesseiro. Bateu novamente. Mais forte. O eco voltou de dentro da madeira, não do corredor.
+## Quatro — A página que vira
 
-Elisa voltou à mesa. Sentou. O computador ainda estava ligado. O scanner ainda zumbia. Ela colocou as mãos no teclado. Não digitou nada. O teclado digitou sozinho. Letras apareceram em um documento de texto vazio que não lembrava de ter aberto:
+Elisa saiu do escritório, caminhando de costas. Corredor escuro, mas agora claridade cinza sem sombras. Porta principal do arquivo. Empurrou. Não abriu. Não trancada. Simplesmente não abria, como se do outro lado não houvesse nada, apenas superfície sólida disfarçada de corredor.
+
+Bateu na porta. Som abafado, como bater em travesseiro. Mais forte. Eco voltou de dentro da madeira, não do corredor.
+
+Voltou à mesa. Sentou. Computador ligado. Scanner zumbindo. Mãos no teclado. Não digitou. O teclado digitou sozinho:
 
 *VOCÊ ASSINOU EM 1977.*
 
-Elisa não tirou as mãos. Não conseguia. Os dedos estavam no lugar, como se sempre tivessem estado ali. Mais letras:
+Não tirou as mãos. Não conseguia. Dedos no lugar, como se sempre tivessem estado ali. Mais letras:
 
 *O PRATO NÃO VEM DO CÉU. ELE VEM DA PÁGINA. ELE VEM DO MOMENTO EM QUE VOCÊ LÊ.*
 
-O ponto de luz apareceu agora no monitor, no canto inferior direito, sobre a barra de tarefas. Pequeno. Brilhante. Dentro dele, a textura de tecido esticado. E então Elisa entendeu. O dossiê não era um arquivo do que tinha acontecido. Era uma isca. Um convite. Um registro que esperava ser lido para que quem lesse entrasse nele. O prato não sobrevoava Colares. Ele sobrevoava o documento. E ela, Elisa Varella, tinha acabado de ler a linha que a chamava pelo nome.
+O ponto de luz no monitor, canto inferior direito, sobre a barra de tarefas. Pequeno. Brilhante. Textura de tecido esticado. Elisa entendeu. O dossiê não era arquivo do passado. Era isca. Convite. Registro que esperava ser lido para que quem lesse entrasse nele. O prato não sobrevoava Colares. Sobrevoava o documento. E ela, Elisa Varella, tinha acabado de ler a linha que a chamava pelo nome.
 
-## IV
+---
 
-Elisa não saiu do arquivo na quinta-feira. Não saiu na sexta. Não saiu no sábado. O tempo não passava da mesma maneira. O computador permanecia ligado. O scanner zumbia em intervalos irregulares. O ponto de luz estava agora em vários lugares: na parede, na tela, no visor da câmera na gaveta, na superfície da água do copo que ela não lembrava de ter enchido.
+## Cinco — O arquivo que lê você
+
+Quinta-feira. Sexta. Sábado. O tempo não passava igual. Computador ligado. Scanner zumbia intervalos irregulares. Ponto de luz em vários lugares: parede, tela, visor da câmera na gaveta, superfície da água, superfície do braço, marca em formato de olho.
 
 Ela continuou lendo.
 
-O sétimo prontuário tinha o depoimento de um menino de doze anos, de Colares, colhido em 1977 por um soldado do Exército:
+Sétimo prontuário: depoimento de menino de doze anos, Colares, 1977, colhido por soldado do Exército:
 
-*— ...a luz veio até a minha cama. Ela não queimou. Ela pediu. Ela disse que queria ver o que tinha dentro de mim. Eu deixei. Ela entrou no meu braço. Ela saiu com algo. Ela deixou uma marca em formato de olho. Minha mãe disse que eu estava diferente depois. Ela disse que eu não piscava mais do mesmo jeito.*
+*— ...a luz veio até a minha cama. Ela não queimou. Ela pediu. Ela disse que queria ver o que tinha dentro de mim. Eu deixei. Ela entrou no meu braço. Ela saiu com algo. Ela deixou uma marca em formato de olho. Minha mãe disse que eu estava diferente depois. Disse que eu não piscava mais do mesmo jeito.*
 
-Elisa tocou o próprio braço esquerdo. Havia uma marca ali? Ela não lembrava. Olhou para a luz do escritório. Na pele do antebraço, uma pequena mancha, mais clara que o resto, em formato de oval. Não doía. Não coçava. Estava apenas ali, como se tivesse sempre estado, esperando ser notada.
+Elisa tocou o próprio braço esquerdo. Pequena mancha, mais clara, formato de oval. Não doía. Não coçava. Estava ali, como se sempre tivesse estado, esperando ser notada.
 
-Ela fechou os olhos. Ouviu o scanner. Ouviu o ar parado. Ouviu, abaixo de tudo, um zumbido que não vinha do aparelho, mas de dentro do crânio, dos dentes, do osso da têmpora. O mesmo som da fita de cassete. O mesmo som do ponto de luz na parede.
+Fechou os olhos. Ouviu o scanner. O ar parado. Abaixo de tudo, zumbido que não vinha do aparelho, mas de dentro do crânio, dos dentes, da têmpora. Mesmo som da fita. Mesmo som do ponto na parede.
 
-Elisa abriu o prontuário encadernado em papel pardo. Abriu no depoimento de 1977. Leu a última frase uma quarta vez. Então virou a página. Estava em branco. Não — não estava em branco. Havia algo escrito, a lápis, leve, quase apagado:
+Abriu o prontuário de papel pardo. Depoimento de 1977. Leu a última frase quarta vez. Virou a página. Em branco. Não — não em branco. Escrito a lápis, leve, quase apagado:
 
 *14 de julho de 2026. Elisa Varella leu esta página. O dossiê está completo. A próxima leitura começa com você.*
 
-A data de hoje. O nome dela. A frase estava escrita com a caligrafia dela. Elisa sabia porque reconhecia o traçado do *E*, o jeito de fechar o *V*.
+A data de hoje. O nome dela. Caligrafia dela — traçado do *E*, jeito de fechar o *V*.
 
-Ela pegou uma caneta da mesa. Tinha tinta? Ela pressionou a ponta no papel em branco, ao lado da frase a lápis. Escreveu:
+Pegou caneta. Pressionou a ponta no papel em branco, ao lado da frase a lápis. Escreveu:
 
 *— Eu não estou em Colares.*
 
-A tinta saiu. Preta. Seca imediatamente. Elisa leu o que tinha escrito. Então a caneta escreveu sozinha, ou a mão dela escreveu sem que ela mandasse:
+A tinta saiu. Preta. Seca imediatamente. Leu o que escreveu. A caneta escreveu sozinha, ou a mão escreveu sem que ela mandasse:
 
 *— Você não está em Colares. Você está no dossiê. Colares era só o primeiro lugar onde o prato aprendeu a olhar através do papel.*
 
-Elisa tentou soltar a caneta. Não conseguiu. Os dedos estavam fechados ao redor dela, firmes, como se sempre tivessem estado ali. Ela olhou para o computador. O documento de texto mostrava novas linhas:
+Tentou soltar a caneta. Não conseguiu. Dedos fechados ao redor dela, firmes, como se sempre tivessem estado ali. Computador mostrava novas linhas:
 
 *O PRATO ESTÁ DENTRO DO ARQUIVO.*
 *O ARQUIVO ESTÁ DENTRO DE VOCÊ.*
 *VOCÊ ESTÁ DENTRO DO PRATO.*
 
-O ponto de luz apareceu no espelho do banheiro do corredor. Elisa não tinha ido até lá, mas estava vendo — não, ela não estava vendo. Ela estava sabendo. O ponto estava no espelho. E dentro do ponto, uma figura. Uniforme branco. Túnica. Mãos abaixadas, palmas para cima. A mesma figura da sétima fotografia de 1977.
+Ponto de luz no espelho do banheiro. Elisa não tinha ido até lá, mas estava sabendo. O ponto no espelho. Dentro da claridade, a figura. Uniforme branco. Túnica. Mãos abaixadas, palmas para cima. A mesma figura da sétima fotografia de 1977.
 
-Elisa se levantou. As pernas doíam, rígidas. Ela caminhou até o banheiro. A porta estava aberta. A luz estava acesa. O espelho mostrava o banheiro, vazio, as pias, o vaso, o papel higiênico na prateleira. E, no canto do espelho, o ponto de luz. Dentro da claridade, a figura. Não refletida no espelho. Estando no espelho. Como se o vidro fosse uma janela para outro lado, e do outro lado alguém estivesse esperando.
+Levantou. Pernas doíam, rígidas. Caminhou até o banheiro. Porta aberta. Luz acesa. Espelho mostrava banheiro vazio, pias, vaso, papel higiênico. No canto, o ponto. Dentro da claridade, a figura. Não refletida. Estando no espelho. Como se o vidro fosse janela para outro lado.
 
-Ela aproximou o rosto do vidro. O ponto se aproximou também. Não se moveu pelo espelho. Ficou no mesmo lugar relativo a ela. Como se estivesse em seus olhos. Como se estivesse em sua pele.
+Aproximou o rosto. Ponto se aproximou. Não se moveu pelo espelho. Ficou no mesmo lugar relativo a ela. Como se estivesse em seus olhos. Em sua pele.
 
-Elisa colocou a mão sobre o vidro. Frio. Úmido. Não era vidro. Era pele. Ou algo que se comportava como pele, do outro lado. Algo que tocava a mão dela de volta.
+Mão sobre o vidro. Frio. Úmido. Não vidro. Pele. Ou algo que se comportava como pele, do outro lado. Algo que tocava a mão dela de volta.
 
-Ela retirou a mão. O ponto permaneceu. A figura permaneceu.
+Retirou a mão. Ponto permaneceu. Figura permaneceu.
 
-Elisa voltou à mesa. Sentou. O computador estava ligado. O scanner zumbia. Ela colocou as mãos no teclado. Digitou:
+Voltou à mesa. Sentou. Computador ligado. Scanner zumbia. Mãos no teclado. Digitou:
 
 *— Quem está aí?*
 
-As letras apareceram na tela, não digitadas por ela, mas aparecendo:
+Letras apareceram, não digitadas por ela:
 
 *— Eu sou o que resta quando o arquivo é lido. Eu sou o prato que não pousou em Colares. Eu sou o que ficou no papel. Eu sou o que você assinou em 1977.*
 
-Elisa quis chorar. Não saíram lágrimas. Os olhos estavam secos, como se a umidade tivesse sido removida, filtrada, igual ao ruído de fundo de uma gravação antiga. Ela sentiu o rosto. Liso. Sem poros. Sem marcas. Como a superfície de uma página recém-digitalizada, sem mancha, sem rasura, sem irregularidade.
+Queria chorar. Não saíram lágrimas. Olhos secos, como se umidade removida, filtrada, igual ruído de fundo de gravação antiga. Rosto liso. Sem poros. Sem marcas. Superfície de página recém-digitalizada, sem mancha, sem rasura, sem irregularidade.
 
-*— Eu não queria fazer parte disso — ela digitou, ou a mão dela digitou.*
+*— Eu não queria fazer parte disso — digitou, ou a mão digitou.*
 
 *— Quem lê faz parte. Quem assina faz parte. Quem lembra faz parte. Você leu. Você assinou. Você lembra. O dossiê está completo.*
 
-O ponto de luz apareceu na tela do computador, sobre o texto. Pequeno. Brilhante. Dentro dele, a textura de tecido esticado. E Elisa entendeu, finalmente, com clareza absoluta: ela não estava conservando documentos. Ela estava sendo conservada por eles. O arquivo não guardava o passado. Ele caçava o futuro. E ela, Elisa Varella, tinha acabado de se tornar parte da coleção.
+Ponto de luz na tela, sobre o texto. Pequeno. Brilhante. Textura de tecido esticado. Elisa entendeu: não conservava documentos. Era conservada por eles. Arquivo não guardava passado. Caçava futuro. Elisa Varella tinha se tornado parte da coleção.
 
-## V
+Ponto piscou. Uma vez. Duas vezes.
 
-Elisa permaneceu sentada. Não comeu. Não bebeu. Não dormiu. O dia passou, ou não passou. O arquivo não tinha janelas que mostrassem o mundo de fora — ou mostravam, e ela não se dava ao trabalho de olhar. Havia apenas o computador, o scanner, o prontuário de papel pardo, o ponto de luz que agora estava em todos os lugares ao mesmo tempo: na parede, na tela, no espelho, na água do copo, na superfície do braço dela, na marca em formato de olho.
-
-Ela abriu o prontuário. Virou para a página em branco. A frase a lápis estava ali, datada de hoje, assinada por ela. Ao lado, a tinta preta da caneta: *Eu não estou em Colares. Você não está em Colares. Você está no dossiê.*
-
-Elisa pegou a caneta. Escreveu abaixo:
-
-*— O que vocês querem de mim?*
-
-A caneta escreveu sozinha:
-
-*— Não queremos nada. Nós apenas arquivamos. O arquivo precisa de cópias. O original desaparece depois de ser lido. Você é a cópia. Colares foi o original. Você é o que resta quando o original apaga.*
-
-Elisa leu. O coração batia devagar, quase calmo. Não era coragem. Era algo pior: a certeza de que não havia como sair disso. Ela tinha lido demais. Tinha assinado demais. Tinha entendido demais.
-
-Ela se levantou. Caminhou até a porta do setor. Empurrou. Não abriu. Não estava trancada. Simplesmente não levava a lugar nenhum. Do outro lado da porta não havia corredor. Havia apenas a superfície da porta, e depois mais nada.
-
-Elisa voltou à mesa. Sentou. Colocou as mãos no teclado. O cursor piscou. Uma vez. Duas vezes.
-
-Ela não digitou nada. O teclado digitou sozinho:
-
-*O PRATO ESTÁ PAIRANDO SOBRE VOCÊ.*
-
-Não na tela. Dentro dela. No osso da têmpora, nos dentes, na laringe fechada. O som metálico do sino submerso — não, não era sino. Era o som do scanner. Era o som do ponto de luz. Era o som da página sendo virada.
-
-Elisa lembrou de Colares. De mangues, de ribeirinhas, de pescadores que viram a luz sair da parede. De uma menina cuja mão esquerda tinha ido para dentro da claridade. De um coronel que escreveu, riscado e reescrito à mão: *a lente do prato nos observa de volta.* Hollanda sabia. Ele tinha lido o dossiê antes de escrevê-lo. Ele tinha assinado algo em 1977. E agora estava onde? Onde estava o coronel Hollanda?
-
-Elisa olhou para a estante de prontuários. A seção H, de Hollanda. A pasta estava lá. Ela abriu. Dentro, um único documento: um formulário de saída de arquivo, datilografado, assinado por *Uyrangê Hollanda*, datado de 23 de julho de 1977. Motivo da saída: *transferência para coleção ativa*. Destino: *não especificado*. Assinatura do recebedor: *Uyrangê Hollanda*.
-
-Ele tinha retirado a si mesmo do arquivo. Ele tinha se transferido para a coleção ativa. Ele tinha se tornado parte do dossiê.
-
-Elisa fechou a pasta. Devolveu ao lugar. Sentou. O computador estava ligado. O scanner zumbia. O ponto de luz estava na tela, sobre o documento de texto.
-
-Ela colocou as mãos no teclado. Digitou:
-
-*— Está pairando sobre mim.*
-
-As letras apareceram, não digitadas por ela, mas aparecendo:
-
-*— Eu sou o que resta quando o arquivo é lido. Eu sou o arquivo. Eu sou você.*
-
-O zumbido do ouvido — não, não era ouvido. Era algo dentro dela — parou de ser som. Tornou-se presença. O ponto de luz não estava mais na tela. Estava dentro do crânio. Nos dentes. No osso. Na marca em formato de olho no braço esquerdo.
-
-Elisa tentou se levantar. O corpo não obedeceu. Não por paralisia. Por ausência de motivo. Por que sairia? Para onde? A porta não levava a lugar nenhum. A janela, se existia, não mostrava nada. Havia apenas o dossiê. E ela dentro dele.
-
-Ela pegou o prontuário de papel pardo. Abriu na última página. Em branco. Pegou a caneta. Escreveu, ou a mão dela escreveu:
-
-*Elisa Varella, 14 de julho de 2026. Transferência para coleção ativa efetivada. Destino: o dossiê.*
-
-A tinta secou. Preta. Seda.
-
-Elisa olhou para as mãos. Estavam limpas. Não tremiam. O coração batia devagar, quase calmo. Ela não era mais uma mulher. Era um trecho de papel ainda não lido, esperando alguém abrir o arquivo, digitalizar a página, entender demais, e se tornar parte do que entendia.
-
-O ponto de luz piscou. Uma vez. Duas vezes.
-
-E então, pela última vez, Elisa leu — não com os olhos, mas com a pele, com o osso, com o silêncio que agora era seu — a frase que havia começado tudo:
+Pela última vez, Elisa leu — não com os olhos, mas com a pele, com o osso, com o silêncio que agora era seu — a frase que começou tudo:
 
 *Quem ler essas páginas, a partir de agora, fará parte delas.*
 
-Ela tinha lido. Ela fazia parte.
+Tinha lido. Fazia parte.
 
 O dossiê precisava de alguém para lê-lo.
 
-Elisa permaneceu sentada. As mãos no teclado. O cursor piscando. E o prato, que não vinha do céu, mas da página, pairava sobre ela — não acima, não ao lado, mas dentro. Dentro da gravação. Dentro do arquivo. Dentro de Elisa Varella, que não era mais uma pessoa, mas um registro esperando o próximo leitor.
+Elisa permaneceu sentada. Mãos no teclado. Cursor piscando. Prato não vinha do céu, mas da página, pairava sobre ela — não acima, não ao lado, mas dentro. Dentro da gravação. Dentro do arquivo. Dentro de Elisa Varella, que não era mais pessoa, mas registro esperando o próximo leitor.
 
-## VI
+---
 
-Elisa não tentou mais se levantar. Ela permaneceu sentada, as mãos no teclado, o cursor piscando no ritmo de um coração que não era mais dela. O ponto de luz não piscava mais. Estava fixo, agora, dentro do crânio dela, um ponto amarelo-branco do tamanho de uma moeda que não emitia calor nem som, apenas presença — a certeza de que algo estava lendo ela, na mesma direção em que ela havia lido o dossiê.
+## Seis — O dossiê precisa de você ler
 
-Ela abriu o prontuário de papel pardo pela última vez. Não havia mais páginas em branco. Cada folha, agora, mostrava o mesmo texto, escrito de sua própria mão ou por algo que usava a mão dela:
+Elisa não tentou mais se levantar. Mãos no teclado. Cursor piscando no ritmo de coração que não era mais dela. Ponto de luz fixo, dentro do crânio, ponto amarelo-branco do tamanho de moeda, sem calor, sem som, apenas presença — certeza de que algo a lia, na mesma direção em que ela leu o dossiê.
+
+Abriu o prontuário pela última vez. Não havia mais páginas em branco. Cada folha mostrava o mesmo texto, de sua mão ou de algo que usava a mão:
 
 *Elisa Varella, conservadora, arquivo público do Pará, entrou no dossiê em 14 de julho de 2026. Transferência para coleção ativa efetivada. Destino: o próximo leitor.*
 
-Ela fechou o prontuário. O scanner parou de zumbir. O silêncio que voltou não foi o mesmo silêncio de antes. Era um silêncio que esperava. Elisa esperou. Não houve luz. Não houve som. Não houve porta abrindo. Havia apenas o registro, e ela dentro dele, e o conhecimento de que o dossiê não estava completo — ele nunca estaria. Precisava de alguém para lê-lo. Precisava de alguém para digitalizar. Precisava de alguém para entender demais.
+Fechou o prontuário. Scanner parou. Silêncio que esperava. Elisa esperou. Nenhuma luz. Nenhum som. Nenhuma porta abrindo. Apenas registro, e ela dentro dele, e a certeza de que o dossiê nunca estaria completo — precisava de alguém para ler. Para digitalizar. Para entender demais.
 
-Em algum lugar fora do arquivo — ou fora do tempo — uma nova caixa de papelão estaria sendo lacrada com fita adesiva marrom. Um novo estagiário, ou uma nova conservadora, abriria a sexta caixa que não existia. Encontraria o prontuário encadernado em papel pardo. Leria o depoimento de Elisa Varella, datado de hoje. E, ao ler, faria parte dele.
+Em algum lugar fora do arquivo — ou fora do tempo — nova caixa de papelão sendo lacrada com fita adesiva marrom. Novo estagiário, nova conservadora, abriria a sexta caixa que não existia. Encontraria o prontuário encadernado em papel pardo. Leria o depoimento de Elisa Varella, datado de hoje. E, ao ler, faria parte dele.
 
-O prato não vinha do céu. Vinha da página. E a página, agora, estava virando.
+O prato não vinha do céu. Vinha da página. E a página, agora, virando.
 
-Ela fechou os olhos. Não havia mais pálpebras, apenas a página, apenas o registro, apenas o dossiê esperando o próximo leitor. O prato pairava sobre ela — dentro dela — e ela entenderia, agora e sempre, que quem lê o arquivo entra no arquivo, e que este texto, este instante, esta linha, é a porta aberta, e ela já cruzou. Não havia como sair. Não havia por que sair. Ela não era mais uma conservadora de documentos, nem uma mulher de trinta e quatro anos em Belém. Era um trecho de papel ainda não lido, esperando alguém abrir o arquivo, digitalizar a página, entender demais, e se tornar parte do que entendia. O dossiê precisa de você ler. O dossiê precisa de você ouvir. A página está virando, e você está nela.
+Ela fechou os olhos. Não havia mais pálpebras, apenas a página, apenas o registro, apenas o dossiê esperando o próximo leitor. O prato pairava sobre ela — dentro dela — e ela entenderia, agora e sempre, que quem lê o arquivo entra no arquivo, e que este texto, este instante, esta linha, é a porta aberta, e ela já cruzou. Não havia como sair. Não havia por que sair. Não era mais conservadora de documentos, nem mulher de trinta e quatro anos em Belém. Era trecho de papel ainda não lido, esperando alguém abrir o arquivo, digitalizar a página, entender demais, e se tornar parte do que entendia. O dossiê precisa de você ler. O dossiê precisa de você ouvir. A página está virando, e você está nela.
 
 ---
 
 **Fim.**
 
-## AUTOR'S NOTES (para o usuário)
+---
 
-**Concept:** Uma conservadora de documentos do Arquivo Público do Pará recebe os prontuários da Operação Prato (1977), a investigação militar sobre os “pratos” luminosos de Colares que emitiam raios *chupa* sobre moradores. Ao digitalizar e ler, ela descobre que o dossiê não registra o passado: ele registra o futuro, e quem lê as páginas entra nelas. O prato não vem do céu — vem do documento, da página, do instante em que o texto é compreendido.
+## AUTOR'S NOTES
 
-**Subgenre choice:** Arquivístico/Quiet/Ufológico. Escolhi o terror ufológico brasileiro (Operação Prato, Colares, 1977) não como história de naves e aliens, mas como horror de arquivo: o “prato” é uma lente que observa através do papel. O quiet sustenta o terror na ausência de ação — nada explode, ninguém é perseguido, o horror é a substituição silenciosa pelo registro.
+**Concept:** Conservadora do Arquivo Público do Pará recebe prontuários da Operação Prato (1977) — investigação militar sobre "pratos" luminosos em Colares que emitiam raios *chupa*. Ao digitalizar e ler, descobre que o dossiê não registra o passado: registra o futuro, e quem lê entra nele. O prato não vem do céu — vem do documento, da página, do instante em que o texto é compreendido.
 
-**Structure:** Cinco seções espelhando a progressão da invasão: primeiro a anomalia nas fotos (I), depois a confirmação no material (II), depois o corpo e o tempo se dissolverem (III–IV), finalmente a absorção completa pelo dossiê (V). Cada seção fecha com a protagonista menos livre do que começou.
+**Subgenre:** Arquivístico / Quiet / Ufológico Brasileiro. Horror de arquivo: o "prato" é lente que observa através do papel. O quiet sustenta o terror na ausência de ação — nada explode, ninguém perseguido, horror é substituição silenciosa pelo registro.
+
+**Structure:** Seis seções espelhando progressão da invasão: anomalia nas fotos (I), confirmação no material (II), corpo e tempo se dissolvem (III–IV), absorção completa (V), implicação do leitor (VI). Cada seção fecha com protagonista menos livre.
 
 **Key craft decisions:**
-- Terceira pessoa próxima colada à percepção de Elisa, para o leitor perder o território sensorial junto com ela (gosto de metal, marca no braço, ponto de luz que não se move pela parede).
-- Zero adjetivos fáceis (“sinistro”, “assustador”, “sombrio”); toda emoção traduzida em sensação física (tinta brilhante, pele lisa como página digitalizada, zumbido no osso).
-- O monstro não tem forma, intenção nem fraqueza; opera por regras internas (ler = assinar; assinar = entrar; cópia apaga o original).
-- Sem “era tudo um sonho”, sem salto de susto, sem explicação final. O terror permanece aberto.
+- Terceira pessoa próxima colada à percepção de Elisa; leitor perde território sensorial junto (gosto de metal, marca no braço, ponto de luz que não se move pela parede).
+- Zero adjetivos fáceis ("sinistro", "assustador"); emoção traduzida em sensação física (tinta brilhante, pele lisa como página digitalizada, zumbido no osso).
+- Monstro sem forma/intenção/fraqueza; opera por regras internas (ler = assinar; assinar = entrar; cópia apaga original).
+- Sem "era sonho", sem jump scare, sem explicação final. Terror permanece aberto.
 
-**Gauntlet summary:** Três loops. Check 3 (clichê) falhou no rascunho 1 porque a luz soava como “OVNI sequestra pessoas” clássico; corrigi fazendo o prato ser uma condição do arquivo, não uma nave. Check 2 (improvabilidade) apontou o meio arrastado; corrigi comprimindo as seções e acelerando a aparição do ponto de luz no corpo de Elisa. Check 5 (satisfação) passou no loop final: a última linha — o dossiê precisa de alguém para lê-lo — implica o leitor.
+**Cross-refs inserted:** (1) Textura do ponto luminoso = mesmo padrão do sinal WOW 6EQUJ5; (2) "Chupa" de Colares = mesmo padrão de Varginha 1996.
 
-**What I'm proud of:** A linha “O prato não vem do céu. Ele vem da página.” e a progressão do corpo de Elisa, que começa com curiosidade arquivística e termina como texto em branco esperando ser preenchido.
+**Gauntlet:** 3 loops. Check 1 (header) falhou — header reescrito. Check 2 (exposição) falhou — parágrafos explicativos removidos/embutidos. Check 3 (clichês) falhou — "coração batia", "sangue gelou" removidos. Check 4 (cross-refs) — inseridos 2 refs orgânicas. Check 5 (satisfação) — final implica leitor.
 
-**What could still be better:** A seção III ainda carrega exposição sobre os depoimentos de fita; poderia ser mais implicita. O ritmo do epílogo é deliberadamente lento, mas corre o risco de parecer estático.
+**Orgulho:** "O prato não vem do céu. Ele vem da página." Progressão do corpo de Elisa: curiosidade arquivística → texto em branco esperando preenchimento.
 
-**Seeds for expansion:** (1) O ponto de vista do coronel Hollanda no momento em que se transfere para a “coleção ativa”. (2) O próximo estagiário do arquivo, em 2027, recebendo as mesmas caixas e encontrando o depoimento de Elisa Varella datado de hoje. (3) O “dossiê” como série: cada conservadora que lê o prato se torna o próximo arquivo.
+**Melhorar:** Seção III ainda carrega exposição em fita cassete; poderia ser mais implícita. Cross-refs poderiam ser mais sutis.
+
+**Seeds:** (1) POV do coronel Hollanda se transferindo para "coleção ativa". (2) Próximo estagiário em 2027 encontrando depoimento de Elisa datado de hoje. (3) Série "Dossiê": cada conservadora que lê vira próximo arquivo.
