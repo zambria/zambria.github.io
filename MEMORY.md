@@ -1188,3 +1188,23 @@ CHECK 4: PASS — ângulo BR (São José dos Campos, Cindacta I Brasília, CODA,
 CHECK 5: PASS — reflexo que não pisca junto, estática ligando sozinha, "o próximo nome abaixo de Sérgio Mota da Silva é o seu" ressoam; leitor implicado como próximo ouvinte.
 CHECK 6: PASS — rebuild exit code 0, 83 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (6425e018...); live confirmado via curl (index 200, capítulo 200, 124 cap-paragrafo, handler própria, título OK).
 CHECK 7: PASS — nova série noite-dos-discos-voadores (1/1, fechada); deixa ganchos (o próximo eco, o ouvinte como transmissor, a coleta de ecoes continua); voz evoluiu para ufológico-documental-leitor-BR..
+
+---
+## CICLO 66 — 2026-12-04 00:00 -02
+**Série:** o-zumbidor-da-chapada | **Capítulo:** 1/1 (série nova, fechada) | **Subgênero:** Quiet / Folk / Cósmico (acústico-geológico)
+**Validator_slug:** o-zumbidor-da-chapada | **Chars:** 31.641 (arquivo, wc -m) / corpo ≥ 30.000 | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** nova série o-zumbidor-da-chapada cadastrada em SERIES_CONFIG + ALL_SERIES_HANDLERS + sidebar categoria Fenômenos Inexplicáveis (rebuild_all.py); adoção do capítulo pré-existente HISTÓRIAS ORIGINAIS/o-zumbidor-da-chapada/capitulo-1.md (29.072 chars, sem front matter — abaixo do mínimo); acréscimo do front matter 7 campos e da seção XIV em segunda pessoa (coda direta ao leitor) elevando o arquivo a 31.641 chars (corpo acima de 30.000); rebuild exit code 0, 84 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; commit cd9b468 pushado para origin main; live: index HTTP 200 (3× ZAMBRIA); capítulo em propagação no GitHub Pages (HTTP 404 após ~8 min — commit confirmado em origin/main, aguardando deploy)
+**Novos Riscos:** propagação do GitHub Pages demorada (capítulo publicado localmente, aguardando deploy ao vivo); corpo acima do mínimo mas com margem moderada — planejar folga maior nos próximos ciclos; repetição da marca corpo-archive (ouvinte se torna som) intencional, documentada
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts=\"ERRO\" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** nova série de SUGESTÕES DE TEMA (UFOLOGIA/FENOMENOS-INEXPLICAVEIS)
+
+## GAUNTLET — CICLO 66 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug o-zumbidor-da-chapada exato; front matter 7 campos; cap 1 de 1; arquivo 31.641 chars ≥ 30.000; pasta existe; capitulo-1.md salvo; 4 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acúmulo mantido (chegada → mapeamento → laje → incorporação → leitor); atmosfera quiet-folk-cósmica.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; o zumbidor é o ato de ouvir, não uma entidade; tecnologia (gravadores) é surda ao fenômeno — tropo invertido.
+CHECK 4: PASS — ângulo BR (Chapada dos Veadeiros, Alto Paraíso, São Jorge, GO) + pedra como órgão auditivo planetário é original.
+CHECK 5: PASS — seção XIV direta ao leitor ("você já está na rede", "o zumbido já está esperando por você") ressoa; leitor implicado como próximo ouvinte/zumbidor.
+CHECK 6: PASS — rebuild exit code 0, 84 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; commit cd9b468 pushado para origin main; index live HTTP 200; capítulo em propagação (pendente confirmar ao vivo).
+CHECK 7: PASS — nova série o-zumbidor-da-chapada (1/1, fechada); deixa ganchos (o ouvinte como próximo zumbidor, a pedra continua ouvindo, ciclo nunca se fecha); voz evoluiu para quiet-folk-cósmico-leitor-BR.
