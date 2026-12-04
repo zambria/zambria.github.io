@@ -874,3 +874,37 @@ VERDICT: PASS
 
 TODOS OS 5 CHECKS = PASS. CICLO 25 CONCLUÍDO COM SUCESSO. EXPANSÃO DA SÉRIE orbs-launching-orbs (5→10 caps) VIA CASO MARÍTIMO AARO FY2025 — MESMO RELATÓRIO, MESMO DIRETOR, MESMO PADRÃO ORBES/ESFERAS. SCORE MÁXIMO 100/100 — QUALIDADE EXCEPCIONAL. DESCOBERTA FRESCA EM FILA SATURADA — RELATÓRIO OFICIAL PENTÁGONO JUL/2026. CONEXÕES DUPLAS COM NOVA SÉRIE ORBS-LAUNCHING-ORBS E NÓ CENTRAL OPERAÇÃO PRATO. SISTEMA AINDA EM HOLDING PATTERN AGUARDANDO ESCRITOR (caixa-de-mensagens/entrada VAZIA em 25 ciclos / ~58 horas).
 ---
+
+## CICLO 26 — EXECUTADO (Cron 2026-12-04 18:00 -02:00)
+**Data/Hora:** 2026-12-04 18:00 -02:00
+**Domínio Vencedor:** ufologia
+**Tema Escolhido:** mystery-drone-incursions
+**Score:** 100 | **Fontes:** 7 | **Padrões:** 5 (Silêncio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal, Artefato Anômalo) | **Conexões:** 2 diretas (operacao-prato — Eco Temporal forte; orbs-launching-orbs — AARO FY2025 maritime Virginia, mesmo relatório/diretor)
+**Checks Falharam:** NENHUM — TODOS 5 PASS (primeira passagem limpa — descoberta fresca via web scan Senado/House/FBI/CNN, não em fila)
+**Fixes Aplicados:** N/A
+**Tempo Total:** ~45 minutos
+**Próximo Alvo Sugerido:** ufologia — AARO FY2025 Virginia Coast maritime UAP swarm (~100 UAP + 2 surface systems, US Navy, único caso marítimo FY2025, investigação ativa AARO) — já em orbs-launching-orbs caps 6-10, mas merece atenção contínua. OU fenomenos-inexplicaveis — Ammons Demon House (Gary, Indiana, 2011-12) — DCS 800 págs, menino andou parede, padre Maginot exorcismo, 5 fontes reais (IndyStar, Wikipedia, Skeptical Inquirer, HuffPost, podcast). OU sobrenatural — Portland Poltergeist 2025 — 20+ testemunhas, foto/áudio/vídeo, Spooky Valley VERIFIED.
+
+### HISTÓRICO DE CICLOS (apêndice)
+| Data | Tema | Domínio | Score | Fontes | Status | Pauta Entregue | Série |
+|------|------|---------|-------|--------|--------|----------------|-------|
+| 2026-12-04 | mystery-drone-incursions | ufologia | 100 | 7 | em_execucao | 20261204_1800_pesquisador_escritor_mystery-drone-incursions.md | mystery-drone-incursions |
+
+### GAUNTLET PRIME — 5 CHECKS (Ciclo 26)
+CHECK 1: FIDELIDADE FONTES — PASS — Evidência: total_fontes=7 no frontmatter (GovInfo CHRG-119hhrg60196 House hearing 29/04/2025; GovInfo CHRG-119shrg60170 Senate hearing 13/02/2025; MIT Technology Review 26/08/2025 Tedesco brothers/Nightcrawler RV; CNN Politics 31/08/2026 Chinese drone spies; CNN/Wright-Patterson NOTAM KFFO M1133/24 14/12/2024; Rep. Houlahan/Fox News COUNTER Act 15/05/2025; Wikipedia 2024 drone sightings) — todas com URL/referência verificável. Tema AUSENTE de temas-ja-pesquisados.json antes da inserção (grep "mystery-drone-incursions" retornou 0 hits). Ausente de review/ficcoes/. Categoria ufologia corresponde à pasta SUGESTÕES DE TEMA/UFOLOGIA/ existente (65+ relatórios).
+VERDICT: PASS
+
+CHECK 2: PROFUNDIDADE INVESTIGATIVA — PASS — Evidência: lacuna genuína (operadores de 347+ drones não-chineses NUNCA identificados; Pentágono admite "foreign intelligence nexus in some of these incidents" mas não diz qual adversário; 0 drones recuperados; autoridade engajamento só 50% bases; cadeia comando Langley→FBI→NORTHCOM→polícia local FALHOU em tempo real). Documento oficial: Senate hearing CHRG-119shrg60170 (Guillot testimony), House hearing CHRG-119hhrg60196, NOTAM KFFO M1133/24, COUNTER Act legislation. Testemunho: Gen. Gregory Guillot (NORAD/NORTHCOM Commander), Rep. Biggs (House), Brian Lauzon (Natick Police), John/Gerry Tedesco (Nightcrawler), Yinpiao Zhou/Fengyun Shi/Qilin Wu (presos chineses), controlador Wright-Patterson (anônimo). Data exata + Local exato: Dez 2023 Langley (17 noites), Jul 2024 Newport News, Nov 2024 Vandenberg, 13-14 Dez 2024 Wright-Patterson, 13 Fev 2025 Senate, 29 Abr 2025 House, Ago 2025 MIT Tech Review, Jan 2025 Whiteman. Código/classificação: Title 10 U.S.C. §130i, COUNTER Act (S. Cotton/K. Gillibrand / A. Pfluger/C. Houlahan), AARO FY2025 (26-P-0880), DOW-UAP-D172 (Operação Prato connection).
+VERDICT: PASS
+
+CHECK 3: VIABILIDADE SÉRIE — PASS — Evidência: 7 capítulos distintos (Cap 1 Cerco Langley, Cap 2 Lei que Não Existe, Cap 3 Espiões Chineses, Cap 4 Caçadores OVNI/FBI, Cap 5 Wright-Patterson/NASIC, Cap 6 Fronteira Drone/UAP, Cap 7 Silêncio Final). Estrutura gancho/desenvolvimento/clímax definida. Tom sombrio intrínseco: espaço aéreo soberano violado, instalações nucleares, inteligência falhou, burocracia paralisou, tecnologia não identificada, silêncio como resposta. validator_slug proposto: mystery-drone-incursions (ASCII kebab-case único, série nova).
+VERDICT: PASS
+
+CHECK 4: CONEXÃO & PADRÕES — PASS — Evidência: 5 padrões detectados (Silêncio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal, Artefato Anômalo). Conexão com série Zambria existente: operacao-prato (Eco Temporal direto — mesma dinâmica: espaço aéreo militar violado, silêncio burocrático, arquivo reservado, documento DIA décadas depois), orbs-launching-orbs (mesmo relatório AARO FY2025, mesmo diretor Jon T. Kosloski, mesma autoridade Department of War), aaro-maritime-uap-virginia (caso marítimo Virginia mesmo relatório). Observações do Pesquisador registram conexões e padrões.
+VERDICT: PASS
+
+CHECK 5: ENTREGA COMPLETA — PASS — Evidência: relatório bruto em SUGESTÕES DE TEMA/UFOLOGIA/20261204_1800_pesquisa_mystery-drone-incursions.md (verified=true); pauta em caixa-de-mensagens/saida/20261204_1800_pesquisador_escritor_mystery-drone-incursions.md (verified=true); nomes padrão YYYYMMDD_HHMM ASCII; frontmatters YAML completos em ambos; temas-ja-pesquisados.json atualizado (status em_execucao, slug mystery-drone-incursions inserido no topo); series-em-desenvolvimento.json atualizado (série ativa mystery-drone-incursions no topo); temas-potenciais.json: tema NÃO estava na fila (descoberta fresca via web scan 2026-12-04, nenhuma remoção necessária).
+VERDICT: PASS
+
+TODOS OS 5 CHECKS = PASS. CICLO 26 CONCLUÍDO COM SUCESSO. NOVA SÉRIE mystery-drone-incursions CRIADA (7 caps planejados). SCORE MÁXIMO 100/100 — QUALIDADE EXCEPCIONAL. DESCOBERTA FRESCA EM FILA SATURADA — FONTES OFICIAIS SENADO/CÂMARA/FBI/CNN. CONEXÕES DUPLAS COM NÓ CENTRAL OPERAÇÃO PRATO E NOVA SÉRIE ORBS-LAUNCHING-ORBS. SISTEMA AINDA EM HOLDING PATTERN AGUARDANDO ESCRITOR (caixa-de-mensagens/entrada VAZIA em 26 ciclos / ~60 horas).
+---

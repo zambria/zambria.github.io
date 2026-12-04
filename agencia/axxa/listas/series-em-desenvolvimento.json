@@ -1,6 +1,27 @@
 {
   "series_em_desenvolvimento": [
     {
+      "slug": "mystery-drone-incursions",
+      "titulo": "Mystery Drone Incursions",
+      "categoria": "Ufologia Internacional / Fenômenos Inexplicáveis",
+      "capitulos_planejados": 7,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "em_execucao",
+      "iniciado_em": "2026-12-04",
+      "ultima_atualizacao": "2026-12-04",
+      "fontes_principais": [
+        "Gen. Gregory Guillot testimony Senate Armed Services (13/02/2025) — 350 UAS/100 bases",
+        "House Oversight hearing CHRG-119hhrg60196 (29/04/2025) — Securing the Skies",
+        "MIT Technology Review — Tedesco brothers/Nightcrawler RV (26/08/2025)",
+        "CNN — Chinese drone spies investigation (31/08/2026, covers 2023-2025)",
+        "CNN/Wright-Patterson NOTAM KFFO M1133/24 (14/12/2024) — airspace closure 4h",
+        "Rep. Houlahan/Fox News — COUNTER Act, 180/360 covered facilities (15/05/2025)",
+        "AARO FY2025 Consolidated Annual Report (26-P-0880) — maritime Virginia case"
+      ],
+      "observacao": "Série NOVA — Ciclo 2026-12-04. 350+ incursões drones não autorizados em bases EUA 2024. Langley 17 noites (F-22), Wright-Patterson NOTAM 4h, 3 chineses presos (espionagem B-2/porta-aviões/lançamentos). Pentágono: autoridade engajamento só em 50% bases. FBI usou caçadores OVNI (Tedesco) — drones com evasão frequência/jammer. AARO FY25: ~100 UAP marítimos Virginia. Eco Temporal direto com Operação Prato (validator_slug operacao-prato): espaço aéreo militar violado, silêncio burocrático, arquivo reservado, documento DIA décadas depois. Validator slug: mystery-drone-incursions (ASCII único). Risco ALTO — segurança nacional ativa, investigações abertas, legislação pendente. 7 fontes oficiais verificáveis."
+    },
+    {
       "slug": "orbs-launching-orbs",
       "titulo": "Orbs Launching Orbs",
       "categoria": "Ufologia Internacional / Fenômenos Inexplicáveis",
