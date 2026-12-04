@@ -133,6 +133,12 @@
         <li><a href="capitulo-1-bruno-borges-quarto-cifrado.html">Capítulo 1</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-uvb-76-o-zumbido" role="button" tabindex="0" aria-expanded="false">Série UVB-76 — O Zumbido</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-uvb-76-o-zumbido" style="display: none">
+        <li><a href="capitulo-1-uvb-76-o-zumbido.html">O Zumbido que Nunca Para</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 <!-- Categoria: Ufologia Internacional -->
@@ -875,6 +881,17 @@
     function fecharSeriebrunoborgesquartocifrado() { const ultimo = serieItensbrunoborgesquartocifrado.length - 1; serieItensbrunoborgesquartocifrado.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListabrunoborgesquartocifrado.style.display = 'none'; serieListabrunoborgesquartocifrado.style.visibility = 'hidden'; serieItensbrunoborgesquartocifrado.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnbrunoborgesquartocifrado.setAttribute('aria-expanded', 'false'); }
     serieBtnbrunoborgesquartocifrado.addEventListener('click', () => { const aberto = serieListabrunoborgesquartocifrado.style.display === 'block'; if (aberto) { fecharSeriebrunoborgesquartocifrado(); } else { abrirSeriebrunoborgesquartocifrado(); } });
     serieBtnbrunoborgesquartocifrado.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnbrunoborgesquartocifrado.click(); } });
+  }
+
+  /* Handler da série uvb-76-o-zumbido */
+  const serieBtnuvb76ozumbido = document.getElementById('serie-uvb-76-o-zumbido');
+  const serieListauvb76ozumbido = document.getElementById('capitulos-uvb-76-o-zumbido');
+  if (serieBtnuvb76ozumbido && serieListauvb76ozumbido) {
+    const serieItensuvb76ozumbido = Array.from(serieListauvb76ozumbido.querySelectorAll('li'));
+    function abrirSerieuvb76ozumbido() { serieListauvb76ozumbido.style.display = 'block'; serieListauvb76ozumbido.style.visibility = 'visible'; void serieListauvb76ozumbido.offsetHeight; serieItensuvb76ozumbido.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnuvb76ozumbido.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieuvb76ozumbido() { const ultimo = serieItensuvb76ozumbido.length - 1; serieItensuvb76ozumbido.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListauvb76ozumbido.style.display = 'none'; serieListauvb76ozumbido.style.visibility = 'hidden'; serieItensuvb76ozumbido.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnuvb76ozumbido.setAttribute('aria-expanded', 'false'); }
+    serieBtnuvb76ozumbido.addEventListener('click', () => { const aberto = serieListauvb76ozumbido.style.display === 'block'; if (aberto) { fecharSerieuvb76ozumbido(); } else { abrirSerieuvb76ozumbido(); } });
+    serieBtnuvb76ozumbido.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnuvb76ozumbido.click(); } });
   }
 
   /* Botão Voltar */

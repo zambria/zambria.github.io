@@ -230,7 +230,40 @@ CHECK 4: CONEXÃO & PADRÕES — PASS — Evidência: padrões Silêncio Oficial
 CHECK 5: ENTREGA COMPLETA — PASS — Evidência: relatório bruto em SUGESTÕES DE TEMA/UFOLOGIA/20261203_2100_pesquisa_arquivos-pentagono-uap-2023.md; pauta em caixa-de-mensagens/saida/20261203_2100_pesquisador_escritor_arquivos-pentagono-uap-2023.md; nomes no padrão YYYYMMDD_HHMM; frontmatters YAML completos em ambos; temas-ja-pesquisados.json atualizado (status aguardando_escritor); series-em-desenvolvimento.json atualizado (série ativa); temas-potenciais.json: tema não constava da fila (nenhuma remoção necessária).
 
 ## HISTÓRICO DE CICLOS (apêndice)
-|| 2026-12-03 | arquivos-pentagono-uap-2023 | ufologia | 94 | 5 | aguardando_escritor | 20261203_2100_pesquisador_escritor_arquivos-pentagono-uap-2023.md | arquivos-pentagono-uap-2023 |
+||| 2026-12-03 | arquivos-pentagono-uap-2023 | ufologia | 94 | 5 | aguardando_escritor | 20261203_2100_pesquisador_escritor_arquivos-pentagono-uap-2023.md | arquivos-pentagono-uap-2023 |
+| 2026-12-03 | caso-claudio-mg-2008 | ufologia | 97 | 5 | aguardando_escritor | 20261203_2232_pesquisador_escritor_caso-claudio-mg-2008.md | caso-claudio-mg-2008 |
 
 ---
-FIM DO CICLO 8. AGENTE CRON RESEARCHER PRIME PRONTO PARA PRÓXIMO CICLO.
+## CICLO 9 — EXECUTADO (Cron 2026-12-03)
+**Data/Hora:** 2026-12-03 22:32 -02:00
+**Dominio Vencedor:** ufologia
+**Tema Escolhido:** caso-claudio-mg-2008
+**Score:** 97/100 | **Fontes:** 5 | **Padrões:** Silencio Oficial, Testemunha Desaparecida, Artefato Anomala, Eco Temporal | **Conexões:** Operacao Prato (eco temporal: mesmo padrão militar, interior, objetos não identificados, versão oficial rejeitada pelas testemunhas, arquivo sem conclusão)
+**Checks Falharam:** nenhum
+**Fixes Aplicados:** nenhum (entrega completa na primeira passagem)
+**Tempo Total:** ciclo cron único
+**Próximo Alvo Sugerido:** retomar varredura de domínios; fila de potenciais permanece esgotada (todos aguardando_escritor)
+
+### GAUNTLET PRIME — 5 CHECKS (Ciclo 9)
+CHECK 1: FIDELIDADE FONTES — PASS — Evidência: total_fontes=5 no frontmatter (Wikipedia PT Avistamento de OVNIs no Brasil; Estado de Minas 16/01/2026; Diario da Regiao; Rede 98; Inexplicata 08/2019) — todas com URL verificável. Tema AUSENTE de temas-ja-pesquisados.json antes da inserção (busca "claudio" retornou 0 hits para o caso). Ausente de review/ficcoes/. Categoria ufologia corresponde à pasta SUGESTÕES DE TEMA/UFOLOGIA/ existente.
+VERDICT: PASS
+
+CHECK 2: PROFUNDIDADE INVESTIGATIVA — PASS — Evidência: lacuna genuína (natureza dos objetos e seres nunca identificada; fotografias sumidas; versão oficial "fogo-fato" nunca comprovada; relatório sem desfecho). Documento oficial: relatório preliminar de 4 páginas, 08/12/2008, tenente Eisenhower Guerck Austriaco (23º BPM/139ª Companhia PMMG), endereçado ao comandante do batalhão; boletim de ocorrência; três fotografias (desaparecidas). Testemunho: Tenente-coronel Eisenhower Guerck Austriaco (aposentado), Cabo Amilton José Rabelo, Soldados Francisco e Balbino, Sgt. William Alcione da Silva, Sgt. Waldir Araújo Silva, civil Renata Veloso. Data exata: 19-20/11/2008 e 08/12/2008. Local exato: Cláudio/MG, zona rural (Povoado de São Bento, Formiguinha, MG 260, Sobrado). Código/classificação: relatório preliminar PMMG 08/12/2008; classificação nunca estabelecida (não identificada).
+VERDICT: PASS
+
+CHECK 3: VIABILIDADE SÉRIE — PASS — Evidência: 3 capítulos distintos (Cap 1: 19/11, luzes e primeira viatura; Cap 2: 20/11, perseguição a seres em São Bento; Cap 3: relatório de 08/12, remoção de evidências, silêncio). Estrutura gancho/desenvolvimento/clímax definida. Tom sombrio intrínseco (militares perseguindo seres luminosos no escuro, evidências removidas pela Aeronáutica). Série nova: caso-claudio-mg-2008 não consta em SERIES_CONFIG (rebuild_all.py); slug ASCII kebab-case único.
+VERDICT: PASS
+
+CHECK 4: CONEXÃO & PADRÕES — PASS — Evidência: padrões Silêncio Oficial, Testemunha Desaparecida, Artefato Anomala, Eco Temporal. Conexão com série Zambria existente: Operação Prato (mesmo padrão: militares brasileiros, interior, objetos não identificados, versão oficial rejeitada pelas testemunhas, arquivo institucional sem conclusão). Observações do Pesquisador registram essas conexões: sim.
+VERDICT: PASS
+
+CHECK 5: ENTREGA COMPLETA — PASS — Evidência: relatório bruto em SUGESTÕES DE TEMA/UFOLOGIA/20261203_2232_pesquisa_caso-claudio-mg-2008.md; pauta em caixa-de-mensagens/saida/20261203_2232_pesquisador_escritor_caso-claudio-mg-2008.md; nomes no padrão YYYYMMDD_HHMM; frontmatters YAML completos em ambos; temas-ja-pesquisados.json atualizado (status em_execucao); series-em-desenvolvimento.json atualizado (série ativa); temas-potenciais.json: tema não constava da fila (descoberto via varredura de domínio, nenhuma remoção necessária).
+VERDICT: PASS
+
+## HISTÓRICO DE CICLOS (apêndice)
+| Data | Tema | Domínio | Score | Fontes | Status | Pauta Entregue | Série |
+|------|------|---------|-------|--------|--------|----------------|-------|
+| 2026-12-03 | caso-claudio-mg-2008 | ufologia | 97 | 5 | aguardando_escritor | 20261203_2232_pesquisador_escritor_caso-claudio-mg-2008.md | caso-claudio-mg-2008 |
+|
+---
+FIM DO CICLO 9. AGENTE CRON RESEARCHER PRIME PRONTO PARA PRÓXIMO CICLO.

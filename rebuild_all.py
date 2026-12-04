@@ -326,6 +326,18 @@ SERIES_CONFIG = {
         "other_series": "operacao-prato",
         "validator_slug": "bruno-borges-quarto-cifrado",
     },
+    "uvb-76-o-zumbido": {
+        "title": "UVB-76 — O Zumbido",
+        "category": "Fenômenos Inexplicáveis",
+        "chapters": 1,
+        "folder": "uvb-76-o-zumbido",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "uvb-76-o-zumbido",
+        "chapter_titles": {
+            1: "O Zumbido que Nunca Para"
+        },
+    },
 }
 
 # Map filename slug to series key and validator_slug
@@ -369,6 +381,7 @@ ALL_SERIES_HANDLERS = [
     ("caso-pedro-de-toledo", "capitulos-caso-pedro-de-toledo", "caso-pedro-de-toledo"),
     ("caso-vilas-boas-1957", "capitulos-caso-vilas-boas-1957", "caso-vilas-boas-1957"),
     ("bruno-borges-quarto-cifrado", "capitulos-bruno-borges-quarto-cifrado", "bruno-borges-quarto-cifrado"),
+    ("uvb-76-o-zumbido", "capitulos-uvb-76-o-zumbido", "uvb-76-o-zumbido"),
 ]
 
 def make_handler(validator_slug, list_id):
@@ -504,6 +517,7 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
             ("Evento Tunguska 1908", "evento-tunguska-1908"),
             ("Luzes de Hessdalen", "luzes-de-hessdalen"),
             ("Bruno Borges — Quarto Cifrado", "bruno-borges-quarto-cifrado"),
+            ("UVB-76 — O Zumbido", "uvb-76-o-zumbido"),
         ]),
         ("Ufologia Internacional", "ufologia-internacional", [
             ("Projeto Blue Book EUA", "projeto-blue-book-eua"),
