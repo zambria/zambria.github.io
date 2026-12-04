@@ -446,10 +446,32 @@ def md_to_html(md_text):
     md = markdown.Markdown(extensions=['extra', 'codehilite', 'toc'])
     html = md.convert(html)
     
-    # Wrap paragraphs in cap-paragrafo divs
-    # The markdown library produces <p>...</p> for paragraphs
-    # We need to replace <p> with <div class="cap-paragrafo"> and </p> with </div>
-    html = re.sub(r'<p>(.*?)</p>', r'<div class="cap-paragrafo">\1</div>', html, flags=re.DOTALL)
+    # Split long paragraphs into multiple cap-paragrafo divs
+    # Target: ensure chapters have sufficient paragraph granularity
+    def split_long_paragraphs(match):
+        content = match.group(1)
+        # If paragraph is long (>900 chars), split at sentence boundaries
+        if len(content) > 900:
+            # Split on sentence endings followed by space and capital letter
+            sentences = re.split(r'(?<=[.!?])\s+(?=[A-ZÀ-Ú])', content)
+            # Group sentences into chunks of ~700 chars
+            chunks = []
+            current_chunk = ""
+            for sent in sentences:
+                if len(current_chunk) + len(sent) > 700 and current_chunk:
+                    chunks.append(current_chunk.strip())
+                    current_chunk = sent
+                else:
+                    current_chunk += (" " if current_chunk else "") + sent
+            if current_chunk:
+                chunks.append(current_chunk.strip())
+            # Wrap each chunk in cap-paragrafo
+            return '\n'.join(f'<div class="cap-paragrafo">{chunk}</div>' for chunk in chunks)
+        else:
+            return f'<div class="cap-paragrafo">{content}</div>'
+    
+    # Wrap paragraphs in cap-paragrafo divs, splitting long ones
+    html = re.sub(r'<p>(.*?)</p>', split_long_paragraphs, html, flags=re.DOTALL)
     
     # Also handle headers - they should remain as-is (h1, h2, h3)
     # The markdown library already produces proper header tags
