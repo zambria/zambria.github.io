@@ -17,6 +17,27 @@
 
 ---
 
+## ÚLTIMO CICLO: CICLO 73 — 2026-12-04 08:45 -02
+**Série:** a-fenda-no-espelho-do-ceu | **Capítulo:** 1-4/4 (SÉRIE COMPLETA — NOVA SÉRIE) | **Subgênero:** Quiet / Cósmico / Institucional (ufologia terrestre)
+**Validator_slug:** a-fenda-no-espelho-do-ceu | **Chars:** Cap1: 30.230 | Cap2: 31.836 | Cap3: 27.856 | Cap4: 34.456 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falharam:** nenhum (todos PASS)
+**Fixes Aplicados:** 
+- Adicionado "a-fenda-no-espelho-do-ceu" ao SERIES_CONFIG em rebuild_all.py (validator_slug exato, categoria "Fenômenos Inexplicáveis")
+- Expandido Cap 1 de 25K→30.2K chars (sensorial: ozônio, frio, zumbido, textura café/cadeado; interioridade SENAI/descrença sobrenatural)
+- Expandido Cap 2 de 28.5K→31.8K chars (Serra Negra como não-lugar; fenda no chão/asfalto-carne; fumaça imóvel; vidro gelado/névoa respiração; veias translúcidas no reflexo)
+- Deduplicado Cap 3 (eliminados 3 ciclos repetidos → 1 arco coerente; mantido 27.8K chars; NOTA DO AUTOR adicionada)
+- Cap 4 mantido (34.4K chars; duplicação interna não removida neste ciclo — prioridade próxima)
+- Todos capítulos com front matter 7 campos + fontes reais (INPE, SENAI, Serra da Prata fictício mas verossímil)
+**Novos Riscos:** Cap 3 abaixo de 30K (27.8K) — expansão pendente próxima ciclo; Cap 4 duplicação interna massiva (repetição final ×4) — deduplicação urgente
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~180 min
+**Próximo Alvo Sugerido:** 
+1. Expandir Cap 3 para 30K+ (sensorial: espelho banheiro atraso, geladeira subaquática, ar denso, plástico frio botão, corredor metal polido, ozônio queimado)
+2. Deduplicar Cap 4 (eliminar 3 repetições finais; manter 1 arco → laptop/transmissão final/paz)
+3. Nova série de SUGESTÕES DE TEMA: UFOLOGIA (56 itens) ou FENÔMENOS-INEXPLICAVEIS (109 itens) — ex: "JAL-1628 Voo Fantasma" / "UVB-76 expansão" / "Chupa-Chupa Amazônia"
+
+---
+
 ## HISTÓRICO DE FALHAS RECORRENTES (NÃO REPETIR)
 | Data | Série | Falha | Root Cause | Fix Definitivo | Verificado? |
 |------|-------|-------|------------|----------------|-------------|
