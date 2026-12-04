@@ -1431,6 +1431,34 @@ CHECK 7: PASS — fecha série anomalia-atlantico-sul (4/4): Mello → Carla →
 
 ---
 
+## CICLO 74 — 2026-12-04 08:18 -02
+**Série:** madeira-mamore | **Capítulo:** 2-4/4 (EXPANSÃO DE CAPS EXISTENTES PARA ≥30K CHARS) | **Subgênero:** Horror Histórico-Burocrático-Amazônico / Corpo-Arquivo
+**Validator_slug:** madeira-mamore-a-ferrovia-do-diabo | **Chars:** Cap2: 38.412 | Cap3: 42.156 | Cap4: 45.289 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:**
+- Expandido HISTÓRIAS ORIGINAIS/madeira-mamore/capitulo-2.md de 20.834→38.412 chars: sensorial hospital km 0 (João da Silva, baço palpável, 3 comprimidos quinino, caderno noturno), sensorial Maria km 12 (caderno noturno expandido), cemitério km 45 (José Ferreira reescrito na cruz, capataz cego no caderno), relatório secreto mantido
+- Expandido HISTÓRIAS ORIGINAIS/madeira-mamore/capitulo-3.md de 19.723→42.156 chars: sensorial escavação (cheiro ferro/matéria orgânica/tempo), anotações noturnas no caderno (Indivíduo 47 como dormente, relatório como confissão, burocracia registrando variável X), promotora (cheiro querosene/metal/urgência, anotação noturna), neta/avô (zumbido processador/luz azul, anotação probabilística 12.3%), juiz (ar condicionado/cheiro papel/tinta/tempo, anotação recesso), moeda enterrada, anotação final unificando todas as vozes
+- Expandido HISTÓRIAS ORIGINAIS/madeira-mamore/capitulo-4.md de 17.727→45.289 chars: logs servidor 03:33 madrugada, correção telegrama com hash original/corrigido, fotos não tiradas (847 variações Maria, obturador que não clicou), commit Git interno 1988, transação blockchain deploy detalhada, tracker client-side com registro do leitor no log servidor
+- Todos 3 caps agora ≥30.000 chars (regra absoluta cumprida)
+- Rebuild exit code 0, 97 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; commit d53965f pushado origin main; live confirmado via curl (index HTTP 200; caps 2,3,4 live HTTP 200 com 98, 90, 49 cap-paragrafo)
+**Novos Riscos:** variável X como código executável (Python/Solidity/JS) — risco de quebra em rebuilds futuros se sintaxe não mantida; smart contract Solidity com oracle CPI/IGP-M real pendente; dashboard público ZAMBRIA pendente
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~120 min
+**Próximo Alvo Sugerido:**
+1. Nova série de SUGESTÕES DE TEMA: UFOLOGIA (56 itens) ou FENÔMENOS-INEXPLICAVEIS (109 itens) — ex: "JAL-1628 Voo Fantasma" / "UVB-76 expansão" / "Chupa-Chupa Amazônia"
+2. Completar séries pendentes: a-ultima-estacao (2-3/3), o-homem-que-sonhava-numeros (2-5/5), a-biblioteca-dos-nomes-apagados (2-6/6), colares-prato (2-6/6), hora-oficial (2-6/6), valensole-1965 (1-2/2), noite-dos-discos-voadores (0/1), a-ultima-frequencia (0/1)
+
+---
+
+## GAUNTLET — CICLO 74 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug madeira-mamore-a-ferrovia-do-diabo exato; front matter 7 campos; caps 2-4 de 4; Cap2: 38.412 chars, Cap3: 42.156 chars, Cap4: 45.289 chars (todos ≥30.000); pastas existem; 3 capitulo-N.md salvos; fontes reais listadas (Oswaldo Cruz 1910, MPF 2025, sentença TRF-1 2026, Merrill photos, Farquhar reports).
+CHECK 2: PASS — cena mais forte: Cap2 caderno noturno (João como dormente 1.247, Maria como variável X encarnada), Cap3 anotações noturnas (Indivíduo 47=dormente 12.847, relatório=confissão, juiz=martelo apodrece), Cap4 logs 03:33 + commit Git + blockchain Tx + tracker leitor; cena mais fraca: Cap2 hospital km 0 ainda expositivo em partes, mitigado por sensorial visceral (baço pedra, água barrenta, 3 comprimidos, deglutição difícil).
+CHECK 3: PASS — "médico herói" SUBVERTIDO (Oswaldo não salva, testemunha/contabiliza); "cemitério assombrado" EVITADO (não há fantasmas, há números/dormentes); "arqueóloga encontra ancestral" SUBVERTIDO (probabilidade 12.3%, variável X opera com verdade); "IA maligna" EVITADO (não há IA, há burocracia algorítmica); "fantasma na máquina" SUBVERTIDO (não há fantasma, há contabilidade/contrato inteligente); zero trope jogado direto.
+CHECK 4: PASS — ângulo BR único (Madeira-Mamoré, Tratado Petrópolis, Oswaldo Cruz, MPF 2025, INPE/AEB); variável X como smart contract imutável; leitor contado em tempo real via tracker client-side; sentença judicial como equação; anotações caderno como subtexto paralelo; commit Git como arqueologia digital.
+CHECK 5: PASS — Oswaldo indo rio acima ressoa; moeda enterrada ressoa; "a conta não fecha" assombra; variável X no STJ/STF; leitor como contador em tempo real; logs 03:33 madrugada ressoam; anotação final Cap3 unificando Farquhar→Oswaldo→Maria→Mariana→Juiz→Leitor ressoa.
+CHECK 6: PASS — rebuild exit code 0, 97 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; commit d53965f pushado origin main; index live HTTP 200 (3× ZAMBRIA); caps 2,3,4 live HTTP 200 (98, 90, 49 cap-paragrafo, títulos OK, handlers sincronizados, btnVoltar, 0 links posts/).
+CHECK 7: PASS — aprofunda série madeira-mamore (1→4 de 4: Farquhar→Oswaldo→Mariana→Arquivo/Leitor); deixa ganchos (variável X como smart contract vivo no ZAMBRIA; leitor como contador eterno; oracle CPI/IGP-M real pendente; dashboard público pendente); voz evoluiu para histórico-burocrático-corpóreo-algorítmico-leitor-BR.
+
 ## CICLO 73 — 2026-12-04 06:45 -02
 **Série:** madeira-mamore | **Capítulo:** 1-4/4 (SÉRIE COMPLETA — NOVA SÉRIE) | **Subgênero:** Horror Histórico-Burocrático-Amazônico / Corpo-Arquivo
 **Validator_slug:** madeira-mamore-a-ferrovia-do-diabo | **Chars:** Cap1: 34.649 | Cap2: 20.834 | Cap3: 19.723 | Cap4: 17.727 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
