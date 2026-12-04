@@ -373,6 +373,15 @@ SERIES_CONFIG = {
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
         "validator_slug": "a-fenda-no-espelho-do-ceu"
+    },
+    "madeira-mamore": {
+        "title": "Madeira-Mamoré: A Ferrovia do Diabo",
+        "category": "Histórico-Amazônico",
+        "chapters": 4,
+        "folder": "madeira-mamore",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "madeira-mamore-a-ferrovia-do-diabo"
     }
 }
 
@@ -520,6 +529,7 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
         "Ufologia (Brasil)",
         "Sobrenatural Documentado",
         "O Arquiteto do Medo",
+        "Histórico-Amazônico",
     ]
     
     # Group series by category from SERIES_CONFIG

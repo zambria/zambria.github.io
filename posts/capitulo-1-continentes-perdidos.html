@@ -369,6 +369,21 @@
     </li>
   </ul>
 </div>
+<!-- Categoria: Histórico-Amazônico -->
+<div class="categoria-grupo">
+  <div class="categoria-titulo" id="categoria-historico-amazonico" role="button" tabindex="0" aria-expanded="false">Histórico-Amazônico</div>
+  <ul class="lista-topicos" id="lista-historico-amazonico" style="display: none">
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-madeira-mamore-a-ferrovia-do-diabo" role="button" tabindex="0" aria-expanded="false">Série Madeira-Mamoré: A Ferrovia do Diabo</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-madeira-mamore-a-ferrovia-do-diabo" style="display: none">
+        <li><a href="capitulo-1-madeira-mamore-a-ferrovia-do-diabo.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-madeira-mamore-a-ferrovia-do-diabo.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-madeira-mamore-a-ferrovia-do-diabo.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-madeira-mamore-a-ferrovia-do-diabo.html">Capítulo 4</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
 </aside>
 <main class="conteudo">
 <article class="post">
@@ -982,6 +997,17 @@ NÚMERO DE REGISTRO: SEM NÚMERO</div>
     function fecharSerieafendanoespelhodoceu() { const ultimo = serieItensafendanoespelhodoceu.length - 1; serieItensafendanoespelhodoceu.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaafendanoespelhodoceu.style.display = 'none'; serieListaafendanoespelhodoceu.style.visibility = 'hidden'; serieItensafendanoespelhodoceu.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnafendanoespelhodoceu.setAttribute('aria-expanded', 'false'); }
     serieBtnafendanoespelhodoceu.addEventListener('click', () => { const aberto = serieListaafendanoespelhodoceu.style.display === 'block'; if (aberto) { fecharSerieafendanoespelhodoceu(); } else { abrirSerieafendanoespelhodoceu(); } });
     serieBtnafendanoespelhodoceu.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnafendanoespelhodoceu.click(); } });
+  }
+
+  /* Handler da série madeira-mamore-a-ferrovia-do-diabo */
+  const serieBtnmadeiramamoreaferroviadodiabo = document.getElementById('serie-madeira-mamore-a-ferrovia-do-diabo');
+  const serieListamadeiramamoreaferroviadodiabo = document.getElementById('capitulos-madeira-mamore-a-ferrovia-do-diabo');
+  if (serieBtnmadeiramamoreaferroviadodiabo && serieListamadeiramamoreaferroviadodiabo) {
+    const serieItensmadeiramamoreaferroviadodiabo = Array.from(serieListamadeiramamoreaferroviadodiabo.querySelectorAll('li'));
+    function abrirSeriemadeiramamoreaferroviadodiabo() { serieListamadeiramamoreaferroviadodiabo.style.display = 'block'; serieListamadeiramamoreaferroviadodiabo.style.visibility = 'visible'; void serieListamadeiramamoreaferroviadodiabo.offsetHeight; serieItensmadeiramamoreaferroviadodiabo.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnmadeiramamoreaferroviadodiabo.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriemadeiramamoreaferroviadodiabo() { const ultimo = serieItensmadeiramamoreaferroviadodiabo.length - 1; serieItensmadeiramamoreaferroviadodiabo.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListamadeiramamoreaferroviadodiabo.style.display = 'none'; serieListamadeiramamoreaferroviadodiabo.style.visibility = 'hidden'; serieItensmadeiramamoreaferroviadodiabo.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnmadeiramamoreaferroviadodiabo.setAttribute('aria-expanded', 'false'); }
+    serieBtnmadeiramamoreaferroviadodiabo.addEventListener('click', () => { const aberto = serieListamadeiramamoreaferroviadodiabo.style.display === 'block'; if (aberto) { fecharSeriemadeiramamoreaferroviadodiabo(); } else { abrirSeriemadeiramamoreaferroviadodiabo(); } });
+    serieBtnmadeiramamoreaferroviadodiabo.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnmadeiramamoreaferroviadodiabo.click(); } });
   }
 
   /* Botão Voltar */
