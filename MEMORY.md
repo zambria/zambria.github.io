@@ -1128,3 +1128,25 @@ CHECK 4: PASS — ângulo BR (Juiz de Fora, MG, rádioamadorismo de ondas curtas
 CHECK 5: PASS — o zumbido devolvendo a própria respiração de Mauro com atraso de meio segundo + "o próximo transmissor é quem lê" ressoam; leitor implicado como último nó da cadeia.
 CHECK 6: PASS — rebuild exit code 0, 82 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index HTTP 200, capítulo HTTP 200, 69 cap-paragrafo, handler própria presente, 0 links posts/).
 CHECK 7: PASS — nova série uvb-76-o-zumbido (1/1, fechada); deixa ganchos (receptor encontrado na calçada como objeto itinerante, próximo ouvinte, eco 03h17 com outras séries); voz evoluiu para tecnológico-cósmico-leitor-BR.
+
+
+---
+
+## CICLO 63 — 2026-12-03 23:00 -02
+**Série:** a-luz-que-chama-pelo-nome | **Capítulo:** 1/1 (série nova, fechada) | **Subgênero:** Folclore-Cósmico / Quiet / O Arquiteto do Medo (mito inventado)
+**Validator_slug:** a-luz-que-chama-pelo-nome | **Chars:** 30.358 (corpo, wc -m) / 30.836 (arquivo) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** adoção e validação de HISTÓRIAS ORIGINAIS/a-luz-que-chama-pelo-nome/capitulo-1.md (pré-escrito, sem alteração em rebuild_all.py); front matter 7 campos completos, total_capitulos: 1 confere com chapters: 1, validator_slug exato, 30.358 chars de corpo ≥ 30.000; 5 cenas (I–V) + [FIM] + Nota do autor com autocrítica de 3 loops do Gauntlet já incorporada; rebuild exit code 0, 82 arquivos gerados; validador SAUDAVEL, Erros 0, Warnings 0; commit 95a507c pushado para origin main; live confirmado via curl (index HTTP 200, 3× ZAMBRIA; capítulo HTTP 200, 140 cap-paragrafo, título OK)
+**Novos Riscos:** fontes listadas são temáticas/folclóricas (não citacionais específicas) — aceitável pelo cenário fictício do sertão; repetição intencional do eco 03:17 e do cheiro enxofre/mel queimado (marca corpo-archive cross-series), documentada
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts=\"ERRO\" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~40 min (ciclo de adoção/validação de capítulo pré-existente)
+**Próximo Alvo Sugerido:** nova série de SUGESTÕES DE TEMA (UFOLOGIA/FENOMENOS-INEXPLICAVEIS) ou completar 1-caps pendentes
+
+## GAUNTLET — CICLO 63 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug a-luz-que-chama-pelo-nome exato; front matter 7 campos; cap 1 de 1; 30.358 chars corpo ≥ 30.000; pasta existe; capitulo-1.md salvo; 3 fontes listadas.
+CHECK 2: PASS — cena mais fraca: II (exposição dos cadernos), mitigada pela sensorial do pó/lenço; ritmo de acúmulo mantido; atmosfera folk-cósmica.
+CHECK 3: PASS — zero trope jogado direto; luz subverte "nave alienígena" (vem do solo, geofônica, memória do lugar); sem monstro físico, sem jump scare; fita captura voz própria antes de falar (loop temporal).
+CHECK 4: PASS — ângulo BR (Chapada da Saudade, Várzea do Escuro ficcional, sertão nordestino, ofertadas, observador) + luz geofônica que conhece nomes é original.
+CHECK 5: PASS — "A luz não vinha do céu. Vinha de debaixo dos pés. E agora conhecia o nome dele." + ponto de luz pulsando como coração no espelho retrovisor + relógio parado 3:17 ressoam; leitor implicado pelo tema do nome.
+CHECK 6: PASS — rebuild exit code 0, 82 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index HTTP 200 + capítulo HTTP 200, 140 cap-paragrafo, título OK).
+CHECK 7: PASS — fecha série a-luz-que-chama-pelo-nome (1/1); Silas marcado, nome conhecido pela luz, relógio parado; deixa ganchos (conteúdo da fita da Garganta, Joaquim Ferreira 1995, destino dos 16 cadernos); voz evoluiu para folklore-cósmico-leitor-BR.
