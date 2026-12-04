@@ -549,16 +549,15 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
     html_parts = []
     prefix = "posts/" if for_index else ""
     
-    # Category order (must match validator expectations)
+    # Category order (must match validator expectations) — usa categorias REAIS do SERIES_CONFIG
     category_order = [
-        "Operação Prato",
-        "Varginha 1996",
+        "Ufologia Brasileira",
+        "Ufologia (Brasil)",
+        "Ufologia Internacional",
         "Continentes Perdidos",
         "Criptozoologia",
         "Arqueologia Proibida",
         "Fenômenos Inexplicáveis",
-        "Ufologia Internacional",
-        "Ufologia (Brasil)",
         "Sobrenatural Documentado",
         "O Arquiteto do Medo",
         "Histórico-Amazônico",
