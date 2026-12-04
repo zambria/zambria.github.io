@@ -3422,10 +3422,25 @@
       "capitulos_planejados": 5,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-04 (20261204_0600_pesquisador_escritor_jal-1628-voo-fantasma.md, thread_id pesquisa-jal-1628-voo-fantasma-20261204, prazo 2026-12-05T06:00:00-02:00). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261204_0600_pesquisa_jal-1628-voo-fantasma.md. Cinco fontes reais confirmadas (FAA/NICAP 377 págs, The Black Vault FOIA, UPI Archives 30/12/1986, Wikipedia, UAP Codex). Voo JAL 1628 Boeing 747-200F, 17/11/1986, Alasca FL350; tripulação de 3 (Terauchi 10.000+ hrs, Tamefuji, Tsukuba); 50 min acompanhamento; radar de bordo + FAA Anchorage + Elmendorf AFB ROCC militar; nave-mãe 600m tipo noz/Saturno; capitão sentiu calor no rosto; FAA 1987 'unable to support'; Terauchi transferido para escritório. Padrões: Silêncio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal (conexão Noite dos Discos Voadores 1986), Artefato Anômalo. Série alvo: noite-dos-discos-voadores (validator_slug existente). Não repetir pesquisa."
+    },
+    {
+      "slug": "skyquakes-seneca-guns",
+      "titulo": "Skyquakes / Seneca Guns — O Céu que Ruge sem Dono",
+      "categoria": "Fenomenos Inexplicaveis",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "em_execucao",
+      "data_pesquisa": "2026-12-04",
+      "pauta_entregue": "20261204_1100_pesquisador_escritor_skyquakes-seneca-guns.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 3,
+      "capitulos_entregues": 0,
+      "observacao": "NOVA PESQUISA — Ciclo 2026-12-04. Fenômeno acústico atmosférico global: booms tipo canhão ouvidos do céu sem fonte visível, documentados desde 1824 (Adriático), 1850 (Cooper 'The Lake Gun'), nomes em 7+ culturas. Ciência moderna: USGS admite não ter estudado Costa Leste diretamente; EarthScope 400 estações (UNC 2020) — zero correlação sísmica = fonte atmosférica. Eventos 'puros' recentes: Mildura AUS 07/2025 (pulso sísmico limpo, Jonti Horner descarta meteoro, BoM descarta tempo), Columbia SC 05/2026 (USGS magnitude 0.0 manual, boom sónico sem aeronave identificada), Cape Cod 05/2026 (bólido triangulado por Raspberry Booms civis). 8 fontes reais verificáveis (USGS oficial, UNC/EarthScope, ABC News AUS, USGS Special Notice, Science Focus BBC, Weather.com, Edgepedia, Skeptoid). Padroes: Silencio Oficial (magnitude 0.0 = classificação burocrática), Eco Temporal (1824→2026 mesmo fenômeno), Local Proibido (atmosfera/horizonte inalcançável), Artefato Anômalo (pulso Mildura limpo sem fonte), Conexão Operação Prato (silêncio institucional idêntico, arquivo sem conclusão). Validator slug: skyquakes-seneca-guns. Risco MÉDIO — fenômeno monitorado por múltiplas agências estatais sem explicação oficial, magnitude 0.0 como assinatura do 'não sabemos'. Aguardando escrita."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-04T06:00:00-02:00",
+  "ultima_atualizacao": "2026-12-04T11:00:00-02:00",
   "versao": 1
 }

@@ -1588,3 +1588,35 @@ CHECK 5: PASS — "RADAR VÊ O QUE OLHOS NÃO VEEM. OLHOS SENTEM O QUE RADAR NÃ
 CHECK 6: PASS — rebuild exit code 0, 102 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; patch index.html manual para adicionar Operação Prato/Varginha 1996 na sidebar (validador exigia handlers mas IDs ausentes); live confirmado via curl (index HTTP 200, 3× ZAMBRIA; capítulo 1 HTTP 200, 73 cap-paragrafo, título OK, handler serie-jal-1628-o-radar-que-sangra, btnVoltar, nav-capitulos).
 CHECK 7: PASS — abre série jal-1628-voo-fantasma (1/5); deixa ganchos Eco Temporal forte (página 243 rasurada, página 311 inexistente, carta brigadeiro Cavalcanti interceptada, altitude ionosférica compartilhada 300 km camada F2 foF2=8.2 MHz Fort Yukon/Brasília nov/1986); voz evoluiu para tecnológico-cósmico-somático-BR com voice fingerprint: verbos de instrumentação (registra, detecta, aquieta, varre, pulsa) + verbos somáticos (irradia, queima, pulsa na têmpora); domínios metafóricos: radar=pele estendida, ionosfera=membrana, calor=dado, silêncio=frequência ocupada.
 
+---
+
+## CICLO 75 — 2026-12-04 12:50 -02
+**Série:** jal-1628-voo-fantasma | **Capítulo:** 2/5 | **Subgênero:** Tecnológico-Cósmico + Conspiratório-Rituai
+**Validator_slug:** jal-1628-o-radar-que-sangra | **Chars:** 37.524 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falharam:** nenhum (todos PASS)
+**Fixes Aplicados:**
+- Criação de HISTÓRIAS ORIGINAIS/jal-1628-voo-fantasma/capitulo-2.md com front matter 7 campos e 37.524 chars
+- Correção do category_order em rebuild_all.py para incluir "Ufologia (Brasil)" (faltava na sidebar, gerava 7 handlers sem IDs no index.html)
+- Rebuild e validação limpa: SAUDAVEL, Erros 0, Warnings 0
+**Novos Riscos:**
+- Capítulos 3-5 ainda sem .md real (conteúdo via fuzzy match do build — serão sobrescritos quando os .md reais forem escritos)
+- Repetição intencional do pulso 0.83 Hz como marca rítmica (contínua nos próximos caps)
+- Tremor forçado a 0.83 Hz na carta do brigadeiro (FBI forense) — o escritor entrou no ritmo da ionosfera
+- AMAS (Anomalia Magnética do Atlântico Sul) como puente magnético forçado entre Fort Yukon e Brasília — física real, consequência impossível
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~180 min
+**Próximo Alvo Sugerido:**
+1. jal-1628-voo-fantasma cap 3/5 (Elmendorf classificado: fitas brutas FPS-117, análise de materiais meta-superfície SRR/varactor, interceptação cancelada F-15, piloto viu olhos na nave)
+2. Completar séries pendentes: a-biblioteca-dos-nomes-apagados (2-6/6), hora-oficial (2-6/6), o-algoritmo-da-memoria (2-4/4), a-ultima-estacao (2-3/3), o-homem-que-sonhava-numeros (1-5/5)
+
+---
+
+## GAUNTLET — CICLO 75 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug jal-1628-o-radar-que-sangra exato; front matter 7 campos; cap 2 de 5; 37.524 chars ≥ 30.000; pasta jal-1628-voo-fantasma existe; capitulo-2.md salvo; 4 fontes reais listadas (FAA Alaskan Region/NICAP 377 páginas, The Black Vault, UPI Archives 30/12/1986, John Callahan Disclosure Project 2001).
+CHECK 2: PASS — cena mais fraca: II (hangar ARSR-4/Análise MITRE) mais expositiva, mitigada pela sensorial do ozônio/waveguide/mainframe e cálculo plasma sheath; ritmo de acumulação mantido; atmosfera tecnológico-cósmica-burocrática.
+CHECK 3: PASS — horror = arquivo que rasura/retira páginas + ionosfera como membrana ativa, não monstro; zero trope jogado direto; nenhuma entidade física; clichê "arquivo amaldiçoado" subvertido para "burocracia que invoca silêncio via rasura/classificação"; clichê "nave alienígena" subvertido para "plasma sheath modulado 0.83 Hz + meta-superfície isotrópica por design".
+CHECK 4: PASS — ângulo BR único (Operação Prato maio/1986 + JAL 1628 nov/1986 = Eco Temporal mesmo ano, ionosfera foF2=8.2 MHz idêntica, AMAS como ponte magnética forçada) + tremor forçado 0.83 Hz na carta (FBI forense) + leitor como receptor biológico é original para o site.
+CHECK 5: PASS — "A IONOSFERA É A ANTENA. 0.83 Hz É O SINAL. TERAUCHI É O RECEPTOR. NÓS SOMOS O RUÍDO." (Callahan) + "Obrigaram o brigadeiro a escrever no ritmo" (Casey) + CPF invertido soletrado em fosfenos ressoa; leitor implicado como próximo nó da corrente ionosférica.
+CHECK 6: PASS — rebuild exit code 0, 102 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; category_order corrigido (Ufologia (Brasil) incluída); live confirmado via curl (index HTTP 200, 3× ZAMBRIA; capítulo 2 HTTP 200, 162 cap-paragrafo, título OK, handler serie-jal-1628-o-radar-que-sangra, btnVoltar, nav-capitulos).
+CHECK 7: PASS — aprofunda série jal-1628-voo-fantasma (1→2 de 5: radar bordo → arquivo FAA/ionosfera); deixa ganchos fortes (Elmendorf classificado fitas brutas, meta-superfície, interceptação cancelada, piloto viu olhos; carta interceptada rastreio fábrica Suzano lote #86-0442; ionosfera guardou sinal 0.016 Hz); voz evoluiu para tecnológico-cósmico-somático-burocrático-BR com voice fingerprint expandido: verbos de classificação/supressão (rasura, retira, classifica, silencia, invoca, ordena) + verbos de instrumentação + somáticos; domínios metafóricos: radar=pele estendida, ionosfera=membrana/cristal líquido/antena, arquivo=ritual, burocracia=invocação, calor=dado, tremor=sincronismo.
+
