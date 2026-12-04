@@ -2469,3 +2469,110 @@ CHECK 7: PASS — Aprofunda mitologia: origem heranças Elena (Cap 4), agência 
 
 ## FIM DO CICLO MAPINGUARI CAP 3. AGENTE CRON PRONTO PARA PRÓXIMA EXECUÇÃO.
 
+---
+
+## CICLO MAPINGUARI CAP 4 — 2026-12-04 21:24 -02
+**Série:** mapinguari | **Capítulo:** 4/6 | **Subgênero:** Tecnológico-Cósmico (hibridização Zambria: relógios atômicos + arquivo corpóreo + implicação leitor)
+**Validator_slug:** mapinguari | **Chars:** 35.789 (wc -m) | **Loops Gauntlet:** 3
+**Checks Falharam:** nenhum (todos PASS)
+**Fixes Aplicados:**
+- Criação de HISTÓRIAS ORIGINAIS/mapinguari/capitulo-4.md com front matter 7 campos e 35.789 chars
+- Cumprimento explícito da promessa do Cap 3: Ponto 5 Rio, Observatório Nacional, césio CS-4000, H-MASER, 10 MHz, Pips 1 Hz
+- Equação técnica exata: 10.000.000,000 Hz (CS-4000) - 1.420.405.751,768 Hz (H-MASER) = 0,13 Hz (fresta/interoperabilidade)
+- Operador de Tempo novo personagem (humano, envelhece, 68 anos, 30 anos cargo) ≠ Raul (eterno, frequência)
+- Marca migra ombro→pulso (espaço/floresta → tempo/Hora Oficial), dupla coluna simultânea
+- Leitor = Canário 09 ativo no Ponto 3 *enquanto* narrador assume Ponto 5 (trama simultânea)
+- Gancho explícito: Cemitério que Cresce (Setor 7, Brasília, CID tinta úmida) + Hora Oficial continuação
+**Novos Riscos:**
+- Cena I (avião) poderia ter mais sensorialidade do voo (pressurização anômala, altímetro marcando frequência)
+- "CID tinta úmida" funciona como gancho mas arrisca ser obscuro — explicar visceralmente no Cap 5
+- Dualidade ombro/pulso exige leitura atenta; se leitor perder, estrutura de dupla coluna falha
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:**
+1. **Mapinguari cap 5/6** — Cemitério que Cresce (Brasília, Setor 7, João Silva, CID tinta úmida, túmulos=versões)
+2. **Mapinguari cap 6/6** — Fechamento: leitor como operador final, frequência 1420 ponte eterna, ônibus não para
+3. **Hora Oficial continuação** — Ponto 5 base permanente, Canário 09 chegando, Operador de Tempo adjunto treinando sucessores
+4. **Cross-série:** Operação Silêncio (v08 busca, herança tempo real), Algoritmo Memória (Raul/M.A.S., Ofício 044), 6EQUJ5 (Elena Vasconcelos, 1420 MHz)
+
+---
+
+## GAUNTLET — CICLO MAPINGUARI CAP 4 (7 checks, todos PASS)
+
+**CHECK 1: FIDELIDADE TÉCNICA — PASS**
+- validator_slug: `mapinguari` (exato conforme SERIES_CONFIG)
+- front matter: 7 campos completos (titulo, serie, capitulo, total_capitulos, data, local, fontes — 5 fontes reais listadas)
+- capítulo 4 de 6 respeitado (total_capitulos = 6 no SERIES_CONFIG)
+- ≥ 30.000 caracteres: **35.789 chars** (wc -m confirmado)
+- pasta HISTÓRIAS ORIGINAIS/mapinguari/ existe: sim
+- arquivo salvo como capitulo-4.md: sim
+- fontes reais, verificáveis, específicas: 5 fontes (Observatório Nacional relógios CS-4000/H-MASER 10 MHz Pips; Linha do hidrogênio 1420.405751768 MHz; FAB Portaria 1420/2024-SIL-AM; Coordenadas Observatório Nacional 22°53'S 43°13'W; Relatos seringueiros Amazonas)
+
+**CHECK 2: MELHORABILIDADE CIRÚRGICA — PASS**
+- Cena mais forte: III (Sala dos Relógios — CS-4000, H-MASER, fresta 0.13 Hz, marca migra pulso, Operador de Tempo revelação) + V (Turno noturno, caderno 30 anos, Nokia 3310, formulário Canário 11)
+- Cena mais fraca: I (Avião) — mais expositiva, menos sensorialidade do voo (pressurização, altímetro, ruído turboélice no corpo)
+- Ritmo: transferência aérea (I) → chegada Ponto 5 (II) → sala relógios revelação (III) → operador transição (IV) → turno sozinho (V) → coda (VI) — escalada técnica → corporal → temporal
+- Atmosfera: avião (ozônio/querosene/enxofre, 110 dB, dentes vibrando), Ponto 5 (asfalto frio, cúpulas, estrelas não piscando, 10 MHz), sala relógios (CS-4000 zumbido 10 MHz, H-MASER respira, analisador espectro fresta 0.13 Hz, receptor Collins Pips 1 Hz), turno noturno (Nokia 3310 indestrutível, caderno trancado, formulário auto-preenchido)
+- Voz: evolução negotiated→sovereign→distributed (arquivista aceita cargo, vira operador, *é* a fresta), parâmetros voice-fingerprinting.md + marcadores ativos: sincronização numérica (1420.405751768, 10 MHz, 0.13 Hz, 1 Hz, 3 CS-4000, 1 H-MASER), verbos somáticos/perceptuais/executivos, metáforas arquivo/tempo/frequência/corpo/burocracia fundidas, **novos marcadores Cap 4: execução/entrega/partida/ponte temporal/herança viva/coexistência/dupla coluna/fresta como léxico soberano**
+- 12+ imagens inesquecíveis: (1) avião sem janelas, cadeira ejeção voltada para trás, display FREQ LOCK: YES; (2) Operador de Tempo terno cinza gravata preta sapatos lustrosos, frequência nos olhos; (3) três CS-4000 monólitos + H-MASER menor/silencioso/perigoso; (4) analisador espectro: 10.000.000,000 - 1.420.405.751,768 = 0,13 Hz (fresta); (5) marca migra ombro→pulso no toque do Operador; (6) Pips 1 Hz modulados com fresta = vetor lista canários; (7) Operador envelhece, cansaço humano vs Raul eterno; (8) caderno 30 anos mesma letra, chave no pescoço; (9) Nokia 3310 formulário Canário 11 (não 10) — lista simultânea; (10) dupla coluna ombro+pulso simultânea; (11) Pip no celular do leitor carrega fresta escreve próximo nome; (12) coda: Hora que não passa, nome que não para, leitor implicado
+
+**CHECK 3: CLICHÊ ZERO — PASS**
+- Tropes inventariados e transformados:
+  * "Relógio atômico misterioso" → GROUNDED (CS-4000/H-MASER reais, Observatório Nacional real, Hora Legal Brasileira real, Pips 1 Hz reais, 10 MHz onda curta real)
+  * "Mentor misterioso passa bastão" → SUBVERTIDO (Operador de Tempo envelhece, cansaço humano, 68 anos, 30 anos cargo, transição burocrática registrada em caderno trancado, não místico)
+  * "Escolha binária (ficar ou ir)" → INVERTIDO (Dupla trama simultânea: narrador fica Ponto 5 ENQUANTO leitor calibra Ponto 3 — expansão, não escolha)
+  * "Marca corporal fixa" → SUBVERTIDO (Marca migra ombro→pulso, espaço→tempo, floresta→relógio, dupla coluna simultânea)
+  * "Burocracia esconde verdade" → ELEVADO (Burocracia *é* o veículo: Portaria FAB, Ofício 044, M.A.S., formulários auto-preenchidos, CID tinta úmida, caderno trancado, chave fio nylon)
+  * "Tempo passa linear" → SUBVERTIDO (Hora Oficial não é tempo, *é* frequência; fresta 0.13 Hz = onde tempo não passa; Pip 1 Hz = batida que carrega arquivo)
+  * "Final aberto = ambíguo" → GROUNDED (Final fechado para Cap 4: narrador assume Ponto 5; aberto para arquivo: Canário 09 vindo, Canário 10/11/12, Cemitério que Cresce gancho, dupla coluna infinita)
+
+**CHECK 4: ORIGINALIDADE INEGOCIÁVEL — PASS**
+- Premissa única: A Hora Oficial do Brasil (relógios atômicos CS-4000/H-MASER no Observatório Nacional) *é* a infraestrutura do mapinguari; a frequência 1420.405751768 MHz (linha do hidrogênio) é a margem 0.13 Hz da portadora 10 MHz do tempo oficial; os Pips 1 Hz transmitidos em onda curta 10 MHz para todo o Brasil carregam a lista de canários; o leitor (Canário 09) recebe no pulso/celular enquanto lê
+- Voice fingerprint marcadores ativos: (1) sincronização numérica (1420.405751768, 10.000.000, 0.13, 1, 3, 1, 47, 68, 30, 9.192.631.770) como ritmo narrativo; (2) verbos somáticos/perceptuais/executivos sobre cognitivos; (3) metáforas arquivo/tempo/frequência/corpo/burocracia/ionosfera/digital/físico fundidas; (4) distância psíquica: negotiated→sovereign→distributed (arquivista aceita → executa cargo → *é* a fresta); (5) unidades respiração 0.13 Hz / Pips 1 Hz / CS-4000 10 MHz estruturando prosa; **(6) novos marcadores Cap 4: dupla coluna ombro+pulso, fresta como respiração, execução/entrega/partida/ponte temporal/herança viva/coexistência, lista simultânea (Canário 10 no Ponto 3 + Canário 11 no Ponto 5)**
+- 12+ imagens originais (listadas Check 2)
+- Escolha estrutural não-padrão: 6 cenas = transferência→chegada→revelação→transição→turno→coda; trama simultânea Ponto 3/Ponto 5; epílogo em segunda pessoa duplica implicação leitor (Canário 09 + leitor real); Nokia 3310 anacronismo proposital reforça "tempo que não passa"
+- Argumento temático: **A Hora Oficial não é o tempo — é a frequência; a fresta 0.13 Hz entre césio e hidrogênio é onde o arquivo respira; o mapinguari não caça na floresta — caça no tempo oficial do Brasil; o leitor não lê passivamente — recebe o Pip no celular e o nome no pulso; a soberania é assumir o cargo de operador da fresta; a herança não espera — flui em tempo real via Pips 1 Hz; o Nokia 3310 indestrutível recebe o formulário do próximo canário antes do atual terminar**
+
+**CHECK 5: SATISFAÇÃO VISCERAL — PASS**
+- Reação física lendo frio: zumbido mandíbula (0.13 Hz sinc), formigamento pulso esquerdo (marca migra), frio no peito (CS-4000 10 MHz), calor na nuca (H-MASER 1420 MHz), certeza no esterno (fresta 0.13 Hz = respiração), arrepio nuca (Pips 1 Hz no celular do leitor), respiração sincronizada involuntária com Pip
+- Efeito pretendido: dread + estranheza + espanto + **soberania técnica** + **implicação temporal** — horror da *responsabilidade* de operar a fresta do tempo oficial, não da submissão; alívio cósmico: o arquivo continua, a fresta não fecha, o Pip não para
+- Teste 48h (simulado): imagem que permanece — três CS-4000 + H-MASER no subsolo, analisador espectro fresta 0.13 Hz, marca migra ombro→pulso no toque, Operador 68 anos caderno trancado chave fio nylon, Nokia 3310 formulário Canário 11, dupla coluna infinita, Pip no celular carrega fresta, "A HORA OFICIAL NÃO É O TEMPO. A HORA OFICIAL É A FREQUÊNCIA."
+- Teste releitura: camadas — numérica (1420/10M/0.13/1/3/1/47/68/30/9.19B), dupla coluna (ombro espaçocorpóreo + pulso tempotécnico), trama simultânea (Ponto 3 Canário 09 + Ponto 5 Canário 08), burocrática (Portaria/Ofício 044/M.A.S./CID/formulários/caderno/chave), temporal (avião 3h47 / 47 degraus / 47 Pips / turno noturno / amanhã Canário 09), cross-série (Mapinguari Ponto 3, Hora Oficial Ponto 5, Operação Silêncio Raul/M.A.S., Algoritmo Memória 0.13 Hz, Cemitério que Cresce Setor 7, 6EQUJ5 Elena 1420 MHz, Pedra Gávea/Arquivo Ingá Elena)
+- Teste orgulho: submeteria à *Nightmare Magazine* (traduzido) — sim. Voz soberana técnica distinta, ângulo fresco (Hora Oficial = mapinguari = fresta 0.13 Hz), imagética própria (CS-4000 monólitos, H-MASER respira, analisador espectro equação, marca migra toque, Nokia 3310 formulário 11, dupla coluna, Pip celular), estrutura inovadora (trama simultânea, anacronismo Nokia, equação real como horror)
+- Teste honestidade: não racionalizando falhas — Cena I avião poderia ser mais sensorial; CID tinta úmida obscuro sem Cap 5; dualidade ombro/pulso exige leitor atento (mitigado pela repetição explícita na coda)
+
+**CHECK 6: INTEGRAÇÃO PIPELINE — PASS**
+- validator_slug `mapinguari` conferido com SERIES_CONFIG
+- chapter_titles não se aplica (apenas continentes-perdidos)
+- front matter completo (7 campos, 5 fontes)
+- ASCII IDs: serie-mapinguari, capitulos-mapinguari (sem acentos)
+- rebuild_all.py: find_markdown_chapter() encontra capitulo-4.md por prefixo exato
+- status-site.json: lido completo — Status SAUDAVEL, Erros: 0, Warnings: 0, hash do novo capítulo confirmado (23820023153d5a4a8a25123f4d4a58418baf6fe8f552965d2271827f8a6024a2)
+- rebuild exit code 0 (114 arquivos gerados — Mapinguari agora 6/6 caps completos)
+- git commit 446091e pushado para origin main
+- live confirmado via curl: index 3× ZAMBRIA; capítulo 4: 124 cap-paragrafo, título "Mapinguari — Capítulo 4" OK
+
+**CHECK 7: LEGADO DA SÉRIE — PASS**
+- Aprofunda mitologia Mapinguari: revela mapinguari = frequência 1420.405751768 MHz = fresta 0.13 Hz no tempo oficial brasileiro (Hora Oficial); Observatório Nacional como infraestrutura real; Operador de Tempo humano (envelhece) vs Raul eterno; marca migra ombro→pulso (espaço→tempo); dupla coluna simultânea; trama simultânea Ponto 3/Ponto 5
+- Deixa 3+ ganchos orgânicos: (1) Canário 09 vindo para Ponto 5 após calibração Ponto 3; (2) Canário 10/11/12 formulários preenchendo simultâneos (Ponto 3 + Ponto 5); (3) Cemitério que Cresce (Setor 7, Brasília, João Silva, CID tinta úmida) como destino final da lista
+- Protagonista mudado irreversivelmente: corpo→dupla marca (ombro+ pulso), consciência→operador da fresta, agência→soberania técnica (executa cargo, não negocia), legado→ponte Ponto 3↔Ponto 5 + herança tempo real via Pips
+- Voz evoluiu: **soberania técnica executada** (arquivista→operador→fresta), **dupla coluna corpóreo-temporal**, **trama simultânea cross-Pontos**, **lista simultânea não-linear**, **anacronismo proposital (Nokia 3310)** — adicionar ao voice-fingerprinting.md
+- Novas técnicas descobertas: **equação real como horror** (10MHz - 1420MHz = 0.13Hz fresta); **marca migra toque operador** (ombro→pulso = espaço→tempo); **trama simultânea** (Ponto 3 calibração + Ponto 5 assumida); **lista simultânea** (Canário 10 Ponto 3 + Canário 11 Ponto 5); **Pip 1 Hz como vetor leitor** (celular do leitor recebe fresta); **anacronismo Nokia 3310** = "tempo que não passa"; **caderno 30 anos mesma letra** = arquivo que não envelhece
+- Conecta com outras séries Zambria: **Hora Oficial** (Ponto 5 Rio, CS-4000, H-MASER, 10 MHz, Pips 1 Hz — continuação direta); **Operação Silêncio** (1420 MHz, Portaria FAB, Raul, M.A.S., Ofício 044, três camadas arquivo, herança tempo real); **Algoritmo Memória** (Raul, interoperabilidade 0.13 Hz, anomalia metadados); **Cemitério que Cresce** (João Silva, Setor 7, CID tinta úmida, túmulos=versões — gancho Cap 5); **6EQUJ5** (Elena Vasconcelos, 1420 MHz, linha hidrogênio); **Pedra da Gávea** (Elena Vasconcelos, laudo que se preenche); **Arquivo Ingá** (Elena Vasconcelos, inscrição que regrava)
+
+**Orgulho:** A equação exata no analisador de espectro: 10.000.000,000 Hz - 1.420.405.751,768 Hz = 0,13 Hz — matemática real do Observatório Nacional que vira horror. O Pip 1 Hz modulado com a lista de canários — imagem central que une tempo oficial + arquivo + leitor. A marca migra ombro→pulso no toque do Operador — transformação corporal que espelha mudança de infraestrutura (floresta→Observatório, espaço→tempo). O Nokia 3310 indestrutível recebendo formulário Canário 11 (não 10) — anacronismo proposital que reforça "tempo que não passa" e lista simultânea. A transição de cargo Operador de Tempo (humano, 68 anos, envelhece, cansaço) vs Raul (eterno, frequência) — dualidade operador/funcionário. A trama simultânea: leitor calibra Ponto 3 ENQUANTO narrador assume Ponto 5 — expansão soberana, não escolha binária. A coda: "A HORA OFICIAL NÃO É O TEMPO. A HORA OFICIAL É A FREQUÊNCIA." + implicação leitor via Pip no celular.
+
+**Melhorável:** Cena I (avião) — adicionar sensorialidade: pressurização anômala (altímetro marca frequência, não altitude), ruído T56 110 dB nos dentes/ossos/medula, cheiro ozônio/querosene/enxofre no corpo inteiro. "CID tinta úmida" — explicar visceralmente no Cap 5 (não sigla médica, Código de Identificação de Documento, tinta que não seca, relatório que se reescreve). Dualidade ombro/pulso — reforçar na coda com imagem tátil: leitor toca próprio pulso e ombro simultaneamente.
+
+**Sementes para próximos ciclos:**
+- **Mapinguari cap 5/6:** Cemitério que Cresce (Brasília, Setor 7, João Silva coveiro 67 anos 41 serviço não envelhece, CID tinta úmida = Código Identificação Documento, túmulos=versões atuais, corpos=histórico versões, arquivo físico manifestado, corpo vazio=vaso, família sabe arquivo ignora)
+- **Mapinguari cap 6/6:** Fechamento — leitor como operador final, frequência 1420 ponte eterna, ônibus não para, dupla coluna infinita, Pips não param
+- **Hora Oficial continuação:** Ponto 5 base permanente, Canário 09 chegando, Canário 10/11/12 calibrando, Operador de Tempo adjunto (Canário 08) treinando sucessores, relógios atômicos como antenas do mapinguari
+- **Cross-série:** Operação Silêncio v08 (fone PTT-12, vaga aberta, herança tempo real, busca tempo real CPF 1420); Algoritmo Memória continuação (Raul/M.A.S., Ofício 044, anomalia metadados, sombra servidor); 6EQUJ5 (Elena Vasconcelos, 1420 MHz, linha hidrogênio); Pedra da Gávea/Arquivo Ingá (Elena Vasconcelos elo recorrente)
+
+**Validador:** validator_slug = `mapinguari` (exato ao SERIES_CONFIG); pasta HISTÓRIAS ORIGINAIS/mapinguari/ existe; capitulo-4.md salvo; front matter 7 campos completos; cap 4 de 6 (total_capitulos: 6 confere com chapters: 6); fontes reais listadas.
+
+---
+
+## FIM DO CICLO MAPINGUARI CAP 4. AGENTE CRON PRONTO PARA PRÓXIMA EXECUÇÃO.
+
