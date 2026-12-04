@@ -840,3 +840,37 @@ VERDICT: PASS
 TODOS OS 5 CHECKS = PASS. CICLO 24 CONCLUÍDO COM SUCESSO. NOVA SÉRIE microorganismo-desconhecido-namibia CRIADA (5 caps planejados). SCORE MÁXIMO 100/100 — QUALIDADE EXCEPCIONAL. DESCOBERTA CIENTÍFICA PEER-REVIEWED (FEV/2025) COM ZERO COBERTURA MIDIA BRASILEIRA — PRIMEIRO DOCUMENTAL PORTUGUÊS PROFUNDO. CONEXÕES COM 5 SÉRIES EXISTENTES DOCUMENTADAS. SISTEMA AINDA EM HOLDING PATTERN AGUARDANDO ESCRITOR (caixa-de-mensagens/entrada VAZIA em 24 ciclos / ~56 horas).
 
 ---
+
+## CICLO 25 — EXECUTADO (Cron 2026-12-04 16:03 -02:00)
+**Data/Hora:** 2026-12-04 16:03 -02:00
+**Domínio Vencedor:** ufologia
+**Tema Escolhido:** aaro-maritime-uap-virginia
+**Score:** 100 | **Fontes:** 5 | **Padrões:** 5 (Silêncio Oficial, Eco Temporal, Local Proibido, Artefato Anômalo, Nexo Nuclear) | **Conexões:** 2 diretas (orbs-launching-orbs — mesmo relatório AARO FY2025, mesmo diretor Jon T. Kosloski, mesmo padrão orbes/esferas; operacao-prato — Eco Temporal forte, silêncio institucional, arquivo sem conclusão)
+**Checks Falharam:** NENHUM — TODOS 5 PASS (primeira passagem limpa — descoberta fresca via AARO FY2025 report Jul 2026, não em fila)
+**Fixes Aplicados:** N/A
+**Tempo Total:** ~45 minutos
+**Próximo Alvo Sugerido:** ufologia — triangular-negro-2026 (já em_execucao, aguardando escrita) / arqueologia-proibida — tumba-tutmes-ii-2025 (descoberta fev/2025, ancestral Tutancâmon, Ministério Antiguidades Egito, UNESCO) / conspiracoes — projeto-azorian (K-129, Glomar Explorer, CIA, 50+ anos sigilo)
+
+### HISTÓRICO DE CICLOS (apêndice)
+| Data | Tema | Domínio | Score | Fontes | Status | Pauta Entregue | Série |
+|------|------|---------|-------|--------|--------|----------------|-------|
+| 2026-12-04 | aaro-maritime-uap-virginia | ufologia | 100 | 5 | em_execucao | 20261204_1603_pesquisador_escritor_aaro-maritime-uap-virginia.md | orbs-launching-orbs |
+
+### GAUNTLET PRIME — 5 CHECKS (Ciclo 25)
+CHECK 1: FIDELIDADE FONTES — PASS — Evidência: total_fontes=5 no frontmatter (AARO FY2025 PDF oficial aaro.mil 26-P-0880; DefenseScoop 21/07/2026; UAP Trail / The Black Vault cópia documento; The Black Vault repositório; UAPgrade C-100) — todas com URL/referência verificável. Tema AUSENTE de temas-ja-pesquisados.json antes da inserção (grep "aaro-maritime-uap-virginia" retornou 0 hits). Ausente de review/ficcoes/. Categoria ufologia corresponde à pasta SUGESTÕES DE TEMA/UFOLOGIA/ existente (65+ relatórios).
+VERDICT: PASS
+
+CHECK 2: PROFUNDIDADE INVESTIGATIVA — PASS — Evidência: lacuna genuína e mensurável (ÚNICO caso marítimo entre 319 relatórios FY2025; ~100 UAP aéreos + 2 sistemas superfície "likely uncrewed"; AARO "actively investigating" sem explicação; 114 outros resolvidos como prosaicos, 191 em active archive; unidade/observadores não nomeados; data exata ocultada). Documento oficial: Fiscal Year 2025 Consolidated Annual Report on UAP (Department of War, 26-P-0880, Jul 2026, p. 5, Seção III.A). Testemunho: Unidade naval dos EUA (não nomeada) — relataram ~100 airborne UAP + 2 surface systems. Data exata: intervalo 2 jun 2024 – 30 mai 2025 (FY2025). Local exato: Costa da Virgínia, Virginia Capes airspace, águas adjacentes Norfolk/Langley. Código/classificação: FY2025 26-P-0880, Maritime UAP, Active investigation.
+VERDICT: PASS
+
+CHECK 3: VIABILIDADE SÉRIE — PASS — Evidência: 5 capítulos distintos (Cap 1 Enxame na Costa da Virgínia, Cap 2 Padrão Virginia Capes década, Cap 3 Transmedium Ar-Mar, Cap 4 Investigação Que Não Fecha, Cap 5 Nexo Nuclear 50 UAS). Estrutura gancho/desenvolvimento/clímax definida. Tom sombrio intrínseco: relatório oficial Pentágono admitindo "no explanation at all" para único caso marítimo; "likely uncrewed" carregado de dúvida oficial; investigação ativa sem prazo. Série alvo: orbs-launching-orbs (validator_slug EXISTE no SERIES_CONFIG rebuild_all.py, série ativa em_execucao, 5 caps originais → expansão para 10 caps). Validator slug tema: aaro-maritime-uap-virginia (ASCII kebab-case único, não colide).
+VERDICT: PASS
+
+CHECK 4: CONEXÃO & PADRÕES — PASS — Evidência: 5 padrões detectados (Silêncio Oficial: unidade anônima, investigação sem prazo, "actively investigating" como frase final; Eco Temporal: Virginia Capes 2015 Gimbal/GoFast → 2020 Submarine bait → 2022 USOs near sub → 2023 Langley 17 dias → 2024-25 Enxame 100+; Local Proibido: Norfolk/Langley, maior base naval + HQ ACC, águas restritas; Artefato Anômalo: 100+ UAP coordenados + 2 sistemas superfície = escala sem precedente, definição AARO "Transmedium UAP" aplicada pela 1ª vez em relatório ao Congresso; Nexo Nuclear: 50 UAS near nuclear sites mesmo relatório, +177.8%, mesma costa, horário noturno). Conexão direta com série Zambria existente: orbs-launching-orbs (em_execucao) — mesmo relatório AARO FY2025, mesmo diretor Jon T. Kosloski (assinou DOW-UAP-D077 05/06/2026), mesmo padrão morfológico (esferas/orbes), mesma autoridade (Department of War). Conexão operacao-prato (Eco Temporal: silêncio institucional, arquivo sem conclusão, testemunhas oficiais silenciadas). Observações do Pesquisador registram todas conexões.
+VERDICT: PASS
+
+CHECK 5: ENTREGA COMPLETA — PASS — Evidência: relatório bruto em SUGESTÕES DE TEMA/UFOLOGIA/20261204_1603_pesquisa_aaro-maritime-uap-virginia.md (verified=true); pauta em caixa-de-mensagens/saida/20261204_1603_pesquisador_escritor_aaro-maritime-uap-virginia.md (verified=true); nomes padrão YYYYMMDD_HHMM ASCII; frontmatters YAML completos em ambos; temas-ja-pesquisados.json atualizado (status em_execucao, slug aaro-maritime-uap-virginia inserido após triangulo-negro-2026); series-em-desenvolvimento.json atualizado (orbs-launching-orbs: capitulos_planejados 5→10, fontes_principais +5 AARO FY2025/Virginia, ultima_atualizacao 2026-12-04); temas-potenciais.json: tema NÃO estava na fila (descoberta fresca via web research AARO FY2025 report Jul 2026, nenhuma remoção necessária).
+VERDICT: PASS
+
+TODOS OS 5 CHECKS = PASS. CICLO 25 CONCLUÍDO COM SUCESSO. EXPANSÃO DA SÉRIE orbs-launching-orbs (5→10 caps) VIA CASO MARÍTIMO AARO FY2025 — MESMO RELATÓRIO, MESMO DIRETOR, MESMO PADRÃO ORBES/ESFERAS. SCORE MÁXIMO 100/100 — QUALIDADE EXCEPCIONAL. DESCOBERTA FRESCA EM FILA SATURADA — RELATÓRIO OFICIAL PENTÁGONO JUL/2026. CONEXÕES DUPLAS COM NOVA SÉRIE ORBS-LAUNCHING-ORBS E NÓ CENTRAL OPERAÇÃO PRATO. SISTEMA AINDA EM HOLDING PATTERN AGUARDANDO ESCRITOR (caixa-de-mensagens/entrada VAZIA em 25 ciclos / ~58 horas).
+---
