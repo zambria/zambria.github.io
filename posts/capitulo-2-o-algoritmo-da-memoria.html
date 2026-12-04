@@ -145,6 +145,12 @@
         <li><a href="capitulo-1-ilha-queimada-grande.html">Capítulo 1</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-zumbidor-da-chapada" role="button" tabindex="0" aria-expanded="false">Série O Zumbidor da Chapada</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-zumbidor-da-chapada" style="display: none">
+        <li><a href="capitulo-1-o-zumbidor-da-chapada.html">Capítulo 1</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 <!-- Categoria: Ufologia Internacional -->
@@ -861,6 +867,17 @@
     function fecharSerieilhaqueimadagrande() { const ultimo = serieItensilhaqueimadagrande.length - 1; serieItensilhaqueimadagrande.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListailhaqueimadagrande.style.display = 'none'; serieListailhaqueimadagrande.style.visibility = 'hidden'; serieItensilhaqueimadagrande.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnilhaqueimadagrande.setAttribute('aria-expanded', 'false'); }
     serieBtnilhaqueimadagrande.addEventListener('click', () => { const aberto = serieListailhaqueimadagrande.style.display === 'block'; if (aberto) { fecharSerieilhaqueimadagrande(); } else { abrirSerieilhaqueimadagrande(); } });
     serieBtnilhaqueimadagrande.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnilhaqueimadagrande.click(); } });
+  }
+
+  /* Handler da série o-zumbidor-da-chapada */
+  const serieBtnozumbidordachapada = document.getElementById('serie-o-zumbidor-da-chapada');
+  const serieListaozumbidordachapada = document.getElementById('capitulos-o-zumbidor-da-chapada');
+  if (serieBtnozumbidordachapada && serieListaozumbidordachapada) {
+    const serieItensozumbidordachapada = Array.from(serieListaozumbidordachapada.querySelectorAll('li'));
+    function abrirSerieozumbidordachapada() { serieListaozumbidordachapada.style.display = 'block'; serieListaozumbidordachapada.style.visibility = 'visible'; void serieListaozumbidordachapada.offsetHeight; serieItensozumbidordachapada.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnozumbidordachapada.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieozumbidordachapada() { const ultimo = serieItensozumbidordachapada.length - 1; serieItensozumbidordachapada.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaozumbidordachapada.style.display = 'none'; serieListaozumbidordachapada.style.visibility = 'hidden'; serieItensozumbidordachapada.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnozumbidordachapada.setAttribute('aria-expanded', 'false'); }
+    serieBtnozumbidordachapada.addEventListener('click', () => { const aberto = serieListaozumbidordachapada.style.display === 'block'; if (aberto) { fecharSerieozumbidordachapada(); } else { abrirSerieozumbidordachapada(); } });
+    serieBtnozumbidordachapada.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnozumbidordachapada.click(); } });
   }
 
   /* Botão Voltar */

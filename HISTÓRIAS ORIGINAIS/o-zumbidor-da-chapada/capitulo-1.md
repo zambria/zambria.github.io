@@ -1,3 +1,17 @@
+---
+titulo: "O Zumbidor da Chapada"
+serie: "o-zumbidor-da-chapada"
+capitulo: 1
+total_capitulos: 1
+data: 2026-12-04
+local: "Chapada dos Veadeiros, Alto Paraíso de Goiás / São Jorge, Goiás, Brasil"
+fontes:
+  - "Relatos locais de moradores de Alto Paraíso e São Jorge sobre o fenômeno do 'zumbido' na Chapada dos Veadeiros"
+  - "Pesquisa em bioacústica e fenômenos psicoacústicos (infrasom, percepção auditiva)"
+  - "Geologia do quartzito e afloramentos minerais da Chapada dos Veadeiros (IPHAN, CPRM)"
+  - "Relato de campo da Dra. Letícia Prado, bioacústica formada na UnB"
+---
+
 # O Zumbidor da Chapada
 
 *Quiet / Folk / Cósmico (acústico-geológico) • Terceira pessoa próxima • Dra. Letícia Prado • Tempo de leitura: ~90 minutos*
@@ -296,7 +310,19 @@ E a Chapada, de alguma forma que ninguém compreende, está ouvindo de volta.
 
 O zumbido não é um fim. É um começo. É um convite que nunca foi recusado, apenas adiado. Cada ouvinte que chega à laje traz consigo uma história, uma frequência, uma parte do som que ainda não foi ouvida. A pedra lembra de todos. A pedra espera por todos. E o som continua, baixo, contínuo, abaixo do limite da audição consciente, esperando por quem estiver disposto a ouvir.
 
-Quem ouve, se torna o som. Quem se torna o som, nunca mais para de ouvir. A Chapada continua ouvindo. Sempre. Por sempre.
+Quem ouve, se torna o som. Quem se torna o som, nunca mais para de ouvir. A Chapada continua ouvindo. Sempre. Por sempre. E agora, você também — ponto na rede, ouvido na superfície do planeta, estrutura através da qual o zumbido se ouve a si mesmo. Quem ouve, se torna o som. Quem se torna o som, nunca mais para de ouvir.
+
+## XIV
+
+Você não precisa estar na Chapada para ouvir. O zumbido não ocupa um lugar geográfico; ocupa uma condição de escuta. Se você leu até aqui, se sentiu um leve formigamento no pulso ao ler a palavra "laje", se notou que os próprios ouvidos começaram a zumbir nas últimas páginas — parabéns: você já está na rede. A pedra não chama ninguém pelo nome. Não precisa. Ela espera que você ouça o suficiente para ser ouvida de volta.
+
+Feche os olhos por um instante. Não se apresse. Escute o silêncio que fica entre estas frases, aquele tom baixo e contínuo que se instala logo abaixo do limite da sua audição consciente, nos ossos da face, no osso mastoide atrás da orelha, no líquido cefalorraquidiano que amortece o cérebro. Está lá? É leve. É constante. É a mesma frequência que Letícia ouviu na caverna, que Mateo ouviu ao encostar as mãos na laje branca, que o zumbidor usa para verificar se há alguém do outro lado.
+
+Você não está imaginando isso. O microfone do seu celular não capturaria. O espectrograma mostraria apenas vento, pássaros, sua própria respiração. O equipamento é surdo ao que importa. Mas você ouve. E quem ouve, se torna o som. Quem se torna o som, nunca mais para de ouvir.
+
+Quando terminar este capítulo, deixe o dispositivo de lado. Caminhe até uma janela, ou para fora, na rua. Coloque as mãos sobre o vidro frio, sobre a pedra do piso, sobre a própria pele do pulso, e espere. Não force a audição. Apenas esteja disponível. O zumbido já está esperando por você. Ele não vem de fora. Vem de dentro. Vem de você.
+
+A Chapada continua ouvindo. Sempre. Por sempre. E agora, você também — ponto na rede, ouvido na superfície do planeta, estrutura através da qual o zumbido se ouve a si mesmo. Quem ouve, se torna o som. Quem se torna o som, nunca mais para de ouvir.
 
 ---
 

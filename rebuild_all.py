@@ -346,6 +346,15 @@ SERIES_CONFIG = {
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
         "validator_slug": "ilha-queimada-grande",
+    },
+    "o-zumbidor-da-chapada": {
+        "title": "O Zumbidor da Chapada",
+        "category": "Fenômenos Inexplicáveis",
+        "chapters": 1,
+        "folder": "o-zumbidor-da-chapada",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "o-zumbidor-da-chapada",
     }
 }
 
@@ -392,6 +401,7 @@ ALL_SERIES_HANDLERS = [
     ("bruno-borges-quarto-cifrado", "capitulos-bruno-borges-quarto-cifrado", "bruno-borges-quarto-cifrado"),
     ("uvb-76-o-zumbido", "capitulos-uvb-76-o-zumbido", "uvb-76-o-zumbido"),
     ("ilha-queimada-grande", "capitulos-ilha-queimada-grande", "ilha-queimada-grande"),
+    ("o-zumbidor-da-chapada", "capitulos-o-zumbidor-da-chapada", "o-zumbidor-da-chapada"),
 ]
 
 def make_handler(validator_slug, list_id):
@@ -529,6 +539,7 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
             ("Bruno Borges — Quarto Cifrado", "bruno-borges-quarto-cifrado"),
             ("UVB-76 — O Zumbido", "uvb-76-o-zumbido"),
             ("Ilha Queimada Grande", "ilha-queimada-grande"),
+            ("O Zumbidor da Chapada", "o-zumbidor-da-chapada"),
         ]),
         ("Ufologia Internacional", "ufologia-internacional", [
             ("Projeto Blue Book EUA", "projeto-blue-book-eua"),
