@@ -17,7 +17,7 @@ INDEX_HTML = ROOT / "index.html"
 SERIES_CONFIG = {
     "operacao-prato": {
         "title": "Operação Prato",
-        "category": "Operação Prato",
+        "category": "Ufologia Brasileira",
         "chapters": 6,
         "folder": "operacao-prato",
         "chapter_prefix": "capitulo-",
@@ -26,7 +26,7 @@ SERIES_CONFIG = {
     },
     "varginha-1996": {
         "title": "Varginha 1996",
-        "category": "Varginha 1996",
+        "category": "Ufologia Brasileira",
         "chapters": 1,
         "folder": "varginha-1996",
         "chapter_prefix": "capitulo-",
@@ -382,6 +382,15 @@ SERIES_CONFIG = {
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
         "validator_slug": "madeira-mamore-a-ferrovia-do-diabo"
+    },
+    "jal-1628-voo-fantasma": {
+        "title": "JAL 1628 — O Radar que Sangra",
+        "category": "O Arquiteto do Medo",
+        "chapters": 5,
+        "folder": "jal-1628-voo-fantasma",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "jal-1628-o-radar-que-sangra"
     }
 }
 
