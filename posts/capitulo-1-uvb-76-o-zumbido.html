@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="../style.css">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4937131805632227" crossorigin="anonymous"></script>
   <style>
+    /* === TEMPLATE v2.1 - btn-voltar CSS MOVED TO style.css === */
     .cite { font-size: 0.75rem; color: var(--muted-foreground); font-style: italic; }
     .fontes-lista { font-size: 0.7rem; color: var(--muted-foreground); margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); }
     .fontes-lista h3 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem; }
@@ -146,6 +147,12 @@
       <div class="categoria-titulo nivel-2" id="serie-o-zumbidor-da-chapada" role="button" tabindex="0" aria-expanded="false">Série O Zumbidor da Chapada</div>
       <ul class="lista-topicos nivel-2" id="capitulos-o-zumbidor-da-chapada" style="display: none">
         <li><a href="capitulo-1-o-zumbidor-da-chapada.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-barragem-de-sobradinho" role="button" tabindex="0" aria-expanded="false">Série Barragem de Sobradinho</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-barragem-de-sobradinho" style="display: none">
+        <li><a href="capitulo-1-barragem-de-sobradinho.html">Capítulo 1</a></li>
       </ul>
     </li>
   </ul>
@@ -908,6 +915,17 @@
     function fecharSerieozumbidordachapada() { const ultimo = serieItensozumbidordachapada.length - 1; serieItensozumbidordachapada.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaozumbidordachapada.style.display = 'none'; serieListaozumbidordachapada.style.visibility = 'hidden'; serieItensozumbidordachapada.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnozumbidordachapada.setAttribute('aria-expanded', 'false'); }
     serieBtnozumbidordachapada.addEventListener('click', () => { const aberto = serieListaozumbidordachapada.style.display === 'block'; if (aberto) { fecharSerieozumbidordachapada(); } else { abrirSerieozumbidordachapada(); } });
     serieBtnozumbidordachapada.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnozumbidordachapada.click(); } });
+  }
+
+  /* Handler da série barragem-de-sobradinho */
+  const serieBtnbarragemdesobradinho = document.getElementById('serie-barragem-de-sobradinho');
+  const serieListabarragemdesobradinho = document.getElementById('capitulos-barragem-de-sobradinho');
+  if (serieBtnbarragemdesobradinho && serieListabarragemdesobradinho) {
+    const serieItensbarragemdesobradinho = Array.from(serieListabarragemdesobradinho.querySelectorAll('li'));
+    function abrirSeriebarragemdesobradinho() { serieListabarragemdesobradinho.style.display = 'block'; serieListabarragemdesobradinho.style.visibility = 'visible'; void serieListabarragemdesobradinho.offsetHeight; serieItensbarragemdesobradinho.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnbarragemdesobradinho.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriebarragemdesobradinho() { const ultimo = serieItensbarragemdesobradinho.length - 1; serieItensbarragemdesobradinho.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListabarragemdesobradinho.style.display = 'none'; serieListabarragemdesobradinho.style.visibility = 'hidden'; serieItensbarragemdesobradinho.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnbarragemdesobradinho.setAttribute('aria-expanded', 'false'); }
+    serieBtnbarragemdesobradinho.addEventListener('click', () => { const aberto = serieListabarragemdesobradinho.style.display === 'block'; if (aberto) { fecharSeriebarragemdesobradinho(); } else { abrirSeriebarragemdesobradinho(); } });
+    serieBtnbarragemdesobradinho.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnbarragemdesobradinho.click(); } });
   }
 
   /* Botão Voltar */

@@ -345,7 +345,16 @@ SERIES_CONFIG = {
         "folder": "o-zumbidor-da-chapada",
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
-        "validator_slug": "o-zumbidor-da-chapada",
+        "validator_slug": "o-zumbidor-da-chapada"
+    },
+    "sobradinho": {
+        "title": "Barragem de Sobradinho",
+        "category": "Fenômenos Inexplicáveis",
+        "chapters": 1,
+        "folder": "sobradinho",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "barragem-de-sobradinho"
     }
 }
 
@@ -610,6 +619,7 @@ def generate_chapter_html(series_key, chapter_num):
   <link rel="stylesheet" href="../style.css">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4937131805632227" crossorigin="anonymous"></script>
   <style>
+    /* === TEMPLATE v2.1 - btn-voltar CSS MOVED TO style.css === */
     .cite {{ font-size: 0.75rem; color: var(--muted-foreground); font-style: italic; }}
     .fontes-lista {{ font-size: 0.7rem; color: var(--muted-foreground); margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); }}
     .fontes-lista h3 {{ font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem; }}
