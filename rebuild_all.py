@@ -401,6 +401,15 @@ SERIES_CONFIG = {
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
         "validator_slug": "operacao-silencio"
+    },
+    "o-operador-da-estacao-de-numeros": {
+        "title": "O Operador da Estação de Números",
+        "category": "O Arquiteto do Medo",
+        "chapters": 6,
+        "folder": "o-operador-da-estacao-de-numeros",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "o-operador-da-estacao-de-numeros"
     }
 }
 

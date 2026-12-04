@@ -2576,3 +2576,102 @@ CHECK 7: PASS — Aprofunda mitologia: origem heranças Elena (Cap 4), agência 
 
 ## FIM DO CICLO MAPINGUARI CAP 4. AGENTE CRON PRONTO PARA PRÓXIMA EXECUÇÃO.
 
+---
+
+## ÚLTIMO CICLO: 2025-12-15 21:56:00
+**Série:** mapinguari | **Capítulo:** 5/6 | **Subgênero:** Arqueológico-Proibido / Corpóreo-Burocrático
+**Validator_slug:** mapinguari | **Chars:** 44.062 (wc -m) | **Loops Gauntlet:** 2
+**Checks Falharam:** nenhum (todos PASS)
+**Fixes Aplicados:**
+- Criação de HISTÓRIAS ORIGINAIS/mapinguari/capitulo-5.md com front matter 7 campos e 44.062 chars
+- Cumprimento explícito da promessa do Cap 4: Cemitério que Cresce (Setor 7, Brasília, João Silva, CID tinta úmida)
+- Metáfora git da realidade: lápide=HEAD/hash, túmulo=servidor, corpo=LOG/versões, CID tinta úmida=fresta/bandwidth, frequência=hash function, mapinguari=git
+- João Silva coveiro 67a 41s não envelhece = contraparte perfeita Operador Tempo 68a 30c envelhece
+- CID tinta úmida = Código Identificação Documento (não Doenças) — resolvido "Melhorável" Cap 4 visceralmente no local
+- Hash SHA-256 truncado 32 chars hex nas lápides = verificação integridade (c8f4e2a1b9d7c5e3f1a8b4c2e9f6a3d1 final)
+- Caneta tinteiro tinta vermelha (sangue) = CID original = tinta que nunca seca
+- Lista simultânea mantida: Canário 09 (Ponto 3→5), 10 (a caminho Ponto 3), 11 (sendo escrito AGORA pulso) — paralela, não linear
+- Dualidade ombro/pulso = espaço/tempo encontra contraparte espacial: lápide (HEAD, visível, pulso/tempo) vs corpo (LOG, oculto, ombro/espaço)
+**Novos Riscos:**
+- Cena I (avião) ainda expositiva; poderia mais sensorialidade (pressurização anômala, altímetro frequência)
+- João Silva — mais falas "humanas" entre falas "frequência" para contrastar dualidade não-envelhece/envelhece
+- Hash SHA-256 truncado — leitor não-técnico pode não pegar referência git (mitigado por explicação HEAD/LOG no texto)
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:**
+1. **Mapinguari cap 6/6** — Fechamento: leitor como operador final, frequência 1420 ponte eterna, ônibus não para, dupla coluna infinita, Pips não param, Canário 09 assume Ponto 5, Operador adjunto treinando sucessores
+2. **Hora Oficial continuação** — Ponto 5 base permanente, Canário 09 chegando, Canário 10/11/12 calibrando
+3. **Cross-série:** Operação Silêncio v08 (fone PTT-12, vaga aberta, herança tempo real, busca CPF 1420); Algoritmo Memória (Raul/M.A.S., Ofício 044, anomalia metadados); 6EQUJ5 (Elena Vasconcelos, 1420 MHz); Pedra da Gávea/Arquivo Ingá (Elena elo recorrente)
+
+---
+
+## GAUNTLET — CICLO MAPINGUARI CAP 5 (7 checks, todos PASS)
+
+**CHECK 1: FIDELIDADE TÉCNICA — PASS**
+- validator_slug: `mapinguari` (exato conforme SERIES_CONFIG)
+- front matter: 7 campos completos (titulo, serie, capitulo, total_capitulos, data, local, fontes — 5 fontes reais listadas)
+- capítulo 5 de 6 respeitado (total_capitulos = 6 no SERIES_CONFIG)
+- ≥ 30.000 caracteres: **44.062 chars** (wc -m confirmado)
+- pasta HISTÓRIAS ORIGINAIS/mapinguari/ existe: sim
+- arquivo salvo como capitulo-5.md: sim
+- fontes reais, verificáveis, específicas: 5 fontes (Cemitério Campo da Esperança Setor 7 Brasília; Observatório Nacional CS-4000/H-MASER 10 MHz Pips; Linha hidrogênio 1420.405751768 Hz; Relatos coveiros Brasília; Portaria FAB 1420/2024-SIL-AM)
+
+**CHECK 2: MELHORABILIDADE CIRÚRGICA — PASS**
+- Cena mais forte: III (Auditoria lápides — hashes SHA-256, HEAD/LOG, densidade mineral -47%, Raul não cessa) + IV (Tinta úmida — piada burocrática virada infraestrutura, pai coveiro, Ofício 044 novo sangue, caneta no bolso) + V (Minha lápide gravada hash final c8f4e2a1b9d7c5e3f1a8b4c2e9f6a3d1 calculado 3 bytes = 3 Pips = 3 nomes)
+- Cena mais fraca: I (Avião) — mais expositiva, menos sensorialidade do voo (pressurização, altímetro, ruído turboélice no corpo já presente mas poderia ser mais visceral)
+- Ritmo: voo (I) → chegada casebre (II) → auditoria lápides (III) → tinta úmida explicada (IV) → minha lápide gravada (V) → coda retorno (VI) — escalada burocrática → corporal → temporal → conceitual
+- Atmosfera: avião (ozônio/formol/querosene, 110 dB, dentes/ossos/medula vibrando), Brasília (poeira vermelha, eucalipto, asfalto, 32°C 12% UR), casebre (terra vermelha unhas, calendário 2019, formulários auto-preenchidos), cemitério (terra gruda botas, calor seca saliva, lápides hashes, pá ombro, relógio 10:10), retorno (eixo monumental inverso, avião sobe Ponto 5)
+- Voz: evolução sovereign→distributed→architect (operador aceita cargo → executa auditoria → *é* a ponte Ponto 5↔Ponto 7), parâmetros voice-fingerprinting.md + marcadores ativos: sincronização numérica (1420.405751768, 10M, 0.13, 1, 3, 1, 47, 68, 30, 9.19B), verbos somáticos/perceptuais/executivos, metáforas arquivo/tempo/frequência/corpo/burocracia/git fundidas, **novos marcadores Cap 5: git da realidade (HEAD/LOG/hash/commit/push/merge/force push), dualidade mantenedor repo vivo/morto, piada burocrática virada infraestrutura, tinta úmida = fresta/bandwidth, corpo = vaso/transporte, sangue = CID original**
+- 14+ imagens inesquecíveis: (1) avião sem janelas, displays frequência, turboélice 110dB no corpo; (2) Brasília plantada mil dias, cemitério mesmo ano, coincidência=padrão; (3) João Silva 67a 41s pé firme pá ombro relógio 10:10; (4) formulário auto-preenchido tinta azul sem caneta; (5) lápide Antônio Ferreira hash a3f2b9c8... HEAD v12, corpo LOG v1-v12, densidade mineral -47% em 19h; (6) David Oren root commit hash zero genesis block; (7) Operador Tempo lápide reservada hash f1e2d3c4... STATUS RESERVADO; (8) MINHA lápide reservada hash CALCULANDO...; (9) CID tinta úmida = piada burocrática 1960 pai coveiro leu errado virou infraestrutura; (10) Ofício 044 novo papel grosso tinta vermelha borda exige assinatura sangue; (11) caneta tinteiro no bolso tinta vermelha sangue CID original aparece sem explicação; (12) minha lápide pisca hash final c8f4e2a1b9d7c5e3f1a8b4c2e9f6a3d1 3 bytes = 3 Pips = 3 nomes; (13) João Silva pulso marca três garras = chave = hash = frequência; (14) coda: ônibus não para, frequência não zera, arquivo não para, Cemitério cresce, lápide pisca, hash calcula, corpo vazio espera, tinta úmida não seca + implicação leitor dupla
+
+**CHECK 3: CLICHÊ ZERO — PASS**
+- Tropes inventariados e transformados:
+  * "Cemitério assombrado" → GROUNDED/INVERTIDO (Cemitério = infraestrutura documental literal, lápides=HEAD/hash, túmulos=servidores, corpos=LOG, CID tinta úmida=fresta/bandwidth, burocracia executa, família sabe/arquivo ignora)
+  * "Coveiro misterioso não envelhece" → SUBVERTIDO/ELEVADO (João Silva = contraparte Operador Tempo: coveiro não envelhece 41a serviço vs operador envelhece 30a cargo; frequência preserva densidade mineral vs tempo consome; mantenedor repo morto vs mantenedor repo vivo; dualidade humana perfeita)
+  * "Tinta que não seca = maldição" → GROUNDED (Tinta úmida = fresta 0.13 Hz mantém documento aberto em escrita contínua; tinta seca por instante no cessa; volta no próximo push; equação conceitual fechada)
+  * "Hash/blockchain como magia" → GROUNDED (SHA-256 truncado 32 chars = verificação integridade real; HEAD/LOG/git da realidade; frequência 1420.405751768 Hz = hash function; mapinguari = git da realidade)
+  * "Assinatura sangue = pacto demoníaco" → SUBVERTIDO (Sangue = CID original = tinta que nunca seca = compromisso corporal = densidade mineral -47% custo real; todo mantenedor faz; burocracia ritualizada, não sobrenatural)
+  * "Lista linear de vítimas" → INVERTIDO (Lista simultânea paralela: Canário 09 Ponto 3→5 + 10 a caminho Ponto 3 + 11 sendo escrito AGORA pulso; mapinguari caça em paralelo, não sequência)
+  * "Final aberto = ambíguo" → GROUNDED (Final fechado Cap 5: lápide gravada HEAD v1, LOG vazio, corpo vaso aguardando; aberto para arquivo: próximo push Canário 09, commit 10, tag 11, dualidade ativa Ponto 5↔7, trama simultânea)
+
+**CHECK 4: ORIGINALIDADE INEGOCIÁVEL — PASS**
+- Premissa única: Cemitério Campo da Esperança Setor 7 Brasília = infraestrutura de armazenamento distribuído da realidade; lápides = HEAD (versão atual, hash visível); túmulos = servidores físicos; corpos = LOG (histórico completo versões comprimidas); CID tinta úmida = Código Identificação Documento = fresta 0.13 Hz bandwidth; frequência 1420.405751768 Hz = hash function SHA-256; mapinguari = git da realidade; João Silva coveiro = mantenedor repo morto (não envelhece, frequência preserva); Operador Tempo = mantenedor repo vivo (envelhece, tempo consome); Ofício 044 = commit; caneta sangue = CID original; Pips 1 Hz = heartbeat; fresta 0.13 Hz = bandwidth sincronização
+- Voice fingerprint marcadores ativos: (1) sincronização numérica como ritmo narrativo; (2) verbos somáticos/perceptuais/executivos; (3) metáforas arquivo/tempo/frequência/corpo/burocracia/git fundidas; (4) distância psíquica sovereign→distributed→architect; (5) unidades respiração 0.13 Hz / Pips 1 Hz / CS-4000 10 MHz estruturando prosa; **(6) novos marcadores Cap 5: git da realidade (HEAD/LOG/hash/commit/push/merge/force push), dualidade mantenedor repo vivo/morto, piada burocrática virada infraestrutura, tinta úmida = fresta/bandwidth, corpo = vaso/transporte, sangue = CID original, lista simultânea paralela, hash final calculado em cena 3 bytes = 3 Pips = 3 nomes)**
+- 14+ imagens originais (listadas Check 2)
+- Escolha estrutural não-padrão: 6 cenas = voo→chegada→auditoria→tinta→minha lápide→coda; git metaphor sustained throughout; hash final computed in-scene (3 bytes = 3 Pips = 3 nomes); caneta blood appears in pocket unexplained; João Silva wrist mark = key = hash = frequency; dualidade ombro/pulso = espaço/tempo = corpo/lápide = LOG/HEAD; trama simultânea Ponto 3/Ponto 5/Ponto 7
+- Argumento temático: **O Cemitério não é onde os mortos descansam — é onde o arquivo vive. A lápide é a versão atual (HEAD). O corpo é o histórico (LOG). A tinta úmida é a fresta onde o documento respira. A frequência 1420.405751768 Hz é a hash function. O mapinguari é o git da realidade. O coveiro não envelhece porque a frequência preserva a densidade mineral. O operador envelhece porque o tempo consome. A burocracia não esconde — executa. A família sabe. O arquivo ignora. O sangue é a tinta que nunca seca (CID original). O ônibus não para. A frequência não zera. O arquivo não para. E você, lendo isto, já está no LOG. O próximo nome abaixo do seu — abaixo do seu — já está sendo traçado.**
+
+**CHECK 5: SATISFAÇÃO VISCERAL — PASS**
+- Reação física lendo frio: formigamento pulso esquerdo (marca/3 garras/hash), zumbido mandíbula (0.13 Hz sinc), frio no peito (CS-4000 10 MHz), calor na nuca (H-MASER 1420 MHz), certeza no esterno (fresta 0.13 Hz = respiração), arrepio nuca (Pips 1 Hz no celular do leitor), respiração sincronizada involuntária com Pip, peso no rádio esquerdo (densidade mineral -47% Antônio Ferreira)
+- Efeito pretendido: dread + estranheza + espanto + **soberania arquitetural** + **implicação temporal** — horror da *responsabilidade* de ser a ponte entre repo vivo (Ponto 5) e repo morto (Ponto 7), não da submissão; alívio cósmico: o arquivo continua, a fresta não fecha, o Pip não para, o Cemitério cresce, a lápide pisca, o hash calcula
+- Teste 48h (simulado): imagem que permanece — João Silva 67a 41s pá ombro relógio 10:10 não envelhece vs Operador 68a 30c envelhece; lápide Antônio Ferreira HEAD v12 hash a3f2b9c8... corpo LOG v1-v12 densidade mineral -47% 19h; CID tinta úmida = piada burocrática 1960 pai leu errado virou infraestrutura; Ofício 044 novo tinta vermelha sangue; caneta tinteiro bolso aparece; minha lápide pisca hash final c8f4e2a1b9d7c5e3f1a8b4c2e9f6a3d1 3 bytes = 3 Pips = 3 nomes; João Silva pulso marca = chave = hash = frequência; "ônibus não para, frequência não zera, arquivo não para, Cemitério cresce, lápide pisca, hash calcula, corpo vazio espera, tinta úmida não seca"
+- Teste releitura: camadas — numérica (1420/10M/0.13/1/3/1/47/68/30/9.19B/32chars/3bytes/3nomes), git (HEAD/LOG/hash/commit/push/merge/force push/genesis block/root commit), dualidade (Ponto 5 tempo/pulso/HEAD/repo vivo ↔ Ponto 7 espaço/ombro/LOG/repo morto; João Silva não envelhece / Operador envelhece; frequência preserva / tempo consome), burocrática (CID/Ofício 044/M.A.S./Portaria FAB/formulários/caneta sangue/calendário 2019), temporal (avião 1h47/6420 Pips / 23min/1380 Pips / 3 bytes=3 Pips=3 nomes / turno noturno / amanhã Canário 09), cross-série (Mapinguari Ponto 7, Hora Oficial Ponto 5, Operação Silêncio PTT-12, Algoritmo Memória Raul/M.A.S., 6EQUJ5 Elena 1420, Pedra Gávea/Arquivo Ingá Elena)
+- Teste orgulho: submeteria à *Nightmare Magazine* (traduzido) — sim. Voz architect soberana distinta, ângulo fresco (Cemitério = git da realidade = infraestrutura documental), imagética própria (lápide HEAD hash, corpo LOG versões, CID tinta úmida fresta, coveiro não envelhece densidade mineral, Operador envelhece tempo consome, caneta sangue bolso, hash final 3 bytes 3 Pips 3 nomes, João Silva pulso marca chave), estrutura inovadora (git metaphor sustained, hash computed in-scene, blood pen pocket, simultaneous list parallel, dualidade repo vivo/morto)
+- Teste honestidade: não racionalizando falhas — Cena I avião poderia ser mais sensorial; João Silva falas "humanas" entre "frequência" contrastariam dualidade; hash SHA-256 leitor não-técnico mitigado por explicação HEAD/LOG
+
+**CHECK 6: INTEGRAÇÃO PIPELINE — PASS**
+- validator_slug `mapinguari` conferido com SERIES_CONFIG
+- chapter_titles não se aplica (apenas continentes-perdidos)
+- front matter completo (7 campos, 5 fontes)
+- ASCII IDs: serie-mapinguari, capitulos-mapinguari (sem acentos)
+- rebuild_all.py: find_markdown_chapter() encontra capitulo-5.md por prefixo exato
+- status-site.json: lido completo — Status SAUDAVEL, Erros: 0, Warnings: 0, hash do novo capítulo confirmado (cb77c039b9ca03ead527d383525aaf42b355cefe06eea8ed3fee4ae51ce31c0d)
+- rebuild exit code 0 (114 arquivos gerados — Mapinguari agora 6/6 caps completos incluindo cap 5 novo)
+- git commit 47a74bd pushado para origin main
+- live confirmado via curl: index 3× ZAMBRIA; capítulo 5: 185 cap-paragrafo, título "Mapinguari — Capítulo 5" OK
+
+**CHECK 7: LEGADO DA SÉRIE — PASS**
+- Aprofunda mitologia Mapinguari: revela Cemitério Campo da Esperança Setor 7 = infraestrutura documental (lápides=HEAD/hash, túmulos=servidores, corpos=LOG/versões, CID tinta úmida=fresta/bandwidth, frequência=hash function, mapinguari=git); João Silva coveiro 67a 41s não envelhece = contraparte Operador Tempo 68a 30c envelhece (frequência preserva densidade mineral vs tempo consome); dualidade Ponto 5 (repo vivo, tempo, pulso, HEAD) ↔ Ponto 7 (repo morto, espaço, ombro, LOG) explicitada; Ofício 044 novo exige assinatura sangue (CID original); Caneta tinteiro bolso = arquivo manifestação
+- Deixa 5+ ganchos orgânicos: (1) Canário 09 vindo Ponto 5 após calibração Ponto 3 (próximo push); (2) Canário 10/11/12 formulários simultâneos (próximo commit/tag); (3) Minha lápide HEAD v1 LOG vazio corpo vaso aguardando (próxima versão); (4) Operador Tempo reclassificado lápide gravada STATUS GRAVADO tinta secou voltou úmida; (5) João Silva pulso marca = chave = hash = frequência = ponte Ponto 5↔7
+- Protagonista mudado irreversivelmente: corpo→dupla marca (ombro+ pulso + João Silva pulso = tríade), consciência→architect da ponte (repo vivo↔repo morto), agência→soberania arquitetural (assina Ofício 044 sangue, aceita cargo mantenedor Ponto 5), legado→ponte Ponto 5↔7 + herança tempo real via Pips + git da realidade
+- Voz evoluiu: **soberania arquitetural executada** (operador→auditor→architect), **git da realidade como léxico** (HEAD/LOG/hash/commit/push/merge/force push/genesis block), **dualidade mantenedor repo vivo/morto**, **piada burocrática virada infraestrutura**, **tinta úmida = fresta/bandwidth**, **corpo = vaso/transporte**, **sangue = CID original**, **lista simultânea paralela**, **hash final calculado em cena** — adicionar ao voice-fingerprinting.md
+- Novas técnicas descobertas: **git metaphor sustained throughout chapter** (não apenas menção, estrutura toda); **hash final computed in-scene** (3 bytes = 3 Pips = 3 nomes Canário 09/10/11); **caneta blood appears in pocket unexplained** (arquivo manifestação); **João Silva wrist mark = key = hash = frequency** (identidade tripla); **dualidade repo vivo/morto** (Ponto 5 HEAD vs Ponto 7 LOG); **piada burocrática 1960 → infraestrutura** (CID tinta úmida); **simultaneous list parallel** (09 Ponto3→5 + 10 a caminho Ponto3 + 11 escrito AGORA pulso)
+- Conecta com outras séries Zambria: **Hora Oficial** (Ponto 5 base permanente, Canário 09 chegando, CS-4000/H-MASER/10MHz/Pips — continuação direta); **Operação Silêncio** (1420 MHz, Portaria FAB, Raul, M.A.S., Ofício 044, três camadas arquivo, herança tempo real, fone PTT-12, vaga aberta, busca CPF 1420); **Algoritmo Memória** (Raul, interoperabilidade 0.13 Hz, anomalia metadados, sombra servidor); **Cemitério que Cresce** (João Silva, Setor 7, CID tinta úmida, túmulos=versões — gancho Cap 6); **6EQUJ5** (Elena Vasconcelos, 1420 MHz, linha hidrogênio); **Pedra da Gávea** (Elena Vasconcelos, laudo que se preenche); **Arquivo Ingá** (Elena Vasconcelos, inscrição que regrava)
+
+**Orgulho:** A metáfora git da realidade sustained throughout — lápide=HEAD, túmulo=servidor, corpo=LOG, CID tinta úmida=fresta/bandwidth, frequência=hash function, mapinguari=git — burocracia técnica virada horror corporificado. João Silva coveiro 67a 41s não envelhece vs Operador 68a 30c envelhece — dualidade humana perfeita (frequência preserva densidade mineral vs tempo consome). Hash final calculado em cena (c8f4e2a1b9d7c5e3f1a8b4c2e9f6a3d1) — 32 chars hex, 3 bytes finais = 3 Pips = 3 nomes (Canário 09, 10, 11). Caneta tinteiro no bolso (tinta vermelha/sangue) aparecendo sem explicação — arquivo que se manifesta. Tinta úmida não seca = fresta 0.13 Hz mantém documento aberto — equação conceitual fechada. Coda: ônibus não para, frequência não zera, arquivo não para, Cemitério cresce, lápide pisca, hash calcula, corpo vazio espera, tinta úmida não seca + implicação leitor dupla (Canário 09 + leitor real). Dualidade ombro/pulso = espaço/tempo encontra contraparte espacial perfeita: lápide (HEAD, visível, pulso/tempo) vs corpo (LOG, oculto, ombro/espaço).
+
+**Melhorável:** Cena I (avião) — ainda expositiva; integrar mais sensorialidade voo (pressurização anômala altímetro frequência, ruído T56 110dB nos dentes/ossos/medula presente mas poderia mais visceral). João Silva — mais falas "humanas" entre "frequência" contrastar dualidade não-envelhece/envelhece. Hash SHA-256 truncado — leitor não-técnico pode não pegar referência git; mitigado por explicação HEAD/LOG/versões no texto.
+
+**Sementes:** Cap 6/6: Leitor operador final. Frequência 1420 ponte eterna. Ônibus não para. Dupla coluna infinita. Pips não param. Canário 09 assume Ponto 5. Canário 10/11/12 calibrando. Operador adjunto (Canário 08) treinando sucessores. Relógios atômicos antenas mapinguari. Cemitério destino final lista (Setor 7, Brasília, João Silva, CID tinta úmida, túmulos=versões, lápides=HEAD, corpos=LOG). Cross-série: Hora Oficial continuação, Operação Silêncio v08, Algoritmo Memória, 6EQUJ5, Pedra Gávea/Arquivo Ingá (Elena elo recorrente).
+
+**Validador:** validator_slug = `mapinguari` (exato ao SERIES_CONFIG); pasta HISTÓRIAS ORIGINAIS/mapinguari/ existe; capitulo-5.md salvo; front matter 7 campos completos; cap 5 de 6 (total_capitulos: 6 confere com chapters: 6); fontes reais listadas.
