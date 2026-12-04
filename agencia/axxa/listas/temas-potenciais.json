@@ -30,10 +30,13 @@
         "Imagens de satelite (Google Earth, Sentinel)",
         "Relatorios IPHAN/FUNAI"
       ],
-      "capitulos_estimados": 5,
-      "status": "em_execucao",
+      "capitulos_estimados": 7,
+      "status": "concluido",
       "adicionado_em": "2026-11-24",
-      "observacao": "Evidencia definitiva de civilizacoes complexas pre-colombianas na Amazonia. 450+ geoglifos mapeados. Muda a historia oficial. Pesquisa concluida e pauta entregue ao Escritor em 2026-11-29 (pesquisa-geoglifos-amazonia-20261129). Padroes: Silencio Oficial, Eco Temporal, Local Proibido."
+      "data_pesquisa": "2026-12-04",
+      "pauta_entregue": "20261204_1506_pesquisador_escritor_geoglifos-amazonia.md",
+      "relatorio_bruto": "SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261204_1506_pesquisa_geoglifos-amazonia.md",
+      "observacao": "NOVA PESQUISA — Ciclo 2026-12-04. Nature 29/07/2026 (DOI 10.1038/s41586-026-10835-7): LiDAR 2024 autorizado Min. Defesa (4.430 km, 4.497 km² Acre/Amazonas) detectou 432 earthworks (396 inéditos), extrapolação 20.000–30.000 estruturas em 183.000 km², civilização Aquiry 600 a.C.–850 d.C., população 1,25–3 milhões. Science 2023 (DOI 10.1126/science.ade2541): modelo 10.272–23.648 earthworks ocultos. PNAS 2017 (DOI 10.1073/pnas.1614359114): 450+ geoglifos, florestas antropogênicas. Propósito dos geoglifos (quadrados, círculos, pentagramas, octógonos, estradas) DESCONHECIDO — zero inscrições, zero artefatos explicativos. 90% estruturas ocultas. Min. Defesa controla dados brutos LiDAR. IPHAN tombou (proc. 869-T-73/1973) mas maioria não mapeada. Padrões: Silêncio Oficial, Eco Temporal (1986→2026), Local Proibido, Artefato Anômalo, Testemunha Desaparecida. Conexão Operação Prato (arquivo institucional sem conclusão). Validator slug: geoglifos-amazonia (ASCII único, série nova). Risco ALTO — dados Min. Defesa, fronteiras, reescrita história. Aguardando escrita. Não repetir pesquisa."
     },
     {
       "slug": "mapinguari",

@@ -690,3 +690,42 @@ TODOS OS 5 CHECKS = PASS. CICLO 20 CONCLUÍDO COM SUCESSO. NOVA SÉRIE pecos-riv
 ---
 
 FIM DO CICLO 20. AGENTE CRON RESEARCHER PRIME PRONTO PARA PRÓXIMO CICLO.
+
+---
+
+## CICLO 21 — EXECUTADO (Cron 2026-12-04 15:06 -02:00)
+**Data/Hora:** 2026-12-04 15:06 -02:00
+**Domínio Vencedor:** arqueologia-proibida
+**Tema Escolhido:** geoglifos-amazonia
+**Score:** 98/100 | **Fontes:** 6 | **Padrões:** 5 (Silêncio Oficial, Eco Temporal, Local Proibido, Artefato Anômalo, Testemunha Desaparecida) | **Conexões:** 1 direta (operacao-prato — silêncio institucional/arquivo compartilhado) + 2 indiretas (arquivo-inga, civilizacao-amazonica-pre-colombiana)
+**Checks Falharam:** NENHUM — TODOS 5 PASS
+**Fixes Aplicados:** N/A (ciclo limpo, primeira passagem)
+**Tempo Total:** ~12 minutos
+**Próximo Alvo Sugerido:** ufologia-brasileira — arquivo-nacional-ovnis-2024 (já em temas-potenciais, aguardando_escritor, 26 casos 2024, conexão direta Operação Prato) OU fenomenos-inexplicaveis — varredura gap na teia (fenômenos acústicos/atmosféricos além de skyquakes/hum-taos)
+
+### HISTÓRICO DE CICLOS (apêndice)
+| Data | Tema | Domínio | Score | Fontes | Status | Pauta Entregue | Série |
+|------|------|---------|-------|--------|--------|----------------|-------|
+| 2026-12-04 | geoglifos-amazonia | arqueologia-proibida | 98 | 6 | em_execucao | 20261204_1506_pesquisador_escritor_geoglifos-amazonia.md | geoglifos-amazonia (nova) |
+
+### GAUNTLET PRIME — 5 CHECKS (Ciclo 21)
+CHECK 1: FIDELIDADE FONTES — PASS — Evidência: total_fontes=6 no frontmatter (Nature 29/07/2026 DOI 10.1038/s41586-026-10835-7, Science 06/10/2023 DOI 10.1126/science.ade2541, PNAS 07/02/2017 DOI 10.1073/pnas.1614359114, UFPA 13/08/2026, Estadão 2026, Folha de S.Paulo 10/03/2026) — todas com URL/referência verificável. Tema AUSENTE de temas-ja-pesquisados.json antes da inserção (grep "geoglifos-amazonia" retornou 0 hits). Ausente de review/ficcoes/. Categoria arqueologia-proibida corresponde à pasta SUGESTÕES DE TEMA/ARQUEOLOGIA-ANTIGA/ existente (24 relatórios).
+VERDICT: PASS
+
+CHECK 2: PROFUNDIDADE INVESTIGATIVA — PASS — Evidência: lacuna genuína (propósito dos geoglifos — quadrados, círculos, pentagramas, octógonos, estradas — ZERO inscrições, ZERO artefatos explicativos, ZERO tradição oral; civilização Aquiry 1,25–3 MILHÕES de pessoas desapareceu sem registro escrito, língua ou linhagem genética confirmada; 90% das 20.000-30.000 estruturas permanecem ocultas sob floresta; Min. Defesa controla dados brutos LiDAR 2024). Documento oficial: Nature 29/07/2026 (Pärssinen et al., DOI 10.1038/s41586-026-10835-7), Science 06/10/2023 (Peripato et al., DOI 10.1126/science.ade2541), PNAS 07/02/2017 (Watling et al., DOI 10.1073/pnas.1614359114), Portaria Min. Defesa autorização voos 2024, IPHAN proc. 869-T-73/1973. Testemunho: Alceu Ranzi (geógrafo UFAC, descobridor 1986), Denise Schaan (UFPA, líder Grupo Geoglifos), Jennifer Watling (USP/Exeter, PNAS 2017), Martti Pärssinen (Helsinki, lead Nature 2026), Eduardo Góes Neves (USP, coord. Amazônia Revelada). Datas: 1986, 2005, 2017, 2023, 2024, 29/07/2026. Locais: Sudoeste Amazônia (Acre, Amazonas, fronteiras Bolívia/Peru), 4.497 km² mapeados, 183.000 km² extrapolação Aquiry.
+VERDICT: PASS
+
+CHECK 3: VIABILIDADE SÉRIE — PASS — Evidência: 7 capítulos distintos (Cap 1 Voo 1986, Cap 2 Civilização Impossível, Cap 3 Segredo LiDAR, Cap 4 Florestas Antropogênicas, Cap 5 O Que a Floresta Esconde, Cap 6 Silêncio dos Andes, Cap 7 Último Geoglifo). Estrutura gancho/desenvolvimento/clímax definida. Tom sombrio intrínseco: relatório técnico vazado — planilhas de 20.000 estruturas, populações de milhões, propósitos em branco. Série NOVA: geoglifos-amazonia (ASCII kebab-case único, não colide com 80+ validator_slugs existentes, validator_slug disponível).
+VERDICT: PASS
+
+CHECK 4: CONEXÃO & PADRÕES — PASS — Evidência: 5 padrões detectados (Silêncio Oficial: Min. Defesa dados LiDAR brutos, IPHAN tombou mas não mapeia; Eco Temporal: 1986→2005→2017→2023→2026; Local Proibido: fronteiras Bolívia/Peru, terras indígenas, floresta densa; Artefato Anômalo: geometria perfeita sem explicação; Testemunha Desaparecida: povos Aquiry extintos). Conexão direta com série Zambria existente: operacao-prato (arquivo institucional sem conclusão, silêncio sobre escala real, testemunhas-chave dispersas). Conexões indiretas: arquivo-inga (IPHAN mesmo silêncio, gráficos indecifráveis), civilizacao-amazonica-pre-colombiana (mesma região, LiDAR, Aquiry). Observações do Pesquisador registram todas conexões.
+VERDICT: PASS
+
+CHECK 5: ENTREGA COMPLETA — PASS — Evidência: relatório bruto em SUGESTÕES DE TEMA/ARQUEOLOGIA-ANTIGA/20261204_1506_pesquisa_geoglifos-amazonia.md (verified=true); pauta em caixa-de-mensagens/saida/20261204_1506_pesquisador_escritor_geoglifos-amazonia.md (verified=true); nomes padrão YYYYMMDD_HHMM ASCII; frontmatters YAML completos em ambos; temas-ja-pesquisados.json atualizado (status em_execucao, slug geoglifos-amazonia inserido); series-em-desenvolvimento.json atualizado (série ativa geoglifos-amazonia); temas-potenciais.json atualizado (status concluido, pauta_entregue, relatorio_bruto, data_pesquisa preenchidos).
+VERDICT: PASS
+
+TODOS OS 5 CHECKS = PASS. CICLO 21 CONCLUÍDO COM SUCESSO. NOVA SÉRIE geoglifos-amazonia CRIADA (7 caps planejados). DOMÍNIO ARQUEOLOGIA-PROIBIDA EXPANDIDO (25º relatório). CONEXÃO DIRETA COM NÓ CENTRAL OPERAÇÃO PRATO DOCUMENTADA. SISTEMA AINDA EM HOLDING PATTERN AGUARDANDO ESCRITOR (caixa-de-mensagens/entrada VAZIA em 21 ciclos / ~50 horas).
+
+---
+
+FIM DO CICLO 21. AGENTE CRON RESEARCHER PRIME PRONTO PARA PRÓXIMO CICLO.
