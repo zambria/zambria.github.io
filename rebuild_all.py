@@ -90,7 +90,7 @@ SERIES_CONFIG = {
         "folder": "luzes-hessdalen",
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
-        "validator_slug": "luzes-hessdalen",
+        "validator_slug": "luzes-de-hessdalen",
     },
     "projeto-blue-book-eua": {
         "title": "Projeto Blue Book EUA",
@@ -163,15 +163,6 @@ SERIES_CONFIG = {
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
         "validator_slug": "a-hora-oficial",
-    },
-    "luzes-hessdalen": {
-        "title": "Luzes de Hessdalen",
-        "category": "Fenômenos Inexplicáveis",
-        "chapters": 1,
-        "folder": "luzes-hessdalen",
-        "chapter_prefix": "capitulo-",
-        "other_series": "operacao-prato",
-        "validator_slug": "luzes-de-hessdalen",
     },
     "sinal-wow": {
         "title": "6EQUJ5",
@@ -364,45 +355,21 @@ for series_key, config in SERIES_CONFIG.items():
     validator_slug = config["validator_slug"]
     FILENAME_SLUG_TO_CONFIG[validator_slug] = config
 
-# All series for generating handlers (using validator_slug)
-ALL_SERIES_HANDLERS = [
-    ("operacao-prato", "capitulos-operacao-prato", "operacao-prato"),
-    ("varginha-1996", "capitulos-varginha-1996", "varginha-1996"),
-    ("continentes-perdidos", "capitulos-continentes-perdidos", "continentes-perdidos"),
-    ("mapinguari", "capitulos-mapinguari", "mapinguari"),
-    ("civilizacao-amazonica-pre-colombiana", "capitulos-civilizacao-amazonica-pre-colombiana", "civilizacao-amazonica-pre-colombiana"),
-    ("arquivo-inga", "capitulos-arquivo-inga", "arquivo-inga"),
-    ("evento-tunguska-1908", "capitulos-evento-tunguska-1908", "evento-tunguska-1908"),
-    ("luzes-hessdalen", "capitulos-luzes-de-hessdalen", "luzes-de-hessdalen"),
-    ("projeto-blue-book-eua", "capitulos-projeto-blue-book-eua", "projeto-blue-book-eua"),
-    ("o-algoritmo-da-memoria", "capitulos-o-algoritmo-da-memoria", "o-algoritmo-da-memoria"),
-    ("a-ultima-estacao", "capitulos-a-ultima-estacao", "a-ultima-estacao"),
-    ("o-homem-que-sonhava-numeros", "capitulos-o-homem-que-sonhava-numeros", "o-homem-que-sonhava-numeros"),
-    ("o-silencio-de-blackwood", "capitulos-o-silencio-de-blackwood", "o-silencio-de-blackwood"),
-    ("a-biblioteca-dos-nomes-apagados", "capitulos-a-biblioteca-dos-nomes-apagados", "a-biblioteca-dos-nomes-apagados"),
-    ("colares-prato", "capitulos-colares-1977", "colares-1977"),
-    ("hora-oficial", "capitulos-a-hora-oficial", "a-hora-oficial"),
-    ("sinal-wow", "capitulos-6equj5", "6equj5"),
-    ("a-luz-que-chama-pelo-nome", "capitulos-a-luz-que-chama-pelo-nome", "a-luz-que-chama-pelo-nome"),
-    ("o-cartorio-dos-vivos", "capitulos-o-cartorio-dos-vivos", "o-cartorio-dos-vivos"),
-    ("valensole-1965", "capitulos-valensole-1965", "valensole-1965"),
-    ("noite-dos-discos-voadores", "capitulos-noite-dos-discos-voadores", "noite-dos-discos-voadores"),
-    ("a-ultima-frequencia", "capitulos-a-ultima-frequencia", "a-ultima-frequencia"),
-    ("forte-itaipu-1957", "capitulos-forte-itaipu-1957", "forte-itaipu-1957"),
-    ("caso-guarapiranga-1988", "capitulos-caso-guarapiranga-1988", "caso-guarapiranga-1988"),
-    ("ilha-da-trindade", "capitulos-ilha-da-trindade", "ilha-da-trindade"),
-    ("pedra-da-gavea", "capitulos-pedra-da-gavea", "pedra-da-gavea"),
-    ("serrote-do-letreiro", "capitulos-serrote-do-letreiro", "serrote-do-letreiro"),
-    ("uap-itaborai-rj", "capitulos-uap-itaborai", "uap-itaborai"),
-    ("mascaras-de-chumbo", "capitulos-mascaras-de-chumbo", "mascaras-de-chumbo"),
-    ("ubatuba-1957", "capitulos-o-fragmento-de-ubatuba", "o-fragmento-de-ubatuba"),
-    ("caso-pedro-de-toledo", "capitulos-caso-pedro-de-toledo", "caso-pedro-de-toledo"),
-    ("caso-vilas-boas-1957", "capitulos-caso-vilas-boas-1957", "caso-vilas-boas-1957"),
-    ("bruno-borges-quarto-cifrado", "capitulos-bruno-borges-quarto-cifrado", "bruno-borges-quarto-cifrado"),
-    ("uvb-76-o-zumbido", "capitulos-uvb-76-o-zumbido", "uvb-76-o-zumbido"),
-    ("ilha-queimada-grande", "capitulos-ilha-queimada-grande", "ilha-queimada-grande"),
-    ("o-zumbidor-da-chapada", "capitulos-o-zumbidor-da-chapada", "o-zumbidor-da-chapada"),
-]
+def get_series_handlers():
+    """Return list of (series_key, list_id, validator_slug) for series with markdown content."""
+    handlers = []
+    for series_key, config in SERIES_CONFIG.items():
+        # Check if this series has any markdown chapters
+        has_content = False
+        for chapter_num in range(1, config["chapters"] + 1):
+            if read_markdown_chapter(config["folder"], chapter_num, config.get("chapter_prefix", "capitulo-"), config["title"]) is not None:
+                has_content = True
+                break
+        if has_content:
+            validator_slug = config["validator_slug"]
+            list_id = f"capitulos-{validator_slug}"
+            handlers.append((series_key, list_id, validator_slug))
+    return handlers
 
 def make_handler(validator_slug, list_id):
     safe = validator_slug.replace('-', '').replace('ó','o').replace('á','a').replace('é','e').replace('í','i').replace('ú','u').replace('ã','a').replace('ç','c').replace('ê','e').replace('ô','o').replace('à','a').replace('õ','o')
@@ -433,7 +400,8 @@ def slugify(text):
 def md_to_html(md_text):
     html = md_text
     # Remove front matter YAML (delimiters --- no topo) para não vazar ao corpo HTML
-    html = re.sub(r'^---\s*\n.*?\n---\s*\n', '', html, flags=re.DOTALL | re.MULTILINE)
+    # Use ^ only at string start (no MULTILINE) to avoid matching horizontal rules mid-document
+    html = re.sub(r'^\s*---\s*\n.*?\n---\s*\n', '', html, flags=re.DOTALL)
     html = re.sub(r'^### (.*?)$', r'<h3>\1</h3>', html, flags=re.MULTILINE)
     html = re.sub(r'^## (.*?)$', r'<h2>\1</h2>', html, flags=re.MULTILINE)
     html = re.sub(r'^# (.*?)$', r'<h1>\1</h1>', html, flags=re.MULTILINE)
@@ -514,79 +482,53 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
     html_parts = []
     prefix = "posts/" if for_index else ""
     
-    categories = [
-        ("Operação Prato", "operacao-prato", [
-            ("Operação Prato", "operacao-prato"),
-        ]),
-        ("Varginha 1996", "varginha-1996", [
-            ("Varginha 1996", "varginha-1996"),
-        ]),
-        ("Continentes Perdidos", "continentes-perdidos", [
-            ("Continentes Perdidos", "continentes-perdidos"),
-        ]),
-        ("Criptozoologia", "criptozoologia", [
-            ("Mapinguari", "mapinguari"),
-        ]),
-        ("Arqueologia Proibida", "arqueologia-proibida", [
-            ("Civilização Amazônica Pré-Colombiana", "civilizacao-amazonica-pre-colombiana"),
-            ("Arquivo Inga", "arquivo-inga"),
-            ("Pedra da Gávea", "pedra-da-gavea"),
-            ("Serrote do Letreiro", "serrote-do-letreiro"),
-        ]),
-        ("Fenômenos Inexplicáveis", "fenomenos-inexplicaveis", [
-            ("Evento Tunguska 1908", "evento-tunguska-1908"),
-            ("Luzes de Hessdalen", "luzes-de-hessdalen"),
-            ("Bruno Borges — Quarto Cifrado", "bruno-borges-quarto-cifrado"),
-            ("UVB-76 — O Zumbido", "uvb-76-o-zumbido"),
-            ("Ilha Queimada Grande", "ilha-queimada-grande"),
-            ("O Zumbidor da Chapada", "o-zumbidor-da-chapada"),
-        ]),
-        ("Ufologia Internacional", "ufologia-internacional", [
-            ("Projeto Blue Book EUA", "projeto-blue-book-eua"),
-            ("Forte Itaipu 1957", "forte-itaipu-1957"),
-            ("Ilha da Trindade", "ilha-da-trindade"),
-            ("UAP Itaboraí", "uap-itaborai"),
-            ("Máscaras de Chumbo", "mascaras-de-chumbo"),
-            ("O Fragmento de Ubatuba", "o-fragmento-de-ubatuba"),
-            ("Caso Pedro de Toledo", "caso-pedro-de-toledo"),
-            ("Caso Vilas-Boas 1957", "caso-vilas-boas-1957"),
-        ]),
-        ("O Arquiteto do Medo", "arquiteto-do-medo", [
-            ("O Algoritmo da Memória", "o-algoritmo-da-memoria"),
-            ("A Última Estação", "a-ultima-estacao"),
-            ("O Homem que Sonhava Números", "o-homem-que-sonhava-numeros"),
-            ("O Silêncio de Blackwood", "o-silencio-de-blackwood"),
-            ("A Biblioteca dos Nomes Apagados", "a-biblioteca-dos-nomes-apagados"),
-            ("Colares 1977", "colares-1977"),
-            ("A Hora Oficial", "a-hora-oficial"),
-            ("6EQUJ5", "6equj5"),
-            ("A Luz que Chama pelo Nome", "a-luz-que-chama-pelo-nome"),
-            ("O Cartório dos Vivos", "o-cartorio-dos-vivos"),
-            ("Valensole 1965", "valensole-1965"),
-            ("Noite dos Discos Voadores", "noite-dos-discos-voadores"),
-            ("A Última Frequência", "a-ultima-frequencia"),
-            ("Caso Guarapiranga 1988", "caso-guarapiranga-1988"),
-        ]),
+    # Category order (must match validator expectations)
+    category_order = [
+        "Operação Prato",
+        "Varginha 1996",
+        "Continentes Perdidos",
+        "Criptozoologia",
+        "Arqueologia Proibida",
+        "Fenômenos Inexplicáveis",
+        "Ufologia Internacional",
+        "Ufologia (Brasil)",
+        "Sobrenatural Documentado",
+        "O Arquiteto do Medo",
     ]
     
-    for cat_title, cat_id, series_list in categories:
+    # Group series by category from SERIES_CONFIG
+    categories_map = {}
+    for series_key, config in SERIES_CONFIG.items():
+        cat = config["category"]
+        if cat not in categories_map:
+            categories_map[cat] = []
+        categories_map[cat].append((config["title"], config["validator_slug"], config["chapters"], config))
+    
+    # Only include categories that have series with actual markdown chapters
+    # Check which series have markdown content
+    series_with_content = set()
+    for series_key, config in SERIES_CONFIG.items():
+        for chapter_num in range(1, config["chapters"] + 1):
+            if read_markdown_chapter(config["folder"], chapter_num, config.get("chapter_prefix", "capitulo-"), config["title"]) is not None:
+                series_with_content.add(config["validator_slug"])
+                break
+    
+    for cat_title in category_order:
+        if cat_title not in categories_map:
+            continue
+        series_list = categories_map[cat_title]
+        # Filter to only series with content
+        filtered_series = [(title, vslug, ch, cfg) for title, vslug, ch, cfg in series_list if vslug in series_with_content]
+        if not filtered_series:
+            continue
+            
+        cat_id = slugify(cat_title)
         html_parts.append(f'<!-- Categoria: {cat_title} -->')
         html_parts.append(f'<div class="categoria-grupo">')
         html_parts.append(f'  <div class="categoria-titulo" id="categoria-{cat_id}" role="button" tabindex="0" aria-expanded="false">{cat_title}</div>')
         html_parts.append(f'  <ul class="lista-topicos" id="lista-{cat_id}" style="display: none">')
         
-        for series_title, series_validator_slug in series_list:
-            config = SERIES_CONFIG.get(series_validator_slug.replace('-', '-'))
-            actual_config = None
-            for k, v in SERIES_CONFIG.items():
-                if v["validator_slug"] == series_validator_slug:
-                    actual_config = v
-                    break
-            
-            if not actual_config:
-                continue
-            
-            chapters = actual_config["chapters"]
+        for series_title, series_validator_slug, chapters, actual_config in filtered_series:
             html_parts.append(f'    <li>')
             html_parts.append(f'      <div class="categoria-titulo nivel-2" id="serie-{series_validator_slug}" role="button" tabindex="0" aria-expanded="false">Série {series_title}</div>')
             html_parts.append(f'      <ul class="lista-topicos nivel-2" id="capitulos-{series_validator_slug}" style="display: none">')
@@ -651,9 +593,9 @@ def generate_chapter_html(series_key, chapter_num):
     # Build sidebar HTML with current series marked as active
     sidebar_html = build_sidebar_html(current_validator_slug=validator_slug)
     
-    # Build handlers for ALL series
+    # Build handlers for ALL series with content
     handlers = []
-    for _, list_id, vslug in ALL_SERIES_HANDLERS:
+    for _, list_id, vslug in get_series_handlers():
         handlers.append(make_handler(vslug, list_id))
     
     handlers_js = '\n\n'.join(handlers)
@@ -673,9 +615,6 @@ def generate_chapter_html(series_key, chapter_num):
     .fontes-lista h3 {{ font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem; }}
     .fontes-lista ul {{ list-style: none; padding: 0; }}
     .fontes-lista li {{ margin-bottom: 0.3rem; }}
-    .btn-voltar {{ position: fixed; bottom: 2rem; left: 2rem; z-index: 100; background: var(--accent); color: var(--accent-foreground); border: none; padding: 0.75rem 1.25rem; border-radius: 0.5rem; font-weight: 600; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.3); transition: background-color 0.2s, transform 0.2s; }}
-    .btn-voltar:hover {{ background-color: #e62e2e; transform: scale(1.05); }}
-    .btn-voltar:focus {{ outline: 2px solid var(--accent); outline-offset: 2px; }}
     body {{ background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('../bg-zambria.jpg') !important; background-color: #0a0a0a !important; background-size: cover !important; background-position: center !important; background-repeat: no-repeat !important; background-attachment: scroll !important; }}
   </style>
 </head>
@@ -826,7 +765,7 @@ def rebuild_index():
     
     # Build handlers for index.html (only category level, not series level in head)
     handlers = []
-    for _, list_id, vslug in ALL_SERIES_HANDLERS:
+    for _, list_id, vslug in get_series_handlers():
         handlers.append(make_handler(vslug, list_id))
     handlers_js = '\n\n'.join(handlers)
     
