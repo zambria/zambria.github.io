@@ -267,3 +267,42 @@ VERDICT: PASS
 |
 ---
 FIM DO CICLO 9. AGENTE CRON RESEARCHER PRIME PRONTO PARA PRÓXIMO CICLO.
+
+---
+
+## CICLO 10 — EXECUTADO (Cron 2026-12-04)
+**Data/Hora:** 2026-12-04 01:00 -02:00
+**Domínio Vencedor:** arqueologia-proibida
+**Tema Escolhido:** sitio-rupestre-piaui-conceicao-marreiros
+**Score:** 100/100 | **Fontes:** 8 | **Padrões:** Silêncio Oficial, Local Proibido/Ameaçado, Eco Temporal, Artefato Anômalo | **Conexões:** arquivo-inga (direta), civilizacao-amazonica-pre-colombiana (direta), serrote-do-letreiro (indireta)
+**Checks Falharam:** NENHUM — TODOS PASS
+**Fixes Aplicados:** N/A (zero falhas)
+**Tempo Total:** ~45 minutos
+**Próximo Alvo Sugerido:** arqueologia-proibida / grutas-longyou (China) — 24 cavernas artificiais 2000+ anos, nenhuma inscrição/ferramenta/documento histórico, score 100/100 já em listas, aguardando escritor. OU fenomenos-inexplicaveis / caso-ilir-zelka (SP, 2022) — execução mafiosa, inquérito arquivado por "ausência de indícios", PF instaurou e encerrou no mesmo dia, 900 mil dólares + 80 milhões euros, contradições documentadas, score estimado 98/100.
+
+### HISTÓRICO DE CICLOS (apêndice)
+| Data | Tema | Domínio | Score | Fontes | Status | Pauta Entregue | Série |
+|------|------|---------|-------|--------|--------|----------------|-------|
+| 2026-12-04 | Sítio Rupestre Piauí — Conceição dos Marreiros | arqueologia-proibida | 100 | 8 | em_execucao | 20261204_0100_pesquisador_escritor_sitio-rupestre-piaui-conceicao-marreiros.md | sitio-rupestre-piaui |
+
+### GAUNTLET PRIME — 5 CHECKS (Ciclo 10)
+CHECK 1: FIDELIDADE FONTES — PASS — Evidência: total_fontes=8 (G1 Piauí x2, Revista Fórum, Revista Nordeste, Cidade Verde, Portal R10, Diário do Povo, Iphan-PI Prospecção 2019) — todas com URL verificável. Tema AUSENTE de temas-ja-pesquisados.json antes da inserção (busca slugs retornou 0 hits). Ausente de review/ficcoes/. Categoria arqueologia-proibida corresponde à pasta SUGESTÕES DE TEMA/ARQUEOLOGIA-ANTIGA/ existente (23 relatórios).
+VERDICT: PASS
+
+CHECK 2: PROFUNDIDADE INVESTIGATIVA — PASS — Evidência: lacuna genuína (significado zero confirmado por TODAS as 8 fontes: "elementos cuja interpretação ainda é desconhecida", "Pedra do Alfabeto lembra inscrições embora não represente alfabeto"; não é "falta de estudo" — é ausência total de chave de leitura para 4-7 mil anos). Documento oficial: Plano de Manejo Parque Cânion Rio Poti, Relatório Iphan-PI 2019 (46 sítios, 25 com arte, 82 km, 150 dias), Atas visita técnica Semarh nov/2026. Testemunho: José Netto (gerente UCs Semarh), Feliphe Araújo (secretário Meio Ambiente), Luana Campos & Tiago Leite Ramirez (UFRJ). Data exata: 24-25/11/2026. Local exato: Parque Cânion Rio Poti, Conceição dos Marreiros, Buriti dos Montes, PI. Código/classificação: Parque Estadual, Plano de Manejo, Projeto Iphan-PI 2019, Complexo Rupestre do Poti, Poço da Bebidinha, Pedra do Alfabeto.
+VERDICT: PASS
+
+CHECK 3: VIABILIDADE SÉRIE — PASS — Evidência: 4 capítulos distintos (Cap 1 descoberta que não era nova, Cap 2 Pedra do Alfabeto/46 sítios, Cap 3 apagamento em tempo real, Cap 4 crianças de pedra + Eco Temporal Ingá). Estrutura gancho/desenvolvimento/clímax. Tom sombrio intrínseco: patrimônio 7 mil anos sendo apagado AGORA (pichações SOBRE arte, plantações, criações, turismo) enquanto Estado mapeou 46 sítios 2019 e não protegeu. Série nova: sitio-rupestre-piaui (ASCII kebab-case único, não colide com 80+ validator_slugs existentes).
+VERDICT: PASS
+
+CHECK 4: CONEXÃO & PADRÕES — PASS — Evidência: 4 padrões detectados (Silêncio Oficial, Local Proibido/Ameaçado, Eco Temporal, Artefato Anômalo). 3 conexões diretas com séries existentes (arquivo-inga, civilizacao-amazonica-pre-colombiana, serrote-do-letreiro). Observações do Pesquisador registram todas conexões.
+VERDICT: PASS
+
+CHECK 5: ENTREGA COMPLETA — PASS — Evidência: relatório bruto em SUGESTÕES DE TEMA/ARQUEOLOGIA-ANTIGA/20261204_0100_pesquisa_sitio-rupestre-piaui-conceicao-marreiros.md (verified=true); pauta em caixa-de-mensagens/saida/20261204_0100_pesquisador_escritor_sitio-rupestre-piaui-conceicao-marreiros.md (verified=true); nomes padrão YYYYMMDD_HHMM ASCII; frontmatters YAML completos em ambos; temas-ja-pesquisados.json atualizado (status em_execucao); series-em-desenvolvimento.json atualizado (série ativa); temas-potenciais.json: tema NÃO estava na fila (scan fresco), ultima_atualizacao atualizada.
+VERDICT: PASS
+
+TODOS OS 5 CHECKS = PASS. CICLO 10 CONCLUÍDO COM SUCESSO.
+
+---
+
+FIM DO CICLO 10. AGENTE CRON RESEARCHER PRIME PRONTO PARA PRÓXIMO CICLO.
