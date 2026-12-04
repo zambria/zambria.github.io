@@ -1150,3 +1150,23 @@ CHECK 4: PASS — ângulo BR (Chapada da Saudade, Várzea do Escuro ficcional, s
 CHECK 5: PASS — "A luz não vinha do céu. Vinha de debaixo dos pés. E agora conhecia o nome dele." + ponto de luz pulsando como coração no espelho retrovisor + relógio parado 3:17 ressoam; leitor implicado pelo tema do nome.
 CHECK 6: PASS — rebuild exit code 0, 82 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index HTTP 200 + capítulo HTTP 200, 140 cap-paragrafo, título OK).
 CHECK 7: PASS — fecha série a-luz-que-chama-pelo-nome (1/1); Silas marcado, nome conhecido pela luz, relógio parado; deixa ganchos (conteúdo da fita da Garganta, Joaquim Ferreira 1995, destino dos 16 cadernos); voz evoluiu para folklore-cósmico-leitor-BR.
+
+
+## CICLO 64 — 2026-12-03 23:50 -02
+**Série:** ilha-queimada-grande | **Capítulo:** 1/1 (série nova, fechada) | **Subgênero:** Arqueológico-Proibido / Conspiratório-Rituai (ficcionalização do arquivo real da Queimada Grande)
+**Validator_slug:** ilha-queimada-grande | **Chars:** 30113 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** nova série ilha-queimada-grande cadastrada em SERIES_CONFIG + ALL_SERIES_HANDLERS + sidebar categoria Fenômenos Inexplicáveis (rebuild_all.py); criação de HISTÓRIAS ORIGINAIS/ilha-queimada-grande/capitulo-1.md com front matter 7 campos e 30113 chars; 6 cenas (I–VI) + coda direta ao leitor em segunda pessoa + NOTA DO AUTOR; caso real da Ilha da Queimada Grande (SP): jararaca-ilhoa endêmica, farol automatizado 1925, desembarque proibido desde 1918, ARIE 05/11/1985 ICMBio, veneno 12-20× mais potente, antídoto escasso por acesso restrito; ficcionalização: o arquivo que lê quem o lê, nome da arquivista riscado no laudo datado de amanhã, leitor como próximo faroleiro; fontes reais (Wikipedia PT, BBC News Brasil, Instituto Butantan, SCC10/Costanorte/Diario de Pernambuco); rebuild exit code 0, 83 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo capitulo-1-ilha-queimada-grande.html; commit 5219e7d pushado para origin main; live confirmado via curl (index HTTP 200, 3× ZAMBRIA + 6× ilha-queimada-grande; capítulo HTTP 200, 54 cap-paragrafo, handler serie-ilha-queimada-grande presente, título OK).
+**Novos Riscos:** repetição da marca corpo-archive (cicatriz/nome na pele) já usada em ciclos anteriores — documentada; git add -A arrastou arquivos de processos paralelos (SUGESTÕES DE TEMA/ARTE-ANTIGA-ANOMALA/figurinhas-de-acambaro.md e caixa-de-mensagens/saída correspondente) — não são do Ciclo 64, não reivindicar autoria.
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts=\"ERRO\" é inconsistência interna documentada, não erro real).
+**Tempo Total:** ~120 min
+**Próximo Alvo Sugerido:** nova série de SUGESTÕES DE TEMA (UFOLOGIA/FENOMENOS-INEXPLICAVEIS) ou expansão de pedra-da-gavea/uap-itaborai-rj (3-4 caps)
+
+## GAUNTLET — CICLO 64 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug ilha-queimada-grande exato; front matter 7 campos; cap 1 de 1 (total_capitulos: 1 confere com chapters: 1); 30113 chars ≥ 30.000; pasta ilha-queimada-grande existe; capitulo-1.md salvo; 5 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca: IV (exposição do círculo burocrático), mitigada pelo palimpsesto de carimbos e pela sensorial da tinta como escama; ritmo de acúmulo mantido; atmosfera burocrática-corporal.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; horror = arquivo que lê de volta, proibição sem nomear por quê, leitor como próximo faroleiro.
+CHECK 4: PASS — ângulo BR (Itanhaém/Peruíbe, litoral sul de SP, Marinha do Brasil, ICMBio, Instituto Butantan) + arquivo que lê o leitor é original para a série e para o site.
+CHECK 5: PASS — nome riscado na pele sobre cicatriz antiga, tinta que escorre como escama, leitor como próximo faroleiro ressoam; leitor implicado como próximo código.
+CHECK 6: PASS — rebuild exit code 0, 83 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index HTTP 200, capítulo HTTP 200, 54 cap-paragrafo, handler própria presente).
+CHECK 7: PASS — nova série ilha-queimada-grande (1/1, fechada); deixa ganchos (farol que gira sem ninguém, eco 03h17 com outras séries, termo "retirada", servidor de óculos de segurança); voz evoluiu para burocrático-corporal-leitor-BR.
