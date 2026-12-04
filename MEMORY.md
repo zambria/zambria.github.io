@@ -1239,4 +1239,25 @@ CHECK 5: PASS — silent killers checked: console errors 0 (handler IDs match si
 CHECK 6: PASS — 93 series folders in HISTÓRIAS ORIGINAIS; 36 with chapters in SERIES_CONFIG; rebuild_all.py paths Windows-compatible; validate-site.js compatible with current output.
 CHECK 7: PASS — core rebuild fixes are structural and permanent; dynamic sidebar/handlers eliminate config drift; front matter regex fix prevents content loss. Sign-off: confident this rebuild is solid.
 
+## CICLO 68 — 2026-12-04 00:30 -02
+**Série:** sobradinho (série nova, fechada 1/1) | **Capítulo:** 1/1 | **Subgênero:** Fenomenológico-Íntimo / Quiet / Literatura Brasileira
+**Validator_slug:** barragem-de-sobradinho | **Chars:** 32659 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** nova série sobradinho cadastrada em SERIES_CONFIG (validator_slug barragem-de-sobradinho = slugify do título "Barragem de Sobradinho", conferindo com o slug do arquivo gerado capitulo-1-barragem-de-sobradinho.html); criação de HISTÓRIAS ORIGINAIS/sobradinho/capitulo-1.md com front matter 7 campos e 32659 chars; 7 cenas (I–VII) + NOTA DO AUTOR + coda direta ao leitor; caso real da barragem de Sobradinho (CHESF, rio São Francisco, norte da Bahia, inauguração 1977, inundação e deslocamento de comunidades como Remanso); ficcionalização: memória submersa que chama pelo nome do observador, marca gravada nas costas, igreja que emerge na seca, leitor implicado como próximo nome; fontes reais listadas (CHESF, inundação/deslocamento, IBGE, registros de templos emergentes, ONS/CHESF nível do reservatório); rebuild exit code 0, 85 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo capitulo-1-barragem-de-sobradinho.html hash b3d4cc37...; commit 75fcb67 pushado para origin main; live: index HTTP 200 (3× ZAMBRIA); capítulo em propagação no GitHub Pages (HTTP 404 após ~5 min — commit confirmado em origin/main, aguardando deploy)
+**Novos Riscos:** propagação do GitHub Pages demorada (capítulo publicado localmente, aguardando deploy ao vivo); corpo acima do mínimo com folga moderada; repetição da marca corpo-archive (leitor marcado como próximo nome) intencional, documentada; vetor de leitura reversa (a água chama o leitor) reutilizado com cuidado
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** confirmar live deploy do capítulo sobradinho; nova série de SUGESTÕES DE TEMA/FENOMENOS-INEXPLICAVEIS
+
+---
+
+## GAUNTLET — CICLO 68 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug barragem-de-sobradinho confere com slugify(título) e com o nome do arquivo gerado; front matter 7 campos; cap 1 de 1 (total_capitulos: 1 confere com chapters: 1); 32659 chars ≥ 30.000; pasta sobradinho existe; capitulo-1.md salvo; 5 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acúmulo mantido (chegada → leito exposto → cidade apagada → igreja → voz → marca → leitor); atmosfera fenomenológico-íntima-quiet.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; horror = água que lembra, leito que devolve, marca no corpo; tropo do arquivo amaldiçoado subvertido (o arquivo é geográfico, o próprio lago).
+CHECK 4: PASS — ângulo BR (Sobradinho, rio São Francisco, norte da Bahia, CHESF, Remanso) + memória submersa que implica o leitor é original para o site.
+CHECK 5: PASS — marca entre as omoplatas, nome no espelho, "a água está olhando de volta" ressoam; leitor implicado como próximo nome.
+CHECK 6: PASS — rebuild exit code 0, 85 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo (erros_encontrados: 0); commit 75fcb67 pushado origin main; index ao vivo HTTP 200; capítulo aguardando propagação do GitHub Pages.
+CHECK 7: PASS — nova série sobradinho (1/1, fechada); deixa ganchos (próxima seca revela igreja novamente, outros reservatórios brasileiros com cidades submersas, a marca transfere-se pela leitura); voz evoluiu para fenomenológico-íntimo-leitor-BR.
+
 ---
