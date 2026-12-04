@@ -2602,6 +2602,26 @@
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
+   "figurinhas-de-acambaro": {
+     "serie": "figurinhas-de-acambaro",
+     "categoria": "Arte Antiga Anomala",
+     "capitulos_planejados": 3,
+     "capitulos_publicados": 0,
+     "capitulos_em_escrita": 0,
+     "ultimo_capitulo": null,
+     "proximo_capitulo": 1,
+     "status": "ativa",
+     "data_inicio": "2026-12-03",
+     "ultima_atualizacao": "2026-12-03",
+     "fontes_principais": [
+       "Penn Museum - Mystery at Acámbaro (investigação de campo de Di Peso, 1952)",
+       "Wikipedia ES - Figuras de Acámbaro (32.000+ peças, Di Peso 1953)",
+       "TalkOrigins CH710.2 - Di Peso (1953), American Antiquity 18(4):388-389",
+       "El País - Los (falsos) dinosaurios de Waldemar Julsrud (28/04/2021)",
+       "Top Mysteries & Legends - Acámbaro Figures (datação termoluminescência 1976-1978)"
+     ],
+     "observacao": "Serie nova em arte-antiga-anomala. Pauta entregue ao Escritor em 2026-12-03 (20261203_2300_pesquisador_escritor_figurinhas-de-acambaro.md, thread_id pesquisa-figurinhas-de-acambaro-20261203). Relatorio bruto em SUGESTÕES DE TEMA / ARTE-ANTIGA-ANOMALA / 20261203_2300_pesquisa_figurinhas-de-acambaro.md. Figurinhas de cerâmica com humanos e dinossauros juntos, encontradas a partir de 1944 por Waldemar Julsrud; Di Peso declarou fraude em 1953, mas datações por termoluminescência (1976-1978) são inconclusivas e a coleção permanece em exibição sem resolução oficial. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Artefato Anomala, Eco Temporal (conexao com OOPArts e Disco de Festo). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+   },
   "ultima_atualizacao": "2026-12-03T11:02:47-02:00",
   "versao": 1,
   "operacao-paperclip": {

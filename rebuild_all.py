@@ -338,6 +338,15 @@ SERIES_CONFIG = {
             1: "O Zumbido que Nunca Para"
         },
     },
+    "ilha-queimada-grande": {
+        "title": "Ilha Queimada Grande",
+        "category": "Fenômenos Inexplicáveis",
+        "chapters": 1,
+        "folder": "ilha-queimada-grande",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "ilha-queimada-grande",
+    }
 }
 
 # Map filename slug to series key and validator_slug
@@ -382,6 +391,7 @@ ALL_SERIES_HANDLERS = [
     ("caso-vilas-boas-1957", "capitulos-caso-vilas-boas-1957", "caso-vilas-boas-1957"),
     ("bruno-borges-quarto-cifrado", "capitulos-bruno-borges-quarto-cifrado", "bruno-borges-quarto-cifrado"),
     ("uvb-76-o-zumbido", "capitulos-uvb-76-o-zumbido", "uvb-76-o-zumbido"),
+    ("ilha-queimada-grande", "capitulos-ilha-queimada-grande", "ilha-queimada-grande"),
 ]
 
 def make_handler(validator_slug, list_id):
@@ -518,6 +528,7 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
             ("Luzes de Hessdalen", "luzes-de-hessdalen"),
             ("Bruno Borges — Quarto Cifrado", "bruno-borges-quarto-cifrado"),
             ("UVB-76 — O Zumbido", "uvb-76-o-zumbido"),
+            ("Ilha Queimada Grande", "ilha-queimada-grande"),
         ]),
         ("Ufologia Internacional", "ufologia-internacional", [
             ("Projeto Blue Book EUA", "projeto-blue-book-eua"),
