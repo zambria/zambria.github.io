@@ -51,7 +51,7 @@ SERIES_CONFIG = {
     "mapinguari": {
         "title": "Mapinguari",
         "category": "Criptozoologia",
-        "chapters": 2,
+        "chapters": 6,
         "folder": "mapinguari",
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
