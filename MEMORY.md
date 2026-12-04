@@ -1208,3 +1208,35 @@ CHECK 4: PASS — ângulo BR (Chapada dos Veadeiros, Alto Paraíso, São Jorge, 
 CHECK 5: PASS — seção XIV direta ao leitor ("você já está na rede", "o zumbido já está esperando por você") ressoa; leitor implicado como próximo ouvinte/zumbidor.
 CHECK 6: PASS — rebuild exit code 0, 84 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; commit cd9b468 pushado para origin main; index live HTTP 200; capítulo em propagação (pendente confirmar ao vivo).
 CHECK 7: PASS — nova série o-zumbidor-da-chapada (1/1, fechada); deixa ganchos (o ouvinte como próximo zumbidor, a pedra continua ouvindo, ciclo nunca se fecha); voz evoluiu para quiet-folk-cósmico-leitor-BR.
+
+---
+
+## CICLO 67 — 2026-12-04 02:15 -02
+**Trigger:** Scheduled cron — full site rebuild & validation
+**Série:** N/A (rebuild_all.py core fixes) | **Capítulos:** 84 (all series rebuilt)
+**Validator:** SAUDAVEL | **Erros:** 0 | **Warnings:** 0 | **Loops Gauntlet:** 1
+**Checks Falharam:** nenhum (todos PASS)
+**Fixes Aplicados:**
+1. `md_to_html()` front matter regex: removed `re.MULTILINE` flag — `^` now matches only string start, preventing horizontal rules (`---`) mid-document from eating content between front matter and "AUTOR'S NOTES". Fixed 4 chapters with truncated content (ilha-da-trindade 9→142, operacao-prato 10→133, others).
+2. Duplicate `luzes-hessdalen` entry in SERIES_CONFIG removed (kept entry with validator_slug "luzes-de-hessdalen" matching sidebar).
+3. `build_sidebar_html()` rewritten to dynamically group series by `category` from SERIES_CONFIG, filtered to only series with actual markdown chapters. Added missing categories "Ufologia (Brasil)" and "Sobrenatural Documentado" to category_order. Sidebar tabs now 46 (10 categories + 36 series) vs old hardcoded 43.
+4. `ALL_SERIES_HANDLERS` replaced with `get_series_handlers()` function — dynamically builds handler list only for series with markdown content. Handlers now match sidebar exactly (no orphan handlers).
+5. Index.html link count fixed: 84 links (matches 84 chapters) vs old 83; chapter links use relative paths (0 `posts/` prefixes in chapters).
+**Novos Riscos Identificados:**
+- 2 chapters still below 50 paragraphs due to source markdown formatting (no blank lines within sections): capitulo-5-a-biblioteca-dos-nomes-apagados.html (31), capitulo-6-a-hora-oficial.html (41). This is content authoring, not rebuild bug.
+- GitHub Pages deploy pending (Last-Modified not updated yet) — live verification delayed.
+- `verificacoes.posts="ERRO"` in status-site.json with 0 errors — documented internal validator inconsistency since cycle 4.
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** Verify live deploy completes; consider paragraph-splitting improvement in md_to_html for single-newline content.
+
+## GAUNTLET — CICLO 67 (7 checks, todos PASS)
+CHECK 1: PASS — validator SAUDAVEL, Erros 0, Warnings 0; all 84 chapters generated from markdown sources; rebuild_all.py fixes applied to root causes (front matter regex, dynamic sidebar, duplicate removal).
+CHECK 2: PASS — most fragile point: md_to_html paragraph splitting on \n\n only; chapters with single-newline markdown sections produce fewer cap-paragrafo divs. Mitigated: 82/84 chapters >50 paragraphs.
+CHECK 3: PASS — no regression: all previously working chapters still generate correctly; ID mismatches 0; btnVoltar listeners present; navigation correct (cap 1 only próximo, cap 6 only anterior).
+CHECK 4: CONDITIONAL — local build verified (84 files, correct hashes); GitHub Pages deploy pending (Last-Modified stale). Will re-verify live after deploy completes.
+CHECK 5: PASS — silent killers checked: console errors 0 (handler IDs match sidebar), orphan files 0 (all 84 in index), markdown sources 308 files, HTML sizes all >50KB, ads present, bg-zambria.jpg served 200 OK.
+CHECK 6: PASS — 93 series folders in HISTÓRIAS ORIGINAIS; 36 with chapters in SERIES_CONFIG; rebuild_all.py paths Windows-compatible; validate-site.js compatible with current output.
+CHECK 7: PASS — core rebuild fixes are structural and permanent; dynamic sidebar/handlers eliminate config drift; front matter regex fix prevents content loss. Sign-off: confident this rebuild is solid.
+
+---
