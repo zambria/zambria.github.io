@@ -21,6 +21,26 @@
       "observacao": "Série NOVA — Ciclo 2026-12-04. Incidente outubro 2023: 6 agentes federais observam orbe-mãe alaranjada ejetando orbes vermelhas próximo a sítio sensível no oeste dos EUA. AARO: 40% sem explicação, hipótese 'tecnologia não reconhecida'. Orbe vermelha estacionária por horas — fisicamente incompatível com flares. Validator slug: orbs-launching-orbs. Conexão Eco Temporal com Operação Prato. Risco ALTO."
     },
     {
+      "slug": "microorganismo-desconhecido-namibia",
+      "titulo": "Microorganismo Desconhecido da Namíbia",
+      "categoria": "Arqueologia Proibida / Fenômenos Inexplicáveis / Criptozoologia",
+      "capitulos_planejados": 5,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "em_execucao",
+      "iniciado_em": "2026-12-04",
+      "ultima_atualizacao": "2026-12-04",
+      "fontes_principais": [
+        "Geomicrobiology Journal Vol.42 Issue 5 (2025) — DOI: 10.1080/01490451.2025.2467417",
+        "Comunicado Johannes Gutenberg Univ. Mainz (19/03/2025)",
+        "ScienceAlert — Carly Cassella (01/04/2025)",
+        "IFLScience — Tom Hale (20/03/2025)",
+        "Popular Mechanics (março 2025)",
+        "Wikipedia — verbete Endolith (refs 34-35, 2025)"
+      ],
+      "observacao": "Série NOVA — Ciclo 2026-12-04. Descoberta peer-reviewed de micro-burrows em mármore/calcário (Namíbia, Omã, Arábia Saudita) por organismo endolítico desconhecido — sem classificação taxonômica, sem DNA, idade 1-3 Ma, desconhecido se vivo ou extinto. Implicações: ciclo global do carbono, astrobiologia (Marte/Europa/Encélado). Validator slug: microorganismo-desconhecido-namibia. Padrões: Silêncio Oficial, Artefato Anômalo, Eco Temporal, Local Proibido. Conexões: Operação Prato (silêncio/arquivo sem conclusão), Grutas Longyou, Esferas Diquis, Manuscrito Voynich. Risco ALTO — zero cobertura mídia brasileira."
+    },
+    {
       "slug": "operacao-prato",
       "titulo": "Operacao Prato",
       "categoria": "Ufologia Militar Brasileira",
