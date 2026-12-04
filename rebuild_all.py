@@ -406,29 +406,28 @@ def slugify(text):
     text = text.strip('-')
     return text
 
+import markdown
+
 def md_to_html(md_text):
-    html = md_text
-    # Remove front matter YAML (delimiters --- no topo) para não vazar ao corpo HTML
-    # Use ^ only at string start (no MULTILINE) to avoid matching horizontal rules mid-document
-    html = re.sub(r'^\s*---\s*\n.*?\n---\s*\n', '', html, flags=re.DOTALL)
-    html = re.sub(r'^### (.*?)$', r'<h3>\1</h3>', html, flags=re.MULTILINE)
-    html = re.sub(r'^## (.*?)$', r'<h2>\1</h2>', html, flags=re.MULTILINE)
-    html = re.sub(r'^# (.*?)$', r'<h1>\1</h1>', html, flags=re.MULTILINE)
-    html = re.sub(r'\*\*(.*?)\*\*', r'<strong>\1</strong>', html)
-    html = re.sub(r'\*(.*?)\*', r'<em>\1</em>', html)
-    html = re.sub(r'__(.*?)__', r'<strong>\1</strong>', html)
-    html = re.sub(r'_(.*?)_', r'<em>\1</em>', html)
-    paragraphs = html.split('\n\n')
-    result = []
-    for p in paragraphs:
-        p = p.strip()
-        if not p:
-            continue
-        if p.startswith('<h') or p.startswith('<ul') or p.startswith('<ol') or p.startswith('<blockquote'):
-            result.append(p)
-        else:
-            result.append(f'<div class="cap-paragrafo">{p}</div>')
-    return '\n'.join(result)
+    """Convert markdown to HTML with cap-paragrafo divs for paragraphs."""
+    # Remove front matter YAML at the start (delimiters --- at top)
+    html = re.sub(r'^\s*---\s*\n.*?\n---\s*\n', '', md_text, flags=re.DOTALL)
+    # Remove trailing author notes section starting with --- followed by ## NOTA DO AUTOR
+    html = re.sub(r'\n---\s*\n## NOTA DO AUTOR.*$', '', html, flags=re.DOTALL)
+    
+    # Configure markdown with extensions
+    md = markdown.Markdown(extensions=['extra', 'codehilite', 'toc'])
+    html = md.convert(html)
+    
+    # Wrap paragraphs in cap-paragrafo divs
+    # The markdown library produces <p>...</p> for paragraphs
+    # We need to replace <p> with <div class="cap-paragrafo"> and </p> with </div>
+    html = re.sub(r'<p>(.*?)</p>', r'<div class="cap-paragrafo">\1</div>', html, flags=re.DOTALL)
+    
+    # Also handle headers - they should remain as-is (h1, h2, h3)
+    # The markdown library already produces proper header tags
+    
+    return html
 
 def find_markdown_chapter(series_folder, chapter_num, chapter_prefix="capitulo-", series_title=""):
     search_terms = [
