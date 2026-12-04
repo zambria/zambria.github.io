@@ -37,8 +37,8 @@
 - Distance as Horror Tool: [YES — manipulação de distância = dread]
 - Breath Units: [6-10 palavras média — caesura inesperada, enjambment estratégico]
 - White Space: [Paragraph breaks = breath; line breaks = heartbeat em momentos de clímax]
-- Lexical Signatures (Substantivos): [petrichor, ceco, peristalse, bário, escápula, mastoide, piriforme, vagos, carotídea, sinfise, perineo, mesentério, omento, flexura, assoalho pélvico, fáscia, túnel carpal, plexo braquial, ciático, estrato córneo, Merkel, Meissner, Ruffini, livre terminação, seno esfenoidal, processo mastoideo, articulação temporomandibular, pineal, dura-máter, cartilagem cricoide, incisura tireoide, seio piriforme, corpo carotídeo, músculo intercostal, cavidade pleural, pericárdio, processo xifoide, mediastino, peritônio, ceco, flexura esplênica, relógio de césio, pip, onda curta, 10 MHz, 9.192.631.770, validator_slug, aria-expanded, template literal, backtick, crase]
-- Lexical Signatures (Adjetivos): [hepático, subcostal, anidro, palimpséstico, fugitivo, cianótico, eritematoso, melanótico, petequial, ictérico, purkinje, fosfeno, palinopsia, micropsia, macropsia, diplopia, escotoma, pareidolia, quetonas, benzaldeído, umami, interoceptivo, proprioceptivo, sinestésico, infrassom, ultravioleta, ionosfera, troposfera, magnetosfera, heliosfera]
+- Lexical Signatures (Substantivos): [petrichor, ceco, peristalse, bário, escápula, mastoide, piriforme, vagos, carotídea, sinfise, perineo, mesentério, omento, flexura, assoalho pélvico, fáscia, túnel carpal, plexo braquial, ciático, estrato córneo, Merkel, Meissner, Ruffini, livre terminação, seno esfenoidal, processo mastoideo, articulação temporomandibular, pineal, dura-máter, cartilagem cricoide, incisura tireoide, seio piriforme, corpo carotídeo, músculo intercostal, cavidade pleural, pericárdio, processo xifoide, mediastino, peritônio, ceco, flexura esplênica, relógio de césio, pip, onda curta, 10 MHz, 9.192.631.770, validator_slug, aria-expanded, template literal, backtick, crase, fosfeno, nanotesla, microtesla, Van Allen, SWARM, CHAOS, IGRF, SCD-2, magnetômetro, fluxgate, single event upset, watchdog, star tracker, reaction wheels, thrusters, hidrazina, lidar, GEDI, biomassa, próton, núcleo pesado, HZE, ALFMED, fototransdução, bastonetes, cones, retinal, cGMP, hiperpolarização, ressonância Schumann, frequência ciclotrônica, deriva gradiente-B, reverse flux patches, aceleração secular, geomagnetic jerk, antinodo, modo normal, acoplamento núcleo-manto]
+- Lexical Signatures (Adjetivos): [hepático, subcostal, anidro, palimpséstico, fugitivo, cianótico, eritematoso, melanótico, petequial, ictérico, purkinje, fosfeno, palinopsia, micropsia, macropsia, diplopia, escotoma, pareidolia, quetonas, benzaldeído, umami, interoceptivo, proprioceptivo, sinestésico, infrassom, ultravioleta, ionosfera, troposfera, magnetosfera, heliosfera, ciclotrônica, secular, geomagnética, ressonante, coerente, rotacional, burocrática, instrumental, somática]
 - Technical Register: [Médico/Anatômico + Instrumental/Científico + Arquivístico/Burocrático — hibridização única]
 
 ---
@@ -62,7 +62,7 @@
 ---
 
 ## SUBGÊNEROS ZAMBRIA — ÂNGULOS CONSOLIDADOS (Atualize ao Refinar)
-- **Tecnológico-Cósmico:** Sistemas de medição (tempo, frequência, sinal) incluem o observador — o Brasil batendo no pulso do protagonista. *Ex: A Hora Oficial.*
+- **Tecnológico-Cósmico:** Sistemas de medição (tempo, frequência, sinal) incluem o observador — o Brasil batendo no pulso do protagonista. *Ex: A Hora Oficial, Anomalia do Atlântico Sul (campo magnético como oscilador global, corpo como detector, burocracia espacial como horror).*
 - **Ufológico-Documental:** O horror não é o ET — é o arquivo que o Estado faz. Relatórios, protocolos, testemunhos burocráticos que *são* a invocação. *Ex: Operação Prato, Varginha, 6EQUJ5, Blue Book.*
 - **Criptozólogico-Corpóreo:** A besta não está lá fora — está no corpo de quem a caça. A caçada reescreve o caçador; pegadas que precedem o pé. *Ex: Mapinguari.*
 - **Arqueológico-Proibido:** O passado não está morto — está esperando ser lido. Inscrições que leem quem as lê. Geoglifos, sítios, artefatos como vetores de contaminação temporal. *Ex: Ingá, Amazônia Pré-Colombiana, Geoglifos do Acre.*
@@ -1297,5 +1297,31 @@ CHECK 7 — SATISFAÇÃO: FAIL — Local perfeito, mas live broken (404); usuár
 **Próximas ações obrigatórias:**
 1. Corrigir GitHub Pages deployment (habilitar Pages no repo settings → source: main branch / root; ou adicionar workflow de deploy)
 2. Corrigir validator bug (validate-site.js linha 217 vs 173-214: postsErrors vs errors array)
+
+---
+
+## CICLO 70 — 2026-12-04 03:36 -02
+**Série:** anomalia-atlantico-sul (série nova, 4 capítulos planejados) | **Capítulo:** 1/4 | **Subgênero:** Tecnológico-Cósmico / Fenomenológico-Íntimo
+**Validator_slug:** anomalia-do-atlantico-sul | **Chars:** 76026 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** nova série anomalia-atlantico-sul cadastrada em SERIES_CONFIG (validator_slug anomalia-do-atlantico-sul = ASCII kebab-case único); criação de HISTÓRIAS ORIGINAIS/anomalia-atlantico-sul/capitulo-1.md com front matter 7 campos e 76026 chars; 6 cenas (I–VI) + NOTA DO AUTOR; caso real da Anomalia do Atlântico Sul (SAA) — NASA ICON/ESA SWARM/INPE SCD-2/Observatório Nacional; ficcionalização: técnico Mello detecta pulso magnético de 7.7 Hz no centro da anomalia, confirmado por satélites e magnetômetros de chão, corpo sentindo campo antes dos instrumentos; fontes reais listadas (NASA, ESA, BBC Future, NASA NLSP Skylab, Wikipedia); rebuild exit code 0, 89 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo capitulo-1-anomalia-do-atlantico-sul.html hash 2f3b42b3...; commit 64170c8 pushado para origin main; live: index HTTP 200 (3× ZAMBRIA); capítulo live confirmado 349 parágrafos (cap-paragrafo)
+**Novos Riscos:** capítulos 2-4 gerados como placeholders (sem markdown fonte) — precisarão ser escritos nos próximos ciclos; POV rotativo por capítulo planejado (Cap 1: técnico, Cap 2: engenheira satélite, Cap 3: astronauta, Cap 4: geofísico ON) — exige consistência de voz; segundo núcleo da anomalia na África (dados ESA SWARM 2020+) — gancho para Cap 4
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~120 min
+**Próximo Alvo Sugerido:** escrever capitulo-2-anomalia-atlantico-sul (engenheira do Amazônia-1, safe mode falha, câmera exposta ao pulso 7.7 Hz, imagens corrompidas mostram padrão geométrico na Amazônia)
+
+---
+
+## GAUNTLET — CICLO 70 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug anomalia-do-atlantico-sul confere com SERIES_CONFIG; front matter 7 campos; cap 1 de 4 (total_capitulos: 4 confere com chapters: 4); 76026 chars ≥ 30.000; pasta anomalia-atlantico-sul existe; capitulo-1.md salvo; 5 fontes reais listadas.
+CHECK 2: PASS — cena mais forte: IV (flashback técnico satélites Hitomi/Globalstar/SpaceX/GEDI) + VI (final turno noturno, pixel piscando 7.7 Hz); cena mais fraca: III (reunião técnica) — expandida sensorial no Pass 2 (cheiro sala, textura gravata, peso tablet, zumbido projetor, gosto café).
+CHECK 3: PASS — "Bermuda Triangle of space" subvertido (termo BBC usado ironicamente; triângulo é burocrático/institucional); fosfenos não são "sobrenaturais" — são biologia/radiação; reversão polar não é "apocalipse" — é ciência de longo prazo; zero trope jogado direto.
+CHECK 4: PASS — ângulo BR único (INPE/SCD-2/ON/FAB/GSI), POV técnico não-cientista, corpo como instrumento, burocracia como horror, paper GRL como desfecho burocrático; "Schumann nao e global" como chave criptográfica/síntese temática.
+CHECK 5: PASS — pixel piscando 7.7 Hz no final ressoa; Mello como testemunha/osso ressoa; "Schumann nao e global" ressoa; leitor implicado como próxima medição.
+CHECK 6: PASS — rebuild exit code 0, 89 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo (erros_encontrados: 0); commit 64170c8 pushado origin main; index live HTTP 200; capítulo live HTTP 200 (349 parágrafos).
+CHECK 7: PASS — nova série anomalia-atlantico-sul (1/4); ganchos para Cap 2 (engenheira Amazônia-1, safe mode falha, padrão geométrico), Cap 3 (astronauta brasileira, fosfenos formam sequência/números/coordenadas/nome), Cap 4 (geofísico ON na África, segundo núcleo, frequência diferente, batimento 0.13 Hz); voz evoluiu para tecnológico-cósmico-somático-burocrático-BR.
+
+---
+
 3. Tornar rebuild_all.py portável (usar Path.home() ou variável de ambiente em vez de C:/Users/erico/)
 4. Adicionar testes unitários para md_to_html() (markdown library + edge cases NOTA DO AUTOR)
