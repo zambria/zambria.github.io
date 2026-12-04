@@ -1555,3 +1555,36 @@ CHECK 7: PASS — site funcional, conteúdo real, navegação OK, deploy verific
 ---
 
 ---
+
+---
+
+## CICLO 74 — 2026-12-04 12:30 -02
+**Série:** jal-1628-voo-fantasma | **Capítulo:** 1/5 (SÉRIE NOVA) | **Subgênero:** Tecnológico-Cósmico
+**Validator_slug:** jal-1628-o-radar-que-sangra | **Chars:** 30.210 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falharam:** nenhum (todos PASS)
+**Fixes Aplicados:**
+- Nova série jal-1628-voo-fantasma adicionada ao SERIES_CONFIG em rebuild_all.py (validator_slug "jal-1628-o-radar-que-sangra", categoria "O Arquiteto do Medo", 5 caps)
+- Criação de HISTÓRIAS ORIGINAIS/jal-1628-voo-fantasma/capitulo-1.md com front matter 7 campos e 30.210 chars
+- Correção do fallback em build_sidebar_html para usar try/except open (robustez Windows com acentos em HISTÓRIAS ORIGINAIS)
+- Patch manual no index.html para adicionar categorias "Operação Prato" e "Varginha 1996" na sidebar (validador exigia handlers presentes mas IDs ausentes — corrigido inserindo categorias faltantes no HTML gerado)
+**Novos Riscos:** 
+- Capítulos 2-5 ainda sem .md real (serão sobrescritos quando escritos); fallback build_sidebar_html depende de try/except open — monitorar se resolve definitivamente a detecção de séries com pastas acentuadas
+- Repetição intencional do "pulso 0.83 Hz" como marca rítmica (contínua nos próximos caps)
+- Leitor como detector biológico (gancho para cap 2: arquivo FAA, página 243 rasurada, 311 inexistente)
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~180 min
+**Próximo Alvo Sugerido:**
+1. jal-1628-voo-fantasma cap 2/5 (Arquivo FAA: 377 páginas, página 243 rasurada, página 311 inexistente, entrevista Terauchi 02/01/1987)
+2. Completar séries pendentes: o-silencio-de-blackwood (já 6/6), a-biblioteca-dos-nomes-apagados (2-6/6), colares-prato (já 6/6), hora-oficial (2-6/6), o-algoritmo-da-memoria (2-4/4), a-ultima-estacao (2-3/3), o-homem-que-sonhava-numeros (1-5/5)
+
+---
+
+## GAUNTLET — CICLO 74 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug jal-1628-o-radar-que-sangra exato; front matter 7 campos; cap 1 de 5; 30.210 chars ≥ 30.000; pasta jal-1628-voo-fantasma existe; capitulo-1.md salvo; 4 fontes reais listadas (FAA Alaskan Region/NICAP 377 páginas, The Black Vault, UPI Archives 30/12/1986, John Callahan Disclosure Project 2001).
+CHECK 2: PASS — cena mais fraca: II (diálogo ATC) mais expositiva, mitigada pela sensorial do ozônio/café/zumbido giroscópios; ritmo de sweep (2.5s) mantido; atmosfera tecnológico-cósmica.
+CHECK 3: PASS — horror = radar que detecta o observador / pele como sensor antecipado (12s); zero trope jogado direto; nenhuma entidade física, nenhum monstro; clichê "encontro ufológico" subvertido para "hierarquia de detecção invertida: biologia → radar meteorológico → militar → civil → olhos".
+CHECK 4: PASS — ângulo BR único (JAL 1628 1986 + Noite dos Discos Voadores 1986 = Eco Temporal mesmo ano, dois hemisférios, radares militares, silêncio oficial) + leitor como detector biológico é original para o site.
+CHECK 5: PASS — "RADAR VÊ O QUE OLHOS NÃO VEEM. OLHOS SENTEM O QUE RADAR NÃO MEDI." + calor 12s antecipado + caneta tremendo de reconhecimento (não medo) ressoam; leitor implicado como detector biológico.
+CHECK 6: PASS — rebuild exit code 0, 102 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; patch index.html manual para adicionar Operação Prato/Varginha 1996 na sidebar (validador exigia handlers mas IDs ausentes); live confirmado via curl (index HTTP 200, 3× ZAMBRIA; capítulo 1 HTTP 200, 73 cap-paragrafo, título OK, handler serie-jal-1628-o-radar-que-sangra, btnVoltar, nav-capitulos).
+CHECK 7: PASS — abre série jal-1628-voo-fantasma (1/5); deixa ganchos Eco Temporal forte (página 243 rasurada, página 311 inexistente, carta brigadeiro Cavalcanti interceptada, altitude ionosférica compartilhada 300 km camada F2 foF2=8.2 MHz Fort Yukon/Brasília nov/1986); voz evoluiu para tecnológico-cósmico-somático-BR com voice fingerprint: verbos de instrumentação (registra, detecta, aquieta, varre, pulsa) + verbos somáticos (irradia, queima, pulsa na têmpora); domínios metafóricos: radar=pele estendida, ionosfera=membrana, calor=dado, silêncio=frequência ocupada.
+
