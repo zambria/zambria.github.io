@@ -93,6 +93,15 @@ SERIES_CONFIG = {
         "other_series": "operacao-prato",
         "validator_slug": "luzes-de-hessdalen",
     },
+    "anomalia-atlantico-sul": {
+        "title": "Anomalia do Atlântico Sul",
+        "category": "Fenômenos Inexplicáveis",
+        "chapters": 6,
+        "folder": "anomalia-atlantico-sul",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "anomalia-do-atlantico-sul",
+    },
     "projeto-blue-book-eua": {
         "title": "Projeto Blue Book EUA",
         "category": "Ufologia Internacional",
@@ -356,15 +365,6 @@ SERIES_CONFIG = {
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
         "validator_slug": "barragem-de-sobradinho"
-    },
-    "anomalia-atlantico-sul": {
-        "title": "Anomalia do Atlântico Sul",
-        "category": "Fenômenos Inexplicáveis",
-        "chapters": 4,
-        "folder": "anomalia-atlantico-sul",
-        "chapter_prefix": "capitulo-",
-        "other_series": "operacao-prato",
-        "validator_slug": "anomalia-do-atlantico-sul"
     },
     "a-fenda-no-espelho-do-ceu": {
         "title": "A Fenda no Espelho do Céu",

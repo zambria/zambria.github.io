@@ -2,7 +2,7 @@
 titulo: "O Corpo que Conta Pulsos"
 serie: "anomalia-atlantico-sul"
 capitulo: 3
-total_capitulos: 4
+total_capitulos: 6
 data: 2025-12-06
 local: "Órbita Terrestre Baixa — Estação Espacial Internacional (ISS), Módulo Destiny, Passagem SAA 2025-11-05 14h23 UTC / Solo: Centro de Controle de Missão INPE, São José dos Campos, SP, Brasil"
 fontes:

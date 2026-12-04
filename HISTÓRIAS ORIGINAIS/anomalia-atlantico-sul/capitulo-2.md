@@ -2,7 +2,7 @@
 titulo: "O Olho que Não Piscou"
 serie: "anomalia-atlantico-sul"
 capitulo: 2
-total_capitulos: 4
+total_capitulos: 6
 data: 2025-12-05
 local: "São José dos Campos, São Paulo, Brasil — INPE (Instituto Nacional de Pesquisas Espaciais), Laboratório de Integração e Testes / Centro de Controle de Missão Amazônia-1"
 fontes:

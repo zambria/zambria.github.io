@@ -2,7 +2,7 @@
 titulo: "O Segundo Olho que Pulsa"
 serie: "anomalia-atlantico-sul"
 capitulo: 4
-total_capitulos: 4
+total_capitulos: 6
 data: 2025-12-07
 local: "Observatório Magnético de Hermanus, Cidade do Cabo, África do Sul (34.42°S, 19.23°E) / Centro de Geofísica do Observatório Nacional, Rio de Janeiro, RJ, Brasil (22.90°S, 43.20°W) / Órbita Terrestre Baixa — ISS, Passagem SAA 2025-11-05 16h03 UTC"
 fontes:

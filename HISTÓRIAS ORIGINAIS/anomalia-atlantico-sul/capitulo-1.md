@@ -2,7 +2,7 @@
 titulo: "O Dente no Campo Magnético"
 serie: "anomalia-atlantico-sul"
 capitulo: 1
-total_capitulos: 4
+total_capitulos: 6
 data: 2025-12-04
 local: "Cachoeira Paulista, São Paulo, Brasil — INPE (Instituto Nacional de Pesquisas Espaciais)"
 fontes:
