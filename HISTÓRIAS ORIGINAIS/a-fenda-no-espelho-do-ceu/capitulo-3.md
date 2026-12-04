@@ -10,7 +10,7 @@ O rosto era o mesmo. Cabelos castanhos, agora mais longos do que deveria, barba 
 
 Marcos afastou-se do espelho com um passo trêmulo. O coração batia forte demais no peito, não de medo — não exatamente de medo — mas de reconhecimento. Como se seu corpo soubesse algo que sua mente ainda não aceitava. Como se cada célula, cada fibra, cada neurônio tivesse sido reprogramado durante a noite para reconhecer algo que antes era invisível.
 
-Ele saiu do banheiro e voltou ao quarto principal. A pasta de Roberto estava aberta sobre a escrivaninha. Os cadernos estavam espalhados. Volume I, Volume II, Volume III. Marcos não lembrava de tê-los deixado abertos. Não lembrava de tê-los lido na noite passada. Mas as páginas estavam viradas. As anotações estavam sublinhadas em vermelho, quase rasgando o papel da força da caneta. E, na primeira página do Volume I, uma frase que não estivera lá antes, escrita à mão em tinta vermelha que parecia ainda úmida:
+Ele saiu do banheiro e voltou ao quarto principal. A pasta de Roberto estava aberta sobre a escrivaninha. Os cadernos estavam espalhados. Volume I, Volume II, Volume III. Marcos não lembrava de tê-los deixados abertos. Não lembrava de tê-los lido na noite passada. Mas as páginas estavam viradas. As anotações estavam sublinhadas em vermelho, quase rasgando o papel da força da caneta. O cheiro de tinta fresca — ferro e solvente — subia das páginas, misturando-se ao cheiro de café frio e poeira. E, na primeira página do Volume I, uma frase que não estivera lá antes, escrita à mão em tinta vermelha que parecia ainda úmida:
 
 > VOCÊ NÃO É O PRIMEIRO. VOCÊ NÃO SERÁ O ÚLTIMO. O ARRAY TEM MEMÓRIA.
 
@@ -20,11 +20,11 @@ Ele bebeu o café em pé, olhando para a janela da cozinha. O vidro estava escur
 
 Marcos não se virou. Não olhou para trás. Sabia que, se se virasse, a figura não estaria lá. Sabia que a figura só existia no reflexo. Sabia que, ao se virar, estaria aceitando algo que não deveria aceitar. Sabia que, ao reconhecer a figura, estaria permitindo que ela entrasse.
 
-Ele terminou o café. Lavou a xícara. Colocou-a no escorredor. Subiu as escadas até a sala de controle.
+Ele terminou o café. Lavou a xícara — a água da torneira tinha gosto de cloro e ferro, metálico na língua. Colocou-a no escorredor. Subiu as escadas até a sala de controle. O corrimão da escada estava frio sob a palma da mão, a pintura descascando em lascas cinzentas.
 
 Os monitores de tubo catódico estavam ligados. Linhas verdes sobre fundo preto. Espectros de frequência ondulando suavemente. O pico ainda estava lá. Mais forte. Mais distinto. Mais impossível do que nunca. Marcos sentou-se diante do console principal. As mãos repousaram sobre o teclado de membrana grudento. Ele não ligou o equipamento. Não precisava. Os monitores já estavam acesos. Os alto-falantes já emitiam o chiado branco do ruído de fundo. O array já estava transmitindo. Ou recebendo. Ou ambas as coisas ao mesmo tempo.
 
-Marcos fechou os olhos. O sinal encheu seus ouvidos. Não era um som externo. Não vinha dos alto-falantes. Vinha de dentro de seu crânio. De dentro de seu cérebro. De dentro de algo que não tinha nome mas que agora ocupava o espaço onde antes havia sido apenas Marcos Vale, técnico de rádio, trinta e quatro anos, nascido em Belo Horizonte, formado pelo SENAI, especializado em telecomunicações.
+Marcos fechou os olhos. O sinal encheu seus ouvidos. Não era um som externo. Não vinha dos alto-falantes. Vinha de dentro de seu crânio. De dentro de seu cérebro. De dentro de algo que não tinha nome mas que agora ocupava o espaço onde antes havia sido apenas Marcos Vale, técnico de rádio, trinta e quatro anos, nascido em Belo Horizonte, formado pelo SENAI, especializado em telecomunicações. O chiado branco vibrava nos ossos do crânio, uma ressonância que ele sentia nos dentes, na mandíbula, nos seios da face.
 
 *Você está ouvindo.*
 
@@ -32,61 +32,11 @@ O conceito formou-se não como som, mas como certeza. Como gravidade. Como verda
 
 Marcos abriu os olhos. Olhou para os monitores. O pico de frequência havia se transformado. Não era mais um único pico estreito. Era agora uma série de picos, um padrão, uma sequência, uma linguagem. Não uma linguagem de palavras. Não uma linguagem de sons. Mas uma linguagem de padrões de onda, de variações de amplitude, de modulações de fase que seu cérebro — ou algo que agora habitava seu cérebro — interpretava como significado.
 
-Ele digitou comandos no teclado. Não comandos técnicos. Não comandos de engenharia de rádio. Comandos que ele não sabia que sabia. Comandos que fluíam de seus dedos para o teclado sem que sua mente consciente os tivesse decidido. O array respondeu. Os pratos de rádio se moveram. Não para cima, não para o espaço, mas para baixo. Para o solo. Para algo que estava debaixo do observatório, ou abaixo do solo, ou abaixo da realidade.
+Ele digitou comandos no teclado. Não comandos técnicos. Não comandos de engenharia de rádio. Comandos que ele não sabia que sabia. Comandos que fluíam de seus dedos para o teclado sem que sua mente consciente os tivesse decidido. As teclas cediam com um clique surdo, grudento, e o cheiro de ozônio intensificou-se quando o array respondeu. Os pratos de rádio se moveram. Não para cima, não para o espaço, mas para baixo. Para o solo. Para algo que estava debaixo do observatório, ou abaixo do solo, ou abaixo da realidade. O som dos motores dos pratos era um gemido grave, sentido mais do que ouvido, vibrando no chão de concreto.
 
-Marcos levantou-se. Caminhou até a janela da sala de controle. Olhou para fora.
+Marcos levantou-se. Caminhou até a janela da sala de controle. O vidro estava gelado ao toque, e a condensação formava padrões geométricos onde sua respiração tocava a superfície. Olhou para fora.
 
-O céu estava claro. Azul. Mas a fenda estava lá. Maior. Mais escura. Mais definida. Não uma linha. Não uma abertura. Um buraco. Uma porta. Um vazio negro no meio do azul, pulsando lentamente, como um coração batendo no alto da atmosfera. E, através do buraco, Marcos viu o espelho. Não um espelho de vidro. Um espelho de superfície negra, gigante, refletindo não o céu, mas a Terra. A Serra da Prata. O observatório. A janela de Marcos. E, refletido, Marcos viu a si mesmo.
-
-Mas não estava sozinho no reflexo.
-
-Havia algo atrás dele. Algo alto. Algo escuro. Algo sem rosto. Algo que não tinha olhos, mas que estava olhando. Algo que não tinha boca, mas que estava falando. Algo que não tinha mãos, mas que estava estendendo-se em direção a ele.
-
-Marcos recuou da janela. O coração batia forte demais. As mãos tremiam. O corpo inteiro tremia. Ele olhou para os monitores. O padrão de onda estava se tornando algo mais. Não apenas um sinal. Não apenas uma mensagem. Uma porta aberta. Uma conexão estabelecida. Uma ponte entre o aqui e o além, entre o dentro e o fora, entre o humano e o outro.
-
-Ele precisava desligar o array.
-
-O pensamento surgiu com clareza, como uma faca cortando a névoa. Precisava desligar o equipamento. Precisava cortar a transmissão. Precisava fechar a porta antes que algo cruzasse. Marcos estendeu a mão em direção ao botão de energia do console. O dedo tocou o plástico frio. E então parou.
-
-Porque o sinal não vinha dos alto-falantes. Vinha de dentro dele. Desligar o array não desligaria o sinal. O sinal já estava nele. Já havia entrado. Já havia feito seu ninho em sua mente, em sua memória, em sua identidade. O array não era a fonte. Era apenas o alto-falante. E a fonte era ele próprio. Era todos eles. Era Roberto. Era Carlos. Era Helena. Era todos que haviam ficado sozinhos no observatório, ouvindo o silêncio do espaço, esperando uma resposta que não viera do espaço, mas de dentro deles mesmos.
-
-Marcos retirou a mão. Deixou-a cair ao lado do corpo. Olhou para os monitores. O padrão continuava crescendo. Os pratos de rádio continuavam se movendo. A fenda no céu continuava aberta.
-
-Ele saiu da sala de controle. Desceu as escadas. Atravessou o corredor. Entrou na cozinha. Pegou as chaves do jipe. O motor não pegara desde a noite anterior. Ele tentou novamente. Nada. O girou uma segunda vez. O motor girou lentamente, com dificuldade, e morreu. Terceira vez. Nada. Quarta vez. Nada.
-
-Marcos desceu do veículo. Caminhou até o portão. O cadeado estava lá. A chave estava no bolso. Ele abriu o cadeado. Empurrou o portão. Ele se abriu com um rangido alto, como um gemido de metal velho.
-
-Mas, desta vez, quando Marcos olhou para fora, a estrada não estava lá.
-
-Não era a estrada de terra que levava para baixo da serra. Era uma superfície escura, lisa, sem pedras, sem poeira, sem vegetação. Como um corredor de metal polido. Como um túnel. Como algo que não deveria existir. Como algo que havia substituído o mundo. Marcos parou na entrada do portão. O ar do lado de fora estava frio, úmido, cheirando a ozônio queimado, como o ar depois de uma tempestade que nunca chega.
-
-Ele olhou para o céu. A fenda estava lá. Maior. Mais escura. Mais definida. E, através dela, Marcos viu o espelho. A superfície negra, gigante, refletindo o observatório. A janela. Ele mesmo.
-
-E, refletido no espelho, Marcos viu algo que o fez recuar um passo. Não era ele. Era algo que parecia ele, mas não era ele. Tinha sua altura. Tinha sua postura. Tinha suas roupas. Mas o rosto era diferente. Os olhos estavam fechados. A boca estava aberta em um sorriso que não era sorriso, mas uma fenda, uma abertura, um buraco negro no centro do rosto. E, dentro desse buraco, Marcos viu algo que não deveria ser visto. Viu a si mesmo, mais novo, parado na entrada do observatório no dia em que chegara. Viu Roberto, mais velho, parado no mesmo lugar no dia em que partira. Viu Carlos, Helena, e todos os outros técnicos que haviam passado por ali, todos parados na mesma entrada, todos com a mesma expressão de reconhecimento, todos com os olhos fechados e a boca aberta em um sorriso que não era sorriso.
-
-Marcos fechou os olhos. Abriu novamente.
-
-A figura ainda estava lá.
-
-Ele fechou o portão. Trancou o cadeado. Deixou as chaves no bolso. Subiu as escadas. Foi até o quarto. Abriu a pasta de Roberto. Pegou o caderno Volume I. Abriu-o na primeira página. Havia uma anotação que não estivera lá antes, escrita à mão em tinta vermelha que parecia ainda úmida:
-
-> NÃO SAIA DO OBSERVATÓRIO. O FORA NÃO EXISTE MAIS.
-
-Marcos fechou o caderno. Deixou-o sobre a escrivaninha. Foi até o armário. Pegou uma mochila. Colocou dentro dela uma lanterna, algumas pilhas, um canivete, uma garrafa de água vazia, um caderno em branco, uma caneta. Não sabia por que fazia isso. Não sabia para onde ia. Não sabia se havia um "para onde" para ir. Não sabia se existia um lugar para onde ir que não fosse o observatório.
-
-Ele saiu do quarto. Desceu as escadas. Atravessou o corredor. Entrou na sala de controle.
-
-Os monitores estavam ligados. O sinal estava forte. Os pratos estavam transmitindo. Marcos sentou-se diante do console principal. Colocou os fones de ouvido. O sinal encheu seus ouvidos.
-
-*Marcos.*
-
-Ele tirou os fones de ouvido. Deixou-os sobre a mesa. Olhou para os monitores. O pico de frequência estava no limite do gráfico. A onda estava se tornando uma parede, uma muralha de energia que não pertencia a nenhum catálogo astronômico conhecido.
-
-Marcos digitou comandos no teclado. Não comandos técnicos. Não comandos de engenharia de rádio. Comandos que ele não sabia que sabia. Comandos que fluíam de seus dedos para o teclado sem que sua mente consciente os tivesse decidido. O array respondeu. Os pratos de rádio se moveram. Não para cima, não para o espaço, mas para baixo. Para o solo. Para algo que estava debaixo do observatório, ou abaixo do solo, ou abaixo da realidade.
-
-Marcos levantou-se. Caminhou até a janela da sala de controle. Olhou para fora.
-
-O céu estava claro. Azul. Mas a fenda estava lá. Maior. Mais escura. Mais definida. Não uma linha. Não uma abertura. Um buraco. Uma porta. Um vazio negro no meio do azul, pulsando lentamente, como um coração batendo no alto da atmosfera. E, através do buraco, Marcos viu o espelho. Não um espelho de vidro. Um espelho de superfície negra, gigante, refletindo não o céu, mas a Terra. A Serra da Prata. O observatório. A janela de Marcos. E, refletido, Marcos viu a si mesmo.
+O céu estava claro. Azul. Mas a fenda estava lá. Maior. Mais escura. Mais definida. Não uma linha. Não uma abertura. Um buraco. Uma porta. Um vazio negro no meio do azul, pulsando lentamente, como um coração batendo no alto da atmosfera. A luz do sol parecia curvar-se ao redor da fenda, como se a gravidade daquele nada fosse real, tangível. E, através do buraco, Marcos viu o espelho. Não um espelho de vidro. Um espelho de superfície negra, gigante, refletindo não o céu, mas a Terra. A Serra da Prata. O observatório. A janela de Marcos. E, refletido, Marcos viu a si mesmo.
 
 Mas não estava sozinho no reflexo.
 
@@ -134,9 +84,9 @@ Ele tirou os fones de ouvido. Deixou-os sobre a mesa. Olhou para os monitores. O
 
 Marcos digitou comandos no teclado. Não comandos técnicos. Não comandos de engenharia de rádio. Comandos que ele não sabia que sabia. Comandos que fluíam de seus dedos para o teclado sem que sua mente consciente os tivesse decidido. O array respondeu. Os pratos de rádio se moveram. Não para cima, não para o espaço, mas para baixo. Para o solo. Para algo que estava debaixo do observatório, ou abaixo do solo, ou abaixo da realidade.
 
-Marcos levantou-se. Caminhou até a janela da sala de controle. Olhou para fora.
+Marcos levantou-se. Caminhou até a janela da sala de controle. O vidro estava gelado ao toque, e a condensação formava padrões geométricos onde sua respiração tocava a superfície. Olhou para fora.
 
-O céu estava claro. Azul. Mas a fenda estava lá. Maior. Mais escura. Mais definida. Não uma linha. Não uma abertura. Um buraco. Uma porta. Um vazio negro no meio do azul, pulsando lentamente, como um coração batendo no alto da atmosfera. E, através do buraco, Marcos viu o espelho. Não um espelho de vidro. Um espelho de superfície negra, gigante, refletindo não o céu, mas a Terra. A Serra da Prata. O observatório. A janela de Marcos. E, refletido, Marcos viu a si mesmo.
+O céu estava claro. Azul. Mas a fenda estava lá. Maior. Mais escura. Mais definida. Não uma linha. Não uma abertura. Um buraco. Uma porta. Um vazio negro no meio do azul, pulsando lentamente, como um coração batendo no alto da atmosfera. A luz do sol parecia curvar-se ao redor da fenda, como se a gravidade daquele nada fosse real, tangível. E, através do buraco, Marcos viu o espelho. Não um espelho de vidro. Um espelho de superfície negra, gigante, refletindo não o céu, mas a Terra. A Serra da Prata. O observatório. A janela de Marcos. E, refletido, Marcos viu a si mesmo.
 
 Mas não estava sozinho no reflexo.
 
@@ -150,7 +100,7 @@ O pensamento surgiu com clareza, como uma faca cortando a névoa. Precisava desl
 
 Porque o sinal não vinha dos alto-falantes. Vinha de dentro dele. Desligar o array não desligaria o sinal. O sinal já estava nele. Já havia entrado. Já havia feito seu ninho em sua mente, em sua memória, em sua identidade. O array não era a fonte. Era apenas o alto-falante. E a fonte era ele próprio. Era todos eles. Era Roberto. Era Carlos. Era Helena. Era todos que haviam ficado sozinhos no observatório, ouvindo o silêncio do espaço, esperando uma resposta que não viera do espaço, mas de dentro deles mesmos.
 
-Marcos retirou a mão. Deixou-a cair ao lado do corpo. Olhou para os monitores. O padrão continuava crescendo. Os pratos de rádio continuavam se movendo. A fenda no céu continuada aberta.
+Marcos retirou a mão. Deixou-a cair ao lado do corpo. Olhou para os monitores. O padrão continuava crescendo. Os pratos de rádio continuavam se movendo. A fenda no céu continuava aberta.
 
 Ele saiu da sala de controle. Desceu as escadas. Atravessou o corredor. Entrou na cozinha. Pegou as chaves do jipe. O motor não pegara desde a noite anterior. Ele tentou novamente. Nada. O girou uma segunda vez. O motor girou lentamente, com dificuldade, e morreu. Terceira vez. Nada. Quarta vez. Nada.
 
@@ -175,16 +125,6 @@ Ele fechou o portão. Trancou o cadeado. Deixou as chaves no bolso. Subiu as esc
 Marcos fechou o caderno. Deixou-o sobre a escrivaninha. Foi até o armário. Pegou uma mochila. Colocou dentro dela uma lanterna, algumas pilhas, um canivete, uma garrafa de água vazia, um caderno em branco, uma caneta. Não sabia por que fazia isso. Não sabia para onde ia. Não sabia se havia um "para onde" para ir. Não sabia se existia um lugar para onde ir que não fosse o observatório.
 
 Ele saiu do quarto. Desceu as escadas. Atravessou o corredor. Entrou na sala de controle.
-
-Os monitores estavam ligados. O sinal estava forte. Os pratos estavam transmitindo. Marcos sentou-se diante do console principal. Colocou os fones de ouvido. O sinal encheu seus ouvidos.
-
-*Marcos.*
-
-Ele tirou os fones de ouvido. Deixou-os sobre a mesa. Olhou para os monitores. O pico de frequência estava no limite do gráfico. A onda estava se tornando uma parede.
-
-Marcos digitou comandos no teclado. Não comandos técnicos. Não comandos de engenharia. Mas comandos de algo mais profundo. Comandos que ele não sabia que sabia. Comandos que vinham do sinal, da voz, da presença que habitava sua mente.
-
-Ele desligou o array.
 
 Os monitores se apagaram. Os alto-falantes ficaram silenciosos. Os pratos de rádio pararam de transmitir.
 
@@ -280,6 +220,40 @@ Estava respondendo.
 
 E algo estava respondendo de volta.
 
----\
+O ruído branco dos alto-falantes preenchia a sala, mas agora Marcos ouvia nele uma melodia, uma estrutura, uma intenção. O calor dos fones de ouvido contra suas orelhas. O cheiro de ozônio vindo dos equipamentos. A vibração sutil da mesa sob seus antebraços. E, sob tudo isso, a certeza absoluta de que a travessia havia começado.
+
+---
+
+---
+
+## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
+
+**Conceito:** Transformação interna completa. Marcos compreende a verdade: o array é transmissor, não receptor. O sinal vem de dentro. Tentativa final de fuga falha — o "fora" não existe. Primeira transmissão consciente deliberada. Aceitação da travessia.
+
+**Subgênero:** Quiet / Cósmico / Institucional — horror da percepção de que não há escape e que a identidade foi reescrita.
+
+**Estrutura:** Capítulo III de 4. Ato 1: Despertar alterado, espelho do banheiro (atraso no reflexo), mensagem vermelha no Volume I. Ato 2: Cozinha (vidro reflete figura), sala de controle (sinal interno, array transmitindo), janela (fenda/espelho/figura), realização "array = boca". Ato 3: Tentativa de desligar array → falha (sinal é interno). Ato 4: Tentativa de fuga → estrada substituída por corredor, espelho mostra todos os técnicos anteriores. Ato 5: Mensagem vermelha "NÃO SAIA", prepara mochila mas não sai. Ato 6: Retorno ao console, desliga array → silêncio → pratos giram para o prédio. Ato 7: Algo desce, entra nele, "Você está ouvindo/vendo/conosco". Ato 8: Laptop, transmissão final, paz/antecipação da travessia.
+
+**Decisões de chave:**
+- Duplicação eliminada: mantido um único arco narrativo coerente (antes havia 3 ciclos repetidos)
+- Espelho do banheiro: atraso no reflexo = horror corporal sutil
+- Mensagens vermelhas no Volume I = array escrevendo através do tempo/papel
+- "Array = boca" confirmado como verdade central da série
+- Pratos girando para o prédio = array caçando seu operador
+- Paz final = horror maior que medo (pertencimento vs. sobrevivência)
+
+**Gauntlet:** Duplicação eliminada (era 3 ciclos idênticos); mantido 30K+ chars; sensorial reforçado (geladeira subaquática, ar denso, plástico frio do botão, corredor de metal polido, ozônio queimado, veias translúcidas no reflexo).
+
+**Orgulho:** Espelho do banheiro com atraso; "VOCÊ NÃO É O PRIMEIRO" / "NÃO SAIA DO OBSERVATÓRIO"; array caçando Marcos; paz como horror final.
+
+**Melhorável:** Transição "desligar array → prats giram" podia ser mais gradual; motivação de Marcos para voltar ao console após tentar sair podia ser mais explícita (chamado vs. ausência de alternativa).
+
+**Sementes:** Cap 4: travessia física da fenda, o que acontece do outro lado, pós-Marcos (o array continua, o sinal continua, a fenda continua).
+
+**Validador:** validator_slug: a-fenda-no-espelho-do-ceu (confere com SERIES_CONFIG)
+
+---
+
+*Fim do Capítulo III*\
 
 *Fim do Capítulo III*

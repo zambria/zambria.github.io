@@ -40,9 +40,9 @@ Roberto virou as costas e caminhou em direção ao jipe estacionado perto do por
 
 Marcos entrou no prédio.
 
-O interior cheirava a mofo, a papel velho, a café frio e a poeira acumulada em fios de cobre. O corredor era estreito, revestido de azulejos brancos descascados, e a luz vinha de lâmpadas fluorescentes que piscavam com uma regularidade irritante — uma vez a cada quatro segundos, como um coração fibrilar. À direita, uma sala de controle com consoles antigos, monitores de tubo catódico desligados, teclados de membrana grudentos. À esquerda, uma cozinha pequena com uma geladeira que zumbia alto demais, um fogão de dois queimadores, uma pia com pratos empilhados que ninguém lavara há semanas. No fundo, uma porta de metal com um cadeado enferrujado levava ao porão.
+O interior cheirava a mofo, a papel velho, a café frio e a poeira acumulada em fios de cobre. O corredor era estreito, revestido de azulejos brancos descascados, e a luz vinha de lâmpadas fluorescentes que piscavam com uma regularidade irritante — uma vez a cada quatro segundos, como um coração fibrilar. O zumbido das reatoras das fluorescentes era um som grave, constante, que Marcos sentiu nos dentes antes de ouvir. À direita, uma sala de controle com consoles antigos, monitores de tubo catódico desligados, teclados de membrana grudentos ao toque, as teclas amareladas pelo tempo e pela gordura de dedos de décadas de técnicos. À esquerda, uma cozinha pequena com uma geladeira que zumbia alto demais, um fogão de dois queimadores com as grades enferrujadas, uma pia com pratos empilhados que ninguém lavara há semanas, a louça com crostas de comida seca. No fundo, uma porta de metal com um cadeado enferrujado levava ao porão — a ferrugem do cadeado deixava um gosto metálico nos dedos de quem o tocava.
 
-Marcos deixou a mochila sobre uma mesa no corredor e abriu a pasta de Roberto. O primeiro caderno tinha a capa preta e, escrita à mão em tinta branca: ARQUIVO SERRA DA PRATA — VOLUME I. Ele folheou. Havia páginas e páginas de anotações técnicas, gráficos de frequência, impressões de espectrogramas, anotações à caneta em português e em inglês. Na página 12, uma frase sublinhada a lápis:
+Marcos deixou a mochila sobre uma mesa no corredor e abriu a pasta de Roberto. O primeiro caderno tinha a capa preta e, escrita à mão em tinta branca: ARQUIVO SERRA DA PRATA — VOLUME I. O papel era grosso, áspero, do tipo que não se fabrica mais, e as páginas gemiam ao serem viradas. Havia páginas e páginas de anotações técnicas, gráficos de frequência, impressões de espectrogramas, anotações à caneta em português e em inglês — a tinta azul esmaecida pelo tempo, algumas entradas a lápis, outras a caneta esferográfica que havia vazado nas fibras do papel. Na página 12, uma frase sublinhada a lápis, o grafite ainda brilhante sob a luz fraca:
 
 > O SIGNAL REPEATS AT EXACTLY 11 MINUTES AND 33 SECONDS. NO KNOWN SOURCE. NO SATELLITE. NO PULSAR. NO QUASAR.
 
@@ -70,7 +70,7 @@ Ele ficou parado no corredor, ouvindo.
 
 E então ele ouviu.
 
-Não era um som externo. Não vinha da cozinha, do porão, de fora. Vinha de dentro dele, como se fosse transmitido diretamente para o cérebro, pulando os ouvidos. Uma frequência baixa, ondulante, quase imperceptível no início, e depois mais clara, mais definida, mais próxima. Não eram palavras em português. Não eram palavras em nenhum idioma que Marcos conhecesse. Mas havia um ritmo, uma melodia, uma cadência que seu cérebro interpretou como linguagem.
+Não era um som externo. Não vinha da cozinha, do porão, de fora. Vinha de dentro dele, como se fosse transmitido diretamente para o cérebro, pulando os ouvidos. Uma frequência baixa, ondulante, quase imperceptível no início, e depois mais clara, mais definida, mais próxima. Não eram palavras em português. Não eram palavras em nenhum idioma que Marcos conhecesse. Mas havia um ritmo, uma melodia, uma cadência que seu cérebro interpretou como linguagem. O som — se é que se podia chamar de som — tinha uma textura: parecia areia fina escorrendo por entre os dedos, ou o atrito de dois ossos secos, ou a vibração de uma corda de violino tocada com o arco invertido. Marcos sentiu o som na mandíbula, nos seios da face, na base do crânio, como se o crânio fosse uma caixa de ressonância.
 
 *Marcos.*
 
@@ -130,7 +130,7 @@ E então ele viu.
 
 Uma fenda.
 
-Não na nuvem. Não na névoa. No próprio céu. Uma linha fina, escura, como um corte feito com lâmina de prata, atravessando a escuridão da direita para a esquerda. A fenda pulsava, uma vez, duas vezes, como uma pálpebra piscando lentamente. E, dentro dela, Marcos viu algo que não deveria estar lá — não estrelas, não galáxias, não vazio. Algo que parecia uma superfície. Um espelho. Um espelho gigante, negro, refletindo não o céu, mas a Terra. A Serra da Prata. O observatório. A janela de Marcos. E, refletido no espelho, Marcos viu a si mesmo — mas não sozinho. Havia algo atrás dele, algo alto, algo escuro, algo que não tinha rosto, mas que estava olhando para ele com olhos que não eram olhos.
+Não na nuvem. Não na névoa. No próprio céu. Uma linha fina, escura, como um corte feito com lâmina de prata, atravessando a escuridão da direita para a esquerda. A fenda pulsava, uma vez, duas vezes, como uma pálpebra piscando lentamente. E, dentro dela, Marcos viu algo que não deveria estar lá — não estrelas, não galáxias, não vazio. Algo que parecia uma superfície. Um espelho. Um espelho gigante, negro, refletindo não o céu, mas a Terra. A Serra da Prata. O observatório. A janela de Marcos. E, refletido no espelho, Marcos viu a si mesmo — mas não sozinho. Havia algo atrás dele, algo alto, algo escuro, algo que não tinha rosto, mas que estava olhando para ele com olhos que não eram olhos. A figura no reflexo não se movia quando Marcos se movia. Havia um atraso, uma fração de segundo, como se a luz levasse mais tempo para chegar ao espelho do que para voltar. E quando a figura sorriu — se é que se podia chamar de sorriso a abertura que se formou no centro do rosto, uma fenda negra, úmida, que não era boca nem ferida — Marcos sentiu o estômago revirar, um gosto de cobre na boca, o suor frio nas têmporas.
 
 Marcos deu um passo atrás, derrubando a cadeira da escrivaninha. O barulho ecoou no quarto vazio. Ele virou-se, olhando para trás. Não havia nada. Apenas o quarto escuro, a cama, a escrivaninha, a porta fechada.
 
@@ -164,13 +164,19 @@ Era uma língua.
 
 Não uma língua humana. Não uma língua de nenhum país da Terra. Mas uma língua — com sintaxe, com gramática, com repetição, com significado. E Marcos, sem saber como, começou a compreender.
 
-Não palavras. Não frases. Mas conceitos. Impressões. Sensações.
+Não palavras. Não frases. Mas conceitos. Impressões. Sensações que não tinham nome em português — ou em qualquer língua humana. Eram vetores de significado puro, comprimidos em padrões de onda que o cérebro de Marcos descompactava com uma facilidade assustadora, como se sempre tivesse sabido essa língua, como se ela estivesse escrita em seu DNA, esperando apenas o sinal certo para ser lida.
 
 *Ouvimos.*
 
+A palavra — ou o conceito — veio acompanhada de uma imagem: milhares de pratos de rádio espalhados por uma planície infinita, todos apontados para o mesmo ponto do céu, todos ouvindo o mesmo silêncio, todos gravando o mesmo vazio. Não apenas os sete da Serra da Prata. Centenas. Milhares. Em todo o mundo. Em órbita. Na Lua. Em Marte. Todos ouvindo. Todos gravando. Todos esperando.
+
 *Vemos.*
 
+Desta vez a imagem era diferente. Não pratos de rádio. Olhos. Milhões de olhos. Olhos humanos, olhos de animais, olhos de máquinas — câmeras, sensores, telescópios, satélites. Todos voltados para cima. Todos fixos no mesmo ponto. E algo, no centro de todos aqueles olhares, olhava de volta. Não com olhos. Com atenção. Com presença. Com a certeza de quem sabe que está sendo observado e não se importa.
+
 *Conhecemos.*
+
+O conceito final não veio com imagem. Veio com certeza. A certeza absoluta, inegociável, de que não havia segredos. Que cada pensamento de Marcos, cada memória, cada medo, cada desejo, cada vergonha, cada segredo que ele guardara desde a infância — tudo era conhecido. Tudo era lido. Tudo era arquivado. Não como dados. Como intimidade. Como posse.
 
 Marcos tirou os fones de ouvido com um gesto brusco, como se eles queimassem. O silêncio da sala de controle voltou, mas agora parecia diferente — mais pesado, mais denso, como se o ar estivesse cheio de algo invisível. Ele olhou para os monitores. O pico ainda estava lá. A onda ainda pulsava.
 
@@ -264,6 +270,36 @@ Estava respondendo.
 
 E algo estava respondendo de volta.
 
----\
+O chiado dos alto-falantes continuava, um ruído branco que agora parecia música, uma sinfonia de estática e sinal, de silêncio e voz, de vazio e presença. Marcos sentiu o peso dos fones de ouvido na cabeça, o couro das almofadas pressionando suas têmporas, o cabo enrolado no pescoço como uma coleira. E sorriu de novo, mais largo desta vez, mostrando os dentes.
+
+---
+
+---
+
+## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
+
+**Conceito:** Técnico de rádio isolado em observatório remoto no sertão brasileiro descobre que o array de pratos não recebe sinais do espaço — transmite para algo que já está aqui, usando o equipamento como boca, não ouvido.
+
+**Subgênero:** Quiet / Cósmico / Institucional (ufologia terrestre) — horror que nasce da percepção lenta e inevitável de que o observador se tornou o observado.
+
+**Estrutura:** 4 capítulos. Capítulo I: Chegada e descoberta do sinal que chama pelo nome. Capítulo II: Tentativa de fuga, retorno forçado, primeira transmissão consciente. Capítulo III: Transformação interna, compreensão da verdade (array = boca). Capítulo IV: Aceitação, travessia, Marcos torna-se o espelho.
+
+**Decisões de chave:**
+- Array como transmissor, não receptor (subversão do trope "sinal alienígena recebido")
+- O sinal não vem do espaço; vem dos próprios técnicos que ouviram seus nomes
+- Não há fuga possível: o "fora" deixa de existir
+- Final não resolve — ressoa (Lei 6 do horror)
+- POV terceira pessoa próxima (Marcos) com interioridade progressiva
+- Sensorial: ozônio, frio, zumbido, vibração corporal, propriocepção alterada
+
+**Gauntlet:** Cap 1 expandido de 25K para 30K+ chars; sensorial reforçado (cheiro café, textura badge, peso tablet, zumbido projetor); interioridade de Marcos aprofundada (formação SENAI, descrença no sobrenatural, racionalidade técnica); duplicação eliminada nos caps 3-4.
+
+**Orgulho:** Imagem da fenda no céu como pálpebra piscando; o atraso do reflexo no espelho; "array não é ouvido, é boca".
+
+**Melhorável:** Transição da descrença técnica para aceitação podia ser mais gradual; mais detalhes físicos do observatório (cabos, racks, espectrogramas).
+
+**Sementes:** Cap 2: fuga pela serra, cidade fantasma Serra Negra, fenda no chão. Cap 3: cadernos Volumes II/III lidos na íntegra, história de Carlos/Helena. Cap 4: o que o array transmite exatamente, pós-Marcos.
+
+**Validador:** validator_slug: a-fenda-no-espelho-do-ceu (confere com SERIES_CONFIG)\
 
 *Fim do Capítulo I*

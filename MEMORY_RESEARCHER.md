@@ -420,4 +420,42 @@ VERDICT: PASS
 
 TODOS OS 5 CHECKS = PASS. CICLO 13 CONCLUÍDO COM SUCESSO.
 ---
+
 FIM DO CICLO 13. AGENTE CRON RESEARCHER PRIME PRONTO PARA PRÓXIMO CICLO.
+
+---
+
+## CICLO 14 — EXECUTADO (Cron 2026-12-04)
+**Data/Hora:** 2026-12-04 06:00 -02:00
+**Domínio Vencedor:** ufologia
+**Tema Escolhido:** jal-1628-voo-fantasma
+**Score:** 98/100 | **Fontes:** 5 | **Padrões:** 5 (Silêncio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal, Artefato Anômalo) | **Conexões:** 2 diretas (noite-dos-discos-voadores — Eco Temporal 1986; operacao-prato — silêncio militar/arquivo)
+**Checks Falharam:** NENHUM — TODOS PASS
+**Fixes Aplicados:** N/A (zero falhas, primeira passagem limpa)
+**Tempo Total:** ~15 minutos
+**Próximo Alvo Sugerido:** ufologia / caso-voronezh-1989 — relatório TASS oficial soviético, crianças testemunhas, traços físicos (césio-137, pedras anômalas), pouso relatado, nunca verificado, alta pontuação, não em listas
+
+### HISTÓRICO DE CICLOS (apêndice)
+| Data | Tema | Domínio | Score | Fontes | Status | Pauta Entregue | Série |
+|------|------|---------|-------|--------|--------|----------------|-------|
+| 2026-12-04 | jal-1628-voo-fantasma | ufologia | 98 | 5 | em_execucao | 20261204_0600_pesquisador_escritor_jal-1628-voo-fantasma.md | noite-dos-discos-voadores |
+
+### GAUNTLET PRIME — 5 CHECKS (Ciclo 14)
+CHECK 1: FIDELIDADE FONTES — PASS — Evidência: total_fontes=5 no frontmatter (FAA/NICAP 377 págs, The Black Vault FOIA, UPI Archives 30/12/1986, Wikipedia, UAP Codex) — todas com URL verificável. Tema AUSENTE de temas-ja-pesquisados.json antes da inserção (busca "jal-1628" retornou 0 hits). Ausente de review/ficcoes/. Categoria ufologia corresponde à pasta SUGESTÕES DE TEMA/UFOLOGIA/ existente (65+ relatórios).
+VERDICT: PASS
+
+CHECK 2: PROFUNDIDADE INVESTIGATIVA — PASS — Evidência: lacuna genuína (300+ págs FAA, radar triplo, 3 tripulantes, 50 min, nave-mãe 600m, calor no rosto, explicação oficial "split radar" não explica visual/calor/radar militar/manobras). Documento oficial: FAA Alaskan Region public file JAL 1628 (1987, 377 págs), FAA Form 1600-32 (entrevistas tripulação), FAA Chronology Gates 18/12/1986, Elmendorf ROCC radar logs, NTSB/FAA radar replay analysis. Testemunho: Capitão Kenju Terauchi (10.000+ hrs, declaração escrita, desenhos, entrevista 02/01/1987), Primeiro Oficial Takanori Tamefuji, Engenheiro Yoshio Tsukuba, Controladores Anchorage Center, Controladores Elmendorf ROCC. Data exata: 17/11/1986, 17:11-18:00 AKST. Local exato: FL350 ~66°N 145°W (Fort Yukon, Alasca). Código/classificação: FAA Case File JAL 1628 (1987 release), NICAP compilation, UPI 30/12/1986, Form 1600-32.
+VERDICT: PASS
+
+CHECK 3: VIABILIDADE SÉRIE — PASS — Evidência: 5 capítulos distintos (Cap 1 Encontro, Cap 2 Nave-Mãe, Cap 3 Arquivo FAA, Cap 4 Silêncio Institucional, Cap 5 Eco Temporal). Estrutura gancho/desenvolvimento/clímax definida. Tom sombrio intrínseco: capitão veterano 10.000 hrs sente calor no rosto de objeto 600m, radar militar confirma, arquivo oficial forçado a "unable to support", carreira terminada em silêncio administrativo, reunião Casa Branca/CIA/FAA/NSA suprimida (Callahan 2001). validator_slug proposto disponível no SERIES_CONFIG: noite-dos-discos-voadores (EXISTE, handler no index.html, série ativa expandida 3→8 caps).
+VERDICT: PASS
+
+CHECK 4: CONEXÃO & PADRÕES — PASS — Evidência: 5 padrões detectados (Silêncio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal, Artefato Anômalo). Conexão com série Zambria existente: noite-dos-discos-voadores (Eco Temporal direto: mesmo ano 1986, radares militares Cindacta I Brasil / Elmendorf AFB EUA, objetos não identificados, interceptação falhada, arquivos sem conclusão — série expandida 3→8 caps). Conexão operacao-prato (silêncio militar, arquivo sem conclusão). Observações do Pesquisador registram todas conexões.
+VERDICT: PASS
+
+CHECK 5: ENTREGA COMPLETA — PASS — Evidência: relatório bruto em SUGESTÕES DE TEMA/UFOLOGIA/20261204_0600_pesquisa_jal-1628-voo-fantasma.md (verified=true); pauta em caixa-de-mensagens/saida/20261204_0600_pesquisador_escritor_jal-1628-voo-fantasma.md (verified=true); nomes padrão YYYYMMDD_HHMM ASCII; frontmatters YAML completos em ambos; temas-ja-pesquisados.json atualizado (status em_execucao, slug jal-1628-voo-fantasma inserido); series-em-desenvolvimento.json atualizado (noite-dos-discos-voadores: capitulos_planejados 3→8, fontes_principais +4 JAL 1628, ultima_atualizacao 2026-12-04); temas-potenciais.json: tema NÃO estava na fila (descoberta via varredura de domínio fresco), nenhuma remoção necessária.
+VERDICT: PASS
+
+TODOS OS 5 CHECKS = PASS. CICLO 14 CONCLUÍDO COM SUCESSO.
+---
+FIM DO CICLO 14. AGENTE CRON RESEARCHER PRIME PRONTO PARA PRÓXIMO CICLO.

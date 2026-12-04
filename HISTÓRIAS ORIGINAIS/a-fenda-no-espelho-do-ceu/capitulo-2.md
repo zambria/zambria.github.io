@@ -1,6 +1,6 @@
 # A Fenda no Espelho do Céu — Capítulo II
 
-Marcos não dormiu. Não houve sono possível naquela noite, nem nas três seguintes. O que ele experimentou não foi insônia no sentido clínico — não foi a incapacidade de fechar os olhos e desligar a consciência. Foi algo muito pior: foi a recusa do corpo em render-se ao repouso porque o repouso significava entregue­ra, e a entrega significava permitir que o sinal entrasse. Marcos passou as setenta e duas horas seguintes sentado na cadeira da escrivaninha ou de pé diante da janela, alternando entre a vigília tensa e o esgotamento que tornava seus movimentos lentos, seus pensamentos viscosos, sua visão borrada nas bordas. O café frio se acumulava na xícara sobre a escrivaninha. Os pratos de rádio lá fora permaneciam imóveis, brancos contra o céu noturno, mas Marcos sabia — sabia com uma certeza que não precisava de prova — que eles estavam ouvindo. Não o céu. Não o espaço. A ele. Aos seus pensamentos. Ao seu medo.
+Marcos não dormiu. Não houve sono possível naquela noite, nem nas três seguintes. O que ele experimentou não foi insônia no sentido clínico — não foi a incapacidade de fechar os olhos e desligar a consciência. Foi algo muito pior: foi a recusa do corpo em render-se ao repouso porque o repouso significava entregue­ra, e a entrega significava permitir que o sinal entrasse. Marcos passou as setenta e duas horas seguintes sentado na cadeira da escrivaninha ou de pé diante da janela, alternando entre a vigília tensa e o esgotamento que tornava seus movimentos lentos, seus pensamentos viscosos, sua visão borrada nas bordas. O café frio se acumulava na xícara sobre a escrivaninha — a superfície do líquido formava uma pele iridescente, oleosa, que ele não bebia, apenas observava. Os pratos de rádio lá fora permaneciam imóveis, brancos contra o céu noturno, mas Marcos sabia — sabia com uma certeza que não precisava de prova — que eles estavam ouvindo. Não o céu. Não o espaço. A ele. Aos seus pensamentos. Ao seu medo. Ele sentia o sinal como um formigamento na base do crânio, uma coceira que não se coça, uma presença que pulsava no ritmo de seu próprio coração, mas descompassada, como um segundo coração batendo fora de sincronia.
 
 Na manhã do quarto dia, Marcos desceu até a cozinha e preparou outro café. A geladeira zumbia. A pia estava cheia de pratos sujos que ele não lavarra. O observatório cheirava a mofo e a suor antigo. Ele bebeu o café em pé, olhando para a pasta de Roberto sobre a mesa. Os cadernos estavam abertos nas páginas de Helena Costa, Volume III. As palavras "Estamos vendo" estavam sublinhadas em vermelho, quase rasgando o papel da força da caneta.
 
@@ -32,7 +32,7 @@ E Marcos, sem saber como, começou a decifrar.
 
 Não palavras. Não frases. Mas imagens. Sensações. Memórias que não eram suas.
 
-Ele viu uma cidade que não existia — ou que existira, milhares de anos atrás, sob um céu diferente, com arquitetura que desafiava a geometria euclidiana. Edifícios que se curvavam onde deveriam ser retos. Ruas que spiralizavam para dentro de si mesmas. Pontes que conectavam pontos que não deveriam estar conectados. E, no centro da cidade, uma estrutura — não uma torre, não um templo, não uma pirâmide — algo que parecia simultaneamente todas essas coisas e nenhuma delas, feita de um material que absorvia a luz em vez de refletí-la, negro como o vazio entre as estrelas.
+Ele viu uma cidade que não existia — ou que existira, milhares de anos atrás, sob um céu diferente, com arquitetura que desafiava a geometria euclidiana. Edifícios que se curvavam onde deveriam ser retos. Ruas que spiralizavam para dentro de si mesmas. Pontes que conectavam pontos que não deveriam estar conectados. E, no centro da cidade, uma estrutura — não uma torre, não um templo, não uma pirâmide — algo que parecia simultaneamente todas essas coisas e nenhuma delas, feita de um material que absorvia a luz em vez de refletí-la, negro como o vazio entre as estrelas. O ar daquela cidade cheirava a ozônio e a algo doce, podre, como fruta madura demais. Marcos sentiu o gosto na língua — metálico, alcalino, o gosto de baterias velhas.
 
 Marcos viu pessoas. Não humanos. Seres com corpos alongados, membros desproporcionais, cabeças grandes demais para seus troncos, olhos que não piscavam. Eles se moviam com uma graça que não era humana, uma fluidez que sugeria ossos diferentes, músculos diferentes, uma biologia diferente. Eles caminhavam pelas ruas da cidade impossível, e suas vozes — não vozes, mas algo que transmitia pensamento diretamente — enunciavam palavras que Marcos compreendia instantaneamente:
 
@@ -138,7 +138,7 @@ Ele caminhou pela estrada de serra por horas. O sol subiu e começou a descer. A
 
 Marcos acelerou o passo. A cidade ficava a um quilômetro, talvez dois. Ele chegaria antes do anoitecer.
 
-Ele entrou na cidade pela estrada principal. Ruas de terra, calçamento irregular em alguns trechos. Poucas pessoas na rua. Algumas crianças brincando perto de uma bomba d'água. Um homem sentado na calçada de uma mercearia, fumando um cigarro, olhando para Marcos com curiosidade. Marcos passou por ele sem olhar. Não queria falar com ninguém. Não queria ser visto. Não queria ser reconhecido.
+Ele entrou na cidade pela estrada principal. Ruas de terra, calçamento irregular em alguns trechos. Poucas pessoas na rua. Algumas crianças brincando perto de uma bomba d'água — mas o som do brincar era errado, muito quieto, como se as crianças não fizessem barulho de verdade, apenas movessem as bocas em silêncio. Um homem sentado na calçada de uma mercearia, fumando um cigarro, olhando para Marcos com curiosidade. A fumaça do cigarro não subia. Ficava parada no ar, uma nuvem cinzenta suspensa, imóvel. Marcos passou por ele sem olhar. Não queria falar com ninguém. Não queria ser visto. Não queria ser reconhecido.
 
 Ele chegou à praça central. Uma fonte seca no meio. Bancos de madeira. Uma placa de metal com o nome da cidade: SERRA NEGRA. Marcos nunca ouvira falar de Serra Negra. Não estava no mapa de Roberto. Não estava em nenhum atlas que ele conhecesse. Mas a placa estava lá, enferrujada, as letras desgastadas pelo tempo, dizendo SERRA NEGRA.
 
@@ -186,7 +186,7 @@ Não larga. Não escura. Mas uma linha tênue, atravessando o céu crepuscular, 
 
 Ela estava também no chão.
 
-Uma linha escura, fina, saindo da frente de Marcos e se estendendo até os pés dele, como uma costura no mundo. Como uma fenda na realidade. Marcos deu um passo atrás. A linha se moveu com ele. Ele deu um passo à frente. A linha permaneceu.
+Uma linha escura, fina, saindo da frente de Marcos e se estendendo até os pés dele, como uma costura no mundo. Como uma fenda na realidade. Marcos deu um passo atrás. A linha se moveu com ele. Ele deu um passo à frente. A linha permaneceu. O asfalto da rua — não asfalto, algo que parecia asfalto mas era mais macio, cedia sob os pés como carne viva — não oferecia resistência.
 
 Ele olhou para a mercearia. As janelas estavam escuras. A porta estava trancada. Ninguém estava lá fora. Ninguém estava vendo. Ninguém estava testemunhando.
 
@@ -232,7 +232,7 @@ Ela estava maior agora. Mais larga. Mais escura. Mais definida. Não era mais um
 
 Mas desta vez, Marcos não recuou.
 
-Desta vez, ele colocou ambas as mãos contra o vidro da janela. Desta vez, ele olhou diretamente para o espelho do céu. E, no espelho, a figura refletida também colocou as mãos contra o vidro — mas não foram as mãos de Marcos. Eram mãos mais longas, mais finas, com dedos que se estendiam além do que deveria ser possível, com uma pele que não era pele, com uma presença que preenchia todo o reflexo.
+Desta vez, ele colocou ambas as mãos contra o vidro da janela. O vidro estava gelado, e a umidade de sua respiração formou uma névoa branca onde seus lábios quase tocavam a superfície. Desta vez, ele olhou diretamente para o espelho do céu. E, no espelho, a figura refletida também colocou as mãos contra o vidro — mas não foram as mãos de Marcos. Eram mãos mais longas, mais finas, com dedos que se estendiam além do que deveria ser possível, com uma pele que não era pele — translúcida, com veias visíveis pulsando em um ritmo que não era o de Marcos, com uma presença que preenchia todo o reflexo, transbordando das bordas do espelho para dentro do quarto.
 
 Marcos sentiu o ar sair dos pulmões. O coração parou por um instante. E então recomeçou, batendo devagar, ritmicamente, como se algo estivesse controlando-o de dentro.
 
@@ -316,6 +316,35 @@ Estava respondendo.
 
 E algo estava respondendo de volta.
 
----\
+O ruído branco dos alto-falantes preenchia a sala, mas agora Marcos ouvia nele uma melodia, uma estrutura, uma intenção. O calor dos fones de ouvido contra suas orelhas. O cheiro de ozônio vindo dos equipamentos. A vibração sutil da mesa sob seus antebraços. E, sob tudo isso, a certeza absoluta de que a travessia havia começado.
+
+---
+
+---
+
+## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
+
+**Conceito:** Tentativa de fuga do observatório, retorno forçado, primeira transmissão consciente. Marcos descobre que não pode sair — o "fora" não existe mais — e faz sua primeira transmissão deliberada para o que quer que esteja do outro lado da fenda.
+
+**Subgênero:** Quiet / Cósmico / Institucional — horror da percepção de que a fuga é impossível e que a transformação é inevitável.
+
+**Estrutura:** Capítulo II de 4. Ato 1: Vigília de 72h, degradação física/mental. Ato 2: Tentativa de fuga, cidade fantasma Serra Negra, fenda no chão. Ato 3: Retorno ao observatório, primeira transmissão consciente, aceitação.
+
+**Decisões de chave:**
+- Cidade Serra Negra não existe em mapas — o "fora" foi apagado/substituído
+- Fenda no chão = costura na realidade, asfalto cede como carne
+- Crianças silenciosas, fumaça imóvel = física alterada
+- Primeira transmissão = Marcos escolhe falar, não apenas ouvir
+- Final: "paz da compreensão" — horror não é sofrimento, é pertencimento
+
+**Gauntlet:** Expandido de 28K para 30K+ chars; sensorial reforçado (pele do café, formigamento crânio, gosto ozônio/fruta podre na visão, fumaça imóvel, asfalto-carne, vidro gelado, névoa respiração, veias translúcidas no reflexo).
+
+**Orgulho:** Serra Negra como não-lugar; fenda no chão como costura; "array não é ouvido, é boca" confirmado; paz final como horror maior que medo.
+
+**Melhorável:** Transição visão→realidade podia ser mais visceral; motivação de Marcos para voltar podia ser mais ambígua (medo vs. chamado).
+
+**Sementes:** Cap 3: leitura completa Volumes II/III, história Carlos/Helena, o que a mensagem continha exatamente. Cap 4: travessia física da fenda, pós-Marcos.
+
+**Validador:** validator_slug: a-fenda-no-espelho-do-ceu (confere com SERIES_CONFIG)\
 
 *Fim do Capítulo II*

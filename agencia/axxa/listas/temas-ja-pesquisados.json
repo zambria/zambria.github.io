@@ -3392,10 +3392,25 @@
       "capitulos_planejados": 6,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-04 (20261204_0500_pesquisador_escritor_cientistas-desaparecidos-misterio.md, thread_id pesquisa-cientistas-desaparecidos-misterio-20261204, prazo 2026-12-05T05:00:00-02:00). Relatorio bruto em SUGESTOES DE TEMA / CONSPIRACOES / 20261204_0500_pesquisa_cientistas-desaparecidos-misterio.md. Doze fontes reais confirmadas (Comite Supervisao Camara EUA carta oficial 20/04/2026, PolitiFact 28/04/2026, East Bay Times 23/04/2026, Axios 23/04/2026, CNN 21/04/2026, Snopes 28/04/2026, Newsweek abril 2026, Wikipedia Missing scientists conspiracy theory, ABC News 16/03/2026 McCasland, CBS News maio 2026, Monica Reza ficha oficial OAG/Charley Project/Solve the Case, LA Magazine 16/04/2026). Treze casos em 33 meses (jul/2023-abr/2026) todos com credencial seguranca nuclear/aeroespacial: Hicks, Sullivan, Maiwald, LeBlanc, Chavez, Reza, Casias, Garcia, Thomas, Loureiro, Grillmair, McCasland, Pope. Investigacao federal ativa (FBI, Casa Branca, Congresso, NASA, DOE, USAF). Padroes: Silencio Oficial, Testemunha Desaparecida (McCasland, Reza, Chavez, Garcia, Casias), Arquivo Sem Conclusao, Local Proibido (bases AFRL, Los Alamos, JPL), Eco Temporal (conexao direta Operacao Prato: McCasland comandou AFRL Wright-Patterson/Kirtland; Reza programa AFRL/NASA Mondaloy; mesmos arquivos DOW-UAP-D169/D173/D174). Serie proposta: cientistas-desaparecidos-misterio (validator_slug novo ASCII). Nao repetir pesquisa."
+    },
+    {
+      "slug": "jal-1628-voo-fantasma",
+      "titulo": "JAL 1628 - Voo Fantasma sobre o Alasca (1986)",
+      "categoria": "Ufologia Internacional",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "em_execucao",
+      "data_pesquisa": "2026-12-04",
+      "pauta_entregue": "20261204_0600_pesquisador_escritor_jal-1628-voo-fantasma.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 5,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-04 (20261204_0600_pesquisador_escritor_jal-1628-voo-fantasma.md, thread_id pesquisa-jal-1628-voo-fantasma-20261204, prazo 2026-12-05T06:00:00-02:00). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261204_0600_pesquisa_jal-1628-voo-fantasma.md. Cinco fontes reais confirmadas (FAA/NICAP 377 págs, The Black Vault FOIA, UPI Archives 30/12/1986, Wikipedia, UAP Codex). Voo JAL 1628 Boeing 747-200F, 17/11/1986, Alasca FL350; tripulação de 3 (Terauchi 10.000+ hrs, Tamefuji, Tsukuba); 50 min acompanhamento; radar de bordo + FAA Anchorage + Elmendorf AFB ROCC militar; nave-mãe 600m tipo noz/Saturno; capitão sentiu calor no rosto; FAA 1987 'unable to support'; Terauchi transferido para escritório. Padrões: Silêncio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal (conexão Noite dos Discos Voadores 1986), Artefato Anômalo. Série alvo: noite-dos-discos-voadores (validator_slug existente). Não repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T23:00:00-02:00",
+  "ultima_atualizacao": "2026-12-04T06:00:00-02:00",
   "versao": 1
 }

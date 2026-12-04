@@ -527,20 +527,24 @@
       "slug": "noite-dos-discos-voadores",
       "titulo": "Noite dos Discos Voadores - 19 de maio de 1986",
       "categoria": "Ufologia Brasileira",
-      "capitulos_planejados": 3,
+      "capitulos_planejados": 8,
       "capitulos_publicados": 0,
       "proximo_capitulo": 1,
       "status": "ativa",
       "iniciado_em": "2026-11-30",
-      "ultima_atualizacao": "2026-11-30",
+      "ultima_atualizacao": "2026-12-04",
       "fontes_principais": [
         "Cindacta I - radares de defesa aérea (21 objetos, 19/05/1986)",
         "Depoimento Sgt. Sergio Mota da Silva, Sao Jose dos Campos (SP)",
         "Interceptacao FAB - F-5E (Santa Cruz RJ) e Mirage III (Anápolis GO)",
         "Coletiva Ministro da Aeronáutica Brigadeiro Octavio Julio Moreira Lima (23/05/1986)",
-        "BBC News Brasil / CNN Brasil / Estadao - reportagens"
+        "BBC News Brasil / CNN Brasil / Estadao - reportagens",
+        "FAA/NICAP JAL 1628 file (377 págs) - radar, transcrições ATC, entrevistas tripulação",
+        "The Black Vault FOIA JAL 1628 - radar Elmendorf ROCC, Form 1600-32",
+        "UPI Archives 30/12/1986 - confirmação radar oficial contemporânea",
+        "UAP Codex JAL 1628 - documentos primários FAA, análise radar"
       ],
-      "observacao": "Serie nova em ufologia brasileira. Pauta entregue ao Escritor em 2026-11-30 (20261130_0030_pesquisador_escritor_noite-dos-discos-voadores.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Objetos nunca identificados; nenhum destroco; arquivos oficiais sem conclusao. Padroes: Silencio Oficial, Local Proibido, Eco Temporal (conexao com Operacao Prato). Aguardando escrita do capitulo 1."
+      "observacao": "Serie expandida: caps 1-3 Noite dos Discos Voadores (Brasil, 19/05/1986) + caps 4-8 JAL 1628 Voo Fantasma (Alasca, 17/11/1986). Eco Temporal direto: mesmo ano (1986), radares militares dois hemisférios, objetos não identificados, interceptação falhada, arquivos sem conclusão. Pauta JAL 1628 entregue 2026-12-04 (20261204_0600_pesquisador_escritor_jal-1628-voo-fantasma.md). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA. Aguardando escrita do capitulo 1."
     },
     {
       "serie": "desaparecimentos-parques-nacionais",

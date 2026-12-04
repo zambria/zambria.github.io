@@ -364,6 +364,15 @@ SERIES_CONFIG = {
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
         "validator_slug": "anomalia-do-atlantico-sul"
+    },
+    "a-fenda-no-espelho-do-ceu": {
+        "title": "A Fenda no Espelho do Céu",
+        "category": "Fenômenos Inexplicáveis",
+        "chapters": 4,
+        "folder": "a-fenda-no-espelho-do-ceu",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "a-fenda-no-espelho-do-ceu"
     }
 }
 
