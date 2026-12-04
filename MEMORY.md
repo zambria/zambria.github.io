@@ -1261,3 +1261,41 @@ CHECK 6: PASS — rebuild exit code 0, 85 arquivos; validador SAUDAVEL, Erros 0,
 CHECK 7: PASS — nova série sobradinho (1/1, fechada); deixa ganchos (próxima seca revela igreja novamente, outros reservatórios brasileiros com cidades submersas, a marca transfere-se pela leitura); voz evoluiu para fenomenológico-íntimo-leitor-BR.
 
 ---
+
+## CICLO 69 — 2026-12-04 03:15 -02
+**Trigger:** Scheduled cron job — autonomous debugging (não escrita de capítulo)
+**Validator:** node validate-site.js → Status SAUDAVEL, Erros 0, Warnings 0
+**Loops necessários:** 2
+**Checks que falharam no Loop 1:** 
+- index.html trailing comment after </html> (deploy trigger)
+- Validator false positive: verificacoes.posts="ERRO" com erros_encontrados=0 (bug interno)
+**Fixes aplicados:**
+- rebuild_all.py:409-435: Substituído parser markdown custom por biblioteca `markdown` (pip install markdown) — resolve hard wraps e contagem de parágrafos
+- rebuild_all.py:412-414: Regex específica para remover seção "NOTA DO AUTOR" trailing (evita vazamento de metadados no HTML)
+- index.html:825: Removido comentário `<!-- deploy trigger -->` após `</html>` (quebra validador trim().endsWith)
+**Novos riscos identificados:**
+- GitHub Pages NÃO está servindo o site: DNS resolve para IPs GitHub Pages mas retorna "Site not found · GitHub Pages" (404); API /pages retorna 404
+- bg-zambria.jpg commitado (1.7MB) mas retorna 404 no live
+- Validator bug: postsErrors++ incrementa mas addError nem sempre chamado → verificacoes.posts="ERRO" falso positivo
+- Sidebar tem 47 abas (37 séries + 10 categorias) vs esperado 30 no prompt (prompt desatualizado)
+- 4 capítulos com <50 parágrafos (característica do conteúdo narrativo, não bug do parser)
+- rebuild_all.py tem paths hardcoded Windows (C:/Users/erico/...) — não portável
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0, warnings 0)
+**Tempo Total:** ~20 min
+
+---
+
+## GAUNTLET — CICLO 69 (7 checks, 3 PASS, 2 FAIL, 2 CONDITIONAL)
+CHECK 1 — FIDELIDADE: PASS — Validador SAUDAVEL (0 erros, 0 warnings); Checklist expandido 16/18 PASS (2 CONDITIONAL: paragraph count, sidebar count); Todas correções em rebuild_all.py; Feedback loops anteriores endereçado.
+CHECK 2 — MELHORABILIDADE: FAIL — Riscos: GitHub Pages não deploya (site inacessível publicamente); validator bug postsErrors; regex NOTA DO AUTOR frágil; single point of failure rebuild_all.py sem testes.
+CHECK 3 — REGRESSÃO: PASS — Diff limpo; funcionalidades core (btnVoltar, nav, sidebar, handlers) testadas; métricas estáveis (85 capítulos, 47 abas, 0 ID mismatches); 0 órfãos.
+CHECK 4 — LIVE REALITY: FAIL — GitHub Pages retorna "Site not found" (404); index.html e capítulos não servidos; DNS OK mas Pages não buildou; build log inacessível via API.
+CHECK 5 — SILENT KILLERS: PASS — 0 órfãos, 0 markdowns não buildados, 0 HTMLs truncados, ads presentes, 309 .mds mapeados; 4 capítulos <50 parágrafos = característica do conteúdo.
+CHECK 6 — ESTRUTURAL: CONDITIONAL — HISTÓRIAS ORIGINAIS/ completa; validate-site.js compatível; style.css sem conflitos; MAS rebuild_all.py paths Windows hardcoded.
+CHECK 7 — SATISFAÇÃO: FAIL — Local perfeito, mas live broken (404); usuário às 3am → 404; não dorme tranquilo até Pages funcionar.
+
+**Próximas ações obrigatórias:**
+1. Corrigir GitHub Pages deployment (habilitar Pages no repo settings → source: main branch / root; ou adicionar workflow de deploy)
+2. Corrigir validator bug (validate-site.js linha 217 vs 173-214: postsErrors vs errors array)
+3. Tornar rebuild_all.py portável (usar Path.home() ou variável de ambiente em vez de C:/Users/erico/)
+4. Adicionar testes unitários para md_to_html() (markdown library + edge cases NOTA DO AUTOR)
