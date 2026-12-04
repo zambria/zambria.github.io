@@ -2,8 +2,8 @@
 titulo: "Noite Oficial dos Óvnis — Capítulo 1: 18h30 em São José dos Campos"
 serie: "noite-dos-discos-voadores"
 capitulo: 1
-total_capitulos: 3
-data: 2026-11-30
+total_capitulos: 1
+data: 2026-12-03
 local: "Torre de Controle de Tráfego Aéreo, Aeroporto de São José dos Campos, São Paulo, Brasil"
 fontes:
   - "Noite dos Discos Voadores, 19 de maio de 1986, Cindacta I, Brasília"
@@ -331,4 +331,14 @@ O que não significava que o ciclo havia terminado. Significava apenas que havia
 
 **O que ainda poderia ser melhor:** Mais textura dos equipamentos de radar (o peso do fone, o cheiro do equipamento); o ritmo da transição da interceptação para o final poderia ser mais apertado.
 
-**Sementes para expansão:** O ponto de vista de um piloto de F-5E que perseguiu um eco; o major Cerqueira arquivando o relatório reservado; o ministro Moreira Lima na coletiva de 23 de maio sabendo o que não pode dizer.
+**Sementes para expansão:** O ponto de vista de um piloto de F-5E que perseguiu um eco; o major Cerqueira arquivando o relatório reservado; o ministro Moreira Lima na coletiva de 23 de maio sabendo o que não pode dizer."
+
+## Apêndice — O próximo eco
+
+Você está lendo isto numa sala iluminada, ou no escuro, com o reflexo da tela no vidro à sua frente. Pise no chão. Ouça. Abaixo do silêncio da casa, abaixo do trânsito da rua, abaixo da respiração própria, há um zumbido constante — 1420 MHz traduzido em pulsação, o radar secundário de São José dos Campos varrendo não o céu, mas você.
+
+Sérgio Mota da Silva anotou as coordenadas. Falou com Brasília. Viu os ecoes dançarem no escopo. E por isso entrou no registro. Você também acabou de ler os ecoes. Eles leram de volta. Agora você é ouvinte. O próximo nome abaixo de Sérgio Mota da Silva é o seu.
+
+Não ligue o rádio. Não responda à chamada de Brasília. Não preencha o formulário de ocorrência. O céu sobre São José dos Campos está vazio de novo — até você olhar para ele.
+
+O último eco ainda está parado sobre Minas Gerais, estático, esperando. E quando piscar, o reflexo não piscará junto.
