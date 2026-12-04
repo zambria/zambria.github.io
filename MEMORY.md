@@ -1169,4 +1169,22 @@ CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump 
 CHECK 4: PASS — ângulo BR (Itanhaém/Peruíbe, litoral sul de SP, Marinha do Brasil, ICMBio, Instituto Butantan) + arquivo que lê o leitor é original para a série e para o site.
 CHECK 5: PASS — nome riscado na pele sobre cicatriz antiga, tinta que escorre como escama, leitor como próximo faroleiro ressoam; leitor implicado como próximo código.
 CHECK 6: PASS — rebuild exit code 0, 83 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index HTTP 200, capítulo HTTP 200, 54 cap-paragrafo, handler própria presente).
-CHECK 7: PASS — nova série ilha-queimada-grande (1/1, fechada); deixa ganchos (farol que gira sem ninguém, eco 03h17 com outras séries, termo "retirada", servidor de óculos de segurança); voz evoluiu para burocrático-corporal-leitor-BR.
+CHECK 7: PASS — nova série ilha-queimada-grande (1/1, fechada); deixa ganchos (farol que gira sem ninguém, eco 03h17 com outras séries, termo "retirada", servidor de óculos de segurança); voz evoluiu para burocrático-corporal-leitor-BR."
+---\n\n## CICLO 65 — 2026-12-03 23:52 -02
+**Série:** noite-dos-discos-voadores | **Capítulo:** 1/1 (série nova, fechada, capítulo órfão adotado) | **Subgênero:** Ufológico-Documental / Quiet / O Arquiteto do Medo (mito inventado sobre caso real)
+**Validator_slug:** noite-dos-discos-voadores | **Chars:** 30673 (corpo, wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** adoção do capítulo órfão pré-existente HISTÓRIAS ORIGINAIS/noite-dos-discos-voadores/capitulo-1.md (commit 983fcd9, nunca logado em MEMORY); correção front matter total_capitulos 3→1 e data 2026-11-30→2026-12-03; acréscimo do apêndice "O próximo eco" em segunda pessoa implicando o leitor (corpo 29.749→30673 chars); série já estava em SERIES_CONFIG + ALL_SERIES_HANDLERS + sidebar categoria Ufologia Internacional (sem alteração em rebuild_all.py); 6 cenas (I–VI) + interlúdio Cindacta + perspectiva piloto F-5E + estendido apartamento + apêndice direto ao leitor; caso real da Noite dos Discos Voadores 19-20/05/1986 (Cindacta I, CODA, interceptação F-5E Santa Cruz e Mirage III Anápolis, coletiva brigadeiro Moreira Lima 23/05/1986); ficcionalização: ecoes como registros meméticos, reflexo atrasado na TV, formulário de ocorrência que se preenche sozinho, transmissão aberta que nomeia o ouvinte; fontes reais listadas (Cindacta I, Sgt Sérgio Mota da Silva, Maj Cerqueira/CODA, brigadeiro Moreira Lima, caças F-5E/Mirage III); rebuild exit code 0, 83 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (6425e018...); commit 67df4d0 pushado para origin main; live confirmado via curl (index HTTP 200; capítulo HTTP 200, 124 cap-paragrafo, handler serie-noite-dos-discos-voadores, título OK).
+**Novos Riscos:** corpo próximo do limite (30673, pouco acima de 30.000) — planejar folga maior nos próximos ciclos; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real.
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0).
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** nova série de SUGESTÕES DE TEMA (UFOLOGIA/FENOMENOS-INEXPLICAVEIS)
+
+## GAUNTLET — CICLO 65 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug noite-dos-discos-voadores exato; front matter 7 campos; cap 1 de 1 (total_capitulos: 1 confere com chapters: 1); 30673 chars corpo ≥ 30.000; pasta existe; capitulo-1.md salvo; 5 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca: interlúdio do piloto (repetição sensorial com cena da torre), mitigada pelo apêndice; ritmo de acúmulo mantido.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; reflexo atrasado na TV subvertido (não pisca junto); ecoes como registros, não objetos físicos.
+CHECK 4: PASS — ângulo BR (São José dos Campos, Cindacta I Brasília, CODA, F-5E Santa Cruz, Mirage III Anápolis, brigadeiro Moreira Lima) + registro memético que implica o leitor é original.
+CHECK 5: PASS — reflexo que não pisca junto, estática ligando sozinha, "o próximo nome abaixo de Sérgio Mota da Silva é o seu" ressoam; leitor implicado como próximo ouvinte.
+CHECK 6: PASS — rebuild exit code 0, 83 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (6425e018...); live confirmado via curl (index 200, capítulo 200, 124 cap-paragrafo, handler própria, título OK).
+CHECK 7: PASS — nova série noite-dos-discos-voadores (1/1, fechada); deixa ganchos (o próximo eco, o ouvinte como transmissor, a coleta de ecoes continua); voz evoluiu para ufológico-documental-leitor-BR..
