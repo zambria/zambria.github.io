@@ -4,20 +4,23 @@
       "slug": "operacao-prato",
       "titulo": "Operacao Prato",
       "categoria": "Ufologia Militar Brasileira",
-      "capitulos_planejados": 13,
+      "capitulos_planejados": 18,
       "capitulos_publicados": 6,
       "proximo_capitulo": 7,
       "status": "ativo",
       "iniciado_em": "2026-11-24",
-      "ultima_atualizacao": "2026-11-29",
+      "ultima_atualizacao": "2026-12-04",
       "fontes_principais": [
-        "Arquivo Nacional BR (ARX.0.0.184)",
-        "Entrevista Capitao Hollanda",
+        "Arquivo Nacional BR (ARX.0.0.184, ARX.0.0.58, ARX.0.0.59)",
+        "Entrevista Capitao Hollanda (Revista UFO 1997)",
         "Relatorio Medico-Psiquiatrico",
         "Fotos REG 075/076",
-        "Documento DOW-UAP-D172"
+        "Documento DOW-UAP-D172",
+        "Boletins SIoANI 1/1969 e 2/1969",
+        "Folha 31/10/2024 (investigação SIoANI)",
+        "CMRI Decisões 298/530/176-2025"
       ],
-      "observacao": "Capítulo 6 publicado: Documentos FAB Desclassificados. Pauta para capítulos 7-13 entregue ao Escritor em 2026-11-30 (20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md). Proximo: capítulo 7 - documentos CIA e envolvimento americano no acobertamento."
+      "observacao": "Capítulo 6 publicado: Documentos FAB Desclassificados. Pauta para capítulos 7-13 entregue ao Escritor em 2026-11-30 (20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md). NOVA Pauta SIoANI (origem institucional 1969-1972) entregue 2026-12-04 (20261204_0432_pesquisador_escritor_sioani-sistema-fab.md) — adiciona 5 capítulos de origem (caps 0-4 ou 14-18). Total planejado: 18 capítulos. Próximo: capítulo 7 - documentos CIA/envolvimento americano; depois origem SIoANI."
     },
     {
       "slug": "continentes-perdidos",
@@ -2602,26 +2605,26 @@
     "varginha-1996",
     "civilizacao-amazonica-pre-colombiana"
   ],
-   "figurinhas-de-acambaro": {
-     "serie": "figurinhas-de-acambaro",
-     "categoria": "Arte Antiga Anomala",
-     "capitulos_planejados": 3,
-     "capitulos_publicados": 0,
-     "capitulos_em_escrita": 0,
-     "ultimo_capitulo": null,
-     "proximo_capitulo": 1,
-     "status": "ativa",
-     "data_inicio": "2026-12-03",
-     "ultima_atualizacao": "2026-12-03",
-     "fontes_principais": [
-       "Penn Museum - Mystery at Acámbaro (investigação de campo de Di Peso, 1952)",
-       "Wikipedia ES - Figuras de Acámbaro (32.000+ peças, Di Peso 1953)",
-       "TalkOrigins CH710.2 - Di Peso (1953), American Antiquity 18(4):388-389",
-       "El País - Los (falsos) dinosaurios de Waldemar Julsrud (28/04/2021)",
-       "Top Mysteries & Legends - Acámbaro Figures (datação termoluminescência 1976-1978)"
-     ],
-     "observacao": "Serie nova em arte-antiga-anomala. Pauta entregue ao Escritor em 2026-12-03 (20261203_2300_pesquisador_escritor_figurinhas-de-acambaro.md, thread_id pesquisa-figurinhas-de-acambaro-20261203). Relatorio bruto em SUGESTÕES DE TEMA / ARTE-ANTIGA-ANOMALA / 20261203_2300_pesquisa_figurinhas-de-acambaro.md. Figurinhas de cerâmica com humanos e dinossauros juntos, encontradas a partir de 1944 por Waldemar Julsrud; Di Peso declarou fraude em 1953, mas datações por termoluminescência (1976-1978) são inconclusivas e a coleção permanece em exibição sem resolução oficial. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Artefato Anomala, Eco Temporal (conexao com OOPArts e Disco de Festo). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
-   },
+  "figurinhas-de-acambaro": {
+    "serie": "figurinhas-de-acambaro",
+    "categoria": "Arte Antiga Anomala",
+    "capitulos_planejados": 3,
+    "capitulos_publicados": 0,
+    "capitulos_em_escrita": 0,
+    "ultimo_capitulo": null,
+    "proximo_capitulo": 1,
+    "status": "ativa",
+    "data_inicio": "2026-12-03",
+    "ultima_atualizacao": "2026-12-03",
+    "fontes_principais": [
+      "Penn Museum - Mystery at Acámbaro (investigação de campo de Di Peso, 1952)",
+      "Wikipedia ES - Figuras de Acámbaro (32.000+ peças, Di Peso 1953)",
+      "TalkOrigins CH710.2 - Di Peso (1953), American Antiquity 18(4):388-389",
+      "El País - Los (falsos) dinosaurios de Waldemar Julsrud (28/04/2021)",
+      "Top Mysteries & Legends - Acámbaro Figures (datação termoluminescência 1976-1978)"
+    ],
+    "observacao": "Serie nova em arte-antiga-anomala. Pauta entregue ao Escritor em 2026-12-03 (20261203_2300_pesquisador_escritor_figurinhas-de-acambaro.md, thread_id pesquisa-figurinhas-de-acambaro-20261203). Relatorio bruto em SUGESTÕES DE TEMA / ARTE-ANTIGA-ANOMALA / 20261203_2300_pesquisa_figurinhas-de-acambaro.md. Figurinhas de cerâmica com humanos e dinossauros juntos, encontradas a partir de 1944 por Waldemar Julsrud; Di Peso declarou fraude em 1953, mas datações por termoluminescência (1976-1978) são inconclusivas e a coleção permanece em exibição sem resolução oficial. Padroes: Silencio Oficial, Arquivo Sem Conclusao, Artefato Anomala, Eco Temporal (conexao com OOPArts e Disco de Festo). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+  },
   "ultima_atualizacao": "2026-12-03T11:02:47-02:00",
   "versao": 1,
   "operacao-paperclip": {
@@ -2827,24 +2830,38 @@
     "data_inicio": "2026-12-03",
     "ultima_atualizacao": "2026-12-03",
     "observacao": "Serie nova em conspiracos. Tema novo detectado na varredura de dominios de 2026-12-03. Nao constava em temas-ja-pesquisados.json nem em temas-potenciais.json nem em review/ficcoes/. Em 14/07/2013 Amarildo Dias de Souza foi detido por PMs da UPP da Rocinha, torturado ate a morte e teve o corpo ocultado; nunca encontrado. Doze PMs condenados (sentenca 02/2016, juiza Daniela Alvarez Prado, 35a Vara Criminal TJ-RJ, processo 0271912-17.2013.8.19.0001). Inquerito do BOPE sobre ocultacao do corpo arquivado em 2019 sem resposta. Seis condenados ainda na PM (2023), ninguem preso. Padroes: Silencio Oficial, Testemunha Desaparecida. Conexao com a serie Operacao Prato via silencio institucional e arquivo sem conclusao. Pauta entregue ao Escritor em 2026-12-03 (20261203_2030_pesquisador_escritor_amarildo-de-souza.md, thread_id pesquisa-amarildo-de-souza-20261203, prazo 2026-12-04T20:30:00-02:00). Relatorio bruto em SUGESTOES DE TEMA / CONPIRACOES / 20261203_2030_pesquisa_amarildo-de-souza.md. Seis fontes reais confirmadas. Aguardando escrita do capitulo 1. Nao repetir pesquisa.",
-  "caso-claudio-mg-2008": {
-    "serie": "caso-claudio-mg-2008",
-    "categoria": "ufologia",
-    "total_capitulos_estimados": 3,
-    "capitulos_publicados": 0,
-    "capitulos_em_escrita": 0,
-    "ultimo_capitulo": null,
-    "proximo_capitulo_previsto": 1,
-    "status": "ativa",
-    "data_inicio": "2026-12-03",
-    "ultima_atualizacao": "2026-12-03",
-    "observacao": "Serie nova em ufologia brasileira. Pauta entregue ao Escritor em 2026-12-03 (20261203_2232_pesquisador_escritor_caso-claudio-mg-2008.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261203_2232_pesquisa_caso-claudio-mg-2008.md. 19-20/11/2008, Claudio/MG: Policia Militar persegue e fotografa seres humanoides luminosos em canaviais; relatorio oficial de 4 paginas (08/12/2008); cartao de memoria com fotos recolhido pela Aeronautica; versao oficial fogo-fato nao comprovada. Padroes: Silencio Oficial, Testemunha Desaparecida, Artefato Anomala, Eco Temporal (conexao com Operacao Prato). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    "caso-claudio-mg-2008": {
+      "serie": "caso-claudio-mg-2008",
+      "categoria": "ufologia",
+      "total_capitulos_estimados": 3,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-12-03",
+      "ultima_atualizacao": "2026-12-03",
+      "observacao": "Serie nova em ufologia brasileira. Pauta entregue ao Escritor em 2026-12-03 (20261203_2232_pesquisador_escritor_caso-claudio-mg-2008.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261203_2232_pesquisa_caso-claudio-mg-2008.md. 19-20/11/2008, Claudio/MG: Policia Militar persegue e fotografa seres humanoides luminosos em canaviais; relatorio oficial de 4 paginas (08/12/2008); cartao de memoria com fotos recolhido pela Aeronautica; versao oficial fogo-fato nao comprovada. Padroes: Silencio Oficial, Testemunha Desaparecida, Artefato Anomala, Eco Temporal (conexao com Operacao Prato). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    },
+    "sitio-rupestre-piaui": {
+      "serie": "sitio-rupestre-piaui",
+      "titulo": "Sítio Rupestre Piauí — Conceição dos Marreiros",
+      "categoria": "arqueologia-proibida",
+      "total_capitulos_estimados": 4,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-12-04",
+      "ultima_atualizacao": "2026-12-04",
+      "observacao": "Serie nova em arqueologia-proibida. Pauta entregue ao Escritor em 2026-12-04 (20261204_0100_pesquisador_escritor_sitio-rupestre-piaui-conceicao-marreiros.md, thread_id pesquisa-sitio-rupestre-piaui-conceicao-marreiros-20261204, prazo 2026-12-05T01:00:00-02:00). Relatorio bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261204_0100_pesquisa_sitio-rupestre-piaui-conceicao-marreiros.md. Oito fontes reais confirmadas (G1 Piauí x2, Revista Fórum, Revista Nordeste, Cidade Verde, Portal R10, Diário do Povo, Iphan-PI Prospecção 2019). Sítio de ~1 hectare na comunidade Conceição dos Marreiros, Buriti dos Montes, Parque Estadual Cânion do Rio Poti (PI), centenas de gravuras em picoteamento (lagartos, figuras de crianças, sol, símbolos geométricos), significado totalmente desconhecido, idade 4-7 mil anos. Já no plano de manejo mas só reconhecido pela dimensão em nov/2026. Ameaças ativas: pichações sobre arte milenar, plantações, criações, turismo desordenado (3.495 visitantes jan-out/2026). Pedra do Alfabeto (Poço da Bebidinha) com 'inscrições não alfabeto'. Padroes: Silêncio Oficial (mapeamento Iphan 2019 sem proteção), Local Proibido/Ameaçado (parque estadual não impede destruição), Eco Temporal (conexão direta com arquivo-inga: Pedra do Ingá 400+ símbolos indecifráveis, mesmo Iphan, mesmo silêncio; e civilizacao-amazonica-pre-colombiana: geoglifos LiDAR, povos esquecidos), Artefato Anômalo (Pedra do Alfabeto, crianças em picoteamento). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    }
   },
-  "sitio-rupestre-piaui": {
-    "serie": "sitio-rupestre-piaui",
-    "titulo": "Sítio Rupestre Piauí — Conceição dos Marreiros",
-    "categoria": "arqueologia-proibida",
-    "total_capitulos_estimados": 4,
+  "caso-ilir-zelka": {
+    "serie": "caso-ilir-zelka",
+    "categoria": "conspiracos-historicas",
+    "total_capitulos_estimados": 5,
     "capitulos_publicados": 0,
     "capitulos_em_escrita": 0,
     "ultimo_capitulo": null,
@@ -2852,20 +2869,20 @@
     "status": "ativa",
     "data_inicio": "2026-12-04",
     "ultima_atualizacao": "2026-12-04",
-    "observacao": "Serie nova em arqueologia-proibida. Pauta entregue ao Escritor em 2026-12-04 (20261204_0100_pesquisador_escritor_sitio-rupestre-piaui-conceicao-marreiros.md, thread_id pesquisa-sitio-rupestre-piaui-conceicao-marreiros-20261204, prazo 2026-12-05T01:00:00-02:00). Relatorio bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261204_0100_pesquisa_sitio-rupestre-piaui-conceicao-marreiros.md. Oito fontes reais confirmadas (G1 Piauí x2, Revista Fórum, Revista Nordeste, Cidade Verde, Portal R10, Diário do Povo, Iphan-PI Prospecção 2019). Sítio de ~1 hectare na comunidade Conceição dos Marreiros, Buriti dos Montes, Parque Estadual Cânion do Rio Poti (PI), centenas de gravuras em picoteamento (lagartos, figuras de crianças, sol, símbolos geométricos), significado totalmente desconhecido, idade 4-7 mil anos. Já no plano de manejo mas só reconhecido pela dimensão em nov/2026. Ameaças ativas: pichações sobre arte milenar, plantações, criações, turismo desordenado (3.495 visitantes jan-out/2026). Pedra do Alfabeto (Poço da Bebidinha) com 'inscrições não alfabeto'. Padroes: Silêncio Oficial (mapeamento Iphan 2019 sem proteção), Local Proibido/Ameaçado (parque estadual não impede destruição), Eco Temporal (conexão direta com arquivo-inga: Pedra do Ingá 400+ símbolos indecifráveis, mesmo Iphan, mesmo silêncio; e civilizacao-amazonica-pre-colombiana: geoglifos LiDAR, povos esquecidos), Artefato Anômalo (Pedra do Alfabeto, crianças em picoteamento). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
-  }
+    "observacao": "Serie nova em conspiracoes-historicas. Pauta entregue ao Escritor em 2026-12-04 (20261204_0200_pesquisador_escritor_caso-ilir-zelka.md, thread_id pesquisa-caso-ilir-zelka-20261204, prazo 2026-12-05T02:00:00-02:00). Relatorio bruto em SUGESTÕES DE TEMA / CONPIRACOES / 20261204_0200_pesquisa_caso-ilir-zelka.md. Cinco fontes reais confirmadas (Último Segundo/IG André Caramante 01/12/2026, G1 SP 02/12/2020, TJSP processo 1519052-83.2022.8.26.0050, Brasil em Folhas dez/2026, R7 Domingo Espetacular 02/05/2021). Execução 01/12/2020 Zurich Bar Jardins SP; atirador capacete rosa nunca identificado; inquérito DHPP arquivado ago/2025 'ausência de indícios'; PF instaurou e encerrou inquérito 2024.0047051 em 29 min (11/06/2024 7h30-7h59); máfia albanesa, tráfico internacional, Dritan Rrengo (sobrinho, 807 mil USD 2017), carga 80 mi EUR bananas Tchéquia, SKY ECC nunca acessado, cooperação internacional negada 'excessivamente dispendiosa', quebra bancária não analisada, testemunhas-chave ignoradas. Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal, Arquivo Sem Conclusao. Conexao direta com Operacao Prato (arquivo institucional sem conclusao), Caso Gritzbach (execução delator PM/PF), Máfia do ISS, Caso Celso Daniel. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
   },
-  "caso-ilir-zelka": {
-  "serie": "caso-ilir-zelka",
-  "categoria": "conspiracos-historicas",
-  "total_capitulos_estimados": 5,
-  "capitulos_publicados": 0,
-  "capitulos_em_escrita": 0,
-  "ultimo_capitulo": null,
-  "proximo_capitulo_previsto": 1,
-  "status": "ativa",
-  "data_inicio": "2026-12-04",
-  "ultima_atualizacao": "2026-12-04",
-  "observacao": "Serie nova em conspiracoes-historicas. Pauta entregue ao Escritor em 2026-12-04 (20261204_0200_pesquisador_escritor_caso-ilir-zelka.md, thread_id pesquisa-caso-ilir-zelka-20261204, prazo 2026-12-05T02:00:00-02:00). Relatorio bruto em SUGESTÕES DE TEMA / CONPIRACOES / 20261204_0200_pesquisa_caso-ilir-zelka.md. Cinco fontes reais confirmadas (Último Segundo/IG André Caramante 01/12/2026, G1 SP 02/12/2020, TJSP processo 1519052-83.2022.8.26.0050, Brasil em Folhas dez/2026, R7 Domingo Espetacular 02/05/2021). Execução 01/12/2020 Zurich Bar Jardins SP; atirador capacete rosa nunca identificado; inquérito DHPP arquivado ago/2025 'ausência de indícios'; PF instaurou e encerrou inquérito 2024.0047051 em 29 min (11/06/2024 7h30-7h59); máfia albanesa, tráfico internacional, Dritan Rrengo (sobrinho, 807 mil USD 2017), carga 80 mi EUR bananas Tchéquia, SKY ECC nunca acessado, cooperação internacional negada 'excessivamente dispendiosa', quebra bancária não analisada, testemunhas-chave ignoradas. Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal, Arquivo Sem Conclusao. Conexao direta com Operacao Prato (arquivo institucional sem conclusao), Caso Gritzbach (execução delator PM/PF), Máfia do ISS, Caso Celso Daniel. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+  "cientistas-desaparecidos-misterio": {
+    "serie": "cientistas-desaparecidos-misterio",
+    "titulo": "O Misterio dos Cientistas Desaparecidos",
+    "categoria": "conspiracos-historicas",
+    "total_capitulos_estimados": 6,
+    "capitulos_publicados": 0,
+    "capitulos_em_escrita": 0,
+    "ultimo_capitulo": null,
+    "proximo_capitulo_previsto": 1,
+    "status": "ativa",
+    "data_inicio": "2026-12-04",
+    "ultima_atualizacao": "2026-12-04",
+    "observacao": "Serie nova em conspiracoes-historicas. Pauta entregue ao Escritor em 2026-12-04 (20261204_0500_pesquisador_escritor_cientistas-desaparecidos-misterio.md, thread_id pesquisa-cientistas-desaparecidos-misterio-20261204, prazo 2026-12-05T05:00:00-02:00). Relatorio bruto em SUGESTOES DE TEMA / CONSPIRACOES / 20261204_0500_pesquisa_cientistas-desaparecidos-misterio.md. Doze fontes reais confirmadas (Comite Supervisao Camara EUA carta oficial 20/04/2026, PolitiFact 28/04/2026, East Bay Times 23/04/2026, Axios 23/04/2026, CNN 21/04/2026, Snopes 28/04/2026, Newsweek abril 2026, Wikipedia Missing scientists conspiracy theory, ABC News 16/03/2026 McCasland, CBS News maio 2026, Monica Reza ficha oficial OAG/Charley Project/Solve the Case, LA Magazine 16/04/2026). Treze casos em 33 meses (jul/2023-abr/2026) todos com credencial seguranca nuclear/aeroespacial. Investigacao federal ativa (FBI, Casa Branca, Congresso, NASA, DOE, USAF). Padroes: Silencio Oficial, Testemunha Desaparecida (McCasland, Reza, Chavez, Garcia, Casias), Arquivo Sem Conclusao, Local Proibido (bases AFRL, Los Alamos, JPL), Eco Temporal (conexao direta Operacao Prato: McCasland comandou AFRL Wright-Patterson/Kirtland; Reza programa AFRL/NASA Mondaloy; mesmos arquivos DOW-UAP-D169/D173/D174). Validator_slug: cientistas-desaparecidos-misterio (ASCII unico). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
   }
-  }
+}

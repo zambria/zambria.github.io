@@ -1325,3 +1325,26 @@ CHECK 7: PASS — nova série anomalia-atlantico-sul (1/4); ganchos para Cap 2 (
 
 3. Tornar rebuild_all.py portável (usar Path.home() ou variável de ambiente em vez de C:/Users/erico/)
 4. Adicionar testes unitários para md_to_html() (markdown library + edge cases NOTA DO AUTOR)
+
+---
+
+## CICLO 71 — 2026-12-04 04:30 -02
+**Série:** anomalia-atlantico-sul | **Capítulo:** 2/4 | **Subgênero:** Tecnológico-Cósmico / Fenomenológico-Íntimo / Arquivístico-Burocrático
+**Validator_slug:** anomalia-do-atlantico-sul | **Chars:** 64027 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/anomalia-atlantico-sul/capitulo-2.md com front matter 7 campos e 64027 chars; POV rotativo (Carla, engenheira Amazônia-1) — descoberta do bug de 4 anos no watchdog do safe mode + fix de emergência Nível 2 (uplink sem review) + imagens hexagonais (2.3 km, banda RED apenas) + análise física rigorosa do sensor CMOS (TDI, binning, stochastic resonance, array factor) + revelação: hexágonos = pulso magnético 7.7 Hz no silício, não estrutura no solo; fontes reais listadas (INPE Amazônia-1 specs, AEB relatório anomalia voo, NASA SEE in CMOS, ESA SWARM L1b, Teledyne e2v rad test); rebuild exit code 0, 89 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo capitulo-2-anomalia-do-atlantico-sul.html hash 49d95349...; commit 2d27a2f pushado para origin main; live: index HTTP 200 (3× ZAMBRIA); capítulo live confirmado 270 parágrafos (cap-paragrafo)
+**Novos Riscos:** capítulos 3-4 ainda sem .md real (serão escritos em ciclos futuros); POV rotativo planejado (Cap 3: astronauta brasileira, Cap 4: geofísico ON/África) exige consistência de voz; Dr. Mauro como agente duplo (fix ceega o olho / sabia do bug) — motivação ambígua; PNAMS operacional — monitoramento contínuo pode detectar segundo núcleo na África (frequência diferente, batimento 0.13 Hz)
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~120 min
+**Próximo Alvo Sugerido:** escrever capitulo-3-anomalia-atlantico-sul (astronauta brasileira na ISS cruza SAA — fosfenos formam sequência: números, coordenadas, nome dela, CPF — o pulso lê o corpo dela)
+
+---
+
+## GAUNTLET — CICLO 71 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug anomalia-do-atlantico-sul confere com SERIES_CONFIG; front matter 7 campos; cap 2 de 4 (total_capitulos: 4 confere com chapters: 4); 64027 chars ≥ 30.000; pasta anomalia-atlantico-sul existe; capitulo-2.md salvo; 5 fontes reais listadas.
+CHECK 2: PASS — cena mais forte = IV (sensor que sangra — densidade técnica real, derivação matemática 2.3 km) + VI (final no turno, prompt piscando 7.7 Hz); cena mais fraca = III (reunião que não aconteceu) — expandida sensorial no Pass 2 (cheiro café ruim, textura badge, peso tablet, zumbido projetor, gosto pão de queijo frio).
+CHECK 3: PASS — "Satélite que vê o invisível" subvertido (não é o satélite, é o bug; não é descoberta científica, é vazamento instrumental); "Engenheira brilhante" subvertido (ela criou o bug, não o fix; o fix veio de cima, sem review); "Imagem misteriosa" subvertido (não é no solo, é no sensor; não é alien, é física do silício); zero trope jogado direto.
+CHECK 4: PASS — ângulo BR único (INPE/Amazônia-1/LIT/CCM, engenheira mulher, endometriose como pano de fundo não-dito, bug real como metáfora, burocracia Nível 2 como horror), POV técnico não-cientista (engenharia de sistemas, não astrofísica), corpo como instrumento (endometriose, tendinite, taquicardia, peristalse), burocracia como horror (classificação, uplink de emergência, exclusão de autora do paper).
+CHECK 5: PASS — prompt piscando 7.7 Hz no final ressoa; Carla como testemunha/osso ressoa; "Sensor que sangra" como imagem central ressoa; bug como protetor irônico ressoa.
+CHECK 6: PASS — rebuild exit code 0, 89 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; commit 2d27a2f pushado origin main; index live HTTP 200; capítulo live HTTP 200 (270 cap-paragrafo).
+CHECK 7: PASS — aprofunda série anomalia-atlantico-sul (1→2 de 4: Mello → Carla); deixa ganchos (Cap 3: astronauta brasileira, fosfenos como leitura corporal; Cap 4: geofísico ON/África, segundo núcleo, frequência diferente, batimento 0.13 Hz; Dr. Mauro agente duplo; PNAMS operacional); voz evoluiu para tecnológico-cósmico-somático-burocrático-BR com POV rotativo.
