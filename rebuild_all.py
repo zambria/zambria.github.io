@@ -355,6 +355,15 @@ SERIES_CONFIG = {
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
         "validator_slug": "barragem-de-sobradinho"
+    },
+    "anomalia-atlantico-sul": {
+        "title": "Anomalia do Atlântico Sul",
+        "category": "Fenômenos Inexplicáveis",
+        "chapters": 4,
+        "folder": "anomalia-atlantico-sul",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "anomalia-do-atlantico-sul"
     }
 }
 

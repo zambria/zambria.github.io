@@ -155,6 +155,15 @@
         <li><a href="capitulo-1-barragem-de-sobradinho.html">Capítulo 1</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-anomalia-do-atlantico-sul" role="button" tabindex="0" aria-expanded="false">Série Anomalia do Atlântico Sul</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-anomalia-do-atlantico-sul" style="display: none">
+        <li><a href="capitulo-1-anomalia-do-atlantico-sul.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-anomalia-do-atlantico-sul.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-anomalia-do-atlantico-sul.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-anomalia-do-atlantico-sul.html">Capítulo 4</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 <!-- Categoria: Ufologia Internacional -->
@@ -919,6 +928,17 @@
     function fecharSeriebarragemdesobradinho() { const ultimo = serieItensbarragemdesobradinho.length - 1; serieItensbarragemdesobradinho.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListabarragemdesobradinho.style.display = 'none'; serieListabarragemdesobradinho.style.visibility = 'hidden'; serieItensbarragemdesobradinho.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnbarragemdesobradinho.setAttribute('aria-expanded', 'false'); }
     serieBtnbarragemdesobradinho.addEventListener('click', () => { const aberto = serieListabarragemdesobradinho.style.display === 'block'; if (aberto) { fecharSeriebarragemdesobradinho(); } else { abrirSeriebarragemdesobradinho(); } });
     serieBtnbarragemdesobradinho.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnbarragemdesobradinho.click(); } });
+  }
+
+  /* Handler da série anomalia-do-atlantico-sul */
+  const serieBtnanomaliadoatlanticosul = document.getElementById('serie-anomalia-do-atlantico-sul');
+  const serieListaanomaliadoatlanticosul = document.getElementById('capitulos-anomalia-do-atlantico-sul');
+  if (serieBtnanomaliadoatlanticosul && serieListaanomaliadoatlanticosul) {
+    const serieItensanomaliadoatlanticosul = Array.from(serieListaanomaliadoatlanticosul.querySelectorAll('li'));
+    function abrirSerieanomaliadoatlanticosul() { serieListaanomaliadoatlanticosul.style.display = 'block'; serieListaanomaliadoatlanticosul.style.visibility = 'visible'; void serieListaanomaliadoatlanticosul.offsetHeight; serieItensanomaliadoatlanticosul.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnanomaliadoatlanticosul.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieanomaliadoatlanticosul() { const ultimo = serieItensanomaliadoatlanticosul.length - 1; serieItensanomaliadoatlanticosul.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaanomaliadoatlanticosul.style.display = 'none'; serieListaanomaliadoatlanticosul.style.visibility = 'hidden'; serieItensanomaliadoatlanticosul.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnanomaliadoatlanticosul.setAttribute('aria-expanded', 'false'); }
+    serieBtnanomaliadoatlanticosul.addEventListener('click', () => { const aberto = serieListaanomaliadoatlanticosul.style.display === 'block'; if (aberto) { fecharSerieanomaliadoatlanticosul(); } else { abrirSerieanomaliadoatlanticosul(); } });
+    serieBtnanomaliadoatlanticosul.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnanomaliadoatlanticosul.click(); } });
   }
 
   /* Botão Voltar */
