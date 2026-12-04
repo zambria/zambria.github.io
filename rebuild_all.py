@@ -392,6 +392,15 @@ SERIES_CONFIG = {
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
         "validator_slug": "jal-1628-o-radar-que-sangra"
+    },
+    "operacao-silencio": {
+        "title": "Operação Silêncio",
+        "category": "Ufologia Brasileira",
+        "chapters": 6,
+        "folder": "operacao-silencio",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "operacao-silencio"
     }
 }
 

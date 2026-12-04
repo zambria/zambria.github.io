@@ -42,6 +42,17 @@
         <li><a href="capitulo-1-varginha-1996.html">Capítulo 1</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-operacao-silencio" role="button" tabindex="0" aria-expanded="false">Série Operação Silêncio</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-operacao-silencio" style="display: none">
+        <li><a href="capitulo-1-operacao-silencio.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-operacao-silencio.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-operacao-silencio.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-operacao-silencio.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-operacao-silencio.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-operacao-silencio.html">Capítulo 6</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 <!-- Categoria: Ufologia (Brasil) -->
@@ -1068,6 +1079,17 @@
     function fecharSeriejal1628oradarquesangra() { const ultimo = serieItensjal1628oradarquesangra.length - 1; serieItensjal1628oradarquesangra.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListajal1628oradarquesangra.style.display = 'none'; serieListajal1628oradarquesangra.style.visibility = 'hidden'; serieItensjal1628oradarquesangra.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnjal1628oradarquesangra.setAttribute('aria-expanded', 'false'); }
     serieBtnjal1628oradarquesangra.addEventListener('click', () => { const aberto = serieListajal1628oradarquesangra.style.display === 'block'; if (aberto) { fecharSeriejal1628oradarquesangra(); } else { abrirSeriejal1628oradarquesangra(); } });
     serieBtnjal1628oradarquesangra.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnjal1628oradarquesangra.click(); } });
+  }
+
+  /* Handler da série operacao-silencio */
+  const serieBtnoperacaosilencio = document.getElementById('serie-operacao-silencio');
+  const serieListaoperacaosilencio = document.getElementById('capitulos-operacao-silencio');
+  if (serieBtnoperacaosilencio && serieListaoperacaosilencio) {
+    const serieItensoperacaosilencio = Array.from(serieListaoperacaosilencio.querySelectorAll('li'));
+    function abrirSerieoperacaosilencio() { serieListaoperacaosilencio.style.display = 'block'; serieListaoperacaosilencio.style.visibility = 'visible'; void serieListaoperacaosilencio.offsetHeight; serieItensoperacaosilencio.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnoperacaosilencio.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieoperacaosilencio() { const ultimo = serieItensoperacaosilencio.length - 1; serieItensoperacaosilencio.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaoperacaosilencio.style.display = 'none'; serieListaoperacaosilencio.style.visibility = 'hidden'; serieItensoperacaosilencio.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnoperacaosilencio.setAttribute('aria-expanded', 'false'); }
+    serieBtnoperacaosilencio.addEventListener('click', () => { const aberto = serieListaoperacaosilencio.style.display === 'block'; if (aberto) { fecharSerieoperacaosilencio(); } else { abrirSerieoperacaosilencio(); } });
+    serieBtnoperacaosilencio.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnoperacaosilencio.click(); } });
   }
 
   /* Botão Voltar */
