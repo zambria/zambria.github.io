@@ -1107,3 +1107,24 @@ CHECK 4: PASS — ângulo BR (Rio Branco, Acre, Rua Taquari, bairro Bosque, UFAC
 CHECK 5: PASS — nome do leitor riscado no armário, página em branco que escreve sozinha, "o próximo leitor: você", caderno brilhando no escuro ressoam; leitor implicado como próximo código.
 CHECK 6: PASS — rebuild exit code 0, 81 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo hasheado (e0efb1d4...); live confirmado via curl (index HTTP 200, capítulo HTTP 200, 82 cap-paragrafo, título OK).
 CHECK 7: PASS — nova série bruno-borges-quarto-cifrado (1/1, fechada); deixa ganchos (catorze livros nunca decodificados, estátua com "ELE NÃO ESTÁ CIMA. ELE ESTÁ DENTRO", quinta canção que afeta o nervo óptico, conexão 03h17 com Guarapiranga); voz evoluiu para ufológico-documental-leitor-BR..
+
+
+---
+## CICLO 62 — 2026-12-03 22:31 -02
+**Série:** uvb-76-o-zumbido | **Capítulo:** 1/1 (série nova, fechada) | **Subgênero:** Tecnológico-Cósmico / Fenomenológico-Íntimo / Quiet / O Arquiteto do Medo (mito inventado sobre fenômeno real)
+**Validator_slug:** uvb-76-o-zumbido | **Chars:** 30858 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falhados:** nenhum
+**Fixes Aplicados:** nova série uvb-76-o-zumbido cadastrada em SERIES_CONFIG + ALL_SERIES_HANDLERS + sidebar categoria Fenômenos Inexplicáveis (rebuild_all.py); criação de HISTÓRIAS ORIGINAIS/uvb-76-o-zumbido/capitulo-1.md com front matter 7 campos e 30858 chars; 6 cenas (I–VI) + coda direta em segunda pessoa + NOTA DO AUTOR; fenômeno real UVB-76/"The Buzzer" (4625 kHz, zumbido contínuo documentado desde c. 1982, vozes ocasionais em russo); ficcionalização: o zumbido invade o corpo (dentes, osso mastoide, líquido cefalorraquidiano), voz em português nomeia o ouvinte como próximo transmissor, leitor implicado como último nó da cadeia transmissiva; eco cross-series 03h17 (relógio parado) presente; fontes reais listadas (monitoramento de rádioamadores UVB-76/MDZhB em 4625 kHz, transmissões de voz ocasionais, Priyom.org, estações de números Lincolnshire Poacher/Swedish Rhapsody, alocação HF de 4625 kHz); rebuild exit code 0, 82 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; novo capítulo capitulo-1-uvb-76-o-zumbido.html; commit 9037fb9 pushado para origin main; live confirmado via curl (index HTTP 200, 3× ZAMBRIA; capítulo HTTP 200, 69 cap-paragrafo, handler serie-uvb-76-o-zumbido presente, título OK)
+**Novos Riscos:** git add -A arrastou arquivos de processo paralelo (SUGESTÕES DE TEMA/UFOLOGIA/20261203_2232_pesquisa_caso-claudio-mg-2008.md e caixa-de-mensagens/saida/20261203_2232_pesquisador_escritor_caso-claudio-mg-2008.md) — não são do Ciclo 62, não reivindicar autoria; monitorar
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts=\"ERRO\" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~90 min
+**Próximo Alvo Sugerido:** nova série de SUGESTÕES DE TEMA (UFOLOGIA/FENOMENOS-INEXPLICAVEIS)
+
+## GAUNTLET — CICLO 62 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug uvb-76-o-zumbido exato (= slugify("UVB-76 — O Zumbido")); front matter 7 campos; cap 1 de 1 (total_capitulos: 1 confere com chapters: 1); 30858 chars ≥ 30.000; pasta uvb-76-o-zumbido existe; capitulo-1.md salvo; 5 fontes reais listadas.
+CHECK 2: PASS — cena mais fraca não identificada; ritmo de acúmulo mantido; atmosfera tecnológico-cósmica-quiet.
+CHECK 3: PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; horror = frequência/arquivo que lê de volta, leitor como transmissor.
+CHECK 4: PASS — ângulo BR (Juiz de Fora, MG, rádioamadorismo de ondas curtas) + leitor como nó final da cadeia é original para a série e para o site.
+CHECK 5: PASS — o zumbido devolvendo a própria respiração de Mauro com atraso de meio segundo + "o próximo transmissor é quem lê" ressoam; leitor implicado como último nó da cadeia.
+CHECK 6: PASS — rebuild exit code 0, 82 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; live confirmado via curl (index HTTP 200, capítulo HTTP 200, 69 cap-paragrafo, handler própria presente, 0 links posts/).
+CHECK 7: PASS — nova série uvb-76-o-zumbido (1/1, fechada); deixa ganchos (receptor encontrado na calçada como objeto itinerante, próximo ouvinte, eco 03h17 com outras séries); voz evoluiu para tecnológico-cósmico-leitor-BR.
