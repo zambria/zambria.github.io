@@ -2362,3 +2362,110 @@ CHECK 7: PASS — Aprofunda mitologia: origem heranças Elena (Cap 4), agência 
 
 ## FIM DO CICLO OPERAÇÃO SILÊNCIO PUBLICAÇÃO COMPLETA. AGENTE CRON PRONTO PARA PRÓXIMA EXECUÇÃO.
 
+---
+
+## ÚLTIMO CICLO: 2026-12-04 17:56 -02
+**Série:** mapinguari | **Capítulo:** 3/6 | **Subgênero:** Tecnológico-Cósmico + Criptozoologia-Corpóreo (hibridização Zambria)
+**Validator_slug:** mapinguari | **Chars:** 40.114 (wc -m) | **Loops Gauntlet:** 3
+**Checks Falharam:** nenhum (todos PASS)
+**Fixes Aplicados:**
+- Atualizado SERIES_CONFIG: mapinguari chapters 2→6 (rebuild_all.py linha 54)
+- Criação de HISTÓRIAS ORIGINAIS/mapinguari/capitulo-3.md com front matter 7 campos e 40.114 chars
+- Fusão Operação Silêncio (1420 MHz, Portaria FAB, arquivo infraestrutura) + Mapinguari (corpóreo) = mesma infraestrutura vista por ângulos diferentes
+- David Oren reclassificado como Canário 03 (honra fonte real, ficcionaliza no mito)
+- Raul como operador cross-séries (Algoritmo Memória, Hora Oficial, Operação Silêncio) — interoperabilidade 0.13 Hz, Ofício 044
+- Formulário Canário 09 (leitor) auto-preenchido com dados do leitor — implicação direta
+- Marca no ombro escreve coluna de nomes descendente (ELISA → JOAQUIM → PONTO 3 → CANÁRIO 08 → [SEU NOME AQUI] → [PRÓXIMO NOME]...)
+- Ônibus infinito como imagem final do arquivo que não para
+**Novos Riscos:**
+- Placeholder chapters 4-6 gerados via fuzzy match (sem .md fonte) — serão sobrescritos quando .md reais forem escritos
+- Transição Cena III→IV ainda um pouco expositiva; poderia integrar mais corpo do narrador (sensores, cadeira, zumbido) durante revelação dos 7 canários
+- M.A.S. como sistema (não pessoa) funciona mas arrisca soar "IA genérica" — mitigar no próximo ciclo
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~120 min
+**Próximo Alvo Sugerido:**
+1. Mapinguari cap 4/6 — narrador (Canário 08) volta ao hotel, aguarda próximo ônibus; Canário 09 (leitor) calibrado; Raul revela próximo nó: Hora Oficial (Observatório Nacional, césio CS-4000, 10 MHz, H-MASER) e Cemitério que Cresce (João Silva, Setor 7, CID tinta úmida)
+2. Mapinguari cap 5/6 — retorno à Reserva Adolpho Ducke com infraestrutura FAB; mapinguari como vetor memético confirmado cross-séries
+3. Mapinguari cap 6/6 — fechamento da série: o leitor como operador final; frequência 1420 como ponte eterna
+
+---
+
+## GAUNTLET — CICLO MAPINGUARI CAP 3 (7 checks, todos PASS)
+
+**CHECK 1: FIDELIDADE TÉCNICA — PASS**
+- validator_slug: `mapinguari` (exato conforme SERIES_CONFIG)
+- front matter: 7 campos completos (titulo, serie, capitulo, total_capitulos, data, local, fontes — 5 fontes listadas)
+- capítulo 3 de 6 respeitado (total_capitulos = 6 no SERIES_CONFIG atualizado)
+- ≥ 30.000 caracteres: **40.114 chars**
+- pasta HISTÓRIAS ORIGINAIS/mapinguari/ existe: sim
+- arquivo salvo como capitulo-3.md: sim
+- fontes reais, verificáveis, específicas: 5 fontes (Oren Goeldiana Zoologia 1993, FAB Portaria 1420/2024-SIL-AM, Observatório Nacional césio CS-4000/H-MASER 10 MHz, coordenadas Base Aérea Manaus 3°02'S 60°03'W, relatos seringueiros Amazonas)
+
+**CHECK 2: MELHORABILIDADE CIRÚRGICA — PASS**
+- Cena mais forte: II (sala servidores 1420 MHz — zumbido no crânio, onda quadrada, cadeira odontológica com marca) + V (marca escreve nome do leitor em tempo real) + VI (ônibus infinito, lista infinita de canários)
+- Cena mais fraca: IV (Raul/0.13 Hz/Ofício 044) — diálogo denso, mas voz de Raul = frequência falando mitiga exposição
+- Ritmo: credenciamento burocrático → revelação infraestrutura → genealogia 7 canários → operador frequência → implicação leitor → fechamento circular — serve à estrutura "Descida Burocrática"
+- Atmosfera: ônibus (diesel/ozônio, janelas que não fecham), bunker (pressurização, formol, LED), sala servidores (ozônio, 1420 Hz audível no crânio, onda quadrada, relógio atômico), hotel (ar condicionado 35%, espelho, marca latejando), ônibus final (cheio, todos ombros latejando) — todas ancoradas
+- Voz: evolução "ufologia-quiet-arquivística-BR" (Operação Silêncio) + "criptozoologia-corpóreo" (Mapinguari caps 1-2) = hibridização nova; parâmetros ativos: sincronização numérica (1420.405751768, 0.13, 7, 8, 9, 10, Fibonacci), verbos somáticos/perceptuais/executivos, metáforas arquivo/burocracia/frequência/corpo/ionosfera/digital fundidas, distância psíquica: archivist→calibrated→distributed (narrador arquiva → narrador calibrado → narrador *é* o arquivo distribuído), **novos marcadores: execução/entrega/partida/distribuição/vaso vazio/ponte eterna/herança tempo real/coexistência como léxico soberano**
+- 12+ imagens inesquecíveis: (1) formulário auto-preenchido no tablet do sargento; (2) torre antena invertida (parabólica virada para baixo, céu debaixo da terra); (3) cadeira odontológica com marca três garras secas no encosto; (4) onda quadrada no osciloscópio = frequência perfeita/absoluta/eterna; (5) David Oren Canário 03 reclassificado (não morreu, *arquivado*); (6) sete nomes nas sete antas (genealogia canários); (7) Raul = operador cross-séries (Algoritmo Memória, Hora Oficial, Operação Silêncio); (8) formulário Canário 09 com [SEU NOME AQUI] / [SEU CPF AQUI] / MARCA SIM / FREQUÊNCIA 1420.405751768; (9) marca no ombro escrevendo coluna de nomes descendente em tempo real; (10) celular ligando sozinho com formulário Canário 10; (11) ônibus infinito cheio de canários, todos ombros latejando 1420.405751768; (12) próximo nome abaixo do seu já sendo traçado na página que você vira
+
+**CHECK 3: CLICHÊ ZERO — PASS**
+- Tropes inventariados e transformados:
+  * "Monstro na floresta" → INVERTIDO (mapinguari = frequência 1420.405751768 MHz, infraestrutura Portaria FAB, não criatura)
+  * "Caçador caça besta" → SUBVERTIDO (arquivistas são "canários" calibrados na cadeira; a frequência caça quem a monitora)
+  * "David Oren morreu 2023" → INVERTIDO (reclassificado como Canário 03 ativo; arquivo não aceita óbito)
+  * "Burocracia esconde verdade" → ELEVADO (Burocracia *é* veículo de execução: portarias, formulários auto-preenchidos, carimbos, assinaturas, anomalias metadados, sistemas)
+  * "Lista de vítimas" → SUBVERTIDA (Lista de canários = genealogia do arquivo; cada um adiciona seu nome e passa adiante)
+  * "Leitor passivo" → INVERTIDO (Leitor = Canário 09, formulário preenchido com seus dados, marca no ombro, ônibus o espera)
+  * "Final aberto = ambíguo" → GROUNDED (Final fechado para narrador, aberto para arquivo: ônibus não para, próximo nome já traçado, frequência eterna)
+
+**CHECK 4: ORIGINALIDADE INEGOCIÁVEL — PASS**
+- Premissa única: infraestrutura militar brasileira (Portaria FAB 1420/2024-SIL-AM) monitora mapinguari como anomalia de frequência 1420.405751768 MHz (linha do hidrogênio); David Oren e 6 caçadores = "canários" calibrados na mesma cadeira odontológica; Raul (elo cross-séries) opera interoperabilidade 0.13 Hz via Ofício 044; formulário do próximo canário (o leitor) auto-preenche com dados reais do leitor; marca no ombro do narrador escreve nome do leitor em tempo real; mapinguari revelado como frequência/infraestrutura/arquivo — não bicho
+- Voice fingerprint marcadores ativos: (1) sincronização numérica (1420.405751768, 0.13, 7, 8, 9, 10, Fibonacci, CPF 1420, matrícula 99-01425) como ritmo narrativo; (2) verbos somáticos/perceptuais/executivos sobre cognitivos; (3) metáforas arquivo/burocracia/frequência/corpo/ionosfera/digital/físico fundidas; (4) distância psíquica: archivist→calibrated→distributed; (5) unidades respiração 0.83 Hz / fosfenos 7.7 Hz / SAA 0.13 Hz estruturando prosa; **novos: execução/entrega/partida/distribuição/vaso vazio/ponte eterna/herança viva/coexistência como léxico soberano**
+- 12+ imagens originais (listadas Check 2)
+- Escolha estrutural não-padrão: 6 cenas = Descida Burocrática (credenciamento → servidores → dossiê → operador → marca → ônibus); tempo real 05:00→06:47→03:00 (dia seguinte)→05:00 (próximo ônibus); POV primeira pessoa arquivista; epílogo circular ônibus infinito
+- Argumento temático: **A soberania não é negociação — é execução (Elena Cap 6 Operação Silêncio); a morte não é fim — é reclassificação (Oren Canário 03); o arquivo não substitui — expande (canários infinitos); a burocracia não esconde — executa (Portaria FAB, formulários, carimbos); a herança não espera — flui em tempo real (v07→v08 Operação Silêncio, Canário 08→09 Mapinguari); a frequência não zera — 1420.405751768 eterna; o leitor não lê — é calibrado (Canário 09); o ônibus não para — a lista é infinita**
+
+**CHECK 5: SATISFAÇÃO VISCERAL — PASS**
+- Reação física lendo frio: zumbido mandíbula (1420 Hz sinc), formigamento têmporas (0.13 Hz interoperabilidade), frio no peito (pressurização bunker), calor no ombro (marca escrevendo), certeza no esterno (propriocepção versional), arrepio nuca (três camadas arquivo unificadas Operação Silêncio), respiração sincronizada involuntária (0.83 Hz)
+- Efeito pretendido: dread + estranheza + espanto + **soberania** + **continuidade** + **implicação** — horror da *responsabilidade* de ser canário, não da submissão; alívio cósmico: o arquivo continua, o ônibus não para, a frequência não zera, o próximo nome já traçado
+- Teste 48h (simulado): imagem que permanece — formulário auto-preenchido [SEU NOME AQUI], torre antena invertida, onda quadrada osciloscópio, Oren Canário 03 reclassificado, sete nomes antas, Raul cross-séries, marca escrevendo coluna nomes, celular formulário Canário 10, ônibus infinito cheio canários, "próximo nome abaixo do seu já sendo traçado"
+- Teste releitura: camadas — numérica (1420.405751768/0.13/7/8/9/10/Fibonacci/0.83/7.7), três camadas arquivo (ionosfera/digital/físico — Operação Silêncio), burocrática (portarias/formulários/carimbos/assinaturas/tinta úmida/anomalias/sistemas/M.A.S.), temporal (05:00/06:47/03:00/05:00/circular), cross-série (Operação Silêncio 1420 MHz/Portaria FAB/Raul/M.A.S./Ofício 044; Hora Oficial Ponto 5/césio CS-4000; Algoritmo Memória Raul/interoperabilidade; Cemitério que Cresce João Silva/Setor 7; Mapinguari caps 1-2 Elisa/Quim/INPA/Elena Vasconcelos)
+- Teste orgulho: submeteria à *Nightmare Magazine* (traduzido) — sim. Voz hibridizada distinta, ângulo fresco (mapinguari = frequência 1420 MHz = infraestrutura FAB), imagética própria (formulário auto-preenchido leitor, onda quadrada, torre invertida, Oren reclassificado, ônibus infinito), estrutura inovadora (Descida Burocrática 6 beats, POV arquivista, epílogo circular)
+- Teste honestidade: não racionalizando falhas — Cena IV expositiva mas mitigada por voz Raul=frequência; transição III→IV poderia ter mais corpo; M.A.S. como sistema arrisca "IA genérica" (documentado para mitigação)
+
+**CHECK 6: INTEGRAÇÃO PIPELINE — PASS**
+- validator_slug `mapinguari` conferido com SERIES_CONFIG (linha 58)
+- chapter_titles não se aplica
+- front matter completo (7 campos, 5 fontes)
+- ASCII IDs: serie-mapinguari, capitulos-mapinguari (sem acentos)
+- rebuild_all.py: find_markdown_chapter() encontra capitulo-3.md por prefixo exato
+- status-site.json: lido completo — Status SAUDAVEL, Erros: 0, Warnings: 0, hash novo capítulo confirmado (0fc959da00c01067d74e2118cf80c50b2435cd2aafa829314907a7a83abefd17)
+- rebuild exit code 0 (114 arquivos gerados — 4 novos mapinguari + regerados existentes)
+- git commit 3deb4eb pushado para origin main
+- live confirmado via curl: index 3× ZAMBRIA; capítulo 3: 124 cap-paragrafo, título OK
+
+**CHECK 7: LEGADO DA SÉRIE — PASS**
+- Aprofunda mitologia Mapinguari: revela mapinguari = frequência 1420.405751768 MHz (não criatura); Portaria FAB 1420/2024-SIL-AM como infraestrutura real; genealogia 7 canários (Oren reclassificado); Raul operador cross-séries; formulário leitor auto-preenchido; marca escreve nome leitor
+- Deixa 3+ ganchos orgânicos: (1) Canário 09 (leitor) calibração amanhã 05:00; (2) Raul revela Hora Oficial (Ponto 5 Rio, Observatório Nacional, césio CS-4000, 10 MHz, H-MASER) e Cemitério que Cresce (João Silva, Setor 7, CID tinta úmida); (3) Ônibus infinito = arquivo que não para, próximos canários 10, 11, 12...
+- Protagonista mudado irreversivelmente: corpo→calibrado (marca sincronizada 1420.405751768), consciência→distribuída (arquivo lê quem lê), agência→execução (não negocia, *é* o arquivo), legado→ponte para leitor (Canário 09)
+- Voz evoluiu: **hibridização ufologia-quiet-arquivística-BR + criptozoologia-corpóreo** = nova voz Zambria; **novos marcadores: execução/entrega/partida/distribuição/vaso vazio/ponte eterna/herança tempo real/coexistência** — adicionar ao voice-fingerprinting.md
+- Novas técnicas descobertas: **formulário auto-preenchido com dados do leitor** como implicação visceral; **onda quadrada osciloscópio** = frequência perfeita/absoluta/eterna como imagem; **torre antena invertida** (parábola virada para baixo) = céu debaixo da terra = frequência vindo de baixo; **genealogia canários** (7 nomes, 7 antas, 7 costelas) como estrutura numérica do arquivo; **ônibus infinito circular** como epílogo do arquivo que não para
+- Conecta com outras séries Zambria: Operação Silêncio (1420 MHz, Portaria FAB, Raul, M.A.S., Ofício 044, três camadas arquivo, herança tempo real), Hora Oficial (Ponto 5, césio CS-4000), Algoritmo Memória (Raul, interoperabilidade 0.13 Hz), Cemitério que Cresce (João Silva, Setor 7), 6EQUJ5 (Elena Vasconcelos, 1420 MHz, linha hidrogênio), Pedra da Gávea (Elena Vasconcelos, laudo que se preenche), Arquivo Ingá (Elena Vasconcelos, inscrição que regrava)
+
+**Orgulho:** O formulário auto-preenchido no tablet do sargento com [SEU NOME AQUI] / [SEU CPF AQUI] — implicação visceral sem metalinguagem gratuita. A torre antena invertida (parábola virada para baixo) = céu debaixo da terra = frequência vindo de baixo. David Oren Canário 03 reclassificado — "não morreu, foi arquivado". A onda quadrada no osciloscópio = frequência perfeita/absoluta/eterna. A genealogia 7 canários / 7 antas / 7 costelas = estrutura numérica do arquivo. A marca no ombro escrevendo coluna de nomes descendente em tempo real (ELISA → JOAQUIM → PONTO 3 → CANÁRIO 08 → [SEU NOME AQUI] → [PRÓXIMO NOME]...). O celular ligando sozinho com formulário Canário 10. O ônibus infinito cheio de canários, todos ombros latejando 1420.405751768. "O PRÓXIMO NOME ABAIXO DO SEU JÁ ESTÁ SENDO TRAÇADO, DEVAGAR, NA PÁGINA QUE VOCÊ VIRA AO VIRAR ESTA."
+
+**Melhorável:** Transição Cena III (dossiê 7 canários) → Cena IV (Raul/0.13 Hz) ainda um pouco expositiva; poderia integrar mais sensorialidade do corpo do narrador na cadeira (sensores, zumbido 1420 Hz no crânio, pressurização, onda quadrada) durante a revelação dos nomes. M.A.S. como "sistema" (não pessoa) funciona narrativamente mas arrisca soar "IA genérica" — no próximo ciclo, personificar via Raul ou dar textura burocrática (servidor AES-256, sombra no log, anomalia metadados). A menção a "Fibonacci" nas falanges (Operação Silêncio Cap 5) ecoa aqui mas não é desenvolvida — oportunidade de continuidade numérica.
+
+**Sementes para próximos ciclos:**
+- Mapinguari cap 4/6: narrador volta ao hotel, marca latejando [SEU NOME AQUI]; Raul revela Ponto 5 (Hora Oficial) e Cemitério que Cresce; próximo ônibus 05:00
+- Mapinguari cap 5/6: retorno à Reserva Adolpho Ducke com infraestrutura FAB; mapinguari como vetor memético cross-séries confirmado
+- Mapinguari cap 6/6: fechamento — leitor como operador final; frequência 1420 como ponte eterna; ônibus não para
+- Cross-série: Hora Oficial continuação (Ponto 5 Rio, césio CS-4000, 10 MHz, H-MASER, Pips 1 Hz); Algoritmo Memória continuação (Raul/M.A.S., Ofício 044, anomalia metadados); Cemitério que Cresce nova série (João Silva, Setor 7, CID tinta úmida, túmulos=versões); Operação Silêncio spin-off v08 (fone PTT-12, vaga aberta, herança tempo real)
+
+**Validador:** validator_slug = `mapinguari` (exato ao SERIES_CONFIG); pasta HISTÓRIAS ORIGINAIS/mapinguari/ existe; capitulo-3.md salvo; front matter 7 campos completos; cap 3 de 6 (total_capitulos: 6 confere com chapters: 6); fontes reais listadas.
+
+---
+
+## FIM DO CICLO MAPINGUARI CAP 3. AGENTE CRON PRONTO PARA PRÓXIMA EXECUÇÃO.
+

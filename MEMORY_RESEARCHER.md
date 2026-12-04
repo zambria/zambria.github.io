@@ -908,3 +908,39 @@ VERDICT: PASS
 
 TODOS OS 5 CHECKS = PASS. CICLO 26 CONCLUÍDO COM SUCESSO. NOVA SÉRIE mystery-drone-incursions CRIADA (7 caps planejados). SCORE MÁXIMO 100/100 — QUALIDADE EXCEPCIONAL. DESCOBERTA FRESCA EM FILA SATURADA — FONTES OFICIAIS SENADO/CÂMARA/FBI/CNN. CONEXÕES DUPLAS COM NÓ CENTRAL OPERAÇÃO PRATO E NOVA SÉRIE ORBS-LAUNCHING-ORBS. SISTEMA AINDA EM HOLDING PATTERN AGUARDANDO ESCRITOR (caixa-de-mensagens/entrada VAZIA em 26 ciclos / ~60 horas).
 ---
+
+## CICLO 27 — EXECUTADO (Cron 2026-12-04 19:00 -02:00)
+**Data/Hora:** 2026-12-04 19:00 -02:00
+**Domínio Vencedor:** sobrenatural
+**Tema Escolhido:** ammons-demon-house
+**Score:** 100 | **Fontes:** 7 | **Padrões:** 5 (Silêncio Oficial, Testemunha Oficial, Local Proibido, Artefato Anômalo, Eco Temporal) | **Conexões:** 5 diretas (operacao-prato, enfield-poltergeist, castelinho-da-rua-apa, assombracao-documentada-casos-policiais, vampiro-highgate, fantasma-de-maules-le-loyon)
+**Checks Falharam:** NENHUM — TODOS 5 PASS (primeira passagem limpa — descoberta fresca via web scan Indianapolis Star/DCS/DocumentCloud, não em fila)
+**Fixes Aplicados:** N/A
+**Tempo Total:** ~45 minutos
+**Próximo Alvo Sugerido:** sobrenatural — Portland Poltergeist 2025 (20+ testemunhas, foto/áudio/vídeo, Spooky Valley VERIFIED) OU conspiracoes — Operação Gladio (já em listas, score 95+, aguardando escritor) OU arqueologia-proibida — Grutas Longyou China (24 cavernas artificiais 2000+ anos, nenhuma inscrição/ferramenta/documento, score 100/100, aguardando escritor)
+
+### HISTÓRICO DE CICLOS (apêndice)
+|| Data | Tema | Domínio | Score | Fontes | Status | Pauta Entregue | Série ||
+|------|------|---------|-------|--------|--------|----------------|-------|
+|| 2026-12-04 | Ammons Demon House | sobrenatural | 100 | 7 | em_execucao | 20261204_1900_pesquisador_escritor_ammons-demon-house.md | ammons-demon-house |
+
+### GAUNTLET PRIME — 5 CHECKS (Ciclo 27)
+CHECK 1: FIDELIDADE FONTES — PASS — Evidência: total_fontes=7 no frontmatter (Indianapolis Star investigação original Marisa Kwiatkowski 25/01/2014 — 800 págs registros; Indianapolis Star republicação 15/10/2026 — confirmação editorial; DCS Intake Officer's Report 20/04/2012 — DocumentCloud documento oficial; Capitão Charles Austin Gary PD 36 anos — depoimento oficial "I am a believer"; Rev. Michael Maginot Diocese Gary exorcista — 3 exorcismos maiores autorizados Bispo Melczek; Enfermeiro Walker + staff Methodist Hospital Gary — testemunhas wall-walking; Wikipedia Ammons haunting case — 20+ referências primárias) — todas com URL/referência verificável. Tema AUSENTE de temas-ja-pesquisados.json antes da inserção (grep "ammons-demon-house" retornou 0 hits). Ausente de review/ficcoes/. Categoria sobrenatural corresponde à pasta SUGESTÕES DE TEMA/SOBRENATURAL/ existente (45+ relatórios).
+VERDICT: PASS
+
+CHECK 2: PROFUNDIDADE INVESTIGATIVA — PASS — Evidência: lacuna genuína e irreconciliável (explicação oficial bifurcada: paranormal vs folie à deux — nenhuma conta para TODOS os fatos). Documento oficial: DCS Intake Officer's Report (20/04/2012) registra wall-walking como FATO OBSERVADO por enfermeiro e assistente social, base para custódia emergencial sem ordem judicial. Testemunho: Capitão Charles Austin (36 anos Gary PD, "I am a believer"), Rev. Michael Maginot (exorcista autorizado, 3 exorcismos maiores), Enfermeiro Walker ("There's no way he could've done that"), Assistente social Valerie Washington (DCS), Dr. Geoffrey Onyeukwu (notas: "delusions of ghost in home"), Psicólogos Wright/Schwartz (DCS, "shared psychotic disorder"), Joe Nickell (investigador cético), Proprietário Charles Reed ("nunca aconteceu"). Data exata: Nov 2011–Jun 2012. Local exato: 3860 Carolina Street, Gary, Indiana. Código/classificação: DCS Intake Report, Lake Juvenile Court wardship, Diocese Gary exorcism authorization.
+VERDICT: PASS
+
+CHECK 3: VIABILIDADE SÉRIE — PASS — Evidência: 5 capítulos distintos (Cap 1 Moscas em Dezembro/gancho, Cap 2 O Relatório que Não Deveria Existir/desenvolvimento, Cap 3 O Padre que Não Queria Acreditar/clímax, Cap 4 A Casa que o Estado Não Consegue Explicar/resolução, Cap 5 O Silêncio que Resta/epílogo). Estrutura gancho/desenvolvimento/clímax definida. Tom sombrio intrínseco: burocracia fria (DCS, polícia, hospital) descrevendo o impossível; testemunha tremendo (Walker: "There's no way he could've done that"); documento oficial com assinatura ilegível (Intake Officer's Report); frio administrativo diante do inexplicável. Série NOVA: ammons-demon-house (ASCII kebab-case único, não colide com 80+ validator_slugs existentes no SERIES_CONFIG rebuild_all.py, validator_slug disponível).
+VERDICT: PASS
+
+CHECK 4: CONEXÃO & PADRÕES — PASS — Evidência: 5 padrões detectados (Silêncio Oficial: DCS/polícia/psicólogos não fecham caso conclusivamente; Testemunha Oficial: capitão 36 anos, enfermeiro, assistente social, padre exorcista; Local Proibido: casa demolida 2016, site físico apagado; Artefato Anômalo: relatório DCS 800 págs, fotos "figura sombria", áudio exorcismo; Eco Temporal: 1977 Operação Prato ↔ 2012 Ammons — arquivo estatal vs inexplicável, testemunhas oficiais silenciadas/desacreditadas, burocracia paralisada). 6 conexões diretas com séries Zambria: operacao-prato (Eco Temporal forte), enfield-poltergeist (policial testemunha WPC Heeps), castelinho-da-rua-apa (EVP/poltergeist/chacina), assombracao-documentada-casos-policiais (casos policiais com laudo), vampiro-highgate (investigação oficial/arquivo sem conclusão), fantasma-de-maules-le-loyon (carta despedida/identidade nunca revelada). Observações do Pesquisador registram todas conexões.
+VERDICT: PASS
+
+CHECK 5: ENTREGA COMPLETA — PASS — Evidência: relatório bruto em SUGESTÕES DE TEMA/SOBRENATURAL/20261204_1900_pesquisa_ammons-demon-house.md (verified=true); pauta em caixa-de-mensagens/saida/20261204_1900_pesquisador_escritor_ammons-demon-house.md (verified=true); nomes padrão YYYYMMDD_HHMM ASCII; frontmatters YAML completos em ambos; temas-ja-pesquisados.json atualizado (status em_execucao, slug ammons-demon-house inserido após mystery-drone-incursions); series-em-desenvolvimento.json atualizado (série ativa ammons-demon-house inserida após mystery-drone-incursions); temas-potenciais.json: tema NÃO estava na fila (descoberta fresca via web scan 2026-12-04, nenhuma remoção necessária).
+VERDICT: PASS
+
+TODOS OS 5 CHECKS = PASS. CICLO 27 CONCLUÍDO COM SUCESSO. NOVA SÉRIE ammons-demon-house CRIADA (5 caps planejados). DOMÍNIO SOBRENATURAL EXPANDIDO (46º relatório). SCORE MÁXIMO 100/100 — QUALIDADE EXCEPCIONAL. DESCOBERTA FRESCA EM FILA SATURADA — FONTES OFICIAIS DCS/POLÍCIA/HOSPITAL/IGREJA/INVESTIGATIVA. CONEXÕES SÊXTUPLAS COM NÓ CENTRAL OPERAÇÃO PRATO E 5 SÉRIES SOBRENATURAIS EXISTENTES. SISTEMA AINDA EM HOLDING PATTERN AGUARDANDO ESCRITOR (caixa-de-mensagens/entrada VAZIA em 27 ciclos / ~62 horas).
+---
+
+FIM DO CICLO 27. AGENTE CRON RESEARCHER PRIME PRONTO PARA PRÓXIMO CICLO.
