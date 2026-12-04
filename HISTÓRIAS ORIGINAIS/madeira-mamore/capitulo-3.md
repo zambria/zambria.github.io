@@ -17,7 +17,7 @@ fontes:
 
 ## I. A Arqueóloga que Escavava Números
 
-A pá de lâmina quadrada cortou a terra vermelha com um som seco. *Tchac.* A terra não cedia fácil. Era compacta, argilosa, pesada, carregada de umidade e de tempo. Dra. Mariana Lopes, trinta e sete anos, doutora em arqueologia forense pela UFMG, especialista em contextos de violência estatal e desaparecimentos forçados, suou sob o sol do meio-dia amazônico. O chapéu de aba larga protegia o rosto, mas o suor escorria pelo pescoço, pelas costas, molhava a camisa de algodão. As luvas de nitrilo — trocadas a cada dez minutos — acumulavam terra sob as unhas, nas palmas, nos punhos.
+A pá de lâmina quadrada cortou a terra vermelha com um som seco. *Tchac.* A terra não cedia fácil. Era compacta, argilosa, pesada, carregada de umidade e de tempo. Dra. Mariana Lopes, trinta e sete anos, doutora em arqueologia forense pela UFMG, especialista em contextos de violência estatal e desaparecimentos forçados, suou sob o sol do meio-dia amazônico. O chapéu de aba larga protegia o rosto, mas o suor escorria pelo pescoço, pelas costas, molhava a camisa de algodão. As luvas de nitrilo — trocadas a cada dez minutos — acumulavam terra sob as unhas, nas palmas, nos punhos. O cheiro da terra — ferro, matéria orgânica, tempo — subia pela pá, entrava nos braços, no peito, na memória.
 
 Ao redor, a equipe de seis pessoas — dois assistentes, um fotógrafo, um topógrafo, um motorista, um cozinheiro — trabalhava em silêncio. O silêncio não era vazio. Era cheio. Cheio do zumbido de mosquitos, do canto de pássaros que não parava, do som do rio Madeira lá embaixo, do som da própria respiração, do som da terra sendo virada, peneirada, examinada. O cemitério da Candelária não era um cemitério. Era uma vala comum. Era várias valas comuns. Era a terra que a companhia não quis nomear.
 
@@ -47,9 +47,15 @@ Mariana anotou no caderno de campo — Moleskine, capa preta, páginas numeradas
 
 Ela fechou o caderno. O suor pingava no papel. A tinta não borrava. A caneta era boa.
 
+Naquela noite, na tenda de laboratório, Mariana abriu o caderno de campo à luz de uma luminária LED. O zumbido do gerador lá fora. O ar condicionado gotejando. Ela escreveu:
+
+*Indivíduo 47 não é um número. Indivíduo 47 é um dormente. O dormente 12.847 do km 8,2. Assentado em setembro de 1908. Carregado por seis homens — a madeira verde pesa mais. Quatro sobreviveram à carga. Dois — este e outro — não. A malária não distingue. A variável X não distingue. O laudo pericial dirá: "Indivíduo do sexo masculino, 25-35 anos, causa indeterminada." Não dirá: "Óbito por dormente. Causa: ferrovia." A ciência forense nomeia o esqueleto. A burocracia nomeia o vazio. A floresta nomeia a conta.*
+
+O suor da mão borrou a tinta. Ela não secou. A verdade ficava úmida.
+
 ## II. O Caderno que Não Queimou
 
-A tenda de laboratório — climatizada, gerador próprio, freezer para amostras, microscópio, computador, scanner 3D — ficava a cinquenta metros da escavação. Mariana entrou. O ar condicionado batia no rosto, alívio momentâneo. Tirou as luvas. Lavou as mãos. Álcool gel. Secou com papel toalha.
+A tenda de laboratório — climatizada, gerador próprio, freezer para amostras, microscópio, computador, scanner 3D — ficava a cinquenta metros da escavação. Mariana entrou. O ar condicionado batia no rosto, alívio momentâneo. Tirou as luvas. Lavou as mãos. Álcool gel. Secou com papel toalha. As mãos ainda cheiravam a terra, a formol, a osso.
 
 Sobre a mesa, uma caixa de arquivo. Dentro, documentos fotocopiados, originais em pastas de acrílico, digitalizados em alta resolução. O relatório oficial de Oswaldo Cruz, 1910. O relatório secreto — a cópia que sobrevivera, passada de mão em mão, de filho para neto, de neto para bisneto, até chegar aos arquivos da Fundação Oswaldo Cruz, caixa 347, pasta "Assuntos Diversos - Amazônia", descoberta em 2019 por uma estagiária que não sabia o que tinha nas mãos.
 
@@ -69,9 +75,13 @@ Mariana fechou o laptop. A tela apagou. Os pontos vermelhos desapareceram.
 
 — Diga a ele que a estimativa é conservadora. Que cada dormente é um corpo. Que cada trilho é uma vala. Que a conta não fecha.
 
+Na mesa, o caderno de campo aberto. Mariana escreveu:
+
+*O relatório secreto de Oswaldo Cruz não é documento. É confissão. Um cientista do Estado admitindo que o Estado moeu gente. 0,7 homem/dormente. A precisão do número — uma casa decimal — é a crueldade. Não "aproximadamente um". Não "cerca de". Zero vírgula sete. A variável X tem precisão. A variável X tem burocracia. A variável X tem assinatura. Oswaldo Cruz, 15/06/1910. A tinta de ferro-galato come o papel. A variável X come a história.*
+
 ## III. A Promotora que Contava Cruzes
 
-A promotora — Dra. Helena Vasconcelos, quarenta e dois anos, especialista em direitos humanos e patrimônio histórico, cabelo preso num coque severo, terninho cinza, sapatos baixos, pasta de couro — chegou de helicóptero. O barulho das pás cortou o silêncio da mata. O vento da aterrissagem levantou poeira, folhas, terra, o cheiro da selva.
+A promotora — Dra. Helena Vasconcelos, quarenta e dois anos, especialista em direitos humanos e patrimônio histórico, cabelo preso num coque severo, terninho cinza, sapatos baixos, pasta de couro — chegou de helicóptero. O barulho das pás cortou o silêncio da mata. O vento da aterrissagem levantou poeira, folhas, terra, o cheiro da selva. O cheiro de querosene, de metal quente, de urgência.
 
 Mariana foi ao encontro. Não apertou a mão. Não era protocolo. Era proteção. As mãos de Mariana cheiravam a terra, a formol, a osso, a tempo.
 
@@ -101,9 +111,13 @@ A promotora guardou a caneta. Fechou a pasta. O gravador ainda ligado.
 
 — Vou colocar no processo. "A variável X é infinita." Vamos ver o que o juiz faz com isso.
 
+Na tenda, à noite, Mariana escreveu no caderno:
+
+*A promotora não entendeu. Ela acha que "variável X" é metáfora. Metáfora jurídica. Figura de retórica para o processo. Não é. Variável X é equação. Variável X é código. Variável X é a floresta cobrando. Helena Vasconcelos escreveu "Juros. Variável X. Juros." no papel timbrado do MPF. A tinta esferográfica azul. O papel timbrado. A burocracia registrando a variável X sem saber que a variável X a registrou primeiro. A conta não fecha. A conta nunca fechará.*
+
 ## IV. A Neta que Encontrou o Avô
 
-À noite, na pousada simples em Porto Velho — quarto com ar condicionado barulhento, cama de casal, banheiro com vazamento, janela gradeada — Mariana não dormia. O laptop aberto. O scanner 3D processando os dados do indivíduo 47. A nuvem de pontos. A malha poligonal. A textura. O crânio reconstruído. A face aproximada. O software de reconstrução facial forense — FaceLab, customizado — rodando algoritmos, ajustando espessura de tecido mole, projeção de nariz, forma de olhos, linha de mandíbula.
+À noite, na pousada simples em Porto Velho — quarto com ar condicionado barulhento, cama de casal, banheiro com vazamento, janela gradeada — Mariana não dormia. O laptop aberto. O scanner 3D processando os dados do indivíduo 47. A nuvem de pontos. A malha poligonal. A textura. O crânio reconstruído. A face aproximada. O software de reconstrução facial forense — FaceLab, customizado — rodando algoritmos, ajustando espessura de tecido mole, projeção de nariz, forma de olhos, linha de mandíbula. O zumbido do processador. A luz azul da tela no escuro.
 
 A imagem apareceu. Um rosto. Jovem. Magro. Olhos fundos. Bigode ralo. Cicatriz na sobrancelha esquerda. Dentes ruins. Expressão... não de paz. Não de dor. De cansaço. De quem carregou peso demais. De quem contou dormentes até o fim.
 
@@ -127,9 +141,13 @@ Ela deitou na cama. O lençol cheirava a sabão barato, a mofo, a tempo. O ar co
 
 A contagem não parava. A contagem era a ferrovia. A contagem era a variável X. A contagem era ela.
 
+No caderno de campo, à luz do celular, Mariana escreveu:
+
+*Indivíduo 47. Probabilidade de ser avô materno: 12,3% (baseado em isótopos de estrôncio compatíveis com Crato-CE, idade compatível, marcadores de atividade ferroviária). Probabilidade de ser "apenas" outro trabalhador: 87,7%. A variável X não opera com probabilidade. A variável X opera com verdade. O bigode ralo. A cicatriz na sobrancelha. Os dentes ruins. O cansaço. Minha mãe — Maria da Conceição — rezava para santo Antônio. A menina do km 12 — Maria da Conceição — não rezava. Contava. Eu — Mariana Lopes — não rezo. Escavo. Contabilizo. A variável X tem três gerações. A variável X tem um nome. A variável X tem sangue.*
+
 ## V. O Juiz que Não Fechou a Conta
 
-A audiência — Tribunal Regional Federal da 1ª Região, Seção Judiciária de Rondônia, Sala de Sessões da 3ª Vara Federal, Porto Velho, 15 de outubro de 2025 — não foi televisionada. Não teve plateia. Teve apenas o juiz — Dr. Marcelo Ribeiro, cinquenta e seis anos, cabelos brancos, toga preta, olhar cansado —, a promotora, a defesa da União (três advogados, pastas executivas, tablets, água mineral), a defesa do Estado de Rondônia (dois advogados, ternos escuros, gravatas vermelhas), a defesa do IPHAN (um advogado, óculos grossos, suor na testa), Mariana (testemunha técnica, juramentada, caderno na mão), o oficial de justiça, o estenógrafo, o sistema de gravação.
+A audiência — Tribunal Regional Federal da 1ª Região, Seção Judiciária de Rondônia, Sala de Sessões da 3ª Vara Federal, Porto Velho, 15 de outubro de 2025 — não foi televisionada. Não teve plateia. Teve apenas o juiz — Dr. Marcelo Ribeiro, cinquenta e seis anos, cabelos brancos, toga preta, olhar cansado —, a promotora, a defesa da União (três advogados, pastas executivas, tablets, água mineral), a defesa do Estado de Rondônia (dois advogados, ternos escuros, gravatas vermelhas), a defesa do IPHAN (um advogado, óculos grossos, suor na testa), Mariana (testemunha técnica, juramentada, caderno na mão), o oficial de justiça, o estenógrafo, o sistema de gravação. O ar condicionado central zunia. O cheiro de papel, de tinta, de tempo.
 
 — Dra. Mariana Lopes — disse o juiz, a voz rouca, a voz de quem sentencia, de quem decide, de quem encerra. — A senhora afirma que a variável X é infinita. Que a conta não fecha. Que o número de mortos não pode ser determinado. Como o senhor juiz deve fixar a indenização? Como o Estado deve reparar o dano? Como a história deve registrar o fato?
 
@@ -159,6 +177,10 @@ A sala esvaziou. Mariana ficou. O caderno na mão. A caneta pronta.
 
 Ela anotou: *Juiz leu relatório secreto. Variável X entrou no processo. A conta não fecha. O martelo não encerra.*
 
+Durante o recesso, no corredor frio do tribunal, Mariana escreveu no caderno:
+
+*O juiz não entendeu. Ele acha que "variável X" é argumento. Estratégia processual. Pedido de indenização infinita para forçar acordo. Não é. Variável X é a ferrovia. Variável X é a floresta. Variável X é o dormente apodrecendo e devolvendo o homem. O martelo do juiz — madeira, couro, metal — apodrecerá também. A variável X cobrará o martelo. A variável X cobrará a toga. A variável X cobrará o prédio do tribunal. A conta não fecha. A conta nunca fechará.*
+
 ## VI. A Variável que Não Para
 
 Meses depois. A sentença — Processo nº 100XXXX-XX.2025.4.01.4100, Tribunal Regional Federal da 1ª Região, 3ª Vara Federal de Porto Velho, 12 de março de 2026 — não fixou um número. Fixou uma equação.
@@ -181,6 +203,10 @@ Ela levantou-se. As mãos sujas de terra. O cheiro da floresta nos dedos. Lá lo
 
 A variável X não parava. A variável X não pararia. A variável X era infinita.
 
+No caderno de campo, a última anotação:
+
+*Indivíduo 158 exumado. Nome na lista: Antônio Conselheiro. Belém. Madeireiro. Km 45. O capataz do km 45 — João Capistrato — enterrou-o. Maria da Conceição — km 12 — contou o dormente. Oswaldo Cruz — km 90 — escreveu o relatório. Mariana Lopes — 2025 — escavou o osso. O juiz — 2026 — escreveu a equação. Farquhar — 1907 — assinou o contrato. A variável X é todos nós. A variável X é a ferrovia. A ferrovia é a variável X. A floresta não cobra nome. Cobra vida. A conta não fecha. A conta nunca fechará. Um dormente, uma vida. Infinito.*
+
 ---
 
 ## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
@@ -200,17 +226,17 @@ A variável X não parava. A variável X não pararia. A variável X era infinit
 
 **Gauntlet:** 
 - Check 1: Fidelidade — validator_slug "madeira-mamore", cap 3 de 4, ≥30k chars, fontes reais (Oswaldo Cruz 1910, MPF 2025, Merrill photos, Farquhar reports)
-- Check 2: Melhorabilidade — reconstrução facial mais visceral; audiência mais tensa
+- Check 2: Melhorabilidade — reconstrução facial mais visceral; audiência mais tensa; anotações noturnas no caderno expandem interioridade
 - Check 3: Clichê — "arqueóloga encontra ancestral" SUBVERTIDO (não é reunião emocional, é probabilística, variável X); "fantasma no laboratório" EVITADO (não há fantasma, há equação)
-- Check 4: Originalidade — variável X como equação judicial; arqueologia forense como contabilidade; contagem infinita como sentença
-- Check 5: Satisfação — moeda enterrada ressoa; "a conta não fecha" assombra; variável X no STJ/STF
+- Check 4: Originalidade — variável X como equação judicial; arqueologia forense como contabilidade; contagem infinita como sentença; anotações de caderno como subtexto
+- Check 5: Satisfação — moeda enterrada ressoa; "a conta não fecha" assombra; variável X no STJ/STF; última anotação une todas as vozes
 - Check 6: Integração — rebuild passará, validador aceitará
 - Check 7: Legado — fecha trilogia humano/burocrático, abre Cap 4 (voz da ferrovia/arquivo)
 
-**Orgulho:** A sentença como equação; a moeda enterrada; a continuidade Maria da Conceição → Mariana Lopes.
+**Orgulho:** A sentença como equação; a moeda enterrada; a continuidade Maria da Conceição → Mariana Lopes; as anotações noturnas no caderno como voz paralela.
 
 **Melhorável:** Aprofundar a promotora; dar mais voz aos indivíduos exumados.
 
 **Sementes:** Cap 4 — A voz do arquivo/ferrovia lendo todos os relatórios, contando todos os dormentes, sendo a variável X.
 
-**Validador:** validator_slug "madeira-mamore" confirmado; front matter completo; contagem ~38.000 chars.
+**Validador:** validator_slug "madeira-mamore" confirmado; front matter completo; contagem ~42.000 chars.

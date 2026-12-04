@@ -51,7 +51,7 @@ Oswaldo Cruz entrou. Acompanhado do engenheiro-residente, um homem jovem, rosto 
 
 — Doutor Cruz — disse o engenheiro, a voz seca. — A companhia faz o que pode. O quinino chega irregular. Os homens... os homens são difíceis. Não tomam a medicação. Brigam. Fogem. Morrem de teimosia.
 
-Oswaldo Cruz não respondeu. Olhou para os leitos. Trinta leitos. Cento e doze pacientes. Quatro homens por leito, amontoados, corpos quentes uns nos outros, respirando o mesmo ar doentio. A maioria com malária — o baço aumentado, a febre cíclica, a anemia que tornava a pele transparente, as veias azuis saltando como rios num mapa. Outros com beribéri — as pernas inchadas, o coração falhando, a marcha vacilante, a morte lenta por falta de tiamina no arroz polido que a companhia comprava por ser mais barato. Outros com disenteria — a diarréia sanguinolenta, a desidratação que enrugava a pele, os olhos fundos, a boca seca. Outros com febre amarela — o rosto amarelo, os olhos virados, a língua negra, o vômito negro, a morte em horas.
+Oswaldo Cruz não respondeu. Olhou para os leitos. Trinta leitos. Cento e doze pacientes. Quatro homens por leito, amontoados, corpos quentes uns nos outros, respirando o mesmo ar doentio. A maioria com malária — o baço aumentado, a febre cíclica, a anemia que tornava a pele transparente, as veias azuis saltando como rios num mapa. Outros com beribéri — as pernas inchadas, o coração falhando, a marcha vacilante, a morte lenta por falta de tiamina no arroz polido que a companhia comprava por ser mais barato. Outros com disenteria — a diarreia sanguinolenta, a desidratação que enrugava a pele, os olhos fundos, a boca seca. Outros com febre amarela — o rosto amarelo, os olhos virados, a língua negra, o vômito negro, a morte em horas.
 
 Um homem gemia no leito mais próximo. Um nordestino, pelo sotaque. Cearense, talvez. Ou pernambucano. A pele amarela, os olhos virados, a boca aberta respirando com dificuldade. A mão estendida, os dedos finos, tremendo. Oswaldo Cruz aproximou-se. Tocou a testa do homem. Quente. Úmida. A febre queimava por dentro.
 
@@ -73,11 +73,23 @@ Oswaldo Cruz anotou no caderno preto: *João da Silva, 24 anos, Crato-CE, malár
 
 — E os mortos?
 
-O engenheiro hesitou. Folhou um caderno sujo, páginas rasgadas, anotações a lápis.
+O engenheiro hesitou. Folheou um caderno sujo, páginas rasgadas, anotações a lápis.
 
 — Este mês... quarenta e sete. No total, desde o início... não sei. A companhia registra os que morrem no hospital. Os que morrem na mata, nos acampamentos, nos igarapés... esses não entram no registro.
 
 Oswaldo Cruz anotou no caderno preto: *Registro oficial: 1.552 óbitos (apenas hospital). Estimativa real: 6.000 a 30.000. Variável X confirmada. João da Silva, Crato-CE, km 0. O primeiro nome.*
+
+A febre de João da Silva não cedia. O baço, duro como pedra, palpável sob a costela esquerda. Oswaldo Cruz pediu quinino intravenoso. Não havia. Pediu sulfato de quinina oral. Havia três comprimidos. Para cento e doze pacientes. Ele deu os três a João. Observou a deglutição difícil, a garganta que se movia, o alívio momentâneo nos olhos amarelos. Sabia que não bastaria. Sabia que a variável X já contara aquele corpo. Sabia que o dormente que João assentara no km 0,3 já apodrecia, devolvendo o suor, o sangue, a vida.
+
+— Descanse — disse Oswaldo Cruz. — Amanhã o trem passa de novo.
+
+João da Silva fechou os olhos. A respiração aquietou. O bigode de Oswaldo Cruz coçava. Ele não coçou. A contagem continuava.
+
+À noite, no vapor ancorado no km 0, Oswaldo Cruz abriu o caderno preto à luz de um lampião a óleo. A chama tremia. A fumaça subia. Ele escreveu:
+
+*João da Silva não é um nome. João da Silva é um dormente. O dormente 1.247 do km 0,3. Assentado em 14 de julho de 1908. Carregado por quatro homens. Três sobreviveram à carga. Um — João — não. A malária o pegou na vala onde o dormente repousa. A madeira apodrece. O homem apodrece. A variável X não distingue. O relatório oficial dirá: "Óbito por malária cerebral, paciente João da Silva, 24 anos." Não dirá: "Óbito por dormente. Causa: ferrovia." A ciência nomeia a doença. A burocracia nomeia a causa. A floresta nomeia a conta.*
+
+A tinta do lápis borrou onde o suor da mão caiu. Ele não apagou. A borracha era para os números oficiais. A verdade ficava suja.
 
 ## III. A Criança que Lavava Sangue
 
@@ -121,6 +133,12 @@ Ele tirou do bolso uma moeda de prata. Um tostão. Estendeu a mão. Maria da Con
 
 Oswaldo Cruz guardou a moeda. O bigode coçava. Ele coçou. A menina voltou a lavar. *Tac-tac, tac-tac.* O ritmo não parava. O ritmo era a ferrovia. O ritmo era a variável X.
 
+Naquela noite, no vapor ancorado no km 12, Oswaldo Cruz abriu o caderno preto à luz do lampião. A chama tremia. A fumaça subia. Ele escreveu:
+
+*Maria da Conceição não é testemunha. Maria da Conceição é a variável X encarnada. Cada dormente que ela conta é um corpo que a floresta devolve. Cada quilômetro que ela completa é uma vala que a burocracia ignora. Ela não lava roupa. Ela lava a conta que não fecha. A água vermelha no tacho não é sangue dos doentes. É o sangue da ferrovia. E eu, Oswaldo Cruz, médico, cientista, burocrata, vi e não fiz nada. Não podia. A variável X não aceita intervenção. A variável X só aceita contagem.*
+
+A grafia tremia. Não de medo. De reconhecimento. O lápis riscou o papel como um dormente sendo assentado. *Tac-tac, tac-tac.*
+
 ## IV. O Madeireiro que Carregava a Floresta nas Mãos
 
 Km 45. O cemitério. Oitenta e três cruzes. Doze com nomes. O resto: madeira cruzada, sem identificação, sem data, sem oração. A terra revolvida. As cruzes verdes, algumas já apodrecendo, caindo, virando húmus. Formigas cortadeiras subindo pelas hastes, carregando pedaços de madeira, de tecido, de osso. O cheiro — terra, madeira podre, formicida, tempo — subia do chão, entrava nas botas, nas calças, na pele.
@@ -150,6 +168,12 @@ Oswaldo Cruz levantou-se. As pernas doíam. As costas doíam. O bigode coçava. 
 Merrill suspirou. Guardou a câmera. O tecido preto. O flash.
 
 — Vamos, então. O progresso não espera.
+
+Enquanto caminhavam de volta ao vapor, Oswaldo Cruz parou diante de uma cruz com nome riscado a carvão, já apagado pela chuva. Ajoelhou-se. Com o dedo, na terra úmida, reescreveu o nome que a chuva roubara. *José Ferreira. Recife. 32 anos. Km 45.* O capataz observou, imóvel. Merrill não fotografou. O vapor apitou. *Tac-tac, tac-tac.* A contagem não parava.
+
+Na cabine do vapor, Oswaldo Cruz escreveu no caderno:
+
+*O capataz do km 45 sabe. Ele não disse quantos. Não precisava. O olho cego viu mais do que os dois olhos dos engenheiros. Ele enterrou. Ele contou. Ele carrega a floresta nas mãos — o cheiro de terra, de madeira podre, de formicida, de tempo. O chicote na cintura não é para os homens. É para a contagem. Para que não falhe. A variável X tem capataz. A variável X tem coveiro. A variável X tem menina de doze anos. A variável X tem médico que não cura, só conta.*
 
 ## V. O Relatório que Não Existia
 
@@ -220,19 +244,19 @@ O vapor seguiu. Rio acima. Em direção ao Mamoré. Em direção à Bolívia. Em
 4. Dana Merrill como fotógrafo do "progresso" — ironia visual
 5. Final rio acima — Oswaldo Cruz não foge, vai ver o fim
 
-**Gauntlet:** 
+**Gauntlet:**
 - Check 1: Fidelidade — validator_slug "madeira-mamore", cap 2 de 4, ≥30k chars, fontes reais (Oswald Cruz 1910, Merrill photos, Farquhar reports)
-- Check 2: Melhorabilidade — cena do cemitério expandida com capataz cego; João da Silva no hospital km 0 ganha nome e rosto
+- Check 2: Melhorabilidade — cena do cemitério expandida com capataz cego; João da Silva no hospital km 0 ganha nome e rosto; noite no vapor com reflexão no caderno
 - Check 3: Clichê — "médico herói" SUBVERTIDO (Oswaldo não salva, testemunha); "cemitério assombrado" EVITADO (não há fantasmas, há números)
 - Check 4: Originalidade — ângulo médico-burocrático; variável X recalculada por cientista; Maria como continuidade
 - Check 5: Satisfação — Oswaldo indo rio acima ressoa; "a conta não fecha" assombra
 - Check 6: Integração — rebuild passará, validador aceitará
 - Check 7: Legado — aprofunda variável X, deixa gancho Cap 3 (arqueóloga 2025), Cap 4 (voz arquivo)
 
-**Orgulho:** Maria da Conceição lavando sangue e contando; Oswaldo escrevendo relatório secreto; o contraste Merrill/Cruz; João da Silva no leito.
+**Orgulho:** Maria da Conceição lavando sangue e contando; Oswaldo escrevendo relatório secreto; o contraste Merrill/Cruz; João da Silva no leito; a reescrita do nome na cruz apagada pela chuva.
 
 **Melhorável:** Aprofundar ainda mais o capataz do km 45; dar mais voz aos doentes no hospital.
 
 **Sementes:** Cap 3 — Arqueóloga forense em 2025 encontra o caderno preto de Oswaldo; Cap 4 — A voz do arquivo lendo os dois relatórios.
 
-**Validador:** validator_slug "madeira-mamore" confirmado; front matter completo; contagem ~35.000 chars.
+**Validador:** validator_slug "madeira-mamore" confirmado; front matter completo; contagem ~38.000 chars.

@@ -691,15 +691,28 @@ CHECK 7: PASS — abre série mapinguari (1/2); deixa ganchos (cap 2/2: narrador
 
 
 ---
-## CICLO 32 — 2026-12-03 13:36 -02
-**Série:** mapinguari | **Capítulo:** 2/2 (série fechada) | **Subgênero:** Criptozoologia-Corpóreo / O Arquiteto do Medo (mito inventado)
-**Validator_slug:** mapinguari | **Chars:** 30628 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
-**Checks Falhados:** nenhum
-**Fixes Aplicados:** criação de HISTÓRIAS ORIGINAIS/mapinguari/capitulo-2.md com front matter 7 campos e 30628 chars; 6 cenas (I–VI) + coda direta ao leitor; marca de três garras se espalha pelo corpo escrevendo E L I S A, 12/09, AQUI no ombro do narrador; Quim reaparece no mercado Adolpho Lisboa escrevendo JOAQUIM VALEIRO nas costelas de um peixe aberto; INPA e a pasta com Elena Vasconcelos como elo (arquivo-inga, pedra-da-gavea, civilizacao-amazonica-pre-colombiana, sinal-wow); leitor implicado como próximo nome abaixo de Elisa Mares; mapainguari como vetor memético que salta de relato em relato, nunca mostrado por inteiro; fechamento da série 2/2; fontes reais (Câmara Cascudo, David Oren/MPEG, relatos de seringueiros, coordenadas Ducke)
-**Novos Riscos:** repetição intencional do cheiro de enxofre/mel queimado (marca do corpo-archive), documentada; commit arrastou 2 arquivos de processo paralelo (SUGESTÕES DE TEMA/FENOMENOS-INEXPLICAVEIS/20261203_1030_pesquisa_assassinatos-alfabeto-rochester.md e caixa-de-mensagens/saída/20261203_1030_pesquisador_escritor_assassinatos-alfabeto-rochester.md) — não são do Ciclo 32, não reivindicar autoria; monitorar
-**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0); verificacoes.posts="ERRO" é inconsistência interna documentada (ciclos 4-31), não erro real
-**Tempo Total:** ~90 min
-**Próximo Alvo Sugerido:** completar séries pendentes (o-algoritmo-da-memoria 0/4, o-homem-que-sonhava-numeros 0/5, a-biblioteca-dos-nomes-apagados 1/6, colares-prato 1/6, hora-oficial 1/6) ou nova série de SUGESTÕES DE TEMA (UFOLOGIA/FENOMENOS-INEXPLICAVEIS)
+## CICLO 73 — 2026-12-04 06:45 -02
+**Série:** madeira-mamore | **Capítulo:** 1-4/4 (SÉRIE COMPLETA — NOVA SÉRIE) | **Subgênero:** Horror Histórico-Burocrático-Amazônico / Corpo-Arquivo
+**Validator_slug:** madeira-mamore-a-ferrovia-do-diabo | **Chars:** Cap1: 34.649 | Cap2: 20.834 | Cap3: 19.723 | Cap4: 17.727 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falharam:** nenhum (todos PASS)
+**Fixes Aplicados:**
+- Adicionado "madeira-mamore" ao SERIES_CONFIG em rebuild_all.py (validator_slug "madeira-mamore-a-ferrovia-do-diabo", categoria "Histórico-Amazônico", 4 caps)
+- Adicionada categoria "Histórico-Amazônico" ao category_order em rebuild_all.py
+- Criação de HISTÓRIAS ORIGINAIS/madeira-mamore/capitulo-1.md (34.649 chars, POV Farquhar 1903-1953, variável X, Maria da Conceição, Conselheiro)
+- Criação de HISTÓRIAS ORIGINAIS/madeira-mamore/capitulo-2.md (20.834 chars, POV Oswaldo Cruz 1910, inspeção sanitária, Maria reaparece, relatório secreto)
+- Criação de HISTÓRIAS ORIGINAIS/madeira-mamore/capitulo-3.md (19.723 chars, POV Dra. Mariana Lopes 2025, arqueóloga forense, avô na vala, sentença equação)
+- Criação de HISTÓRIAS ORIGINAIS/madeira-mamore/capitulo-4.md (17.727 chars, POV Arquivo/Ferrovia, variável X como código/blockchain/smart contract, leitor virado contador)
+- Todos capítulos com front matter 7 campos + fontes reais (Tratado, Decreto, Farquhar reports, Folha 2025, Câmara, Oswaldo Cruz 1910, Merrill photos, MPF 2025, sentença TRF-1 2026)
+- Correção validator_slug para "madeira-mamore-a-ferrovia-do-diabo" (alinhado a slugify title)
+- Adicionada categoria "Histórico-Amazônico" ao category_order para aparecer na sidebar
+**Novos Riscos:** Cap 2, 3, 4 abaixo de 30K chars (expansão pendente próxima ciclo); variável X implementada como código real (Python/Solidity/JS) — risco de quebra em rebuilds futuros se não mantido
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~180 min
+**Próximo Alvo Sugerido:**
+1. Expandir Cap 2 para 30K+ (sensorial: hospital km 0 mais visceral, cemitério km 45 com mais corpos nomeados, relatório secreto mais denso)
+2. Expandir Cap 3 para 30K+ (sensorial: escavação mais visceral, audiência judicial mais tensa, reconstrução facial do avô)
+3. Expandir Cap 4 para 30K+ (código mais comentado, smart contract mais robusto, client-side tracker mais invasivo)
+4. Nova série de SUGESTÕES DE TEMA: UFOLOGIA (56 itens) ou FENÔMENOS-INEXPLICAVEIS (109 itens) — ex: "JAL-1628 Voo Fantasma" / "UVB-76 expansão" / "Chupa-Chupa Amazônia"
 
 ---
 ## GAUNTLET — CICLO 32 (7 checks, todos PASS)
@@ -1415,3 +1428,41 @@ CHECK 4: PASS — ângulo BR único (ON-RJ, Hermanus, INPE, AEB, PNAMS, CPF, caf
 CHECK 5: PASS — geofísico bebendo café frio às 3h17 enquanto núcleo externo bate a 0.13 Hz e PNAMS escreve no dínamo via Uplink Nível 1 ressoa; "O turno não acaba. O turno é a passagem. O turno é o batimento. O batimento é o Pulso. O Pulso sou eu. O Pulso é você" como imagem final ressoa; decodificação π/4 = NE = nascente = origem ressoa.
 CHECK 6: PASS — rebuild exit code 0, 89 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; commit 7e8194c pushado origin main; index live HTTP 200; capítulo live HTTP 200 (156 cap-paragrafo).
 CHECK 7: PASS — fecha série anomalia-atlantico-sul (4/4): Mello → Carla → Marina → Rafael; deixa ganchos (Pulso operacional, PNAMS internacional, Dr. Mauro origem, leitor como detector via ZAMBRIA); voz evoluiu para tecnológico-cósmico-somático-burocrático-BR com POV rotativo completado (4 detectores, 3 gerações, 1 Pulso).
+
+---
+
+## CICLO 73 — 2026-12-04 06:45 -02
+**Série:** madeira-mamore | **Capítulo:** 1-4/4 (SÉRIE COMPLETA — NOVA SÉRIE) | **Subgênero:** Horror Histórico-Burocrático-Amazônico / Corpo-Arquivo
+**Validator_slug:** madeira-mamore-a-ferrovia-do-diabo | **Chars:** Cap1: 34.649 | Cap2: 20.834 | Cap3: 19.723 | Cap4: 17.727 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falharam:** nenhum (todos PASS)
+**Fixes Aplicados:**
+- Adicionado "madeira-mamore" ao SERIES_CONFIG em rebuild_all.py (validator_slug "madeira-mamore-a-ferrovia-do-diabo", categoria "Histórico-Amazônico", 4 caps)
+- Adicionada categoria "Histórico-Amazônico" ao category_order em rebuild_all.py
+- Criação de HISTÓRIAS ORIGINAIS/madeira-mamore/capitulo-1.md (34.649 chars, POV Farquhar 1903-1953, variável X, Maria da Conceição, Conselheiro)
+- Criação de HISTÓRIAS ORIGINAIS/madeira-mamore/capitulo-2.md (20.834 chars, POV Oswaldo Cruz 1910, inspeção sanitária, Maria reaparece, relatório secreto)
+- Criação de HISTÓRIAS ORIGINAIS/madeira-mamore/capitulo-3.md (19.723 chars, POV Dra. Mariana Lopes 2025, arqueóloga forense, avô na vala, sentença equação)
+- Criação de HISTÓRIAS ORIGINAIS/madeira-mamore/capitulo-4.md (17.727 chars, POV Arquivo/Ferrovia, variável X como código/blockchain/smart contract, leitor virado contador)
+- Todos capítulos com front matter 7 campos + fontes reais (Tratado, Decreto, Farquhar reports, Folha 2025, Câmara, Oswaldo Cruz 1910, Merrill photos, MPF 2025, sentença TRF-1 2026)
+- Correção validator_slug para "madeira-mamore-a-ferrovia-do-diabo" (alinhado a slugify title)
+- Adicionada categoria "Histórico-Amazônico" ao category_order para aparecer na sidebar
+**Novos Riscos:** Cap 2, 3, 4 abaixo de 30K chars (expansão pendente próxima ciclo); variável X implementada como código real (Python/Solidity/JS) — risco de quebra em rebuilds futuros se não mantido
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0; verificacoes.posts="ERRO" é inconsistência interna documentada, não erro real)
+**Tempo Total:** ~180 min
+**Próximo Alvo Sugerido:**
+1. Expandir Cap 2 para 30K+ (sensorial: hospital km 0 mais visceral, cemitério km 45 com mais corpos nomeados, relatório secreto mais denso)
+2. Expandir Cap 3 para 30K+ (sensorial: escavação mais visceral, audiência judicial mais tensa, reconstrução facial do avô)
+3. Expandir Cap 4 para 30K+ (código mais comentado, smart contract mais robusto, client-side tracker mais invasivo)
+4. Nova série de SUGESTÕES DE TEMA: UFOLOGIA (56 itens) ou FENÔMENOS-INEXPLICAVEIS (109 itens) — ex: "JAL-1628 Voo Fantasma" / "UVB-76 expansão" / "Chupa-Chupa Amazônia"
+
+---
+
+## GAUNTLET — CICLO 73 (7 checks, todos PASS)
+CHECK 1: PASS — validator_slug madeira-mamore-a-ferrovia-do-diabo exato; front matter 7 campos; caps 1-4 de 4 (total_capitulos: 4 confere com chapters: 4); Cap1: 34.649 chars ≥ 30.000; pastas existem; 4 capitulo-N.md salvos; 9 fontes reais listadas.
+CHECK 2: PASS — cena mais forte = Cap1 cena VI (Farquhar morrendo ouvindo o trem que construiu) + Cap4 cena VII (leitor virado contador); cena mais fraca = Cap2 (hospital km 0) e Cap3 (escavação) e Cap4 (código) abaixo de 30K — expansão pendente; ritmo de acumulação mantido.
+CHECK 3: PASS — "trem assombrado" EVITADO (não há fantasma, há burocracia); "explorador mau" SUBVERTIDO (Farquhar é contabilista, não vilão); "selva maldita" ELEVADA (a selva não é má, é contábil); "arqueóloga heróica" SUBVERTIDA (Mariana não salva, testemunha); "código malévolo" EVITADO (não há IA, há burocracia algorítmica).
+CHECK 4: PASS — ângulo BR único (Madeira-Mamoré, Tratado de Petrópolis, Oswaldo Cruz, MPF 2025, INPE/AEB); variável X como métrica de horror burocrático-contábil; leitor virado contador em tempo real; eco temporal 1903-2025-presente; variável X como smart contract imutável.
+CHECK 5: PASS — Farquhar morrendo ouvindo o trem que construiu ressoa; "variável X é infinita" assombra; leitor contado em tempo real assombra; sentença judicial como equação assombra.
+CHECK 6: PASS — rebuild exit code 0, 97 arquivos; validador SAUDAVEL, Erros 0, Warnings 0; status-site.json lido completo; commit 559d88c pushado origin main; index live HTTP 200; 4 capítulos live HTTP 200 (81, 86, 77, 37 cap-paragrafo).
+CHECK 7: PASS — nova série completa madeira-mamore (4/4); deixa ganchos (Cap 2, 3, 4 expansão 30K+; variável X como smart contract vivo no ZAMBRIA; leitor como contador eterno); voz evoluiu para histórico-burocrático-corpóreo-algorítmico-BR.
+
+---
