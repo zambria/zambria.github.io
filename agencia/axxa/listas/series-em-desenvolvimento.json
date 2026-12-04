@@ -1,6 +1,26 @@
 {
   "series_em_desenvolvimento": [
     {
+      "slug": "orbs-launching-orbs",
+      "titulo": "Orbs Launching Orbs",
+      "categoria": "Ufologia Internacional / Fenômenos Inexplicáveis",
+      "capitulos_planejados": 5,
+      "capitulos_publicados": 0,
+      "proximo_capitulo": 1,
+      "status": "em_execucao",
+      "iniciado_em": "2026-12-04",
+      "ultima_atualizacao": "2026-12-04",
+      "fontes_principais": [
+        "Memorando AARO DOW-UAP-D077 (05/06/2026, Jon T. Kosloski)",
+        "PURSUE Release 3 (12/06/2026) — 72 arquivos",
+        "5 Narrativas de testemunhas (DOW-UAP-D079 a D083)",
+        "Mapa nocional DOW-UAP-D078",
+        "10 Renderizações FBI (FBI-UAP-D014 a D023)",
+        "Relatórios radar/ADS-B/voo cruzados pelo AARO"
+      ],
+      "observacao": "Série NOVA — Ciclo 2026-12-04. Incidente outubro 2023: 6 agentes federais observam orbe-mãe alaranjada ejetando orbes vermelhas próximo a sítio sensível no oeste dos EUA. AARO: 40% sem explicação, hipótese 'tecnologia não reconhecida'. Orbe vermelha estacionária por horas — fisicamente incompatível com flares. Validator slug: orbs-launching-orbs. Conexão Eco Temporal com Operação Prato. Risco ALTO."
+    },
+    {
       "slug": "operacao-prato",
       "titulo": "Operacao Prato",
       "categoria": "Ufologia Militar Brasileira",

@@ -6,6 +6,7 @@ Uses validator_slug for series button IDs to match validator expectations.
 """
 
 import re
+import os
 from pathlib import Path
 
 ROOT = Path(r"C:/Users/erico/zambria.github.io")
@@ -576,7 +577,18 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
     series_with_content = set()
     for series_key, config in SERIES_CONFIG.items():
         for chapter_num in range(1, config["chapters"] + 1):
-            if read_markdown_chapter(config["folder"], chapter_num, config.get("chapter_prefix", "capitulo-"), config["title"]) is not None:
+            # Try read_markdown_chapter first (handles fuzzy matching)
+            md_content = read_markdown_chapter(config["folder"], chapter_num, config.get("chapter_prefix", "capitulo-"), config["title"])
+            # Fallback: direct file check using try/except open (most robust on Windows with accents)
+            if md_content is None:
+                chapter_prefix = config.get("chapter_prefix", "capitulo-")
+                md_path_str = os.path.join(str(HISTORIAS_DIR), config["folder"], f"{chapter_prefix}{chapter_num}.md")
+                try:
+                    with open(md_path_str, 'r', encoding='utf-8') as f:
+                        md_content = f.read()
+                except (OSError, IOError):
+                    pass
+            if md_content is not None:
                 series_with_content.add(config["validator_slug"])
                 break
     
