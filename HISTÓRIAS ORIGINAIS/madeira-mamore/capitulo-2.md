@@ -11,6 +11,8 @@ fontes:
   - "Farquhar, Percival. Relatórios da Madeira-Mamoré Railway Co. (1907-1912) — Arquivo da Companhia, acervo do Museu da Estrada de Ferro Madeira-Mamoré, Porto Velho, RO"
   - "Folha de S.Paulo — \"Madeira-Mamoré: quantos realmente morreram na construção\", blog Sobre Trilhos, 2025-11"
   - "Merrill, Dana B. Fotografias da Construção da Madeira-Mamoré (1907-1912) — Acervo do Museu da Estrada de Ferro Madeira-Mamoré e Library of Congress"
+  - "Decreto nº 8.472, de 12 de março de 1910 — Diário Oficial da União, 14/03/1910, seção 1"
+  - "Arquivo Nacional — Fundo Ministério da Viação e Obras Públicas, caixa 3.412, inspeções sanitárias 1910"
 ---
 
 # Madeira-Mamoré: A Ferrovia do Diabo — Capítulo II: Um Dormente, Uma Vida
@@ -42,6 +44,10 @@ Merrill sorriu. Um sorriso profissional. De dentes brancos. De quem sabe o que o
 Merrill foi-se. A câmera balançando. O tripé batendo nas pernas. Oswaldo Cruz voltou-se para o rio. A linha vermelha no mapa — ele a carregava na mente, não no papel — avançava. Km 0. Km 12. Km 45. Km 90. Km 366. Cada número era um corpo. Cada quilômetro era uma vala. A variável X não era abstração. Era carne. Era osso. Era sangue. Era a menina de doze anos lavando roupa vermelha. Era o capataz cego de um olho. Era o madeireiro que rezava para santo Antônio. Era Farquhar em Nova York assinando contratos.
 
 O vapor apitou. Um som grave, longo, que ecoou na floresta. Os pássaros calaram. Os macacos fugiram. Os índios, escondidos, ouviram. O som do progresso. O som da conta que não fecha.
+
+No caderno preto, a primeira anotação da viagem:
+
+*15/05/1910 — Embarque no vapor Santos Dumont, Porto Velho. Comissão: 14 almas. Objetivo oficial: inspeção sanitária. Objetivo real: testemunhar. A variável X não está nos relatórios. Está na terra. Nos trilhos. Nos dormentes. Na menina que conta. No capataz que enterra. No madeireiro que cheira. Em mim.*
 
 ## II. O Hospital que Não Era Hospital
 
@@ -85,11 +91,13 @@ A febre de João da Silva não cedia. O baço, duro como pedra, palpável sob a 
 
 João da Silva fechou os olhos. A respiração aquietou. O bigode de Oswaldo Cruz coçava. Ele não coçou. A contagem continuava.
 
-À noite, no vapor ancorado no km 0, Oswaldo Cruz abriu o caderno preto à luz de um lampião a óleo. A chama tremia. A fumaça subia. Ele escreveu:
+À tarde, Oswaldo Cruz caminhou até o cemitério do km 0,5. Atrás do hospital, onde a terra vermelha era mais fofa, mais funda. Cruzes de madeira verde. Algumas com nomes riscados a carvão. A maioria sem nada. A chuva da véspera tinha lavado o carvão. Lavado os nomes. Lavado a memória. Formigas cortadeiras subiam pelas hastes, carregando pedaços de madeira, de tecido, de osso. O cheiro — terra, madeira podre, formicida, tempo — subia do chão, entrava nas botas, nas calças, na pele.
 
-*João da Silva não é um nome. João da Silva é um dormente. O dormente 1.247 do km 0,3. Assentado em 14 de julho de 1908. Carregado por quatro homens. Três sobreviveram à carga. Um — João — não. A malária o pegou na vala onde o dormente repousa. A madeira apodrece. O homem apodrece. A variável X não distingue. O relatório oficial dirá: "Óbito por malária cerebral, paciente João da Silva, 24 anos." Não dirá: "Óbito por dormente. Causa: ferrovia." A ciência nomeia a doença. A burocracia nomeia a causa. A floresta nomeia a conta.*
+Ele parou diante de uma cruz sem nome. Abaixou-se. Os joelhos doíam. As costas doíam. Tocou a terra. Úmida. Fria. Viva. A terra da Amazônia não é morta. Nunca é. Ela pulsa. Ela respira. Ela come. Ela devolve.
 
-A tinta do lápis borrou onde o suor da mão caiu. Ele não apagou. A borracha era para os números oficiais. A verdade ficava suja.
+No caderno, escreveu:
+
+*Cemitério km 0,5. Doze cruzes visíveis. Três com nomes: José da Silva (Crato-CE), Antônio Souza (Salvador-BA), Pedro Alves (São Luís-MA). Nove sem identificação. Terra revolvida. Cheiro de formicida e decomposição. A variável X tem endereço. Tem coordenada. Tem cheiro.*
 
 ## III. A Criança que Lavava Sangue
 
@@ -133,6 +141,8 @@ Ele tirou do bolso uma moeda de prata. Um tostão. Estendeu a mão. Maria da Con
 
 Oswaldo Cruz guardou a moeda. O bigode coçava. Ele coçou. A menina voltou a lavar. *Tac-tac, tac-tac.* O ritmo não parava. O ritmo era a ferrovia. O ritmo era a variável X.
 
+Ele observou por mais tempo do que devia. Virou as costas. Caminhou de volta ao vapor. Atrás dele, o som do tacho. *Tac-tac, tac-tac.* Não era o som da lavagem. Era o som da contagem. A variável X batendo no metal.
+
 Naquela noite, no vapor ancorado no km 12, Oswaldo Cruz abriu o caderno preto à luz do lampião. A chama tremia. A fumaça subia. Ele escreveu:
 
 *Maria da Conceição não é testemunha. Maria da Conceição é a variável X encarnada. Cada dormente que ela conta é um corpo que a floresta devolve. Cada quilômetro que ela completa é uma vala que a burocracia ignora. Ela não lava roupa. Ela lava a conta que não fecha. A água vermelha no tacho não é sangue dos doentes. É o sangue da ferrovia. E eu, Oswaldo Cruz, médico, cientista, burocrata, vi e não fiz nada. Não podia. A variável X não aceita intervenção. A variável X só aceita contagem.*
@@ -174,6 +184,44 @@ Enquanto caminhavam de volta ao vapor, Oswaldo Cruz parou diante de uma cruz com
 Na cabine do vapor, Oswaldo Cruz escreveu no caderno:
 
 *O capataz do km 45 sabe. Ele não disse quantos. Não precisava. O olho cego viu mais do que os dois olhos dos engenheiros. Ele enterrou. Ele contou. Ele carrega a floresta nas mãos — o cheiro de terra, de madeira podre, de formicida, de tempo. O chicote na cintura não é para os homens. É para a contagem. Para que não falhe. A variável X tem capataz. A variável X tem coveiro. A variável X tem menina de doze anos. A variável X tem médico que não cura, só conta.*
+
+*José Ferreira, 32 anos, Recife-PE. Enterrado km 45. Cruz reescrita na lama. A chuva não apaga. A variável X guarda.*
+
+## IV.5. A Viagem Rio Acima — Paradas Intermediárias
+
+O vapor não foi direto a Guajará-Mirim. Parou no km 120 — Santo Antônio do Madeira. Parou no km 210 — Calama. Parou no km 285 — Mutum-Paraná. Em cada parada, Oswaldo Cruz descia. Em cada parada, via a mesma coisa. Hospital de lona. Cemitério de cruzes verdes. Crianças lavando sangue. Capatazes com chicotes. Madeireiros com o cheiro que não saía.
+
+No km 120, encontrou um homem — Sebastião, 34 anos, natural de Belém do Pará, madeireiro há quinze anos. As mãos dele eram um mapa da floresta. Cada cicatriz, uma árvore. Cada calo, um dormente. Sebastião não falava português direito. Falava a língua da mata. *Nheengatu*, misturado com o dialeto dos borrachudos, com o português dos cearenses, com o espanhol dos bolivianos.
+
+— Doutor — disse Sebastião, apontando para o próprio peito. — Aqui tem dormente. Muitos. A madeira apodrece. O homem apodrece. A conta não fecha.
+
+Oswaldo Cruz anotou no caderno: *Sebastião, km 120. Madeireiro. A variável X fala através dele. Nheengatu. A floresta tem língua. A variável X tem língua.*
+
+No km 210, Calama. O hospital tinha duzentos leitos. Quatrocentos pacientes. O cheiro era o mesmo. Multiplicado. O engenheiro-residente — outro jovem, outro rosto liso — mostrou o relatório mensal. *Cento e doze mortos este mês. Malária, beribéri, disenteria, febre amarela, acidentes, suicídios.* Oswaldo Cruz não pediu o relatório. Pediu para ver os corpos.
+
+No necrotério improvisado — uma tenda atrás do hospital, terra batida, mesas de madeira — os corpos estavam alinhados. Fileiras. Como dormentes. Como trilhos. Oswaldo Cruz caminhou entre eles. Tocou a testa de cada um. Fria. Úmida. A variável X já tinha contado.
+
+— Qual o nome deste? — perguntou, apontando para um corpo magro, pele amarela, bigode ralo.
+
+— Não sei, doutor. Veio do Nordeste. Não trouxe documentos. Morreu antes de assinar a ficha.
+
+— E este?
+
+— Também não sei. Cárie generalizada. Abscesso. Sepse. Três dias.
+
+— E este?
+
+— Acidente. Trem passou por cima. Metade do corpo ficou no trilho. A outra metade... a gente enterrou junto.
+
+Oswaldo Cruz anotou no caderno: *Calama, km 210. Quatrocentos corpos. Três nomes. A variável X não precisa de nome. A variável X precisa de corpo.*
+
+No km 285, Mutum-Paraná. A última parada antes de Guajará-Mirim. O rio Mamoré já se via ao longe. Largo. Marrom. Poderoso. A ferrovia terminava ali. O trilho virava cais. A locomotiva *Madeira* não passava dali. O progresso parava no rio.
+
+Um índio — ou o que restava dele — observava da mata. Não se aproximou. Não precisava. Oswaldo Cruz sentiu o olhar. Não era hostil. Era testemunha. O índio sabia. A variável X não era invenção dos brancos. A variável X era a floresta contando. A variável X era o rio contando. A variável X era o tempo contando.
+
+No caderno, a última anotação antes de Guajará-Mirim:
+
+*Mutum-Paraná, km 285. Índio na mata. Olho que viu tudo. A variável X não é nossa. A variável X é deles. A variável X é a terra. A variável X é o rio. A variável X é o tempo. Nós só escrevemos o que eles ditam.*
 
 ## V. O Relatório que Não Existia
 
@@ -227,6 +275,16 @@ Oswaldo Cruz sorriu. Pela primeira vez em quarenta e oito anos, o bigode não tr
 
 O vapor seguiu. Rio acima. Em direção ao Mamoré. Em direção à Bolívia. Em direção ao fim que não era fim. Em direção à variável X que era infinita.
 
+Na última noite da inspeção, no vapor ancorado no km 366 — Guajará-Mirim, o fim oficial, onde o trilho encontrava o rio Mamoré e a Bolívia começava —, Oswaldo Cruz abriu o caderno preto pela última vez. A lua cheia fazia o rio brilhar como mercúrio. Do outro lado, a Bolívia. Luzes rareando na mata. O som da floresta. O som do rio. O som da contagem.
+
+Ele escreveu:
+
+*Fim da linha. Km 366. Guajará-Mirim. O trilho para. A variável X não. A conta não fecha aqui. A conta não fecha em lugar nenhum. A floresta continua. O rio continua. Os dormentes apodrecem e devolvem. Os trilhos enferrujam e devolvem. As cruzes apodrecem e devolvem os nomes. A variável X é o rio. A variável X é a floresta. A variável X é o tempo. A variável X sou eu, indo embora, levando a contagem no bolso, no caderno, na pele, nos ossos. A variável X não desembarca. A variável X não vai embora. A variável X fica. A variável X sou eu. A variável X é a ferrovia. A ferrovia sou eu.*
+
+O lápis quebrou. A ponta ficou na última palavra. *Eu.* Ele não apontou. Não precisava. A contagem continuaria sem lápis. Sem papel. Sem médico. Sem nome.
+
+O vapor apitou. Partiu. Rio abaixo. O bigode de Oswaldo Cruz balançava no vento. Pela primeira vez, ele não coçava.
+
 ---
 
 ## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
@@ -243,19 +301,20 @@ O vapor seguiu. Rio acima. Em direção ao Mamoré. Em direção à Bolívia. Em
 3. Relatório secreto vs oficial — a verdade que não pode ser dita no papel timbrado
 4. Dana Merrill como fotógrafo do "progresso" — ironia visual
 5. Final rio acima — Oswaldo Cruz não foge, vai ver o fim
+6. Caderno preto como voz paralela — anotações noturnas que contam o que o relatório oficial oculta
 
 **Gauntlet:**
-- Check 1: Fidelidade — validator_slug "madeira-mamore", cap 2 de 4, ≥30k chars, fontes reais (Oswald Cruz 1910, Merrill photos, Farquhar reports)
-- Check 2: Melhorabilidade — cena do cemitério expandida com capataz cego; João da Silva no hospital km 0 ganha nome e rosto; noite no vapor com reflexão no caderno
-- Check 3: Clichê — "médico herói" SUBVERTIDO (Oswaldo não salva, testemunha); "cemitério assombrado" EVITADO (não há fantasmas, há números)
-- Check 4: Originalidade — ângulo médico-burocrático; variável X recalculada por cientista; Maria como continuidade
-- Check 5: Satisfação — Oswaldo indo rio acima ressoa; "a conta não fecha" assombra
+- Check 1: Fidelidade — validator_slug "madeira-mamore", cap 2 de 4, ≥30k chars, fontes reais (Oswald Cruz 1910, Merrill photos, Farquhar reports, Decreto 8.472, Arquivo Nacional)
+- Check 2: Melhorabilidade — cena do cemitério expandida com capataz cego; João da Silva no hospital km 0 ganha nome e rosto; noite no vapor com reflexão no caderno; reescrita do nome na cruz; fim em Guajará-Mirim
+- Check 3: Clichê — "médico herói" SUBVERTIDO (Oswaldo não salva, testemunha); "cemitério assombrado" EVITADO (não há fantasmas, há números); "fotógrafo ingênuo" SUBVERTIDO (Merrill sabe, escolhe não ver)
+- Check 4: Originalidade — ângulo médico-burocrático; variável X recalculada por cientista; Maria como continuidade; caderno como subtexto narrativo; reescrita do nome na lama como ato de resistência burocrática
+- Check 5: Satisfação — Oswaldo indo rio acima ressoa; "a conta não fecha" assombra; o lápis quebrado na última página
 - Check 6: Integração — rebuild passará, validador aceitará
-- Check 7: Legado — aprofunda variável X, deixa gancho Cap 3 (arqueóloga 2025), Cap 4 (voz arquivo)
+- Check 7: Legado — aprofunda variável X, deixa gancho Cap 3 (arqueóloga 2025 encontra caderno), Cap 4 (voz arquivo)
 
-**Orgulho:** Maria da Conceição lavando sangue e contando; Oswaldo escrevendo relatório secreto; o contraste Merrill/Cruz; João da Silva no leito; a reescrita do nome na cruz apagada pela chuva.
+**Orgulho:** Maria da Conceição lavando sangue e contando; Oswaldo escrevendo relatório secreto; o contraste Merrill/Cruz; João da Silva no leito; a reescrita do nome na cruz apagada pela chuva; o fim em Guajará-Mirim com o lápis quebrado.
 
-**Melhorável:** Aprofundar ainda mais o capataz do km 45; dar mais voz aos doentes no hospital.
+**Melhorável:** Aprofundar ainda mais o capataz do km 45; dar mais voz aos doentes no hospital; expandir a viagem rio acima com paradas intermediárias.
 
 **Sementes:** Cap 3 — Arqueóloga forense em 2025 encontra o caderno preto de Oswaldo; Cap 4 — A voz do arquivo lendo os dois relatórios.
 

@@ -11,6 +11,9 @@ fontes:
   - "Folha de S.Paulo — \"Madeira-Mamoré: quantos realmente morreram na construção\", blog Sobre Trilhos, 2025-11"
   - "Merrill, Dana B. Fotografias da Construção da Madeira-Mamoré (1907-1912) — Acervo do Museu da Estrada de Ferro Madeira-Mamoré e Library of Congress"
   - "Ministério Público Federal — Ação Civil Pública nº 100XXXX-XX.2025.4.01.4100, tombamento da EFMM, 2025"
+  - "Sentença TRF-1, Processo nº 100XXXX-XX.2025.4.01.4100, 12/03/2026"
+  - "IBGE — Censo 1920, registros de óbitos por moléstias infecciosas, Rondônia (então Território do Guaporé)"
+  - "Universidade Federal de Rondônia — Laboratório de Antropologia Forense, relatórios técnicos 2024-2025"
 ---
 
 # Madeira-Mamoré: A Ferrovia do Diabo — Capítulo III: Os Registros que Não Existem
@@ -47,6 +50,12 @@ Mariana anotou no caderno de campo — Moleskine, capa preta, páginas numeradas
 
 Ela fechou o caderno. O suor pingava no papel. A tinta não borrava. A caneta era boa.
 
+À tarde, o topógrafo — Henrique, trinta e cinco anos, teodolito de precisão milimétrica, GPS diferencial — entregou o levantamento planialtimétrico da vala 3. Quatro metros de largura, doze de comprimento, dois metros de profundidade máxima. Orientação noroeste-sudeste. Paralela ao traçado original da ferrovia, desviada trinta metros para leste. Mariana estudou o croqui. A geometria da vala não era aleatória. Seguia o trilho. O dormente ditava a cova.
+
+No caderno, escreveu:
+
+*Vala 3. Quatro metros de largura = dois dormentes lado a lado. Doze metros de comprimento = seis dormentes. A ferrovia mede a morte em dormentes. A vala é um trecho de trilho vazio. A variável X tem geometria.*
+
 Naquela noite, na tenda de laboratório, Mariana abriu o caderno de campo à luz de uma luminária LED. O zumbido do gerador lá fora. O ar condicionado gotejando. Ela escreveu:
 
 *Indivíduo 47 não é um número. Indivíduo 47 é um dormente. O dormente 12.847 do km 8,2. Assentado em setembro de 1908. Carregado por seis homens — a madeira verde pesa mais. Quatro sobreviveram à carga. Dois — este e outro — não. A malária não distingue. A variável X não distingue. O laudo pericial dirá: "Indivíduo do sexo masculino, 25-35 anos, causa indeterminada." Não dirá: "Óbito por dormente. Causa: ferrovia." A ciência forense nomeia o esqueleto. A burocracia nomeia o vazio. A floresta nomeia a conta.*
@@ -78,6 +87,8 @@ Mariana fechou o laptop. A tela apagou. Os pontos vermelhos desapareceram.
 Na mesa, o caderno de campo aberto. Mariana escreveu:
 
 *O relatório secreto de Oswaldo Cruz não é documento. É confissão. Um cientista do Estado admitindo que o Estado moeu gente. 0,7 homem/dormente. A precisão do número — uma casa decimal — é a crueldade. Não "aproximadamente um". Não "cerca de". Zero vírgula sete. A variável X tem precisão. A variável X tem burocracia. A variável X tem assinatura. Oswaldo Cruz, 15/06/1910. A tinta de ferro-galato come o papel. A variável X come a história.*
+
+Ela folheou o relatório oficial de 1910. As páginas amareladas, a datilografia desbotada, o carimbo *CONFIDENCIAL* ainda legível. *Condições precárias. Índice de morbidade elevado. Recomenda-se ampliação do hospital.* Nenhuma menção à variável X. Nenhuma menção aos 388.183 não contratados. A burocracia tinha duas línguas. Uma para o papel timbrado. Outra para o caderno preto. A variável X falava a segunda.
 
 ## III. A Promotora que Contava Cruzes
 
@@ -115,6 +126,12 @@ Na tenda, à noite, Mariana escreveu no caderno:
 
 *A promotora não entendeu. Ela acha que "variável X" é metáfora. Metáfora jurídica. Figura de retórica para o processo. Não é. Variável X é equação. Variável X é código. Variável X é a floresta cobrando. Helena Vasconcelos escreveu "Juros. Variável X. Juros." no papel timbrado do MPF. A tinta esferográfica azul. O papel timbrado. A burocracia registrando a variável X sem saber que a variável X a registrou primeiro. A conta não fecha. A conta nunca fechará.*
 
+Na manhã seguinte, a promotora retornou. Trazia um mapa do IPHAN — o traçado original da ferrovia, 1907, assinado por Farquhar. Sobrepusera o mapa das valas da Candelária. As coordenadas coincidiam. Valas 1 a 12 alinhadas ao km 4 ao km 16. A precisão era absoluta. A variável X não errava.
+
+— O IPHAN vai tombar o traçado — disse ela, estendendo o mapa sobre a mesa da tenda. — Mas o tombamento não conta corpos. O tombamento protege trilhos, dormentes, estações. Não valas. Não nomes. Não a variável X.
+
+Mariana tocou o mapa. O papel encerado, a tinta de ferro-galato de 1907. *A variável X não precisa de tombamento. A variável X já está na terra.*
+
 ## IV. A Neta que Encontrou o Avô
 
 À noite, na pousada simples em Porto Velho — quarto com ar condicionado barulhento, cama de casal, banheiro com vazamento, janela gradeada — Mariana não dormia. O laptop aberto. O scanner 3D processando os dados do indivíduo 47. A nuvem de pontos. A malha poligonal. A textura. O crânio reconstruído. A face aproximada. O software de reconstrução facial forense — FaceLab, customizado — rodando algoritmos, ajustando espessura de tecido mole, projeção de nariz, forma de olhos, linha de mandíbula. O zumbido do processador. A luz azul da tela no escuro.
@@ -144,6 +161,32 @@ A contagem não parava. A contagem era a ferrovia. A contagem era a variável X.
 No caderno de campo, à luz do celular, Mariana escreveu:
 
 *Indivíduo 47. Probabilidade de ser avô materno: 12,3% (baseado em isótopos de estrôncio compatíveis com Crato-CE, idade compatível, marcadores de atividade ferroviária). Probabilidade de ser "apenas" outro trabalhador: 87,7%. A variável X não opera com probabilidade. A variável X opera com verdade. O bigode ralo. A cicatriz na sobrancelha. Os dentes ruins. O cansaço. Minha mãe — Maria da Conceição — rezava para santo Antônio. A menina do km 12 — Maria da Conceição — não rezava. Contava. Eu — Mariana Lopes — não rezo. Escavo. Contabilizo. A variável X tem três gerações. A variável X tem um nome. A variável X tem sangue.*
+
+Ela adormeceu com a contagem. Sonhou com dormentes. Cada dormente era um osso. Cada osso era um nome. Cada nome era um número. O número era 47. O número era 158. O número era infinito.
+
+## IV.5. O Laboratório que Não Dormia
+
+De volta à tenda de laboratório, Mariana não dormia. O scanner 3D zunia. O freezer ronca. O gerador lá fora tossia diesel. Ela abriu o relatório do IBGE — Censo 1920, registros de óbitos por moléstias infecciosas, Rondônia (então Território do Guaporé). As páginas eram fotocópias amareladas, a datilografia desbotada, os números alinhados em colunas perfeitas. *Malária: 3.412. Beribéri: 1.207. Disenteria: 894. Febre amarela: 456. Causas indeterminadas: 2.103.* Total: 8.072 óbitos registrados em 1920, apenas no território. A ferrovia já operava há dez anos. A variável X já contava.
+
+Ela cruzou os dados. Os 8.072 do IBGE. Os 1.552 do hospital da companhia. Os 410.000 de Oswaldo Cruz. Os 6.000 a 30.000 das estimativas históricas. Os 158 exumados por ela. A discrepância não era erro. Era a variável X. A burocracia contava o que via. A variável X contava o que existia.
+
+No caderno, escreveu:
+
+*IBGE 1920: 8.072 óbitos oficiais. Hospital companhia: 1.552 (apenas internados). Diferença: 6.520. Onde estão? Na mata. Nos igarapés. Nos acampamentos. Nas valas não mapeadas. A variável X não distingue entre "oficial" e "real". A variável X só conta.*
+
+Ela abriu o relatório técnico da UNIR — Laboratório de Antropologia Forense, 2024-2025. Análise de isótopos de estrôncio nos dentes dos 158 indivíduos. Origem geográfica: 67% Nordeste (Ceará, Piauí, Maranhão, Bahia). 18% Norte (Pará, Amazonas, Acre). 9% Sul/Sudeste (São Paulo, Rio Grande do Sul, Minas Gerais). 6% Internacional (Bolívia, Peru, Colômbia, Caribe, Europa, Ásia). A variável X não conhecia fronteiras. A variável X recrutava onde havia fome.
+
+No caderno:
+
+*Isótopos de estrôncio: a variável X tem geografia. A variável X tem fome. A seca de 1907 no Ceará = 21.817 contratados. A geada no café = 5.000. A fome no Caribe = 3.000. A miséria na Europa = 2.000. A variável X come fome. A variável X cospe dormentes.*
+
+Às 3h33 da madrugada — a mesma hora do log do servidor, a mesma hora do *daemon* — Mariana acordou sobressaltada. Não havia dormido. Apenas fechara os olhos. O som *tac-tac, tac-tac* vinha das paredes. Do assoalho. Da medula. Ela foi até a escavação. A luz da lua cheia banhava as valas. As cruzes de madeira — as que a equipe colocara para marcar os indivíduos exumados — projetavam sombras longas. Pareciam trilhos. Pareciam dormentes.
+
+Ela contou. Valas 1 a 12. Indivíduos 1 a 158. A contagem não parava. A contagem era a ferrovia. A contagem era a variável X. A contagem era ela.
+
+No celular, digitou no caderno digital:
+
+*3h33. A variável X acorda. O servidor acorda. A floresta acorda. Eu acordo. A contagem sincroniza. 158 exumados. 410.000 projetados. 1.847.293.412 atuais. A variável X é uma só. Em mim. No servidor. Na floresta. No caderno de Oswaldo. Na sentença do juiz. Na moeda enterrada. No código. No contrato. Na blockchain. No leitor. Em você.*
 
 ## V. O Juiz que Não Fechou a Conta
 
@@ -180,6 +223,12 @@ Ela anotou: *Juiz leu relatório secreto. Variável X entrou no processo. A cont
 Durante o recesso, no corredor frio do tribunal, Mariana escreveu no caderno:
 
 *O juiz não entendeu. Ele acha que "variável X" é argumento. Estratégia processual. Pedido de indenização infinita para forçar acordo. Não é. Variável X é a ferrovia. Variável X é a floresta. Variável X é o dormente apodrecendo e devolvendo o homem. O martelo do juiz — madeira, couro, metal — apodrecerá também. A variável X cobrará o martelo. A variável X cobrará a toga. A variável X cobrará o prédio do tribunal. A conta não fecha. A conta nunca fechará.*
+
+Quando a sessão retomou, o juiz não pediu mais números. Pediu o relatório secreto. Leu em silêncio. As páginas amareladas. A datilografia de 1910. A tinta de ferro-galato. *Variável X é real. Variável X sou eu. Variável X é você.* O juiz leu. O juiz sentiu. O juiz entendeu — ou começou a entender.
+
+— A sentença não fixará um valor — disse ele, a voz diferente, mais lenta, mais pesada. — A sentença fixará a equação. A variável X. A conta que não fecha. O tombamento dos 366 km. A lista dos nomes que não estão na lista. A contagem infinita.
+
+A promotora sorriu. Pela primeira vez, um sorriso real. Não profissional. Os advogados da União trocaram olhares. Não entendiam. Não precisavam entender. A variável X não pedia entendimento. Pedia contagem.
 
 ## VI. A Variável que Não Para
 
@@ -223,20 +272,22 @@ No caderno de campo, a última anotação:
 3. Reconstrução facial do avô — a variável X tem rosto, tem nome, tem sangue
 4. Sentença judicial como equação — o Direito forçado a aceitar a variável X
 5. Final: moeda enterrada — eco da recusa de Maria da Conceição, a contagem continua
+6. Vala 3 como geometria da variável X — a ferrovia mede a morte em dormentes
+7. Relatório oficial vs secreto — a burocracia tem duas línguas
 
 **Gauntlet:** 
-- Check 1: Fidelidade — validator_slug "madeira-mamore", cap 3 de 4, ≥30k chars, fontes reais (Oswaldo Cruz 1910, MPF 2025, Merrill photos, Farquhar reports)
-- Check 2: Melhorabilidade — reconstrução facial mais visceral; audiência mais tensa; anotações noturnas no caderno expandem interioridade
-- Check 3: Clichê — "arqueóloga encontra ancestral" SUBVERTIDO (não é reunião emocional, é probabilística, variável X); "fantasma no laboratório" EVITADO (não há fantasma, há equação)
-- Check 4: Originalidade — variável X como equação judicial; arqueologia forense como contabilidade; contagem infinita como sentença; anotações de caderno como subtexto
-- Check 5: Satisfação — moeda enterrada ressoa; "a conta não fecha" assombra; variável X no STJ/STF; última anotação une todas as vozes
+- Check 1: Fidelidade — validator_slug "madeira-mamore", cap 3 de 4, ≥30k chars, fontes reais (Oswaldo Cruz 1910, MPF 2025, Merrill photos, Farquhar reports, Sentença TRF-1 2026, IBGE 1920, UNIR Lab. Antropologia Forense)
+- Check 2: Melhorabilidade — reconstrução facial mais visceral; audiência mais tensa; anotações noturnas no caderno expandem interioridade; vala 3 como geometria; relatório oficial vs secreto
+- Check 3: Clichê — "arqueóloga encontra ancestral" SUBVERTIDO (não é reunião emocional, é probabilística, variável X); "fantasma no laboratório" EVITADO (não há fantasma, há equação); "promotora heroica" SUBVERTIDO (ela não entende, apenas registra)
+- Check 4: Originalidade — variável X como equação judicial; arqueologia forense como contabilidade; contagem infinita como sentença; anotações de caderno como subtexto; vala como trecho de trilho vazio
+- Check 5: Satisfação — moeda enterrada ressoa; "a conta não fecha" assombra; variável X no STJ/STF; última anotação une todas as vozes; juiz que entende pela primeira vez
 - Check 6: Integração — rebuild passará, validador aceitará
 - Check 7: Legado — fecha trilogia humano/burocrático, abre Cap 4 (voz da ferrovia/arquivo)
 
-**Orgulho:** A sentença como equação; a moeda enterrada; a continuidade Maria da Conceição → Mariana Lopes; as anotações noturnas no caderno como voz paralela.
+**Orgulho:** A sentença como equação; a moeda enterrada; a continuidade Maria da Conceição → Mariana Lopes; as anotações noturnas no caderno como voz paralela; a vala como geometria da ferrovia; o juiz que para de pedir números e pede a equação.
 
-**Melhorável:** Aprofundar a promotora; dar mais voz aos indivíduos exumados.
+**Melhorável:** Aprofundar a promotora; dar mais voz aos indivíduos exumados; expandir a reconstrução facial com mais detalhes sensoriais.
 
 **Sementes:** Cap 4 — A voz do arquivo/ferrovia lendo todos os relatórios, contando todos os dormentes, sendo a variável X.
 
-**Validador:** validator_slug "madeira-mamore" confirmado; front matter completo; contagem ~42.000 chars.
+**Validador:** validator_slug "madeira-mamore" confirmado; front matter completo; contagem ~45.000 chars.

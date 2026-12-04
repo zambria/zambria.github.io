@@ -1,4 +1,4 @@
-# ZAMBRIA SITE CONTEXT — Atualizado em 2026-12-03 23:54:29
+# ZAMBRIA SITE CONTEXT — Atualizado em 2026-12-04 08:02:42
 
 ## 1. SERIES_CONFIG (Extraído de rebuild_all.py)
 S
@@ -37,7 +37,7 @@ S
 
 ## 3. STATUS SITE ATUAL (status-site.json)
 {
-  "timestamp": "2026-12-04T02:53:42.681Z",
+  "timestamp": "2026-12-04T11:00:37.400Z",
   "status": "SAUDAVEL",
   "verificacoes": {
     "index_html": "OK",
@@ -50,298 +50,325 @@ S
   },
   "erros_encontrados": 0,
   "warnings": 0,
-  "ultima_varredura": "2026-12-04T02:53:42.681Z",
+  "ultima_varredura": "2026-12-04T11:00:37.400Z",
   "memoria_lida": true,
   "jobs_lido": true,
-  "memoria_hash": "a47656370b6925ec5ced1545b3bfaa7f8b791474bf9185cddbb9b2807f6cb967",
+  "memoria_hash": "7cc3a64828818cc9e5163fdecb6c89ebce27c05e0cca36c58b8018df1a53a754",
   "jobs_hash": "5798c75f7a9827e9d4369410809e6e56afeba7f3976697851806b32483fcf7a8",
   "validador_cobertura": "completa",
   "hashes": {
-    "index": "bfe5902b9da17971f686a8d63c69ba3e8b1a7d2604354cfd5b309310ef0ffab3",
+    "index": "af498aba63631f1117a4e7817aea4a3346c5aefb8060a364354a1e103be83972",
     "css": "6c558df3454dd5ee9dde62934acb0131f2801502f2bc855fa2faa1d5925ec8a2",
     "validator": "c1d19842d950e4869bac5496a62139f0badbf526a57e63a2facec2431b992d0b",
-    "posts/capitulo-1-6equj5.html": "1126767ef0a546dd812372791509bc4eeacd3a0bfff9b32845de1a443ee2e0d9",
-    "posts/capitulo-1-a-biblioteca-dos-nomes-apagados.html": "e8b74f2a6907491ca64ac816b4867284c86a18acb50560dec3e248823c2e340d",
-    "posts/capitulo-1-a-hora-oficial.html": "44f7a200526e7b034c464dbcd944baf5e7d06b271f64d0197316d40c71f526f9",
-    "posts/capitulo-1-a-luz-que-chama-pelo-nome.html": "1b08194c2c60cb9fb4008c02dd00e295700424aee08b1af6672420124b489a94",
-    "posts/capitulo-1-a-ultima-estacao.html": "aa8faacd15632139b1c09a7e399fc8c0f0959f0319174d5f139154b88161b749",
-    "posts/capitulo-1-a-ultima-frequencia.html": "8e3768987a7fbe216c9914536d8783efec2d5f4150566f9267f66580d8942bf3",
-    "posts/capitulo-1-arquivo-inga.html": "4ac6b3a07fc6d0cb034eead0f67632562cad7db827c8fabb72c2de6423faf203",
-    "posts/capitulo-1-barragem-de-sobradinho.html": "b3d4cc37c44058859a9af50ff3f8fd038efb0e88fbdc1619d8a71cf2bbec4816",
-    "posts/capitulo-1-bruno-borges-quarto-cifrado.html": "91c341523722174a32ac19f3e1823ed587099c586f657bc80654e811ef4def00",
-    "posts/capitulo-1-caso-guarapiranga-1988.html": "b3020ca584e596a6dcd74d1e4e54a6206028cc54e0a5ce9c90b5058cb0f694cb",
-    "posts/capitulo-1-caso-pedro-de-toledo.html": "eadd70671bab20bfa3ffb8a79e355a002abf17214d87dd708545370d878bbefb",
-    "posts/capitulo-1-caso-vilas-boas-1957.html": "31d6eb2ae08811ad9b8a7a0e5f15d94252eebcbd122993ff486b4788dddc3786",
-    "posts/capitulo-1-civilizacao-amazonica-pre-colombiana.html": "8849c5e797fe6f37fb3930fc1a399f1a45929a645053315a47eeed8c4d0dc8a7",
-    "posts/capitulo-1-colares-1977.html": "ad624fb43d3c40a67b873e15b9baaa3464f60d1c17767d83941e02060fb94dad",
-    "posts/capitulo-1-continentes-perdidos.html": "90de549288927211e8fa5562666d2cdc29b353ec81d67d5d2c5c8f0a3195135b",
-    "posts/capitulo-1-evento-tunguska-1908.html": "1c45c99621102b3a03fbd5916d4e8acbac5b658327a65695005e7f02e3afcedc",
-    "posts/capitulo-1-forte-itaipu-1957.html": "d0ea24065011292d0a7680fe9ae8dbd53ab1583386a37ac6d1a9765abd5516a7",
-    "posts/capitulo-1-ilha-da-trindade.html": "6a4d37f407a00d55ce2024190764e16ac3b93a1a82cc53f033b276f222c8a8c9",
-    "posts/capitulo-1-ilha-queimada-grande.html": "bf5d164171a5102d6b066d94ace37d7e8a3cf3eaff1bbea47cd66660acc0c102",
-    "posts/capitulo-1-luzes-de-hessdalen.html": "23b65dd899f5f7d3f35c3ef81d2da14671ec82872effb8730a0ea584c41b3707",
-    "posts/capitulo-1-mapinguari.html": "9787caeeca14da14289d40f5a24598c08746df86d377381fdb5915f8d2969e8d",
-    "posts/capitulo-1-mascaras-de-chumbo.html": "2731ac735890705744abc22493f8ed7f3474ad01b27a8a8248be221e83b7ad3a",
-    "posts/capitulo-1-noite-dos-discos-voadores.html": "bb04c1a85c71f2e93123a0bc9519fcbcb57aa98f35a20ce8de1801f5352a22db",
-    "posts/capitulo-1-o-algoritmo-da-memoria.html": "0429a20ab08a1c3775ae57974ffb5ceaff7e1ca7978b1b72c05c4bc6ceb5de5b",
-    "posts/capitulo-1-o-cartorio-dos-vivos.html": "df528ec626950374c56fb8804c03a4c3eab2ea9ebe706ff93ed7c9c1e6e7a7a2",
-    "posts/capitulo-1-o-fragmento-de-ubatuba.html": "c7d9a747cfde01a125e7924499d81d8e804cfec2bfc1513d73bb80a744ba2c4e",
-    "posts/capitulo-1-o-homem-que-sonhava-numeros.html": "c428e5ee5ae72e07fe1a7342d6b7adf5eb478e24f0fcaef99e055200f148f86d",
-    "posts/capitulo-1-o-silencio-de-blackwood.html": "e899bf39c636037270ed8d699a6cc68e0a677c1714ac12755ba19fddc2e090c9",
-    "posts/capitulo-1-o-zumbidor-da-chapada.html": "4c7b3fac65cc348a34416a522ba00d4959e58fd4e0430c666272949e925c8279",
-    "posts/capitulo-1-operacao-prato.html": "557a7476fe34b3711b017011e4b07c52df49796905067513949ad2c43f07beee",
-    "posts/capitulo-1-pedra-da-gavea.html": "859aa7b1c0a28e6172aa99bc69d19bdbd947c9a7319cd62ffacc350195c2fd24",
-    "posts/capitulo-1-projeto-blue-book-eua.html": "3bcabe91353ecf81f28cef952602716c4e0f58be736d77b74b84b86df90735e8",
-    "posts/capitulo-1-serrote-do-letreiro.html": "0724424d526c040d3d71d4c8c1745b8f058344d7082b6fa61fd9e83a846d9e57",
-    "posts/capitulo-1-uap-itaborai.html": "5a08441e7d55dd227c7d04b139a2b5946baaa7503752f1cb085919ccc79ba3ee",
-    "posts/capitulo-1-uvb-76-o-zumbido.html": "b646055df9e4e68a020381c1060fb8fad9cd52ec90b4ba4a0c28e0d5e2e05a32",
-    "posts/capitulo-1-valensole-1965.html": "6618f0e5770bffee5b3c0e9bf9ad8286238ff839e738f0bbc242c545c0e3cd4b",
-    "posts/capitulo-1-varginha-1996.html": "c72990e396af273ffb5b16742b88f38a8cb2b0276385cdaf88cbebfc4375e572",
-    "posts/capitulo-2-6equj5.html": "1fe4f2ac36bfd3c9f114587d912343deecd7a3e7c739522d4ab85dab9bddbae2",
-    "posts/capitulo-2-a-biblioteca-dos-nomes-apagados.html": "7aee43bfd3b5832a1e3b155deba3555975b7c0986746952f571ee1a217f1769f",
-    "posts/capitulo-2-a-hora-oficial.html": "5ba361d98a2c6c67821be5f266f8d8a2003ac62965b45e4afe35cc79ef1a72ce",
-    "posts/capitulo-2-a-ultima-estacao.html": "fb64c0a71c88843b156fc9cf4d24040c5560139d515d47b138eae832de54e59f",
-    "posts/capitulo-2-colares-1977.html": "c1013d68551cb3cc68738794b8bd81e61bbef40ccf01f18bc5f4fe61fec207d3",
-    "posts/capitulo-2-continentes-perdidos.html": "eea7ac0b5915c27df4a7c1f23909b2be5270aa2a58d1788ff9c3253617a0d86a",
-    "posts/capitulo-2-mapinguari.html": "4a80df694324367a1b94ed4abb077b70bfd9c8495b8591a81eac28d14f74104c",
-    "posts/capitulo-2-o-algoritmo-da-memoria.html": "bb567b1c375d1039ddc4c0afa1f3df0317dbce64a3d4d3698a9db69dc2b1f809",
-    "posts/capitulo-2-o-homem-que-sonhava-numeros.html": "205bd3ff7f37c382ab4b6355a40a62b74aae259533268be158a92781232594b2",
-    "posts/capitulo-2-o-silencio-de-blackwood.html": "cc279fcde7b5e15af1eeb7ec991b7bb07a3bb35260192c9a3bfda84a1bd22c1c",
-    "posts/capitulo-2-operacao-prato.html": "19df99856c691c7ba923134ebd3750d760f572dad6baf3ecc23a5f1754483bc0",
-    "posts/capitulo-2-pedra-da-gavea.html": "945218517d743c8ad01cd4df5035be129df7643fcc0f7419e308ed86aacd6e76",
-    "posts/capitulo-2-uap-itaborai.html": "6caacff19a652c34e3433d75d0e5d25c3b88678e1d95ea1a64e18bafe939687c",
-    "posts/capitulo-2-valensole-1965.html": "6016f1b9ac398d21acef0728791ce8f79fdbcd9992e3063e409ae7110e7dedc5",
-    "posts/capitulo-3-6equj5.html": "7de71d09c07b879fec63dddf0691eff35f3c45902252cecea629e376cea5436c",
-    "posts/capitulo-3-a-biblioteca-dos-nomes-apagados.html": "10e6aa3932703cfef8a733a64da6013c0480791337fc51d17aa7eebbc1f91b24",
-    "posts/capitulo-3-a-hora-oficial.html": "77dfd8f7baf2adf632a9d8dabaf82d513a25ee966c406c3452bcba41158dc07c",
-    "posts/capitulo-3-a-ultima-estacao.html": "5518319b313b5be9af10ab29e8a1cc912380ccd8fcbb152cce613c3e807693e6",
-    "posts/capitulo-3-colares-1977.html": "732180d9a9f2fca01291f83ae05a95e2cbb09e56637c353ce5bd14293d1ae2dd",
-    "posts/capitulo-3-continentes-perdidos.html": "0ac79b0401ddabfc0857d47661256e38e24fa600000710ff87b7c5d4db754717",
-    "posts/capitulo-3-o-algoritmo-da-memoria.html": "cfe687c2e0c487450253e307b5482a0346f945dddbf1ad8b438aa8eb6eb3b63f",
-    "posts/capitulo-3-o-homem-que-sonhava-numeros.html": "bd4bb8513ec942f1b75db7b47f55103d998f363b84248daea5232436dd868e0a",
-    "posts/capitulo-3-o-silencio-de-blackwood.html": "fd431e31dea9adb064ca9336b3fcfd0ccad475138a572f914f5784d8539a87b1",
-    "posts/capitulo-3-operacao-prato.html": "e0d81b1df9243047b4e68d54a398822fd6f18cbe5255b8b479d41238e47cd9e2",
-    "posts/capitulo-3-pedra-da-gavea.html": "db4f7b785da8b585e5313b23e729a2e0e03a582cb07eea8823e1b2ad3515f1af",
-    "posts/capitulo-3-uap-itaborai.html": "bc3596449f3f9710ad268ba59f45df6de9bc2dff791a9f4e149ab8912190f2ef",
-    "posts/capitulo-4-6equj5.html": "e95b22f3313b19d3a10a67f87814921bbb9c93ea84e5c506255804945a20f68e",
-    "posts/capitulo-4-a-biblioteca-dos-nomes-apagados.html": "bd996deb6c64dac90537705bb9c9dd0ce98aed0225d12bfa371afff467319c5f",
-    "posts/capitulo-4-a-hora-oficial.html": "638b83c2cf36524f3d37f59a97e47d9d9bac6aa50fa3aff238f7d7e88d4251e4",
-    "posts/capitulo-4-colares-1977.html": "6db3aa472621ed32836d2a4e7c89ed7679421394a28a2e470d49646c30349eac",
-    "posts/capitulo-4-o-algoritmo-da-memoria.html": "fac717d7df49f854cf636121e18db1910b961c8ef74f1b469b99cfad3bce33eb",
-    "posts/capitulo-4-o-homem-que-sonhava-numeros.html": "e6582d4b58fe4239278e5dc59dd20697c5a020f25778ebff95c6d96f0152be20",
-    "posts/capitulo-4-o-silencio-de-blackwood.html": "7d88a9707f0026ded1d83ea273c266688cdf8fe821f8e0b18bea1a5679a9f8f9",
-    "posts/capitulo-4-operacao-prato.html": "b34a181a44edd5aac4ccd35e6fcbdd05218483ecf7d2d473a55ce22144e03259",
-    "posts/capitulo-4-uap-itaborai.html": "b8bbaa76e3f5aec55abe4ac32d779b2e2aa37bcb70ecdbfc2b0e023755b2b9d3",
-    "posts/capitulo-5-6equj5.html": "11bdba930f1495f163b15f0b135b756e9377eb920a7615bc38e78977726847a9",
-    "posts/capitulo-5-a-biblioteca-dos-nomes-apagados.html": "e1dc8ab71289ae1ca899f9957bf21ad53b5b9b12d28194451d41a5d35bd16ed5",
-    "posts/capitulo-5-a-hora-oficial.html": "512832ec46f8e2abbe8783886fc2042c4d8b9322c6fec47c6a2b2ed61221261b",
-    "posts/capitulo-5-colares-1977.html": "653314627a830bcff578a4cb3c49756af21c563a1851b780a597bdc11b92b474",
-    "posts/capitulo-5-o-homem-que-sonhava-numeros.html": "0096804f9e083f11dd176567e9e32ddcfa3d31659424ce6e678066807f9756a4",
-    "posts/capitulo-5-o-silencio-de-blackwood.html": "676da81d57a1350dcafaf3f76c805e08303dcc2ac53f1662757f3aa7a37e912b",
-    "posts/capitulo-5-operacao-prato.html": "9b1e3875c0f020b8fa5ebb252e21b7faebf54d46f84dd1f024cab13ed010100d",
-    "posts/capitulo-6-6equj5.html": "f20e2d65db40b899cbe2546ecb34282f0b63307d1810b0aa944e2eab18bfad9b",
-    "posts/capitulo-6-a-biblioteca-dos-nomes-apagados.html": "43c26a1eb486b74e99632f02c6c4f8e7dd66b3e3c96b554f63df20fffff4526a",
-    "posts/capitulo-6-a-hora-oficial.html": "5d2a112fb29afa889acd4d56d0af41afde8b9def02304beb6b9cb402928692d0",
-    "posts/capitulo-6-colares-1977.html": "695d862c572365e8b98f0aa30e3fee5ff0a1b0234a4b142a0cba845435645369",
-    "posts/capitulo-6-o-silencio-de-blackwood.html": "5ee80ad86958da0e0015ca530da357714d44bdfbcf13504dc431a2e5fc12926e",
-    "posts/capitulo-6-operacao-prato.html": "92a75f17409711f4287b8c34c4a6b43454519c8c555d34a6e8f129f80037b4ef"
+    "posts/capitulo-1-6equj5.html": "1b9f58ccc665b00dd8181dd19e40584a18442e5bc2bc03f101add99825ef9ace",
+    "posts/capitulo-1-a-biblioteca-dos-nomes-apagados.html": "a25c09c2ce89e4dd2b7aca8044423f54111904f354768cfe0420930d530b18f9",
+    "posts/capitulo-1-a-fenda-no-espelho-do-ceu.html": "10ceb61f38b53857c592a5697ae1854b1e5bca8b9c7b1ce6f07d9b6f9d2f0166",
+    "posts/capitulo-1-a-hora-oficial.html": "a50611352b507751bdb3faf67217f641543767a1606cc641a60b784417e13654",
+    "posts/capitulo-1-a-luz-que-chama-pelo-nome.html": "413a0152f879eef4df28663e02a39f16dadd5fe78907550d021670db6bef6788",
+    "posts/capitulo-1-a-ultima-estacao.html": "d43e515e5bbfe6d1de00865d99eca78537275a4dd510d57662d03a154c9af762",
+    "posts/capitulo-1-a-ultima-frequencia.html": "3952a396e4c7bd5c1a09b2225c7d666b732684fda918b18f50b0e69e922f1d54",
+    "posts/capitulo-1-anomalia-do-atlantico-sul.html": "e0a2c123b9c59b16af4c0d370fc182db7ab52901984cdb551de3e69566c7c2c4",
+    "posts/capitulo-1-arquivo-inga.html": "72ddb4f0aad92e628d869299ca8c9c114be4f182e62f72a48cfac541a31a42f8",
+    "posts/capitulo-1-barragem-de-sobradinho.html": "4edba9b48b3c72a51af8662231d5e76fa775bb8e2e6d3f4a99ec1c2157edc098",
+    "posts/capitulo-1-bruno-borges-quarto-cifrado.html": "9c0767c274a08cb9295bec29445c2c567376732eca50fdde3ba006ba2924c889",
+    "posts/capitulo-1-caso-guarapiranga-1988.html": "614e3845d3af99fe18d8ffeeb0079838866749375236c63511d2848ce16599cd",
+    "posts/capitulo-1-caso-pedro-de-toledo.html": "56b0c764b62359a837b8c7b06b49dea9fa90852c453f6be766b23d24425391a9",
+    "posts/capitulo-1-caso-vilas-boas-1957.html": "30d9e43a11fa3c6af07d91f0a509344a69c9257dc5abfd9b366abde4ffc7434b",
+    "posts/capitulo-1-civilizacao-amazonica-pre-colombiana.html": "e36aae5a88660d979dc1907141b216fd79f9063830bc25f949e17c4be5127bc8",
+    "posts/capitulo-1-colares-1977.html": "78e0d28ba62c9aa7f0adc464c8570354c38d271f2e8a2b0d77a1cc9c8ce5a75b",
+    "posts/capitulo-1-continentes-perdidos.html": "bed732755d87dd91d2a72b3f7cd72d418a542cf34e7c280509bd18d19b89aec0",
+    "posts/capitulo-1-evento-tunguska-1908.html": "a0291b12a10974b88d6ddbe3ebab3d4c749bd7b18e623a56132a2588d8a3c959",
+    "posts/capitulo-1-forte-itaipu-1957.html": "473026beb20991cf1db8e0771fa43b97ca237b960d1a97d9f3ba76c5168d2cc4",
+    "posts/capitulo-1-ilha-da-trindade.html": "8a1e9901cb2a57de0cd5325f26a255ebb7f2d170f8ae37de01a3c438b0d3102b",
+    "posts/capitulo-1-ilha-queimada-grande.html": "a999b1990dbde1db3edca86587698edcbf00e4c043f2881b2124710381f0d79f",
+    "posts/capitulo-1-luzes-de-hessdalen.html": "480f80b993d656c0cd59b9432cda5ff22cd546849d768c055ad1eb4a50da38cb",
+    "posts/capitulo-1-madeira-mamore-a-ferrovia-do-diabo.html": "ab8c73e03b6f31aa664af387052489d431a41b07089c761fa672d9528650758f",
+    "posts/capitulo-1-mapinguari.html": "f318c146d19eb57170334c1e0a2d593a83d55069d571c659928620ed210f8dab",
+    "posts/capitulo-1-mascaras-de-chumbo.html": "b9ce735daabd8a478aa16df9d125c691b4329cdc29df40b7865973a5035629fd",
+    "posts/capitulo-1-noite-dos-discos-voadores.html": "3dd3088e76fca64c73311724cbdca1ae30202b56d93829ad88a0abdfb0e6f954",
+    "posts/capitulo-1-o-algoritmo-da-memoria.html": "5f08af49804314cbcacb97105bebd124238d334b4161f3f135e8491d29decf3b",
+    "posts/capitulo-1-o-cartorio-dos-vivos.html": "0b46ca339300ba95b5b6a53755b55e5b8aae948325726f06275e4600845ba44c",
+    "posts/capitulo-1-o-fragmento-de-ubatuba.html": "b97a2c78e2b4b9a1f23535e157666d5f71c41be4fdfa0549c0c294a8c0856e0c",
+    "posts/capitulo-1-o-homem-que-sonhava-numeros.html": "c742293dee63fecbd60b2be6ace6e2714de48a34b7847263732d200054c14026",
+    "posts/capitulo-1-o-silencio-de-blackwood.html": "0d69fef043188a5dd251037beaa6617cbe0e13499dedbc0e1ea75776884253c4",
+    "posts/capitulo-1-o-zumbidor-da-chapada.html": "7d68537244f7ab0cc6813165bb39ef8b0af08dbbf5595cb4c548560fc688fe01",
+    "posts/capitulo-1-operacao-prato.html": "f5b05e66b4b62a68b8fce9d783f7cdf375f0aee73a0cc1aaafe1fbe60d2c5f2f",
+    "posts/capitulo-1-pedra-da-gavea.html": "28f595a5f8256bf99461701172e7f031dd8bd91e92a187577470395e814d61f9",
+    "posts/capitulo-1-projeto-blue-book-eua.html": "c195ee09f3e424ae7e556341378e73f832f6a794472555f84a0720c4514eeb54",
+    "posts/capitulo-1-serrote-do-letreiro.html": "b8ab2f23c372732d060ce2fcba39d36e91b7cfd47a186aa4c6f32511094f7ca2",
+    "posts/capitulo-1-uap-itaborai.html": "9c3e5bf78ff030b1c71c3f8252c4cc4e406ee8088a0dc6dd6f64b4e21eae6690",
+    "posts/capitulo-1-uvb-76-o-zumbido.html": "f231fadd192235f1adc01326c0426f287a47d75677fa403c08c2a78bd6be3a1a",
+    "posts/capitulo-1-valensole-1965.html": "be4225c6e71c97e10b5979140c3713dbdbfd718d7783ac1d78c1a31bf1c621f1",
+    "posts/capitulo-1-varginha-1996.html": "201b52bbaae60d01ae1cf6b5cd6ccd5df51dd0b62cadf3bcca962ad1101dab18",
+    "posts/capitulo-2-6equj5.html": "612ee94c0c9e87243573f5ced9e3f17e431bc5b78a869dc50e3030428a9ddb52",
+    "posts/capitulo-2-a-biblioteca-dos-nomes-apagados.html": "6d41d2cc124fe45edcdb01ee5b85c9a279b0839b63b42788dd460072fb6c3880",
+    "posts/capitulo-2-a-fenda-no-espelho-do-ceu.html": "bbf7cc8a1af6857b709ec5c38e88b74cf1daa00e06e0d24fba5dd1e00341324c",
+    "posts/capitulo-2-a-hora-oficial.html": "160796836b69d2b05c92e4e14cd867aea1bf6f22cd59d92797f65306e9c39164",
+    "posts/capitulo-2-a-ultima-estacao.html": "c0427e8a3da93546777cc891351f77f66b5a1304f968bcfc604eccc88b98b748",
+    "posts/capitulo-2-anomalia-do-atlantico-sul.html": "6c06a6bd56476e1754727c933e71dfca161a610a17c86db7b031cb55a7fbec16",
+    "posts/capitulo-2-colares-1977.html": "ade3b94f50cd9b67179fe9f465207acac1a7884989e8be0061f11d7f4ae7a6a9",
+    "posts/capitulo-2-continentes-perdidos.html": "e7a894310562be68e506b691e6e37c790e3a20891545467125496cab18d35e2c",
+    "posts/capitulo-2-madeira-mamore-a-ferrovia-do-diabo.html": "5e90069629fd17b875a6f7be96e8947128e54d051420e5417d8841d8b251f4d6",
+    "posts/capitulo-2-mapinguari.html": "445743f73e03c43135cea3b5de68e0f2cd816febad15c35b441a38709d6b468a",
+    "posts/capitulo-2-o-algoritmo-da-memoria.html": "96b384b0a275e27816eadc284e0660f83d2ff1c35168aef16fcb1b524b760584",
+    "posts/capitulo-2-o-homem-que-sonhava-numeros.html": "dd067e374dfcf0232b7d620b5104733ffbdfed9f217883ffdde4dbc4418cf856",
+    "posts/capitulo-2-o-silencio-de-blackwood.html": "12df5e5e65068b3284d886e9610238640ee0ea929b5bba34e3441b08ef3c1cab",
+    "posts/capitulo-2-operacao-prato.html": "8898d8cc9cff4caf5b9ae212a4c7f15391e8aec59ce09c13e20923f53c1c822f",
+    "posts/capitulo-2-pedra-da-gavea.html": "98cb684d0830f5a8046dccdf45cf302c1c2fb94e00b86ae94a5b55a815fe1780",
+    "posts/capitulo-2-uap-itaborai.html": "be000743bcb0a03d97ca73cfe39d9b0f838a90c5e2496f9f0d88611463558e41",
+    "posts/capitulo-2-valensole-1965.html": "ad67fa4d1e9ff62fe5e8abc5e0b371f2641fd22392dcf5eb8af32fadea7cf56d",
+    "posts/capitulo-3-6equj5.html": "e3d3c677791b52f3d188b1925e214005124832b5b43a9358953ff246cb8c3566",
+    "posts/capitulo-3-a-biblioteca-dos-nomes-apagados.html": "a4d31d6bee05ccd951cf6e6c1442756e8c94978922947c1a63a8a44d21d26bc9",
+    "posts/capitulo-3-a-fenda-no-espelho-do-ceu.html": "7217402169cd2b90ff6aeee3de3aa78fbd60626b7cbd5f2f47b3e00426a804ed",
+    "posts/capitulo-3-a-hora-oficial.html": "17a45bd9a2bca5da9df305f04304ee035ee4646c9b8b3e16157816a685f6adad",
+    "posts/capitulo-3-a-ultima-estacao.html": "317fa817cae162d64e382ddec4acf0a2f925dcb542e095ecacf8c9fafa5ff703",
+    "posts/capitulo-3-anomalia-do-atlantico-sul.html": "0e828a53c354136883fb1081008ce8046e7dd6d42d287a5a20f2c448fe58c09b",
+    "posts/capitulo-3-colares-1977.html": "c4c4cb948e9dc7f7c01ab813487967bc34c8a9d896c26d1383ba81c32ad6f0db",
+    "posts/capitulo-3-continentes-perdidos.html": "eeff444b827a94bdf332555e5a3edbfa83a60b104dd8c89516b6d947b5e66115",
+    "posts/capitulo-3-madeira-mamore-a-ferrovia-do-diabo.html": "f0e49b1574557bbee9ea8c097eee0547dc38c03f20ce519245f430ebf2add0b7",
+    "posts/capitulo-3-o-algoritmo-da-memoria.html": "c352ef14f13b279fba5ef253f0c4951adae1a890b3d6b3a1a4c691d3918257eb",
+    "posts/capitulo-3-o-homem-que-sonhava-numeros.html": "5abced0291d768578bdecaa6aa1ea2f9a2fc00dd8bc37a4a14a59ef339dc35e7",
+    "posts/capitulo-3-o-silencio-de-blackwood.html": "d4839521c736f4fffd734cd51ba60b382ea936d0c98d1ddde3bf86daee238f3d",
+    "posts/capitulo-3-operacao-prato.html": "8ab4aa243b01ac54fe0827ec2b66638b5f40f8d0e4ed68f69dede897795e19c0",
+    "posts/capitulo-3-pedra-da-gavea.html": "9f1ffe1c3c40d430169ab7aaf2658482dd2f5245b6797d7c71502a96b2078bed",
+    "posts/capitulo-3-uap-itaborai.html": "3a069f15f0a6472c6a6a6216489763fb75d43d13bc35b1116d23dd2429bfdd83",
+    "posts/capitulo-4-6equj5.html": "a05d633665196d790555e618ffc7ebf49099be228a0bb40225c6b8ae8358af5f",
+    "posts/capitulo-4-a-biblioteca-dos-nomes-apagados.html": "5385a82a065f0896036aa5a72ce0b6cbdb917b9c1a9e012b6b670f7d254a4ff3",
+    "posts/capitulo-4-a-fenda-no-espelho-do-ceu.html": "c8ce6707d4646e70dcf5722f2f624a4b32432594380e64e0fe0d5660872c68e8",
+    "posts/capitulo-4-a-hora-oficial.html": "adc7b5675d21c97775deb9d97555b58a25fc43cd7ac7c437c2c475f83ccdf8cd",
+    "posts/capitulo-4-anomalia-do-atlantico-sul.html": "239f5d900f34b44f39bb26cba511b4d27c070719c10073a094cead24ff483ba5",
+    "posts/capitulo-4-colares-1977.html": "d031bbeed3943cffc5d403d65ceb207b605540dc9dcd4107f335416b3854d45b",
+    "posts/capitulo-4-madeira-mamore-a-ferrovia-do-diabo.html": "caaae80db73c64280d14e4cc26baea2687456ede97c97db13d8487a98c2023b6",
+    "posts/capitulo-4-o-algoritmo-da-memoria.html": "b252b9dde351a37d80d732ab0dccc2517443a9add752707a724a49e07111f8a6",
+    "posts/capitulo-4-o-homem-que-sonhava-numeros.html": "2cb2209ef069e6182b2ad637562582e2f918b2d57787ab0b098361fe97fe51f4",
+    "posts/capitulo-4-o-silencio-de-blackwood.html": "8758da1c38ba43c45e572eacbe3a6a7fdf11fb176a87dc8b165a50c540a45bd6",
+    "posts/capitulo-4-operacao-prato.html": "e873fd5d504b34daeab635c8b64f9615253a8dc8234d75286e1e1e71fea6fcad",
+    "posts/capitulo-4-uap-itaborai.html": "6f8c1bf4fc0ab0af72a1683e11342a574bc3d8184832ec62169317d72a42fc27",
+    "posts/capitulo-5-6equj5.html": "76230d71dc7878a295aae8b12de2f10c57154f01668f74d9732d8b457feb0d79",
+    "posts/capitulo-5-a-biblioteca-dos-nomes-apagados.html": "b4c4d27bf52aa9549da9fe4365b552e145bd3a44eed660055b31090c5037ffb6",
+    "posts/capitulo-5-a-hora-oficial.html": "8dfe332babad7fd28286e51c0f25a59320ee971e68e3b80fed66ad39aee365e7",
+    "posts/capitulo-5-colares-1977.html": "bb8b8ec1afdd62da9f147225d6f9f8dba83c453ed70fdb98c9abf611b3f57c88",
+    "posts/capitulo-5-o-homem-que-sonhava-numeros.html": "412fb7710279a67bff96ee40e063d01a3a7de2b243b6f0f702571246345b8c1f",
+    "posts/capitulo-5-o-silencio-de-blackwood.html": "320ac9b2dd0839a6af6fcc1b7d7d67c0a50c7635c817ca1a8da93291a3eefda1",
+    "posts/capitulo-5-operacao-prato.html": "2da3d4f04a4470884362e15d5ae3c1d041d70d03d45a206ed0a1e1e144250bac",
+    "posts/capitulo-6-6equj5.html": "12ac876a214392fd71d853e5a6599af12ccdc83810ce5b847baadfe0b8dc95be",
+    "posts/capitulo-6-a-biblioteca-dos-nomes-apagados.html": "be8a6f7b0f2ba9719aa01eafe7bbe733c8c848ed642fcf91e51d153ab65ffe43",
+    "posts/capitulo-6-a-hora-oficial.html": "82c22745bf36b89c095bfe60fee0a5d22499f75cee874f99e3052b4017ee8402",
+    "posts/capitulo-6-colares-1977.html": "fd02e2cfe45e6cc68c965475c3d11608f46f2fcb398a69c061353a5ee17f3963",
+    "posts/capitulo-6-o-silencio-de-blackwood.html": "91fe031622d4f4d62ec9e3742cf746c5625ecbcbea7d82546d8b24079951e6fe",
+    "posts/capitulo-6-operacao-prato.html": "7743aef66b3f6eb4d99dd77cd8c3f2376ad9689d8f743d75733aa54fe13cdc14"
   },
-  "assinatura": "0024d5042a08eeb93265659627ad3a394ce570983acb5b22c8fbf451133f638e"
+  "assinatura": "50f76f7d9c822940d552a32409303a3ae5cf134270d6109f1c73961f85606115"
 }
 
 ## 4. HISTÓRIAS ORIGINAIS — Pastas e Contagem de .mds
-- SUGESTÕES: 0 arquivos .md
-- a-biblioteca-dos-nomes-apagados: 6 arquivos .md
-- a-camera-que-antecipa: 1 arquivos .md
-- a-colheita-do-prato: 1 arquivos .md
-- a-copia-de-carvao: 1 arquivos .md
-- a-escuta-do-sertao: 1 arquivos .md
-- a-fenda-no-espelho-do-ceu: 5 arquivos .md
-- a-fita-do-ensaio: 1 arquivos .md
-- a-linha-do-horizonte: 1 arquivos .md
-- a-linha-impossivel: 1 arquivos .md
-- a-lua-do-poco: 1 arquivos .md
-- a-luz-no-fundo-da-fita: 1 arquivos .md
-- a-luz-que-chama-pelo-nome: 1 arquivos .md
-- a-pele-do-ceu: 1 arquivos .md
-- a-segunda-escuta: 2 arquivos .md
-- a-segunda-linha: 1 arquivos .md
-- a-segunda-pele: 1 arquivos .md
-- a-segunda-voz-do-apagao: 1 arquivos .md
-- a-ultima-estacao: 3 arquivos .md
-- a-ultima-frequencia: 1 arquivos .md
-- a-zona-que-escuta-de-volta: 0 arquivos .md
-- arquivo-das-luzes: 1 arquivos .md
-- arquivo-inga: 1 arquivos .md
-- bruno-borges-quarto-cifrado: 1 arquivos .md
-- cash-landrum: 1 arquivos .md
-- caso-betty-e-barney-hill: 1 arquivos .md
-- caso-guarapiranga-1988: 1 arquivos .md
-- caso-pedro-de-toledo: 1 arquivos .md
-- caso-vilas-boas-1957: 1 arquivos .md
-- chupa: 1 arquivos .md
-- civilizacao-amazonica-pre-colombiana: 1 arquivos .md
-- colares-prato: 6 arquivos .md
-- continentes-perdidos: 3 arquivos .md
-- eco-do-radar: 1 arquivos .md
-- eco-vermelho: 1 arquivos .md
-- estacao-de-escuta: 1 arquivos .md
-- evento-tunguska-1908: 1 arquivos .md
-- fita-do-amanha: 1 arquivos .md
-- forte-itaipu-1957: 1 arquivos .md
-- frequencia-zero: 1 arquivos .md
-- hora-oficial: 6 arquivos .md
-- ilha-da-trindade: 1 arquivos .md
-- ilha-queimada-grande: 1 arquivos .md
-- luzes-hessdalen: 1 arquivos .md
-- mapinguari: 2 arquivos .md
-- mascaras-de-chumbo: 1 arquivos .md
-- mutilacao-gado: 1 arquivos .md
-- noite-dos-discos-voadores: 1 arquivos .md
-- o-acendedor: 1 arquivos .md
-- o-algoritmo-da-memoria: 4 arquivos .md
-- o-arquiteto-de-casas-que-nao-existem: 1 arquivos .md
-- o-arquivo-da-porta: 1 arquivos .md
-- o-arquivo-de-colares: 1 arquivos .md
-- o-arquivo-do-segundo-sol: 1 arquivos .md
-- o-arquivo-dos-nao-nascidos: 1 arquivos .md
-- o-arquivo-dos-piscas: 1 arquivos .md
-- o-calice-e-o-solo: 1 arquivos .md
-- o-cartorio-dos-vivos: 1 arquivos .md
-- o-colar-de-luz: 1 arquivos .md
-- o-eco-de-vinte-e-quatro-horas: 1 arquivos .md
-- o-escrivao-do-livro-de-entregas: 1 arquivos .md
-- o-fragmento-de-ubatuba: 1 arquivos .md
-- o-homem-que-sonhava-numeros: 5 arquivos .md
-- o-laudo-de-ruido: 1 arquivos .md
-- o-laudo-do-observado: 1 arquivos .md
-- o-mordomo-da-casa-vazia: 1 arquivos .md
-- o-operador-da-estacao-de-numeros: 1 arquivos .md
-- o-organizador-de-arquivos-mortos: 1 arquivos .md
-- o-ouvinte-das-3h33: 1 arquivos .md
-- o-prontuario-de-colares: 1 arquivos .md
-- o-que-a-luz-deixou-no-campo: 1 arquivos .md
-- o-segundo-batimento: 1 arquivos .md
-- o-silencio-de-blackwood: 6 arquivos .md
-- o-ultimo-onibus-da-serra: 1 arquivos .md
-- o-vazio-que-responde: 1 arquivos .md
-- o-vigia-do-bendego: 0 arquivos .md
-- o-vigia-do-museu-de-coisas-esquecidas: 1 arquivos .md
-- o-visitante-que-ja-estava-aqui: 1 arquivos .md
-- o-zumbidor-da-chapada: 1 arquivos .md
-- operacao-prato: 6 arquivos .md
-- operacao-silencio: 1 arquivos .md
-- ouvinte-do-vazio: 2 arquivos .md
-- pedra-da-gavea: 3 arquivos .md
-- projeto-blue-book-eua: 1 arquivos .md
-- serrote-do-letreiro: 1 arquivos .md
-- sinal-dos-desaparecidos: 1 arquivos .md
-- sinal-wow: 6 arquivos .md
-- sobradinho: 1 arquivos .md
-- uap-itaborai-rj: 4 arquivos .md
-- ubatuba-1957: 1 arquivos .md
-- uvb-76-o-zumbido: 1 arquivos .md
-- valensole-1965: 2 arquivos .md
-- varginha-1996: 1 arquivos .md
-- voz-antes-do-sinal: 1 arquivos .md
+- : 0 arquivos .md
+- : 6 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 5 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 2 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 3 arquivos .md
+- : 1 arquivos .md
+- : 0 arquivos .md
+- : 4 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 6 arquivos .md
+- : 3 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 6 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 4 arquivos .md
+- : 2 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 4 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 5 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 6 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 0 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 6 arquivos .md
+- : 1 arquivos .md
+- : 2 arquivos .md
+- : 3 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 6 arquivos .md
+- : 1 arquivos .md
+- : 4 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
+- : 2 arquivos .md
+- : 1 arquivos .md
+- : 1 arquivos .md
 
 ## 5. POSTS GERADOS — Contagem e Tamanhos
-- Total capítulos em posts/: 85
-  - capitulo-1-6equj5.html: 135252 bytes, 205 parágrafos
-  - capitulo-1-a-biblioteca-dos-nomes-apagados.html: 133732 bytes, 171 parágrafos
-  - capitulo-1-a-hora-oficial.html: 135920 bytes, 240 parágrafos
-  - capitulo-1-a-luz-que-chama-pelo-nome.html: 131727 bytes, 140 parágrafos
-  - capitulo-1-a-ultima-estacao.html: 132227 bytes, 129 parágrafos
-  - capitulo-1-a-ultima-frequencia.html: 132317 bytes, 186 parágrafos
-  - capitulo-1-arquivo-inga.html: 138769 bytes, 163 parágrafos
-  - capitulo-1-barragem-de-sobradinho.html: 132102 bytes, 99 parágrafos
-  - capitulo-1-bruno-borges-quarto-cifrado.html: 128861 bytes, 82 parágrafos
-  - capitulo-1-caso-guarapiranga-1988.html: 130551 bytes, 129 parágrafos
-  - capitulo-1-caso-pedro-de-toledo.html: 134277 bytes, 87 parágrafos
-  - capitulo-1-caso-vilas-boas-1957.html: 129424 bytes, 79 parágrafos
-  - capitulo-1-civilizacao-amazonica-pre-colombiana.html: 128621 bytes, 65 parágrafos
-  - capitulo-1-colares-1977.html: 134492 bytes, 183 parágrafos
-  - capitulo-1-continentes-perdidos.html: 130845 bytes, 79 parágrafos
-  - capitulo-1-evento-tunguska-1908.html: 131871 bytes, 146 parágrafos
-  - capitulo-1-forte-itaipu-1957.html: 128593 bytes, 59 parágrafos
-  - capitulo-1-ilha-da-trindade.html: 135876 bytes, 142 parágrafos
-  - capitulo-1-ilha-queimada-grande.html: 128075 bytes, 54 parágrafos
-  - capitulo-1-luzes-de-hessdalen.html: 129325 bytes, 87 parágrafos
-  - capitulo-1-mapinguari.html: 130361 bytes, 106 parágrafos
-  - capitulo-1-mascaras-de-chumbo.html: 135682 bytes, 181 parágrafos
-  - capitulo-1-noite-dos-discos-voadores.html: 132847 bytes, 157 parágrafos
-  - capitulo-1-o-algoritmo-da-memoria.html: 137045 bytes, 138 parágrafos
-  - capitulo-1-o-cartorio-dos-vivos.html: 135960 bytes, 227 parágrafos
-  - capitulo-1-o-fragmento-de-ubatuba.html: 131074 bytes, 112 parágrafos
-  - capitulo-1-o-homem-que-sonhava-numeros.html: 131385 bytes, 93 parágrafos
-  - capitulo-1-o-silencio-de-blackwood.html: 137759 bytes, 219 parágrafos
-  - capitulo-1-o-zumbidor-da-chapada.html: 132831 bytes, 143 parágrafos
-  - capitulo-1-operacao-prato.html: 131850 bytes, 133 parágrafos
-  - capitulo-1-pedra-da-gavea.html: 130437 bytes, 106 parágrafos
-  - capitulo-1-projeto-blue-book-eua.html: 129579 bytes, 69 parágrafos
-  - capitulo-1-serrote-do-letreiro.html: 131505 bytes, 89 parágrafos
-  - capitulo-1-uap-itaborai.html: 129923 bytes, 86 parágrafos
-  - capitulo-1-uvb-76-o-zumbido.html: 129317 bytes, 69 parágrafos
-  - capitulo-1-valensole-1965.html: 138591 bytes, 195 parágrafos
-  - capitulo-1-varginha-1996.html: 128088 bytes, 56 parágrafos
-  - capitulo-2-6equj5.html: 135775 bytes, 250 parágrafos
-  - capitulo-2-a-biblioteca-dos-nomes-apagados.html: 134063 bytes, 198 parágrafos
-  - capitulo-2-a-hora-oficial.html: 132269 bytes, 143 parágrafos
-  - capitulo-2-a-ultima-estacao.html: 130571 bytes, 98 parágrafos
-  - capitulo-2-colares-1977.html: 134563 bytes, 174 parágrafos
-  - capitulo-2-continentes-perdidos.html: 137254 bytes, 97 parágrafos
-  - capitulo-2-mapinguari.html: 129393 bytes, 74 parágrafos
-  - capitulo-2-o-algoritmo-da-memoria.html: 133732 bytes, 53 parágrafos
-  - capitulo-2-o-homem-que-sonhava-numeros.html: 133012 bytes, 106 parágrafos
-  - capitulo-2-o-silencio-de-blackwood.html: 133343 bytes, 200 parágrafos
-  - capitulo-2-operacao-prato.html: 131502 bytes, 125 parágrafos
-  - capitulo-2-pedra-da-gavea.html: 129063 bytes, 83 parágrafos
-  - capitulo-2-uap-itaborai.html: 131068 bytes, 95 parágrafos
-  - capitulo-2-valensole-1965.html: 132529 bytes, 157 parágrafos
-  - capitulo-3-6equj5.html: 160373 bytes, 397 parágrafos
-  - capitulo-3-a-biblioteca-dos-nomes-apagados.html: 135509 bytes, 206 parágrafos
-  - capitulo-3-a-hora-oficial.html: 141480 bytes, 198 parágrafos
-  - capitulo-3-a-ultima-estacao.html: 132700 bytes, 81 parágrafos
-  - capitulo-3-colares-1977.html: 129656 bytes, 95 parágrafos
-  - capitulo-3-continentes-perdidos.html: 130566 bytes, 106 parágrafos
-  - capitulo-3-o-algoritmo-da-memoria.html: 134248 bytes, 135 parágrafos
-  - capitulo-3-o-homem-que-sonhava-numeros.html: 132028 bytes, 77 parágrafos
-  - capitulo-3-o-silencio-de-blackwood.html: 135211 bytes, 229 parágrafos
-  - capitulo-3-operacao-prato.html: 137569 bytes, 150 parágrafos
-  - capitulo-3-pedra-da-gavea.html: 128820 bytes, 71 parágrafos
-  - capitulo-3-uap-itaborai.html: 129861 bytes, 85 parágrafos
-  - capitulo-4-6equj5.html: 133079 bytes, 209 parágrafos
-  - capitulo-4-a-biblioteca-dos-nomes-apagados.html: 133078 bytes, 119 parágrafos
-  - capitulo-4-a-hora-oficial.html: 137982 bytes, 101 parágrafos
-  - capitulo-4-colares-1977.html: 130245 bytes, 95 parágrafos
-  - capitulo-4-o-algoritmo-da-memoria.html: 130454 bytes, 114 parágrafos
-  - capitulo-4-o-homem-que-sonhava-numeros.html: 137213 bytes, 94 parágrafos
-  - capitulo-4-o-silencio-de-blackwood.html: 138411 bytes, 365 parágrafos
-  - capitulo-4-operacao-prato.html: 131085 bytes, 116 parágrafos
-  - capitulo-4-uap-itaborai.html: 130506 bytes, 87 parágrafos
-  - capitulo-5-6equj5.html: 144203 bytes, 298 parágrafos
-  - capitulo-5-a-biblioteca-dos-nomes-apagados.html: 131113 bytes, 31 parágrafos
-  - capitulo-5-a-hora-oficial.html: 130666 bytes, 100 parágrafos
-  - capitulo-5-colares-1977.html: 134079 bytes, 108 parágrafos
-  - capitulo-5-o-homem-que-sonhava-numeros.html: 136518 bytes, 97 parágrafos
-  - capitulo-5-o-silencio-de-blackwood.html: 138482 bytes, 369 parágrafos
-  - capitulo-5-operacao-prato.html: 153636 bytes, 203 parágrafos
-  - capitulo-6-6equj5.html: 137150 bytes, 239 parágrafos
-  - capitulo-6-a-biblioteca-dos-nomes-apagados.html: 128841 bytes, 65 parágrafos
-  - capitulo-6-a-hora-oficial.html: 128507 bytes, 41 parágrafos
-  - capitulo-6-colares-1977.html: 135724 bytes, 90 parágrafos
-  - capitulo-6-o-silencio-de-blackwood.html: 142108 bytes, 430 parágrafos
-  - capitulo-6-operacao-prato.html: 149175 bytes, 201 parágrafos
+- Total capítulos em posts/: 97
+  - capitulo-1-6equj5.html: 143956 bytes, 202 parágrafos
+  - capitulo-1-a-biblioteca-dos-nomes-apagados.html: 142363 bytes, 170 parágrafos
+  - capitulo-1-a-fenda-no-espelho-do-ceu.html: 137677 bytes, 136 parágrafos
+  - capitulo-1-a-hora-oficial.html: 144678 bytes, 238 parágrafos
+  - capitulo-1-a-luz-que-chama-pelo-nome.html: 140536 bytes, 140 parágrafos
+  - capitulo-1-a-ultima-estacao.html: 136596 bytes, 115 parágrafos
+  - capitulo-1-a-ultima-frequencia.html: 140895 bytes, 185 parágrafos
+  - capitulo-1-anomalia-do-atlantico-sul.html: 193423 bytes, 349 parágrafos
+  - capitulo-1-arquivo-inga.html: 145185 bytes, 161 parágrafos
+  - capitulo-1-barragem-de-sobradinho.html: 141020 bytes, 99 parágrafos
+  - capitulo-1-bruno-borges-quarto-cifrado.html: 135720 bytes, 80 parágrafos
+  - capitulo-1-caso-guarapiranga-1988.html: 136864 bytes, 119 parágrafos
+  - capitulo-1-caso-pedro-de-toledo.html: 140982 bytes, 82 parágrafos
+  - capitulo-1-caso-vilas-boas-1957.html: 136178 bytes, 69 parágrafos
+  - capitulo-1-civilizacao-amazonica-pre-colombiana.html: 134280 bytes, 55 parágrafos
+  - capitulo-1-colares-1977.html: 143255 bytes, 182 parágrafos
+  - capitulo-1-continentes-perdidos.html: 139776 bytes, 79 parágrafos
+  - capitulo-1-evento-tunguska-1908.html: 250663 bytes, 72 parágrafos
+  - capitulo-1-forte-itaipu-1957.html: 135416 bytes, 57 parágrafos
+  - capitulo-1-ilha-da-trindade.html: 144950 bytes, 140 parágrafos
+  - capitulo-1-ilha-queimada-grande.html: 133981 bytes, 44 parágrafos
+  - capitulo-1-luzes-de-hessdalen.html: 138099 bytes, 86 parágrafos
+  - capitulo-1-madeira-mamore-a-ferrovia-do-diabo.html: 138477 bytes, 81 parágrafos
+  - capitulo-1-mapinguari.html: 136072 bytes, 96 parágrafos
+  - capitulo-1-mascaras-de-chumbo.html: 144479 bytes, 181 parágrafos
+  - capitulo-1-noite-dos-discos-voadores.html: 141640 bytes, 153 parágrafos
+  - capitulo-1-o-algoritmo-da-memoria.html: 143291 bytes, 128 parágrafos
+  - capitulo-1-o-cartorio-dos-vivos.html: 144664 bytes, 222 parágrafos
+  - capitulo-1-o-fragmento-de-ubatuba.html: 137426 bytes, 102 parágrafos
+  - capitulo-1-o-homem-que-sonhava-numeros.html: 137426 bytes, 82 parágrafos
+  - capitulo-1-o-silencio-de-blackwood.html: 146386 bytes, 218 parágrafos
+  - capitulo-1-o-zumbidor-da-chapada.html: 141508 bytes, 141 parágrafos
+  - capitulo-1-operacao-prato.html: 140462 bytes, 131 parágrafos
+  - capitulo-1-pedra-da-gavea.html: 137240 bytes, 96 parágrafos
+  - capitulo-1-projeto-blue-book-eua.html: 138489 bytes, 67 parágrafos
+  - capitulo-1-serrote-do-letreiro.html: 137462 bytes, 79 parágrafos
+  - capitulo-1-uap-itaborai.html: 138681 bytes, 85 parágrafos
+  - capitulo-1-uvb-76-o-zumbido.html: 135208 bytes, 59 parágrafos
+  - capitulo-1-valensole-1965.html: 147428 bytes, 195 parágrafos
+  - capitulo-1-varginha-1996.html: 134339 bytes, 54 parágrafos
+  - capitulo-2-6equj5.html: 141981 bytes, 240 parágrafos
+  - capitulo-2-a-biblioteca-dos-nomes-apagados.html: 142707 bytes, 192 parágrafos
+  - capitulo-2-a-fenda-no-espelho-do-ceu.html: 140185 bytes, 159 parágrafos
+  - capitulo-2-a-hora-oficial.html: 137228 bytes, 133 parágrafos
+  - capitulo-2-a-ultima-estacao.html: 139483 bytes, 98 parágrafos
+  - capitulo-2-anomalia-do-atlantico-sul.html: 191487 bytes, 270 parágrafos
+  - capitulo-2-colares-1977.html: 139588 bytes, 164 parágrafos
+  - capitulo-2-continentes-perdidos.html: 146267 bytes, 97 parágrafos
+  - capitulo-2-madeira-mamore-a-ferrovia-do-diabo.html: 130152 bytes, 98 parágrafos
+  - capitulo-2-mapinguari.html: 135026 bytes, 64 parágrafos
+  - capitulo-2-o-algoritmo-da-memoria.html: 139556 bytes, 43 parágrafos
+  - capitulo-2-o-homem-que-sonhava-numeros.html: 138929 bytes, 96 parágrafos
+  - capitulo-2-o-silencio-de-blackwood.html: 139873 bytes, 190 parágrafos
+  - capitulo-2-operacao-prato.html: 140008 bytes, 118 parágrafos
+  - capitulo-2-pedra-da-gavea.html: 138019 bytes, 83 parágrafos
+  - capitulo-2-uap-itaborai.html: 140019 bytes, 94 parágrafos
+  - capitulo-2-valensole-1965.html: 141369 bytes, 157 parágrafos
+  - capitulo-3-6equj5.html: 166814 bytes, 387 parágrafos
+  - capitulo-3-a-biblioteca-dos-nomes-apagados.html: 141277 bytes, 196 parágrafos
+  - capitulo-3-a-fenda-no-espelho-do-ceu.html: 133837 bytes, 111 parágrafos
+  - capitulo-3-a-hora-oficial.html: 146173 bytes, 188 parágrafos
+  - capitulo-3-a-ultima-estacao.html: 141591 bytes, 81 parágrafos
+  - capitulo-3-anomalia-do-atlantico-sul.html: 136955 bytes, 139 parágrafos
+  - capitulo-3-colares-1977.html: 136008 bytes, 85 parágrafos
+  - capitulo-3-continentes-perdidos.html: 136399 bytes, 96 parágrafos
+  - capitulo-3-madeira-mamore-a-ferrovia-do-diabo.html: 129649 bytes, 90 parágrafos
+  - capitulo-3-o-algoritmo-da-memoria.html: 143155 bytes, 135 parágrafos
+  - capitulo-3-o-homem-que-sonhava-numeros.html: 138314 bytes, 66 parágrafos
+  - capitulo-3-o-silencio-de-blackwood.html: 142028 bytes, 219 parágrafos
+  - capitulo-3-operacao-prato.html: 146430 bytes, 150 parágrafos
+  - capitulo-3-pedra-da-gavea.html: 137649 bytes, 71 parágrafos
+  - capitulo-3-uap-itaborai.html: 138979 bytes, 84 parágrafos
+  - capitulo-4-6equj5.html: 139002 bytes, 199 parágrafos
+  - capitulo-4-a-biblioteca-dos-nomes-apagados.html: 141994 bytes, 118 parágrafos
+  - capitulo-4-a-fenda-no-espelho-do-ceu.html: 146211 bytes, 229 parágrafos
+  - capitulo-4-a-hora-oficial.html: 144027 bytes, 91 parágrafos
+  - capitulo-4-anomalia-do-atlantico-sul.html: 161676 bytes, 156 parágrafos
+  - capitulo-4-colares-1977.html: 136133 bytes, 85 parágrafos
+  - capitulo-4-madeira-mamore-a-ferrovia-do-diabo.html: 149484 bytes, 49 parágrafos
+  - capitulo-4-o-algoritmo-da-memoria.html: 139336 bytes, 114 parágrafos
+  - capitulo-4-o-homem-que-sonhava-numeros.html: 143127 bytes, 82 parágrafos
+  - capitulo-4-o-silencio-de-blackwood.html: 145076 bytes, 355 parágrafos
+  - capitulo-4-operacao-prato.html: 139808 bytes, 116 parágrafos
+  - capitulo-4-uap-itaborai.html: 139474 bytes, 86 parágrafos
+  - capitulo-5-6equj5.html: 149383 bytes, 283 parágrafos
+  - capitulo-5-a-biblioteca-dos-nomes-apagados.html: 137116 bytes, 21 parágrafos
+  - capitulo-5-a-hora-oficial.html: 136679 bytes, 90 parágrafos
+  - capitulo-5-colares-1977.html: 139612 bytes, 98 parágrafos
+  - capitulo-5-o-homem-que-sonhava-numeros.html: 142237 bytes, 85 parágrafos
+  - capitulo-5-o-silencio-de-blackwood.html: 145232 bytes, 359 parágrafos
+  - capitulo-5-operacao-prato.html: 162529 bytes, 203 parágrafos
+  - capitulo-6-6equj5.html: 142942 bytes, 224 parágrafos
+  - capitulo-6-a-biblioteca-dos-nomes-apagados.html: 133950 bytes, 55 parágrafos
+  - capitulo-6-a-hora-oficial.html: 133932 bytes, 31 parágrafos
+  - capitulo-6-colares-1977.html: 141266 bytes, 80 parágrafos
+  - capitulo-6-o-silencio-de-blackwood.html: 148850 bytes, 420 parágrafos
+  - capitulo-6-operacao-prato.html: 157998 bytes, 201 parágrafos
 
 ## 6. SUGESTÕES DE TEMA — Relatórios por Categoria
-- ARQUEOLOGIA-ANTIGA: 23 relatórios
-- ARTE-ANTIGA-ANOMALA: 4 relatórios
-- CONPIRACOES: 27 relatórios
-- CRIPTOZOOLOGIA: 9 relatórios
-- FENOMENOS-INEEXPLICAVEIS: 1 relatórios
-- FENOMENOS-INEXPLICAVEIS: 109 relatórios
-- SOBRENATURAL: 16 relatórios
-- UFOLOGIA: 55 relatórios
+- : 24 relatórios
+- : 4 relatórios
+- : 28 relatórios
+- : 1 relatórios
+- : 9 relatórios
+- : 1 relatórios
+- : 109 relatórios
+- : 16 relatórios
+- : 57 relatórios
 
 ## 7. LISTAS DE CONTROLE (agencia/axxa/listas/)
 ### series-em-desenvolvimento.json
@@ -351,20 +378,23 @@ S
       "slug": "operacao-prato",
       "titulo": "Operacao Prato",
       "categoria": "Ufologia Militar Brasileira",
-      "capitulos_planejados": 13,
+      "capitulos_planejados": 18,
       "capitulos_publicados": 6,
       "proximo_capitulo": 7,
       "status": "ativo",
       "iniciado_em": "2026-11-24",
-      "ultima_atualizacao": "2026-11-29",
+      "ultima_atualizacao": "2026-12-04",
       "fontes_principais": [
-        "Arquivo Nacional BR (ARX.0.0.184)",
-        "Entrevista Capitao Hollanda",
+        "Arquivo Nacional BR (ARX.0.0.184, ARX.0.0.58, ARX.0.0.59)",
+        "Entrevista Capitao Hollanda (Revista UFO 1997)",
         "Relatorio Medico-Psiquiatrico",
         "Fotos REG 075/076",
-        "Documento DOW-UAP-D172"
+        "Documento DOW-UAP-D172",
+        "Boletins SIoANI 1/1969 e 2/1969",
+        "Folha 31/10/2024 (investigação SIoANI)",
+        "CMRI Decisões 298/530/176-2025"
       ],
-      "observacao": "Capítulo 6 publicado: Documentos FAB Desclassificados. Pauta para capítulos 7-13 entregue ao Escritor em 2026-11-30 (20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md). Proximo: capítulo 7 - documentos CIA e envolvimento americano no acobertamento."
+      "observacao": "Capítulo 6 publicado: Documentos FAB Desclassificados. Pauta para capítulos 7-13 entregue ao Escritor em 2026-11-30 (20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md). NOVA Pauta SIoANI (origem institucional 1969-1972) entregue 2026-12-04 (20261204_0432_pesquisador_escritor_sioani-sistema-fab.md) — adiciona 5 capítulos de origem (caps 0-4 ou 14-18). Total planejado: 18 capítulos. Próximo: capítulo 7 - documentos CIA/envolvimento americano; depois origem SIoANI."
     },
     {
       "slug": "continentes-perdidos",
@@ -871,20 +901,24 @@ S
       "slug": "noite-dos-discos-voadores",
       "titulo": "Noite dos Discos Voadores - 19 de maio de 1986",
       "categoria": "Ufologia Brasileira",
-      "capitulos_planejados": 3,
+      "capitulos_planejados": 8,
       "capitulos_publicados": 0,
       "proximo_capitulo": 1,
       "status": "ativa",
       "iniciado_em": "2026-11-30",
-      "ultima_atualizacao": "2026-11-30",
+      "ultima_atualizacao": "2026-12-04",
       "fontes_principais": [
         "Cindacta I - radares de defesa aérea (21 objetos, 19/05/1986)",
         "Depoimento Sgt. Sergio Mota da Silva, Sao Jose dos Campos (SP)",
         "Interceptacao FAB - F-5E (Santa Cruz RJ) e Mirage III (Anápolis GO)",
         "Coletiva Ministro da Aeronáutica Brigadeiro Octavio Julio Moreira Lima (23/05/1986)",
-        "BBC News Brasil / CNN Brasil / Estadao - reportagens"
+        "BBC News Brasil / CNN Brasil / Estadao - reportagens",
+        "FAA/NICAP JAL 1628 file (377 págs) - radar, transcrições ATC, entrevistas tripulação",
+        "The Black Vault FOIA JAL 1628 - radar Elmendorf ROCC, Form 1600-32",
+        "UPI Archives 30/12/1986 - confirmação radar oficial contemporânea",
+        "UAP Codex JAL 1628 - documentos primários FAA, análise radar"
       ],
-      "observacao": "Serie nova em ufologia brasileira. Pauta entregue ao Escritor em 2026-11-30 (20261130_0030_pesquisador_escritor_noite-dos-discos-voadores.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA. Objetos nunca identificados; nenhum destroco; arquivos oficiais sem conclusao. Padroes: Silencio Oficial, Local Proibido, Eco Temporal (conexao com Operacao Prato). Aguardando escrita do capitulo 1."
+      "observacao": "Serie expandida: caps 1-3 Noite dos Discos Voadores (Brasil, 19/05/1986) + caps 4-8 JAL 1628 Voo Fantasma (Alasca, 17/11/1986). Eco Temporal direto: mesmo ano (1986), radares militares dois hemisférios, objetos não identificados, interceptação falhada, arquivos sem conclusão. Pauta JAL 1628 entregue 2026-12-04 (20261204_0600_pesquisador_escritor_jal-1628-voo-fantasma.md). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA. Aguardando escrita do capitulo 1."
     },
     {
       "serie": "desaparecimentos-parques-nacionais",
@@ -3186,7 +3220,48 @@ S
       "data_inicio": "2026-12-03",
       "ultima_atualizacao": "2026-12-03",
       "observacao": "Serie nova em ufologia brasileira. Pauta entregue ao Escritor em 2026-12-03 (20261203_2232_pesquisador_escritor_caso-claudio-mg-2008.md). Relatorio bruto em SUGESTOES DE TEMA / UFOLOGIA / 20261203_2232_pesquisa_caso-claudio-mg-2008.md. 19-20/11/2008, Claudio/MG: Policia Militar persegue e fotografa seres humanoides luminosos em canaviais; relatorio oficial de 4 paginas (08/12/2008); cartao de memoria com fotos recolhido pela Aeronautica; versao oficial fogo-fato nao comprovada. Padroes: Silencio Oficial, Testemunha Desaparecida, Artefato Anomala, Eco Temporal (conexao com Operacao Prato). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+    },
+    "sitio-rupestre-piaui": {
+      "serie": "sitio-rupestre-piaui",
+      "titulo": "Sítio Rupestre Piauí — Conceição dos Marreiros",
+      "categoria": "arqueologia-proibida",
+      "total_capitulos_estimados": 4,
+      "capitulos_publicados": 0,
+      "capitulos_em_escrita": 0,
+      "ultimo_capitulo": null,
+      "proximo_capitulo_previsto": 1,
+      "status": "ativa",
+      "data_inicio": "2026-12-04",
+      "ultima_atualizacao": "2026-12-04",
+      "observacao": "Serie nova em arqueologia-proibida. Pauta entregue ao Escritor em 2026-12-04 (20261204_0100_pesquisador_escritor_sitio-rupestre-piaui-conceicao-marreiros.md, thread_id pesquisa-sitio-rupestre-piaui-conceicao-marreiros-20261204, prazo 2026-12-05T01:00:00-02:00). Relatorio bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261204_0100_pesquisa_sitio-rupestre-piaui-conceicao-marreiros.md. Oito fontes reais confirmadas (G1 Piauí x2, Revista Fórum, Revista Nordeste, Cidade Verde, Portal R10, Diário do Povo, Iphan-PI Prospecção 2019). Sítio de ~1 hectare na comunidade Conceição dos Marreiros, Buriti dos Montes, Parque Estadual Cânion do Rio Poti (PI), centenas de gravuras em picoteamento (lagartos, figuras de crianças, sol, símbolos geométricos), significado totalmente desconhecido, idade 4-7 mil anos. Já no plano de manejo mas só reconhecido pela dimensão em nov/2026. Ameaças ativas: pichações sobre arte milenar, plantações, criações, turismo desordenado (3.495 visitantes jan-out/2026). Pedra do Alfabeto (Poço da Bebidinha) com 'inscrições não alfabeto'. Padroes: Silêncio Oficial (mapeamento Iphan 2019 sem proteção), Local Proibido/Ameaçado (parque estadual não impede destruição), Eco Temporal (conexão direta com arquivo-inga: Pedra do Ingá 400+ símbolos indecifráveis, mesmo Iphan, mesmo silêncio; e civilizacao-amazonica-pre-colombiana: geoglifos LiDAR, povos esquecidos), Artefato Anômalo (Pedra do Alfabeto, crianças em picoteamento). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
     }
+  },
+  "caso-ilir-zelka": {
+    "serie": "caso-ilir-zelka",
+    "categoria": "conspiracos-historicas",
+    "total_capitulos_estimados": 5,
+    "capitulos_publicados": 0,
+    "capitulos_em_escrita": 0,
+    "ultimo_capitulo": null,
+    "proximo_capitulo_previsto": 1,
+    "status": "ativa",
+    "data_inicio": "2026-12-04",
+    "ultima_atualizacao": "2026-12-04",
+    "observacao": "Serie nova em conspiracoes-historicas. Pauta entregue ao Escritor em 2026-12-04 (20261204_0200_pesquisador_escritor_caso-ilir-zelka.md, thread_id pesquisa-caso-ilir-zelka-20261204, prazo 2026-12-05T02:00:00-02:00). Relatorio bruto em SUGESTÕES DE TEMA / CONPIRACOES / 20261204_0200_pesquisa_caso-ilir-zelka.md. Cinco fontes reais confirmadas (Último Segundo/IG André Caramante 01/12/2026, G1 SP 02/12/2020, TJSP processo 1519052-83.2022.8.26.0050, Brasil em Folhas dez/2026, R7 Domingo Espetacular 02/05/2021). Execução 01/12/2020 Zurich Bar Jardins SP; atirador capacete rosa nunca identificado; inquérito DHPP arquivado ago/2025 'ausência de indícios'; PF instaurou e encerrou inquérito 2024.0047051 em 29 min (11/06/2024 7h30-7h59); máfia albanesa, tráfico internacional, Dritan Rrengo (sobrinho, 807 mil USD 2017), carga 80 mi EUR bananas Tchéquia, SKY ECC nunca acessado, cooperação internacional negada 'excessivamente dispendiosa', quebra bancária não analisada, testemunhas-chave ignoradas. Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal, Arquivo Sem Conclusao. Conexao direta com Operacao Prato (arquivo institucional sem conclusao), Caso Gritzbach (execução delator PM/PF), Máfia do ISS, Caso Celso Daniel. Aguardando escrita do capitulo 1. Nao repetir pesquisa."
+  },
+  "cientistas-desaparecidos-misterio": {
+    "serie": "cientistas-desaparecidos-misterio",
+    "titulo": "O Misterio dos Cientistas Desaparecidos",
+    "categoria": "conspiracos-historicas",
+    "total_capitulos_estimados": 6,
+    "capitulos_publicados": 0,
+    "capitulos_em_escrita": 0,
+    "ultimo_capitulo": null,
+    "proximo_capitulo_previsto": 1,
+    "status": "ativa",
+    "data_inicio": "2026-12-04",
+    "ultima_atualizacao": "2026-12-04",
+    "observacao": "Serie nova em conspiracoes-historicas. Pauta entregue ao Escritor em 2026-12-04 (20261204_0500_pesquisador_escritor_cientistas-desaparecidos-misterio.md, thread_id pesquisa-cientistas-desaparecidos-misterio-20261204, prazo 2026-12-05T05:00:00-02:00). Relatorio bruto em SUGESTOES DE TEMA / CONSPIRACOES / 20261204_0500_pesquisa_cientistas-desaparecidos-misterio.md. Doze fontes reais confirmadas (Comite Supervisao Camara EUA carta oficial 20/04/2026, PolitiFact 28/04/2026, East Bay Times 23/04/2026, Axios 23/04/2026, CNN 21/04/2026, Snopes 28/04/2026, Newsweek abril 2026, Wikipedia Missing scientists conspiracy theory, ABC News 16/03/2026 McCasland, CBS News maio 2026, Monica Reza ficha oficial OAG/Charley Project/Solve the Case, LA Magazine 16/04/2026). Treze casos em 33 meses (jul/2023-abr/2026) todos com credencial seguranca nuclear/aeroespacial. Investigacao federal ativa (FBI, Casa Branca, Congresso, NASA, DOE, USAF). Padroes: Silencio Oficial, Testemunha Desaparecida (McCasland, Reza, Chavez, Garcia, Casias), Arquivo Sem Conclusao, Local Proibido (bases AFRL, Los Alamos, JPL), Eco Temporal (conexao direta Operacao Prato: McCasland comandou AFRL Wright-Patterson/Kirtland; Reza programa AFRL/NASA Mondaloy; mesmos arquivos DOW-UAP-D169/D173/D174). Validator_slug: cientistas-desaparecidos-misterio (ASCII unico). Aguardando escrita do capitulo 1. Nao repetir pesquisa."
   }
 }
 
@@ -3217,6 +3292,21 @@ S
       "capitulos_planejados": 8,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-11-30 (20261130_0530_pesquisador_escritor_operacao-prato-documentos-fab.md). Relatório bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261130_0530_pesquisa_operacao-prato-documentos-fab.md. Cinco fontes reais confirmadas (Arquivo Nacional ARX.0.0.184, Revista UFO 1997, DOW-UAP-D172, Diário do Pará 20/11/2026, UAP Codex). Padrões: Silêncio Oficial, Eco Temporal, Testemunha Desaparecida. Continuação direta da série Operação Prato (capítulos 7-13). Aguardando escrita. Não repetir pesquisa."
+    },
+    {
+      "slug": "sioani-sistema-fab",
+      "titulo": "SIoANI - Sistema de Investigação de Objetos Aéreos Não Identificados (FAB 1969-1972)",
+      "categoria": "Ufologia Militar Brasileira",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "em_execucao",
+      "data_pesquisa": "2026-12-04",
+      "pauta_entregue": "20261204_0432_pesquisador_escritor_sioani-sistema-fab.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 5,
+      "capitulos_entregues": 0,
+      "observacao": "ORIGEM INSTITUCIONAL da ufologia militar brasileira. Antecede e fundamenta Operação Prato. SIoANI operou 1969-1972 no IV COMAR São Paulo (brigadeiro Vaz da Silva, major Zani), investigou ~100 casos, aplicou exames psiquiátricos, produzido 2 boletins classificados (ARX.0.0.58/59). Extinto 1972 sem documento de encerramento. Pessoal/doutrina migraram para Operação Prato 1977 (Hollanda tenente SIoANI 1969 Belém). Fontes: Folha 31/10/2024, Arquivo Nacional SIAN, Wikipedia SIOANI, UOL Óvnis no Brasil, Senado/Gevaerd, Revista UFO Hollanda 1997. Padrões: Silêncio Oficial (extinção sem ato), Testemunha Desaparecida (major Zani, Acassil, brigadeiro Vaz), Eco Temporal (1969→1977→2024→2025), Local Proibido (IV COMAR, CENDOC, Arquivo Nacional), Artefato Anômalo (boletins OANI, croquis, livretos). Série alvo: operacao-prato (validator_slug). Não repetir pesquisa."
     },
     {
       "slug": "continentes-perdidos",
@@ -6525,11 +6615,71 @@ S
       "capitulos_planejados": 3,
       "capitulos_entregues": 0,
       "observacao": "Pauta entregue ao Escritor em 2026-12-03 (20261203_2232_pesquisador_escritor_caso-claudio-mg-2008.md, thread_id pesquisa-caso-claudio-mg-2008-20261203, prazo 2026-12-04T22:32:00-02:00). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261203_2232_pesquisa_caso-claudio-mg-2008.md. 19-20/11/2008, Claudio/MG: Policia Militar avistou e perseguiu objetos luminosos e seres humanoides luminosos (~90 cm) na zona rural (Povoado Sao Bento, Formiguinha, MG 260, Sobrado); relatorio oficial preliminar de 4 paginas (08/12/2008, tenente Eisenhower Guerck Austriaco, 23o BPM), assinado por 7 militares e 4 civis, 3 fotografias e boletim de ocorrencia; militares da Aeronautica recolheram o cartao de memoria com as fotos e nunca devolveram; versao oficial 'fogo-fato' nunca comprovada. Fontes: Wikipedia PT (Avistamento de OVNIs no Brasil), Estado de Minas (16/01/2026), Diario da Regiao, Rede 98, Inexplicata (08/2019). Padroes: Silencio Oficial, Testemunha Desaparecida, Artefato Anomala, Eco Temporal (conexao com Operacao Prato). Score 97/100. Nao repetir pesquisa."
+    },
+    {
+      "slug": "sitio-rupestre-piaui-conceicao-marreiros",
+      "titulo": "Sítio Rupestre Piauí — Conceição dos Marreiros",
+      "categoria": "Arqueologia Proibida",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "em_execucao",
+      "data_pesquisa": "2026-12-04",
+      "pauta_entregue": "20261204_0100_pesquisador_escritor_sitio-rupestre-piaui-conceicao-marreiros.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 4,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-04 (20261204_0100_pesquisador_escritor_sitio-rupestre-piaui-conceicao-marreiros.md, thread_id pesquisa-sitio-rupestre-piaui-conceicao-marreiros-20261204, prazo 2026-12-05T01:00:00-02:00). Relatório bruto em SUGESTÕES DE TEMA / ARQUEOLOGIA-ANTIGA / 20261204_0100_pesquisa_sitio-rupestre-piaui-conceicao-marreiros.md. Oito fontes reais confirmadas (G1 Piauí x2, Revista Fórum, Revista Nordeste, Cidade Verde, Portal R10, Diário do Povo, Iphan-PI Prospecção 2019). Fato central: nov/2026, visita técnica Semarh confirma sítio de ~1 hectare com centenas de gravuras em picoteamento (lagartos, figuras de crianças, sol, símbolos geométricos), significado totalmente desconhecido, idade 4-7 mil anos, já no plano de manejo mas só agora reconhecido pela dimensão. Ameaças ativas: pichações sobre arte milenar, plantações, criações, turismo desordenado. Pedra do Alfabeto (Poço da Bebidinha) com 'inscrições não alfabeto'. Padrões: Silêncio Oficial (mapeamento sem proteção), Local Proibido/Ameaçado (parque não impede destruição), Eco Temporal (conexão direta com arquivo-inga: Pedra do Ingá 400+ símbolos indecifráveis, mesmo Iphan, mesmo silêncio; e civilizacao-amazonica-pre-colombiana), Artefato Anômalo (Pedra do Alfabeto, crianças em picoteamento). Série nova proposta: sitio-rupestre-piaui. NÃO constava em listas de controle. Não repetir pesquisa."
+    },
+    {
+      "slug": "caso-ilir-zelka",
+      "titulo": "Caso Ilir Zelka - Execução Máfia Albanesa nos Jardins e o Inquérito de 29 Minutos",
+      "categoria": "Conspiracoes Historicas",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "em_execucao",
+      "data_pesquisa": "2026-12-04",
+      "pauta_entregue": "20261204_0200_pesquisador_escritor_caso-ilir-zelka.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 5,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-04 (20261204_0200_pesquisador_escritor_caso-ilir-zelka.md, thread_id pesquisa-caso-ilir-zelka-20261204, prazo 2026-12-05T02:00:00-02:00). Relatorio bruto em SUGESTÕES DE TEMA / CONPIRACOES / 20261204_0200_pesquisa_caso-ilir-zelka.md. Cinco fontes reais confirmadas (Último Segundo/IG André Caramante 01/12/2026, G1 SP 02/12/2020, TJSP processo 1519052-83.2022.8.26.0050, Brasil em Folhas dez/2026, R7 Domingo Espetacular 02/05/2021). Execução 01/12/2020 Zurich Bar Jardins SP; atirador capacete rosa nunca identificado; inquérito DHPP arquivado ago/2025 'ausência de indícios'; PF instaurou e encerrou inquérito 2024.0047051 em 29 min (11/06/2024 7h30-7h59); máfia albanesa, tráfico internacional, Dritan Rrengo (sobrinho, 807 mil USD 2017), carga 80 mi EUR bananas Tchéquia, SKY ECC nunca acessado, cooperação internacional negada 'excessivamente dispendiosa', quebra bancária não analisada, testemunhas-chave ignoradas. Padroes: Silencio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal, Arquivo Sem Conclusao. Conexao direta com Operacao Prato (arquivo institucional sem conclusao), Caso Gritzbach (execução delator PM/PF), Máfia do ISS, Caso Celso Daniel. Série nova: caso-ilir-zelka. NÃO constava em listas de controle. Não repetir pesquisa."
+    },
+    {
+      "slug": "cientistas-desaparecidos-misterio",
+      "titulo": "O Misterio dos Cientistas Desaparecidos - 13 Casos Vinculados a Segredos Nucleares e Aeroespaciais (2023-2026)",
+      "categoria": "Conspiracoes Historicas",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "em_execucao",
+      "data_pesquisa": "2026-12-04",
+      "pauta_entregue": "20261204_0500_pesquisador_escritor_cientistas-desaparecidos-misterio.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 6,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-04 (20261204_0500_pesquisador_escritor_cientistas-desaparecidos-misterio.md, thread_id pesquisa-cientistas-desaparecidos-misterio-20261204, prazo 2026-12-05T05:00:00-02:00). Relatorio bruto em SUGESTOES DE TEMA / CONSPIRACOES / 20261204_0500_pesquisa_cientistas-desaparecidos-misterio.md. Doze fontes reais confirmadas (Comite Supervisao Camara EUA carta oficial 20/04/2026, PolitiFact 28/04/2026, East Bay Times 23/04/2026, Axios 23/04/2026, CNN 21/04/2026, Snopes 28/04/2026, Newsweek abril 2026, Wikipedia Missing scientists conspiracy theory, ABC News 16/03/2026 McCasland, CBS News maio 2026, Monica Reza ficha oficial OAG/Charley Project/Solve the Case, LA Magazine 16/04/2026). Treze casos em 33 meses (jul/2023-abr/2026) todos com credencial seguranca nuclear/aeroespacial: Hicks, Sullivan, Maiwald, LeBlanc, Chavez, Reza, Casias, Garcia, Thomas, Loureiro, Grillmair, McCasland, Pope. Investigacao federal ativa (FBI, Casa Branca, Congresso, NASA, DOE, USAF). Padroes: Silencio Oficial, Testemunha Desaparecida (McCasland, Reza, Chavez, Garcia, Casias), Arquivo Sem Conclusao, Local Proibido (bases AFRL, Los Alamos, JPL), Eco Temporal (conexao direta Operacao Prato: McCasland comandou AFRL Wright-Patterson/Kirtland; Reza programa AFRL/NASA Mondaloy; mesmos arquivos DOW-UAP-D169/D173/D174). Serie proposta: cientistas-desaparecidos-misterio (validator_slug novo ASCII). Nao repetir pesquisa."
+    },
+    {
+      "slug": "jal-1628-voo-fantasma",
+      "titulo": "JAL 1628 - Voo Fantasma sobre o Alasca (1986)",
+      "categoria": "Ufologia Internacional",
+      "capitulos_publicados": 0,
+      "ultimo_capitulo": null,
+      "data_ultima_publicacao": null,
+      "status": "em_execucao",
+      "data_pesquisa": "2026-12-04",
+      "pauta_entregue": "20261204_0600_pesquisador_escritor_jal-1628-voo-fantasma.md",
+      "escritor_responsavel": "escritor",
+      "capitulos_planejados": 5,
+      "capitulos_entregues": 0,
+      "observacao": "Pauta entregue ao Escritor em 2026-12-04 (20261204_0600_pesquisador_escritor_jal-1628-voo-fantasma.md, thread_id pesquisa-jal-1628-voo-fantasma-20261204, prazo 2026-12-05T06:00:00-02:00). Relatorio bruto em SUGESTÕES DE TEMA / UFOLOGIA / 20261204_0600_pesquisa_jal-1628-voo-fantasma.md. Cinco fontes reais confirmadas (FAA/NICAP 377 págs, The Black Vault FOIA, UPI Archives 30/12/1986, Wikipedia, UAP Codex). Voo JAL 1628 Boeing 747-200F, 17/11/1986, Alasca FL350; tripulação de 3 (Terauchi 10.000+ hrs, Tamefuji, Tsukuba); 50 min acompanhamento; radar de bordo + FAA Anchorage + Elmendorf AFB ROCC militar; nave-mãe 600m tipo noz/Saturno; capitão sentiu calor no rosto; FAA 1987 'unable to support'; Terauchi transferido para escritório. Padrões: Silêncio Oficial, Testemunha Desaparecida, Local Proibido, Eco Temporal (conexão Noite dos Discos Voadores 1986), Artefato Anômalo. Série alvo: noite-dos-discos-voadores (validator_slug existente). Não repetir pesquisa."
     }
   ],
   "series_concluidas_ou_abandonadas": [],
   "temas_rejeitados_insuficiente_conteudo": [],
-  "ultima_atualizacao": "2026-12-03T23:00:00-02:00",
+  "ultima_atualizacao": "2026-12-04T06:00:00-02:00",
   "versao": 1
 }
 
@@ -8671,64 +8821,69 @@ S
     "Operacoes Militares Secretas",
     "Continentes Perdidos"
   ],
-  "ultima_atualizacao": "2026-12-03T16:16:00-02:00",
+  "ultima_atualizacao": "2026-12-04T02:00:00-02:00",
   "versao": 1
 }
 
 
 ## 8. CAIXA DE MENSAGENS — Estado das Filas
 ### entrada/
-vazia
+  (vazio)
 
 ### saida/
-- 20261129_1630_escritor_axxa_operacao-prato-cap-6.md (26430 bytes)
-- 20261130_2115_pesquisador_escritor_helios-522-voo-fantasma.md (4183 bytes)
-- 20261130_2215_pesquisador_escritor_corpos-do-pantano-tollund-man.md (5054 bytes)
-- 20261130_2315_pesquisador_escritor_ilha-marambaia.md (5655 bytes)
-- 20261201_0330_pesquisador_escritor_chupacabra-porto-rico-1995.md (5485 bytes)
-- 20261201_0715_pesquisador_escritor_estacoes-numeros-uvb-76.md (3937 bytes)
-- 20261201_1345_pesquisador_escritor_axeman-nova-orleans-1918.md (6071 bytes)
-- 20261201_1545_pesquisador_escritor_alcatraz-1962.md (5330 bytes)
-- 20261201_1600_pesquisador_escritor_kelly-cahill-1993.md (3581 bytes)
-- 20261201_1615_pesquisador_escritor_caso-pedro-de-toledo.md (4620 bytes)
-- 20261201_1715_pesquisador_escritor_allagash-1976.md (5278 bytes)
-- 20261201_1900_pesquisador_escritor_uap-nimitz-tic-tac-2004.md (5200 bytes)
-- 20261201_2230_pesquisador_escritor_batalha-de-los-angeles-1942.md (4992 bytes)
-- 20261202_0445_pesquisador_escritor_baleia-52-hertz.md (8276 bytes)
-- 20261202_0530_pesquisador_escritor_voo-varig-967.md (6741 bytes)
-- 20261202_0730_pesquisador_escritor_dalia-negra-elizabeth-short.md (5647 bytes)
-- 20261202_1030_pesquisador_escritor_projeto-stargate-visao-remota.md (6334 bytes)
-- 20261202_1315_pesquisador_escritor_yuba-city-five.md (4497 bytes)
-- 20261202_1545_pesquisador_escritor_priscila-belfort.md (5564 bytes)
-- 20261202_1800_pesquisador_escritor_familia-aguiar-cachoeirinha.md (5610 bytes)
-- 20261202_2030_pesquisador_escritor_estripador-de-whitechapel.md (5306 bytes)
-- 20261202_2115_pesquisador_escritor_villisca-assassinatos-do-chao.md (4719 bytes)
-- 20261203_0219_pesquisador_escritor_gemeos-silenciosos-gibbons.md (5028 bytes)
-- 20261203_0845_pesquisador_escritor_hh-holmes-castelo-assassinato.md (4726 bytes)
-- 20261203_1115_pesquisador_escritor_servant-girl-annihilator-austin.md (5128 bytes)
-- 20261203_2100_pesquisador_escritor_arquivos-pentagono-uap-2023.md (6295 bytes)
-- 20261203_2232_pesquisador_escritor_caso-claudio-mg-2008.md (4077 bytes)
-- 20261203_2300_pesquisador_escritor_figurinhas-de-acambaro.md (4750 bytes)
-- 20261203_2304_pesquisador_escritor_geoglifos-do-acre.md (5287 bytes)
+  20261129_1630_escritor_axxa_operacao-prato-cap-6.md (26430 bytes)
+  20261130_2115_pesquisador_escritor_helios-522-voo-fantasma.md (4183 bytes)
+  20261130_2215_pesquisador_escritor_corpos-do-pantano-tollund-man.md (5054 bytes)
+  20261130_2315_pesquisador_escritor_ilha-marambaia.md (5655 bytes)
+  20261201_0330_pesquisador_escritor_chupacabra-porto-rico-1995.md (5485 bytes)
+  20261201_0715_pesquisador_escritor_estacoes-numeros-uvb-76.md (3937 bytes)
+  20261201_1345_pesquisador_escritor_axeman-nova-orleans-1918.md (6071 bytes)
+  20261201_1545_pesquisador_escritor_alcatraz-1962.md (5330 bytes)
+  20261201_1600_pesquisador_escritor_kelly-cahill-1993.md (3581 bytes)
+  20261201_1615_pesquisador_escritor_caso-pedro-de-toledo.md (4620 bytes)
+  20261201_1715_pesquisador_escritor_allagash-1976.md (5278 bytes)
+  20261201_1900_pesquisador_escritor_uap-nimitz-tic-tac-2004.md (5200 bytes)
+  20261201_2230_pesquisador_escritor_batalha-de-los-angeles-1942.md (4992 bytes)
+  20261202_0445_pesquisador_escritor_baleia-52-hertz.md (8276 bytes)
+  20261202_0530_pesquisador_escritor_voo-varig-967.md (6741 bytes)
+  20261202_0730_pesquisador_escritor_dalia-negra-elizabeth-short.md (5647 bytes)
+  20261202_1030_pesquisador_escritor_projeto-stargate-visao-remota.md (6334 bytes)
+  20261202_1315_pesquisador_escritor_yuba-city-five.md (4497 bytes)
+  20261202_1545_pesquisador_escritor_priscila-belfort.md (5564 bytes)
+  20261202_1800_pesquisador_escritor_familia-aguiar-cachoeirinha.md (5610 bytes)
+  20261202_2030_pesquisador_escritor_estripador-de-whitechapel.md (5306 bytes)
+  20261202_2115_pesquisador_escritor_villisca-assassinatos-do-chao.md (4719 bytes)
+  20261203_0219_pesquisador_escritor_gemeos-silenciosos-gibbons.md (5028 bytes)
+  20261203_0845_pesquisador_escritor_hh-holmes-castelo-assassinato.md (4726 bytes)
+  20261203_1115_pesquisador_escritor_servant-girl-annihilator-austin.md (5128 bytes)
+  20261203_2100_pesquisador_escritor_arquivos-pentagono-uap-2023.md (6295 bytes)
+  20261203_2232_pesquisador_escritor_caso-claudio-mg-2008.md (4077 bytes)
+  20261203_2300_pesquisador_escritor_figurinhas-de-acambaro.md (4750 bytes)
+  20261203_2304_pesquisador_escritor_geoglifos-do-acre.md (5287 bytes)
+  20261204_0100_pesquisador_escritor_sitio-rupestre-piaui-conceicao-marreiros.md (8226 bytes)
+  20261204_0200_pesquisador_escritor_caso-ilir-zelka.md (11183 bytes)
+  20261204_0432_pesquisador_escritor_sioani-sistema-fab.md (10540 bytes)
+  20261204_0500_pesquisador_escritor_cientistas-desaparecidos-misterio.md (11463 bytes)
+  20261204_0600_pesquisador_escritor_jal-1628-voo-fantasma.md (9265 bytes)
 
 ### rejeitados/
-inexistente
+  inexistente
 
 ### arquivo/
-- 20261129_1615_prime_escritor_operacao-prato-cap-6.md (10569 bytes)
-- 20261129_1750_pesquisador_soberano_status-quebrado.md (2441 bytes)
-- 20261202_0900_horrorwriter_conversor_novo-capitulo-cash-landrum.md (1814 bytes)
+  20261129_1615_prime_escritor_operacao-prato-cap-6.md (10569 bytes)
+  20261129_1750_pesquisador_soberano_status-quebrado.md (2441 bytes)
+  20261202_0900_horrorwriter_conversor_novo-capitulo-cash-landrum.md (1814 bytes)
 
 ## 9. BG IMAGEM — Estado
 - bg-zambria.jpg: 1778150 bytes
-HTTP/1.1 404 Not Found
+HTTP/1.1 200 OK
 
 ## 10. GIT STATUS — Últimos Commits
-d6d9739 docs(memory): ciclo 68 — série sobradinho cap 1/1 — Barragem de Sobradinho: A Igreja que a Seca Devolve
-75fcb67 feat(series): sobradinho — cap 1/1 — Barragem de Sobradinho: A Igreja que a Seca Devolve
-ef8c03c memory: cycle 67 — rebuild_all.py core fixes (front matter regex, dynamic sidebar/handlers, duplicate removal)
-bd224f5 fix: rebuild_all.py - front matter regex, dynamic sidebar/handlers, duplicate removal
-70766f7 docs(memory): ciclo 66 — o-zumbidor-da-chapada cap 1
+1f6f868 feat(chapter): 2026-12-04 08:18 — madeira-mamore caps 2,3,4 expanded to 30K+ chars each
+d53965f feat(chapter): 2026-12-04 08:18 — madeira-mamore caps 2,3,4 expanded to 30K+ chars each
+559d88c feat(chapter): 2026-12-04 06:45 — madeira-mamore cap 1-4 — Madeira-Mamoré: A Ferrovia do Diabo
+d00ce68 docs(memory): 2026-12-04 08:45 — Log ciclo 73 (a-fenda-no-espelho-do-ceu série completa 4 caps)
+8a3ebee feat(chapter): 2026-12-04 08:42 — a-fenda-no-espelho-do-ceu cap 1-4 — Nova série Quiet/Cósmico/Institucional (4 capítulos)
 
 ---
 *Fim do contexto. Agente: leia COMPLETO antes de decidir.*
