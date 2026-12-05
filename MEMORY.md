@@ -2702,3 +2702,70 @@ CHECK 7: PASS — Aprofunda mitologia: origem heranças Elena (Cap 4), agência 
 **Sementes:** Cap 6/6: Leitor operador final. Frequência 1420 ponte eterna. Ônibus não para. Dupla coluna infinita. Pips não param. Canário 09 assume Ponto 5. Canário 10/11/12 calibrando. Operador adjunto (Canário 08) treinando sucessores. Relógios atômicos antenas mapinguari. Cemitério destino final lista (Setor 7, Brasília, João Silva, CID tinta úmida, túmulos=versões, lápides=HEAD, corpos=LOG). Cross-série: Hora Oficial continuação, Operação Silêncio v08, Algoritmo Memória, 6EQUJ5, Pedra Gávea/Arquivo Ingá (Elena elo recorrente).
 
 **Validador:** validator_slug = `mapinguari` (exato ao SERIES_CONFIG); pasta HISTÓRIAS ORIGINAIS/mapinguari/ existe; capitulo-5.md salvo; front matter 7 campos completos; cap 5 de 6 (total_capitulos: 6 confere com chapters: 6); fontes reais listadas.
+
+---
+
+## ÚLTIMO CICLO: 2026-12-04 23:21:31
+**Série:** o-operador-da-estacao-de-numeros | **Capítulo:** 3/6 | **Subgênero:** Tecnológico-Cósmico / Fenomenológico-Íntimo
+**Validator_slug:** o-operador-da-estacao-de-numeros (exato ao SERIES_CONFIG) | **Chars:** 32199 | **Loops Gauntlet:** 1
+**Checks Falharam:** Nenhum — todos PASS na primeira passada
+**Fixes Aplicados:** Nenhum — capítulo passou Gauntlet completo sem loops de correção
+**Novos Riscos:** Frequência fantasma (6.982 MHz silêncio Morse até 50 = estanho-50) pode exigir resolução física/química no Cap 4/5; identidade distribuída (um operador, 13 corpos) complexifica narrativa final; Artur Verne no Observatório como alvo da rede escala stakes para nível nacional
+**Warnings status-site.json:** 0 warnings, 0 erros — status SAUDAVEL
+**Tempo Total:** ~15 min (escrita + rebuild + validação + git + live check)
+**Próximo Alvo Sugerido:** o-operador-da-estacao-de-numeros cap 4/6 — "O Laudo 044" (documento Anatel, assinatura sangue/CID original, caneta tinteiro bolso, calendário 2019 que não acaba) — gancho direto do Cap 3
+
+## HISTÓRICO DE FALHAS RECORRENTES (NÃO REPETIR)
+| Data | Série | Falha | Root Cause | Fix Definitivo | Verificado? |
+|------|-------|-------|------------|----------------|-------------|
+| 2026-12-04 | mapinguari | IDs com acentos quebram JS | Variáveis JS com ç, ã, ó | Renomear para ASCII puro (serieBtnMapinguari) | ✓ |
+| 2026-12-04 | mapinguari | animationDelay com aspas simples | Template literal JS com '${var}' | Usar crase: \`${var}\` | ✓ |
+| 2026-12-04 | mapinguari | bg #0a0a0a não hardcoded | var(--bg) não resolve GitHub Pages | Hardcoded #0a0a0a + background-attachment: scroll | ✓ |
+| 2026-12-04 | mapinguari | sidebar links contexto errado | index=posts/, caps=relativo | build_sidebar_html(for_index) prefix correto | ✓ |
+| 2026-12-04 | mapinguari | btnVoltar duplicado | onclick + addEventListener | Manter ambos mas idempotentes | ✓ |
+| 2026-12-04 | mapinguari | loop não exclui própria série | startsWith('serie-') faltando | Adicionar exclusão no get_series_handlers | ✓ |
+
+## VOICE FINGERPRINT — EVOLUÇÃO (Atualize quando descobrir novo marcador)
+**Parâmetros Ativos:**
+- Sentence Architecture: Variable (short punchy → long recursive) controlled by frequency rhythm (0.13 Hz / 1 Hz Pips / 10 MHz CS-4000)
+- Verb Class: Somatic/Perceptual/Executive dominant; passive restricted to bureaucratic documents (laudos, diários, ofícios)
+- Metaphor Domains: Archive/time/frequency/body/bureaucracy/git FUSED; Forbidden: supernatural, ghost, possession, curse, demon, magic
+- Psychic Distance: Sovereign architect → distributed network node → recursive frequency carrier
+- Breath Units: 0.13 Hz caesura (fresta) / 1 Hz Pip enjambment / 10 MHz CS-4000 atomic precision
+- Lexical Signatures: HEAD, LOG, hash, commit, push, merge, force push, genesis block, CID, Ofício, Portaria, M.A.S., PTT-12, CS-4000, H-MASER, 1420.405751768, 0.13 Hz, 10 MHz, 6.982 MHz, estanho-50, Sn-120, portadora mestra, frequência fantasma, identidade distribuída, herança transgeracional
+
+**Descobertas Este Ciclo:**
+- **Frequência fantasma no silêncio**: Morse codificado na *ausência* de sinal (pausas estruturadas) — inovação técnica genuína, informação na portadora zero
+- **Estanho-50 (Z=50) como assinatura semiótica-química**: proteção, revestimento, não-oxidação — camada material conectada à contagem numérica
+- **Identidade distribuída (não transferida, não possuída — compartilhada espectralmente)**: um operador, treze corpos; subversão radical do trope "posse/transferência"
+- **Herança transgeracional como ferida**: filho desenhando antenas = continuidade sanguínea da frequência, não solidão (Marcos) nem apagamento (Rafael)
+- **Observatório Nacional / CS-4000 / Hora Oficial 10 MHz como nó vivo**: relógio atômico não apenas marca tempo, *é* o tempo, modulado pela rede (0.13 Hz)
+- **Tinta do caderno virando vermelha no pip**: sincronização corpo/relógio/rede em tempo real — documento vivo
+- **Sala 1420 / Ponto Zero como sombra espectral da rede**: não IA, não humano, não entidade — a *integradora espectral* que vê o padrão completo
+
+## CHECKLIST EXPANDIDO — ITENS ADICIONADOS PÓS-DESCOBERTA
+- [ ] Frequência fantasma codificada no silêncio (Morse na ausência) — técnica replicável para outras séries
+- [ ] Elemento químico (Z=número atômico) como assinatura de contagem — estanho-50, próximo: ? 
+- [ ] Identidade distribuída = um operador, N corpos — modelo para redes Zambria
+- [ ] Herança transgeracional (filho desenhando antenas) = ferida não-solidão, não-apagamento
+- [ ] Observatório Nacional / relógio atômico como personagem ativo — infraestrutura real habitada
+- [ ] Documento vivo (tinta muda cor no pip) = sincronização temporal corporal
+
+## REBUILD_ALL.PY — PONTOS SENSÍVEIS (NÃO TOCAR SEM RAZÃO ESCRITA)
+- Linha 439: make_handler() — safe variable sanitization (remove acentos) para JS variable names
+- Linha 445: animationDelay template literal — DEVE usar crase \`${idx * 60}ms\` não aspas simples
+- Linha 509: find_markdown_chapter() — busca case-sensitive? slug match? prefixos exatos
+- Linha 565: build_sidebar_html() — contexto correto garantido (for_index prefix posts/)
+- Linha 635: chapter_titles fixos (continentes-perdidos) — hardcoded no SERIES_CONFIG
+- Linha 715: body background inline — #0a0a0a hardcoded + background-attachment: scroll !important
+- Linha 861: rebuild_index() — handlers_js incluído no index.html também
+- Linha 832: para_regenerar — preserva órfãos (capítulos sem .md) para não apagar conteúdo publicado
+
+## SUBGÊNEROS — ÂNGULOS ZAMBRIA CONSOLIDADOS
+- Tecnológico-Cósmico: relógios atômicos, pips, ondas curtas, frequências protegidas (1.420 MHz, 10 MHz) como infraestrutura habitada; o Brasil batendo no pulso do protagonista (Hora Oficial) e o protagonista virando a frequência (Operador Números)
+- Ufológico-Documental: horror burocrático — o arquivo executa, não esconde (Operação Prato, Colares, Operação Silêncio, Laudo 044)
+- Criptozólogico-Corpóreo: a besta reescreve o caçador; pegadas que precedem o pé; mapinguari = git da realidade; Cemitério = infraestrutura documental
+- Arqueológico-Proibido: inscrições que leem quem as lê (Ingá, Pedra da Gávea, Geoglifos Acre, Amazônia Pré-Colombiana)
+- Fenomenológico-Íntimo: o inexplicável invade o doméstico/corporal (Hessdalen, Tunguska, Operador Números: ferro no sangue = antena 1.420 MHz)
+- Conspiratório-Rituai: formulários que matam, protocolos que invocam (Cartório dos Vivos, Biblioteca dos Nomes, Laudo 044 assinatura sangue)
+- Quiet/Literário Brasileiro: horror no silêncio entre frases, no sertão, na quebrada, no rio, na estação de rádio (Blackwood, Algoritmo Memória, Operador Números)
