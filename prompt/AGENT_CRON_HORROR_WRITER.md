@@ -1,12 +1,8 @@
 # AGENT CRON — ZAMBRIA HORROR WRITER
 Versão: 5.0 | Operação autônoma contínua | Português PT-BR obrigatório | Mínimo 30.000 caracteres/capítulo (corpo, sem front matter)
 
-> **DRAFT PARA REVISÃO — NÃO APLICADO AO REPOSITÓRIO.**
-> Este arquivo é a versão corrigida proposta, a partir apenas dos fatos
-> verificados no repo em HEAD 3b164d2 (2026-12-04). Nada aqui foi
-> commitado, empurrado ou aplicado ao `zambria/zambria.github.io`.
 > Leia junto com o Researcher Prime v5.0:
-> `~/workspace/researcher-prime-v5/AGENT_CRON_RESEARCHER_PRIME-v5.md`.
+> `prompt/AGENT_CRON_RESEARCHER_PRIME.md`.
 > Os dois prompts formam um único contrato de handoff. Nenhum dos
 > dois funciona sozinho.
 
