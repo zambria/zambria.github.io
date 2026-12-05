@@ -43,23 +43,6 @@
       </ul>
     </li>
     <li>
-      <div class="categoria-titulo nivel-2" id="serie-operacao-silencio" role="button" tabindex="0" aria-expanded="false">Série Operação Silêncio</div>
-      <ul class="lista-topicos nivel-2" id="capitulos-operacao-silencio" style="display: none">
-        <li><a href="capitulo-1-operacao-silencio.html">Capítulo 1</a></li>
-        <li><a href="capitulo-2-operacao-silencio.html">Capítulo 2</a></li>
-        <li><a href="capitulo-3-operacao-silencio.html">Capítulo 3</a></li>
-        <li><a href="capitulo-4-operacao-silencio.html">Capítulo 4</a></li>
-        <li><a href="capitulo-5-operacao-silencio.html">Capítulo 5</a></li>
-        <li><a href="capitulo-6-operacao-silencio.html">Capítulo 6</a></li>
-      </ul>
-    </li>
-  </ul>
-</div>
-<!-- Categoria: Ufologia (Brasil) -->
-<div class="categoria-grupo">
-  <div class="categoria-titulo" id="categoria-ufologia-brasil" role="button" tabindex="0" aria-expanded="false">Ufologia (Brasil)</div>
-  <ul class="lista-topicos" id="lista-ufologia-brasil" style="display: none">
-    <li>
       <div class="categoria-titulo nivel-2" id="serie-forte-itaipu-1957" role="button" tabindex="0" aria-expanded="false">Série Forte Itaipu 1957</div>
       <ul class="lista-topicos nivel-2" id="capitulos-forte-itaipu-1957" style="display: none">
         <li><a href="capitulo-1-forte-itaipu-1957.html">Capítulo 1</a></li>
@@ -102,6 +85,17 @@
       <div class="categoria-titulo nivel-2" id="serie-caso-vilas-boas-1957" role="button" tabindex="0" aria-expanded="false">Série Caso Vilas-Boas 1957</div>
       <ul class="lista-topicos nivel-2" id="capitulos-caso-vilas-boas-1957" style="display: none">
         <li><a href="capitulo-1-caso-vilas-boas-1957.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-operacao-silencio" role="button" tabindex="0" aria-expanded="false">Série Operação Silêncio</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-operacao-silencio" style="display: none">
+        <li><a href="capitulo-1-operacao-silencio.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-operacao-silencio.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-operacao-silencio.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-operacao-silencio.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-operacao-silencio.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-operacao-silencio.html">Capítulo 6</a></li>
       </ul>
     </li>
   </ul>
@@ -764,22 +758,22 @@
 <div class="cap-paragrafo">No monitor principal: gráfico nominal. Vale suave. 22.840 nT no centro. Previsível. Chato.</div>
 <div class="cap-paragrafo">No monitor secundário: terminal aberto. SSH no logger de Cachoeira (telhado LIT). <code>tail -f /dev/mag_buffer | python3 -c "import sys, numpy as np; from scipy.signal import welch; buf=[]; for line in sys.stdin: buf.append([float(x) for x in line.split()]); if len(buf)==10000: x=np.array(buf); f,pxx=welch(x[:,0],fs=10,nperseg=1024); print(f[np.argmax(pxx)],np.max(pxx)); buf=[]"</code> — script <em>one-liner</em> que ele escreveu no helicóptero de volta. Roda continuamente. Mostra frequência de pico e amplitude máxima a cada 1.000 amostras (16,7 minutos).</div>
 <div class="cap-paragrafo">A saída rolando no terminal:</div>
-<div class="codehilite"><pre><span></span><code><span class="mf">7.7001</span><span class="w"> </span><span class="mf">0.0482</span>
-<span class="mf">7.7003</span><span class="w"> </span><span class="mf">0.0491</span>
-<span class="mf">7.6998</span><span class="w"> </span><span class="mf">0.0479</span>
-<span class="mf">7.7000</span><span class="w"> </span><span class="mf">0.0485</span>
-<span class="mf">7.7002</span><span class="w"> </span><span class="mf">0.0488</span>
-</code></pre></div>
+<pre class="codehilite"><code>7.7001 0.0482
+7.7003 0.0491
+7.6998 0.0479
+7.7000 0.0485
+7.7002 0.0488
+</code></pre>
 
 <div class="cap-paragrafo">Estável. 7,7 Hz. ~0,048 nT. Persistente.</div>
 <div class="cap-paragrafo">Ele abriu outro terminal. SSH no SCD-2 (via gateway INPE, link S-band ativo na passagem das 22h17). <code>telnet scd2-gateway 4000</code>. Comando: <code>MAG_RAW_STREAM ON</code>. Dados brutos fluindo: três eixos, 10 Hz, pacotes de 512 bytes.</div>
 <div class="cap-paragrafo">Ele rodou o mesmo <em>one-liner</em> nos dados do SCD-2.</div>
-<div class="codehilite"><pre><span></span><code><span class="mf">7.7000</span><span class="w"> </span><span class="mf">0.7921</span>
-<span class="mf">7.6999</span><span class="w"> </span><span class="mf">0.8013</span>
-<span class="mf">7.7001</span><span class="w"> </span><span class="mf">0.7894</span>
-<span class="mf">7.7000</span><span class="w"> </span><span class="mf">0.7956</span>
-<span class="mf">7.7000</span><span class="w"> </span><span class="mf">0.7982</span>
-</code></pre></div>
+<pre class="codehilite"><code>7.7000 0.7921
+7.6999 0.8013
+7.7001 0.7894
+7.7000 0.7956
+7.7000 0.7982
+</code></pre>
 
 <div class="cap-paragrafo">Estável. 7,7 Hz. ~0,79 nT. Persistente. Amplitude ~16x maior que no chão. Consistente com fonte profunda (inverso do quadrado da distância: 750 km vs 0 km — fator ~(6371/7121)^2 ≈ 0,8? Não bate. Fonte não pontual. Fonte distribuída. Núcleo externo inteiro vibrando em modo normal.)</div>
 <div class="cap-paragrafo">Ele abriu o e-mail. <code>helena.vargens@inpe.br</code>. Assunto: <code>PULSO CONFIRMADO SCD-2 + CHAO - 22h17</code>. Corpo: <code>Pulso 7.7 Hz confirmado na passagem 22h17 SCD-2 (amplitude 0.79 nT, coerencia 0.93). CHAOS-7 residual (dados SWARM ate 2024) mostra mesmo pico crescendo linearmente 0.12 nT/ano. Vetor rotacional mesmo sentido. Fase: SCD-2 adiantado 2.8 graus rel. Cachoeira. Paper draft anexo. Revisao ate amanha 10h. Classificacao Nivel 2 (PNAMS aprovado por decreto presidencial 2025-11-04).</code></div>
@@ -791,9 +785,9 @@
 <div class="cap-paragrafo">Seu nome. No paper. Em <em>GRL</em>. Ele, técnico de telemetria. Vinte e dois anos de turno noturno. Café frio. Cervical. Tendinite. Pai de Laura. Ex-marido. Filho. Neto. Testemunha.</div>
 <div class="cap-paragrafo">Ele sentiu o rosto quente. Os olhos úmidos. Não choro. <em>Umidade</em>. O corpo liberando o que a mente guardou.</div>
 <div class="cap-paragrafo">Ele fechou o PDF. Olhou para o terminal. O <em>one-liner</em> ainda rodando.</div>
-<div class="codehilite"><pre><span></span><code><span class="mf">7.7000</span><span class="w"> </span><span class="mf">0.0487</span>
-<span class="mf">7.7000</span><span class="w"> </span><span class="mf">0.7961</span>
-</code></pre></div>
+<pre class="codehilite"><code>7.7000 0.0487
+7.7000 0.7961
+</code></pre>
 
 <div class="cap-paragrafo">Chão. Espaço. Sincronizados. Coerentes. Persistentes.</div>
 <div class="cap-paragrafo">Ele abriu o script do buffer circular do SCD-2. Salvou os dados da passagem 22h17 em <code>/data/scd2/mag/20251104/2217/mag_raw_221700.dat</code>. Oficial. No diretório oficial. Não na pasta <code>.saa</code> (que não existe mais).</div>
