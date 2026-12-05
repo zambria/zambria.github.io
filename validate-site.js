@@ -185,8 +185,14 @@ function validate() {
 
         const listsDN = (html.match(/<ul[^>]*style="[^"]*display:\s*none/gi) || []).length;
         const btnAF = (html.match(/aria-expanded="false"/gi) || []).length;
-        if (listsDN === 0 && btnAF > 0) addError(`posts/${filename}`, "Listas sem display:none"); fe++;
-        if (btnAF === 0 && listsDN > 0) addError(`posts/${filename}`, "Botões sem aria-expanded=false"); fe++;
+        if (listsDN === 0 && btnAF > 0) {
+            addError(`posts/${filename}`, "Listas sem display:none");
+            fe++;
+        }
+        if (btnAF === 0 && listsDN > 0) {
+            addError(`posts/${filename}`, "Botões sem aria-expanded=false");
+            fe++;
+        }
 
         const scripts = extractInlineJS(html);
         scripts.forEach(s => {
