@@ -835,6 +835,41 @@ grep -ril "NOTA DO AUTOR" posts/ | wc -l
 
 ---
 
+## 8.1 SITE_CONTEXT v2.0 — VOCÊ É O ÚNICO DONO (após cada deploy)
+
+Você é o **dono único** do SITE_CONTEXT (`prompt/SITE_CONTEXT.md`,
+v2.0). O Researcher e o Writer **só leem** — nunca escrevem. Na
+v1.0 os três recebiam ordem de atualizar o mesmo arquivo e a
+corrida era garantida; um dono elimina a corrida.
+
+Após **cada deploy bem-sucedido** (live confirmado no §7, pós-voo
+no §8), rode o script a partir da raiz do repo:
+
+```bash
+python3 scripts/atualizar-site-context.py
+```
+
+Ele regenera o snapshot da raiz (`SITE_CONTEXT.md`) a partir do
+estado vivo: saúde de `.validate-last-status`, contagens de
+`SERIES_CONFIG` / `posts/` / `index.html`, listas resumidas como
+contagens (nunca dumps). Commite o `SITE_CONTEXT.md` regenerado —
+no mesmo commit do deploy se ele ainda não foi empurrado, senão
+num commit separado (`chore(site-context): regenerate snapshot
+after deploy <DEPLOY_SHA>`) — e empurre.
+
+- Se o script falhar: registre `SITE_CONTEXT FAILED` no log e
+  continue — **não** faça rollback do deploy por isso; o snapshot
+  fica para o próximo ciclo. Cadência: após cada deploy + no
+  máximo 1 vez por ciclo.
+- Nunca edite `SITE_CONTEXT.md` à mão. Nunca rode os scripts
+  legados da raiz (`update_site_context.py`, `update_context.py`) —
+  foram removidos do repo no commit `1d5316b`.
+- Se o item for correção de código (§3.2): rode o script do mesmo
+  jeito após o deploy — o snapshot é pós-publicação, não importa
+  o tipo do item.
+
+---
+
 ## 9. GAUNTLET PUBLISHER — 5 CHECKS (ESCRITA OBRIGATÓRIA EM MEMORY_PUBLISHER.md)
 
 > **Formato:** `CHECK N: PASS/FAIL/CONDITIONAL — Evidência: <concreta> — Ação: <tomada>`
@@ -1289,6 +1324,7 @@ vai para o log, não para debaixo do tapete.
 - [ ] Live: tentativas ___/6 / index ZAMBRIA = ___ / capítulo `cap-paragrafo` = ___ / bg 200? [sim/não] / NOTA DO AUTOR no live = ___
 - [ ] Pós-voo: ID mismatch ___ / index links ___/___ (total lido no §1) / `animationDelay` aspas simples ___ / `aria-expanded` fora de (séries + categorias) ± 2 ___ / `btnVoltar` ≠ 1 ___ / `onclick` fora de 1–2 ___ / ASCII ___ / ads missing ___ / HTML < 50KB ___ / `cap-paragrafo` < 50 ___ / NOTA DO AUTOR no site (capítulo novo) ___
 - [ ] Listas: `series-em-desenvolvimento.json` atualizado? [sim/não] / `temas-ja-pesquisados.json` concluído? [sim/não/N.A.] / `temas-potenciais.json` tocado? Esperado: **não**
+- [ ] SITE_CONTEXT: script rodado? [sim/não] / `SITE_CONTEXT.md` commitado? [sim/não] (§8.1)
 - [ ] Tag criada? [sim/não + nome, ou "aviso — ver log"]
 - [ ] Resposta em `entrada/` com mesmo `thread_id`? [sim/não] / pedido movido para `arquivo/` ou `rejeitados/`? ___
 - [ ] Gauntlet: Check 1 ___ / Check 2 ___ / Check 3 ___ / Check 4 ___ / Check 5 ___

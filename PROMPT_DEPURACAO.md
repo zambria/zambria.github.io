@@ -90,8 +90,12 @@ Versão: 4.0 | Operação autônoma contínua | Português PT-BR obrigatório | 
   está **fora** do `if` (sem chaves), então roda para todo
   post sem condição. Resultado: Status SAUDAVEL, Erros: 0,
   e ao mesmo tempo `verificacoes.posts: "ERRO"`. O CICLO 69
-  já tinha achado isso em 2026-12-04 03:15. O bug continua
-  no código desde pelo menos 2026-11-28. A v4.0 trata
+  já tinha achado isso em 2026-12-04 03:15. O bug continuava
+  no código desde pelo menos 2026-11-28. **ATUALIZAÇÃO 2026-12-05:
+  CORRIGIDO no main** (fix run, commit `60c4638`; re-confirmado
+  pelo Ciclo 76, commit `2ca56f3d`) — `verificacoes.posts` agora
+  diz `"OK"` com 0 erros; a regra de "não confiável" só vale se o
+  bug reaparecer. A v4.0 trata
   `verificacoes.posts` como **não confiável** até o conserto,
   proíbe caçar esse erro fantasma (§5) e traz o conserto
   exato como exemplo trabalhado no catálogo de correções.
@@ -154,10 +158,13 @@ Versão: 4.0 | Operação autônoma contínua | Português PT-BR obrigatório | 
 - **Caminhos relativos apenas.** Removidas as 4 ocorrências
   de caminho absoluto Windows endurecido no código. O diretório de
   trabalho é a raiz do repositório. Com uma ressalva honesta:
-  o próprio `rebuild_all.py` endurece o `ROOT` na linha 12 com
-  um caminho absoluto Windows, sem fallback para `__file__` — o
-  código, como está, só roda naquela máquina Windows. Consertar isso é um dos seus
-  trabalhos (§5), não um defeito do prompt a esconder.
+  o próprio `rebuild_all.py` **endurecia** o `ROOT` na linha 12 com
+  um caminho absoluto Windows, sem fallback para `__file__`.
+  **ATUALIZAÇÃO 2026-12-05: CORRIGIDO no main** — a linha 12
+  agora é `Path(__file__).resolve().parent` (fix run, commit
+  `8db644c`; re-confirmado pelo Ciclo 76, commit `2ca56f3d`).
+  As menções ao ROOT endurecido em §5/§7 ficam como registro
+  histórico, não como trabalho pendente.
 - **Datas em 2026.** O template da v3.0 usava `2025-XX-XX`.
   A v4.0 usa 2026 e exige a data real do ciclo.
 
@@ -201,6 +208,15 @@ Se qualquer número abaixo não bater com o que você ler no ciclo,
 lidos do disco**. Nunca invente um número, nunca force o disco
 a bater com a tabela, nunca gate um ciclo num número de exemplo.
 
+**ATUALIZAÇÃO 2026-12-05 (após o retrato acima):** duas linhas
+desta tabela mudaram de estado — o bug `fe++` do `validate-site.js`
+e o `ROOT` endurecido do `rebuild_all.py` foram **CORRIGIDOS no
+main** (ver as anotações nas próprias linhas). `MEMORY_DEBUG.md`
+agora **existe** (criado pelo Ciclo 76, commit `2ca56f3d`) e
+`caixa-de-mensagens/entrada/` também (criada em 2026-12-05,
+commit `0107cff`). Séries no config: 44 → 47 (o Ciclo 76 adicionou
+3 séries sem fonte `.md` no repo — ver check 20).
+
 | Item | Valor verificado (HEAD 242c46f, 2026-12-04) |
 |---|---|
 | Capítulos publicados (`posts/`) | 126 arquivos HTML |
@@ -211,16 +227,16 @@ a bater com a tabela, nunca gate um ciclo num número de exemplo.
 | Arquivo de saúde versionado | `.validate-last-status` (raiz). Só `status` + `timestamp`, sem contagem de warnings. Em 2026-12-05T01:55:05Z: `SAUDAVEL` |
 | `agencia/integracao/status-site.json` | **Não existe** num checkout limpo, nunca foi versionado. `validate-site.js` o escreve localmente; `.gitignore` lista `agencia/`. Nunca depender dele |
 | `agencia/integracao/memoria-compartilhada.json` | **Também nunca versionado.** Não presumir que existe |
-| `validate-site.js` (357 linhas) | Status SAUDAVEL se e somente se `errors.length === 0`, **independentemente de warnings**. Auto-revert: `git revert --no-commit HEAD~1` após 2 scans QUEBRADO seguidos — ele reverte o que estiver em HEAD~1, seja lá o que for. **Bug conhecido: `verificacoes.posts` é permanentemente `"ERRO"`** (linhas 188–189, `fe++` fora do `if`) — ver §5 |
-| `rebuild_all.py` (989 linhas) | Regenera **só** posts com fonte `.md` e **preserva órfãos**. Não conserta capítulo sem fonte. `find_markdown_chapter()` ainda tem fallback difuso por substring — nunca confie nele. `ALL_SERIES_HANDLERS` **não existe** (o real é `get_series_handlers()`, linha 431). `build_nav_html()` **não existe** — a navegação é inline em `generate_chapter_html()`, linhas 682–695, por série. `ROOT` endurecido com um caminho absoluto Windows na linha 12, sem fallback |
+| `validate-site.js` (357 linhas) | Status SAUDAVEL se e somente se `errors.length === 0`, **independentemente de warnings**. Auto-revert: `git revert --no-commit HEAD~1` após 2 scans QUEBRADO seguidos — ele reverte o que estiver em HEAD~1, seja lá o que for. **Bug conhecido (CORRIGIDO 2026-12-05, `60c4638`; Ciclo 76, `2ca56f3d`): `verificacoes.posts` era permanentemente `"ERRO"`** (linhas 188–189, `fe++` fora do `if`) — agora diz `"OK"` com 0 erros. Ver §5 (registro histórico) |
+| `rebuild_all.py` (989 linhas) | Regenera **só** posts com fonte `.md` e **preserva órfãos**. Não conserta capítulo sem fonte. `find_markdown_chapter()` ainda tem fallback difuso por substring — nunca confie nele. `ALL_SERIES_HANDLERS` **não existe** (o real é `get_series_handlers()`, linha 431). `build_nav_html()` **não existe** — a navegação é inline em `generate_chapter_html()`, linhas 682–695, por série. `ROOT` **era** endurecido com um caminho absoluto Windows na linha 12 — **CORRIGIDO 2026-12-05** (`Path(__file__).resolve().parent`, `8db644c`; Ciclo 76, `2ca56f3d`) |
 | `style.css` | Existe, 10.110 bytes. O validador checa nele as animações `slideFadeIn` / `slideFadeOut` |
 | Post-flight reais (126 posts) | `cap-paragrafo` mín. 50, máx. 420, 0 abaixo de 50; `adsbygoogle` em 126/126 + index 1; `btnVoltar` = 1 em 126/126; `onclick` 1–2 por arquivo (1 arquivo com 2); IDs da sidebar 0 mismatches; IDs ASCII 0; `animationDelay` com aspas simples 0; HTML mín. 142.096 bytes; `aria-expanded="false"` 54 no index, 54 em 125 posts, 55 em 1 post, **0 arquivos com 30** |
 | NOTA DO AUTOR em posts publicados | **14 posts** ainda contêm — o rebuild só tira a Nota com o separador `---` |
 | Posts publicados sem fonte `.md` | **3 posts**: `ouvinte-do-vazio` caps. 4–6 (config diz 6, só 3 escritos). HTMLs preservados como órfãos — um rebuild nunca os conserta |
-| `caixa-de-mensagens/entrada/` | **Não existe no repo.** Criar se faltar (§8) — é onde você deposita o handoff de código e onde o Writer deposita respostas |
+| `caixa-de-mensagens/entrada/` | **Não existia no retrato — agora existe** (criada em 2026-12-05, commit `0107cff`). Criar se faltar (§8) — é onde você deposita o handoff de código e onde o Writer deposita respostas |
 | `caixa-de-mensagens/prompts/` | 7 arquivos — **backups da era AXXA, não uma fila de revisão de prompts**. Não há fila de revisão de prompts em lugar nenhum |
 | `MEMORY.md` (raiz) | 2.965 linhas, 471.389 bytes — **é o log do Escritor**. Não logue aqui. Seu log é `MEMORY_DEBUG.md` (§11) |
-| `MEMORY_DEBUG.md` | **Não existe ainda.** Você o cria no seu primeiro ciclo v4.0, continuando do CICLO 69 e do CICLO 75 |
+| `MEMORY_DEBUG.md` | **Não existia no retrato — agora existe** (criado pelo Ciclo 76, commit `2ca56f3d`, 69 linhas, continuando do CICLO 69 e do CICLO 75). Você continua nele, não o recria |
 | Histórico de debug real | CICLO 69 (2026-12-04 03:15, 2 loops, 3 PASS / 2 FAIL / 2 CONDITIONAL) e CICLO 75 (2026-12-04 11:20, 1 loop, tudo PASS). **Zero ciclos de revisão de prompt, jamais** |
 | `.validate-last-status` — histórico | **4 commits escreveram `"QUEBRADO"`** (`c34f3ed`, `2b4685e`, `293e600`, `075cb49e`), incluindo 2026-11-29 20:54 (Blue Book, publicação incompleta) e 2026-12-03 06:53. Cada um foi seguido por um SAUDAVEL — a recuperação aconteceu, mas por quem e como **não está registrado** |
 | Cadência | **1 ciclo a cada 12 horas**, mais sob demanda após rejeição do Publisher |
@@ -503,6 +519,8 @@ silencioso "resolveu" um problema que ninguém tinha classificado.
 
 ## 5. O BUG DO `verificacoes.posts` — O ERRO FANTASMA (conserto exemplar)
 
+**ATUALIZAÇÃO 2026-12-05 — BUG CORRIGIDO NO MAIN** (`validate-site.js` linhas 188–189, commit `60c4638`; re-confirmado pelo Ciclo 76, commit `2ca56f3d`): o `fe++` agora está dentro do `if` e `verificacoes.posts` diz `"OK"` com 0 erros. Esta §5 fica como registro histórico e como procedimento caso o bug reapareça — num site onde `posts` já diz `"OK"`, não há nada a consertar aqui e não se abre loop por ele.
+
 **O bug.** Em `validate-site.js`, linhas 188–189:
 
 ```js
@@ -519,9 +537,9 @@ verificacoes.posts: "ERRO"   ← com erros_encontrados: 0
 ```
 
 SAUDAVEL com 0 erros e, ao mesmo tempo, `posts: ERRO`. O CICLO 69
-já tinha achado isso em 2026-12-04 03:15. O bug está no código
+já tinha achado isso em 2026-12-04 03:15. O bug estava no código
 desde pelo menos 2026-11-28 (última mudança do validador,
-`fc0e6ac`) e **nunca foi corrigido**.
+`fc0e6ac`) e **não tinha sido corrigido até 2026-12-05**.
 
 **A regra até o conserto.** Enquanto o bug existir:
 
