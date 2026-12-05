@@ -41,7 +41,10 @@ jobs:
           git config user.name "ZAMBRIA Bot"
           git config user.email "zambria-bot@users.noreply.github.com"
           git fetch origin main
-          git rebase origin/main
+          # Rebase sem tratamento de conflito deixava a arvore em estado
+          # quebrado e os passos seguintes falhavam de forma confusa.
+          # Em conflito: aborta e falha explicitamente, sem tocar na arvore.
+          git rebase origin/main || { echo "❌ Conflito no rebase — abortando para não deixar a árvore quebrada."; git rebase --abort; exit 1; }
 
       - name: Executar Pesquisador Autonomo
         id: ciclo
@@ -57,47 +60,56 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          # O script sempre escreve pesquisador_outputs.json (mesmo sem
+          # selecao), mas este passo nao pode falhar a run se o arquivo
+          # faltar; e sem slug nao ha PR a criar (lock, sem candidatos,
+          # abaixo do minimo ou listas ausentes).
+          if [ ! -f pesquisador_outputs.json ]; then
+            echo "pesquisador_outputs.json ausente — nada a publicar neste ciclo."
+            exit 0
+          fi
           cat pesquisador_outputs.json
           SLUG=$(cat pesquisador_outputs.json | python -c "import json,sys; print(json.load(sys.stdin)['slug'])")
+          if [ -z "$SLUG" ]; then
+            echo "Nenhum tema selecionado neste ciclo — sem PR."
+            exit 0
+          fi
           RELATORIO=$(cat pesquisador_outputs.json | python -c "import json,sys; print(json.load(sys.stdin)['relatorio'])")
           PAUTA=$(cat pesquisador_outputs.json | python -c "import json,sys; print(json.load(sys.stdin)['pauta'])")
           PADROES=$(cat pesquisador_outputs.json | python -c "import json,sys; print(json.load(sys.stdin)['padroes'])")
-          
+
           TS=$(date -u +'%Y%m%d_%H%M%S')
           BRANCH="pesquisador/${SLUG}-${TS}"
-          
+
           git config user.name "ZAMBRIA Bot"
           git config user.email "zambria-bot@users.noreply.github.com"
-          
+
           git checkout -b "$BRANCH"
           git add -A
-          
+
           if git diff --cached --quiet; then
             echo "Nenhuma mudança para commitar"
             exit 0
           fi
-          
+
           git commit -m "🤖 Pesquisador Autonomo: novo relatorio ${SLUG} [auto]"
           git push origin "$BRANCH"
-          
-          gh pr create             --title "🤖 Pesquisador Autonomo: ${SLUG} (${TS})"             --body "## ZAMBRIA Pesquisador Autonomo - Novo Relatório
 
-**Tema**: ${SLUG}
-**Relatório**: ${RELATORIO}
-**Pauta**: ${PAUTA}
-**Padrões**: ${PADROES}
-**Horário**: $(date -u +'%Y-%m-%d %H:%M:%S UTC')
+          gh pr create --title "🤖 Pesquisador Autonomo: ${SLUG} (${TS})" --body "## ZAMBRIA Pesquisador Autonomo - Novo Relatório
+          **Tema**: ${SLUG}
+          **Relatório**: ${RELATORIO}
+          **Pauta**: ${PAUTA}
+          **Padrões**: ${PADROES}
+          **Horário**: $(date -u +'%Y-%m-%d %H:%M:%S UTC')
+          Este PR contém:
+          - Relatório de pesquisa bruto em SUGESTÕES DE TEMA/
+          - Pauta para o Escritor em caixa-de-mensagens/saida/
+          - Atualizações em 3 JSONs de controle:
+            - temas-potenciais.json
+            - temas-ja-pesquisados.json
+            - series-em-desenvolvimento.json
+          Após merge, o ciclo do Escritor (Agente Unificado local) pegará a pauta em caixa-de-mensagens/saida/ e escreverá o capítulo." --base main --head "$BRANCH"
 
-Este PR contém:
-- Relatório de pesquisa bruto em SUGESTÕES DE TEMA/
-- Pauta para o Escritor em caixa-de-mensagens/saida/
-- Atualizações em 3 JSONs de controle:
-  - temas-potenciais.json
-  - temas-ja-pesquisados.json
-  - series-em-desenvolvimento.json
-
-Após merge, o ciclo do Escritor (Agente Unificado local) pegará a pauta em caixa-de-mensagens/saida/ e escreverá o capítulo."             --base main             --head "$BRANCH"
-          
           echo "✅ PR criado com sucesso"
 
       - name: Resumo da execucao
