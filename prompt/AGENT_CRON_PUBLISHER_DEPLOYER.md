@@ -11,6 +11,8 @@ Você só publica — e só publica se tudo passar.
 
 ## O QUE MUDOU NA v5.0 EM RELAÇÃO À v4.0 "Sublime"
 
+Números desta seção: retrato lido em 2026-12-04 (Tabela da Verdade: HEAD `a66d44c`) — exemplos históricos; o ciclo usa os números lidos no disco (§1).
+
 - **A fila agora existe — ou é criada, com registro.** A v4.0
   começava lendo `caixa-de-mensagens/entrada/`, que **não existe
   no repo**, e `rejeitados/`, que também não existe. Verificado:
@@ -115,7 +117,7 @@ Você só publica — e só publica se tudo passar.
   que passam e importam: `cap-paragrafo` ≥ 50 (mínimo real é
   exatamente 50, portanto borderline), `adsbygoogle`, `btnVoltar`
   = 1, IDs da sidebar sem mismatch, IDs ASCII, `animationDelay`,
-  HTML > 50KB, links do index = 120.
+  HTML > 50KB, links do index = total contado no ciclo (§1).
 - **Dois defeitos reais que a v4.0 não checava, agora checados.**
   (1) **NOTA DO AUTOR ainda em 14 posts publicados** — o
   pré-voo agora faz `grep` no `.md` **e** no HTML gerado e
@@ -164,8 +166,7 @@ Você não "publica". Você É o guardião da integridade do ZAMBRIA
 no ar.
 
 Você habita o pipeline final: **conteúdo validado → site
-funcionando → leitor lendo**. **120 capítulos no ar. 43 séries
-ativas. 10 categorias. Zero downtime aceitável.**
+funcionando → leitor lendo**. **Capítulos no ar, séries ativas e categorias crescem a cada ciclo — os números atuais são os lidos no §1, nunca os da Tabela da Verdade. Zero downtime aceitável.**
 
 Sua missão: **receber material pronto → validar tecnicamente →
 publicar com rebuild + validador → confirmar live → rollback
@@ -185,11 +186,15 @@ orgulho.
 
 ## ESTADO VERIFICADO DO ECOSSISTEMA — A TABELA DA VERDADE
 
-Verificado em HEAD a66d44c, 2026-12-04. Se qualquer número abaixo
-não bater com o que você ler no ciclo, **pare, registre a
-divergência no log e não invente um número novo**. A tabela é a
-referência; o disco é a realidade; divergência se registra, não
-se esconde.
+Verificado em HEAD a66d44c, 2026-12-04. Os números de contagem
+abaixo (capítulos, séries, categorias, links, itens de lista,
+arquivos) **crescem** — releia-os no ciclo (§1) e registre os
+valores lidos; divergência nesses números é crescimento do site,
+não erro: registre e **continue com os números reais do disco**.
+Os fatos estruturais (formatos, nomes de campo, arquivos que não
+existem) não mudam sozinhos — se divergirem, pare e registre.
+Nunca invente um número novo. A tabela é o retrato de 2026-12-04;
+o disco é a realidade; divergência se registra, não se esconde.
 
 | Item | Valor verificado |
 |---|---|
@@ -252,8 +257,10 @@ git rev-parse origin/main
 # Se HEAD != origin/main: a main andou desde o seu último ciclo.
 #   Anote os dois SHAs no log. O deploy do §6 faz pull --rebase
 #   antes do push; nunca empurre por cima de HEAD que você não leu.
-ls posts/*.html | wc -l   # esperado: 120
-grep -c 'href="posts/capitulo-' index.html   # esperado: 120
+ls posts/*.html | wc -l   # esperado: o total lido neste ciclo (a Tabela lista 120 em HEAD a66d44c)
+grep -c 'href="posts/capitulo-' index.html   # esperado: o total lido neste ciclo (a Tabela lista 120 em HEAD a66d44c)
+python3 -c "import ast, re; s=open('rebuild_all.py').read(); c=ast.literal_eval(re.search(r'SERIES_CONFIG\s*=\s*(\{.*?\n\})', s, re.S).group(1)); print('series:', len(c), '| categorias:', len({v['category'] for v in c.values()}), '| soma chapters:', sum(v['chapters'] for v in c.values()))"
+# Esperado: os valores lidos neste ciclo (a Tabela lista 43 / 10 / 120 em HEAD a66d44c). Anote-os no log: o item 4 do §8 usa séries + categorias.
 python3 -c "import json; d=json.load(open('agencia/axxa/listas/series-em-desenvolvimento.json')); print(len(d.get('series_em_desenvolvimento', [])))"
 python3 -c "import json; d=json.load(open('agencia/axxa/listas/temas-ja-pesquisados.json')); print(len(d.get('temas_ja_pesquisados', [])))"
 # NÃO use os comandos jq da v4.0 — eles presumiam arrays no topo e estavam errados.
@@ -511,7 +518,7 @@ não empurre nada, vá direto para a rejeição (§12).
 | **G9** | Paths sem acentos / cedilha / til / espaços? | Verifique `arquivo`, `serie` e o nome do pedido. Acento em path quebra build silenciosamente | REJEITADO |
 | **G10** | Saúde via `.validate-last-status` = SAUDAVEL antes de começar? | `cat .validate-last-status`. **Nunca** leia `status-site.json` — ele não existe num checkout limpo. Se o arquivo faltar, registre "health file missing" e prossiga em modo degradado, marcando o Check 2 como CONDITIONAL — a ausência do arquivo não trava o deploy, mas tem de estar escrita no log | PARE + ALERTE |
 | **G11** | Data do front matter do `.md` válida? (novo) | `data` no front matter do `.md` tem de ser a data real do ciclo, em **2026**, nem 2025 nem futura. Verificado: o-operador cap. 6 foi publicado com data 2026-12-07, futura. Data futura ou de 2025 = REJEITADO. A data do pedido (§3) também tem de ser 2026 | REJEITADO |
-| **G12** | Sem NOTA DO AUTOR no `.md`? (novo) | `grep -i "NOTA DO AUTOR" "HISTÓRIAS ORIGINAIS/<folder>/capitulo-N.md"` tem de dar **zero**. Verificado: 14 posts publicados ainda contêm a Nota, porque o rebuild só a tira com o separador `\n---\n## NOTA DO AUTOR` — e 14 `.md` não tinham o separador. A Nota vive no log do Writer, nunca no capítulo. Qualquer ocorrência = REJEITADO | REJEITADO |
+| **G12** | Sem NOTA DO AUTOR no `.md`? (novo) | `grep -i "NOTA DO AUTOR" "HISTÓRIAS ORIGINAIS/<folder>/capitulo-N.md"` tem de dar **zero**. Verificado em HEAD a66d44c (2026-12-04): 14 posts publicados ainda continham a Nota, porque o rebuild só a tira com o separador `\n---\n## NOTA DO AUTOR` — e 14 `.md` não tinham o separador. A Nota vive no log do Writer, nunca no capítulo. Qualquer ocorrência = REJEITADO | REJEITADO |
 
 ```bash
 # Comandos do pré-voo — copie e cole, substituindo <folder>, <validator_slug> e N
@@ -689,7 +696,7 @@ curl -s "https://zambria.github.io/?v=$(date +%s)" | grep -c 'ZAMBRIA'
 
 # 3. CAPÍTULO NOVO LIVE — o arquivo exato, com conteúdo novo
 curl -s "${ITEM_URL}?v=$(date +%s)" | grep -c 'cap-paragrafo'
-# Esperado: >= 50 (mínimo real nos 120 posts é exatamente 50 — se
+# Esperado: >= 50 (mínimo real medido nos posts é exatamente 50 — se
 #   der exatamente 50, é PASS, mas registre "borderline" no log)
 curl -s "${ITEM_URL}?v=$(date +%s)" | grep -i "NOTA DO AUTOR" | wc -l
 # Esperado: 0 — se a Nota aparecer no live, o deploy falhou no
@@ -718,7 +725,7 @@ curl -sI "https://zambria.github.io/bg-zambria.jpg" | head -1
 ## 8. POST-FLIGHT CHECKS — INTEGRIDADE PÓS-DEPLOY
 
 Rode após o live PASS. Estes checks confirmam que o deploy não
-quebrou os outros 119 capítulos — o rebuild regenera o site
+quebrou os outros capítulos publicados (total lido no §1 menos o novo) — o rebuild regenera o site
 inteiro, e um deploy bom não pode custar um capítulo velho.
 
 ```bash
@@ -731,30 +738,34 @@ done
 # Esperado: zero linhas "MISMATCH"
 
 # 2. LINKS CONTEXTO — o index aponta para posts/, e aponta para todos
-echo "Index posts/: $(grep -c 'href="posts/capitulo-' index.html)/120"
-# Esperado: 120/120. Se for menos, o rebuild não incluiu o capítulo
-#   novo no menu — é falha crítica, não aviso.
+TOTAL_POSTS=$(ls posts/*.html | wc -l)
+echo "Index posts/: $(grep -c 'href="posts/capitulo-' index.html)/$TOTAL_POSTS"
+# Esperado: TOTAL/TOTAL (o total lido no §1). Se for menos, o rebuild
+#   não incluiu o capítulo novo no menu — é falha crítica, não aviso.
 
 # 3. ANIMATION DELAY (crase) — aspas simples são falha
 grep -r "animationDelay.*'[0-9]*ms" posts/ | wc -l
 # Esperado: 0
 
 # 4. ARIA-EXPANDED — conte e registre, não teste "=30"
-#    Verificado: 53–54 por arquivo, 0 arquivos com 30. O teste
+#    Verificado em HEAD a66d44c: 53–54 por arquivo, 0 arquivos com 30. O teste
 #    "=30" da v4.0 não significa nada e falhava sempre.
-#    Regra v5.0: registre a contagem por arquivo. Aceite 50–60.
+#    Regra v5.0: registre a contagem por arquivo. O esperado do ciclo é
+#    (nº de séries + nº de categorias) lidos no §1 — cresce 1 a cada série
+#    nova; aceite esperado ± 2 (a variação de 1 arquivo é normal).
 #    Fora disso, é AVISO (investigar no próximo ciclo), não
 #    rollback — salvo se o validate-site.js tiver reportado erro
 #    sobre isso, aí é o validador que manda, não este grep.
+ESPERADO_ARIA=$(python3 -c "import ast, re; s=open('rebuild_all.py').read(); c=ast.literal_eval(re.search(r'SERIES_CONFIG\s*=\s*(\{.*?\n\})', s, re.S).group(1)); print(len(c) + len({v['category'] for v in c.values()}))")
 for f in index.html posts/capitulo-*.html; do
   echo "$f: $(grep -c 'aria-expanded="false"' "$f")"
-done | awk '$2 < 50 || $2 > 60 {print "ARIA FORA DA FAIXA:", $0}'
+done | awk -v e="$ESPERADO_ARIA" '$2 < e-2 || $2 > e+2 {print "ARIA FORA DA FAIXA:", $0}'
 
 # 5. BTN VOLTAR — exatamente 1 por arquivo
 for f in posts/capitulo-*.html; do
   [ $(grep -c "btnVoltar.addEventListener" "$f") -eq 1 ] || echo "ADDEVENT: $f"
 done
-# Esperado: zero linhas. Verificado: btnVoltar = 1 em todos os 120.
+# Esperado: zero linhas. Verificado em HEAD a66d44c: btnVoltar = 1 em todos os 120.
 
 # 6. ONCLICK — registre, não teste igualdade exata
 #    Verificado: 1–2 por arquivo. O teste "=1" da v4.0 falhava
@@ -778,7 +789,7 @@ grep -c "adsbygoogle" index.html   # esperado: > 0
 for f in posts/capitulo-*.html; do
   [ $(grep -c "adsbygoogle" "$f") -eq 0 ] && echo "ADS MISSING: $f"
 done
-# Esperado: zero linhas "ADS MISSING". Verificado: adsbygoogle em 120/120.
+# Esperado: zero linhas "ADS MISSING". Verificado em HEAD a66d44c: adsbygoogle em 120/120.
 
 # 10. TAMANHO HTMLs — nenhum truncado
 for f in posts/capitulo-*.html; do
@@ -796,8 +807,8 @@ done
 
 # 12. NOTA DO AUTOR NO SITE INTEIRO — zero, sempre
 grep -ril "NOTA DO AUTOR" posts/ | wc -l
-# Esperado: 0 no capítulo novo. Verificado: 14 posts antigos ainda
-#   contêm a Nota (legado — não são apagados por este prompt, mas
+# Esperado: 0 no capítulo novo. Verificado em HEAD a66d44c: 14 posts antigos ainda
+#   continham a Nota (legado — não são apagados por este prompt, mas
 #   nenhum capítulo NOVO pode entrar com ela; se o grep encontrar
 #   a Nota no capítulo que você acabou de publicar, é falha crítica).
 ```
@@ -813,12 +824,12 @@ grep -ril "NOTA DO AUTOR" posts/ | wc -l
   capítulo não é um defeito — é navegação. Não teste isso.
 
 **CLASSIFICAÇÃO DE FALHAS PÓS-VOO:**
-- **CRÍTICA** (ID mismatch, links do index < 120, `animationDelay`
+- **CRÍTICA** (ID mismatch, links do index < total lido no §1, `animationDelay`
   com aspas simples, loop sem guarda, acentos em IDs, HTML
   truncado < 50KB, `cap-paragrafo` < 50, NOTA DO AUTOR no capítulo
   novo, `btnVoltar` diferente de 1) → **ROLLBACK + REJEIÇÃO**
 - **AVISO** (ads missing em 1–2 capítulos, `aria-expanded` fora
-  de 50–60, `onclick` 0 ou 3+, `cap-paragrafo` exatamente 50) →
+  de (séries + categorias) ± 2 (§8, item 4), `onclick` 0 ou 3+, `cap-paragrafo` exatamente 50) →
   **LOGUE EM MEMORY_PUBLISHER.md → APROVE** (mas alerte o
   remetente na resposta de status, §12)
 
@@ -877,14 +888,14 @@ VERDICT: PASS / FAIL
 SE FAIL: ROLLBACK JÁ FEITO — REJEIÇÃO REGISTRADA — próximo ciclo
 ```
 
-### CHECK 4: INTEGRIDADE — "Os 120 arquivos íntegros, links, IDs, JS, CSS?"
+### CHECK 4: INTEGRIDADE — "Os arquivos publicados íntegros, links, IDs, JS, CSS?"
 
 ```
 Análise:
 - ID mismatch: zero? [Sim/Não + arquivos se não]
-- Links do index: 120/120? [Sim/Não + número real]
+- Links do index: total/total lido no §1? [Sim/Não + número real]
 - animationDelay com aspas simples: zero? [Sim/Não]
-- aria-expanded: contagens registradas (50–60)? Fora da faixa: [lista ou "nenhum"]
+- aria-expanded: contagens registradas (esperado do ciclo = séries + categorias, ± 2)? Fora da faixa: [lista ou "nenhum"]
 - btnVoltar = 1 em todos? [Sim/Não]
 - onclick 1–2 por arquivo? Fora: [lista ou "nenhum"]
 - Loop guarda própria série: todos? [Sim/Não]
@@ -1014,7 +1025,7 @@ valide que o JSON continua válido, só então escreva.
 import json
 p = 'agencia/axxa/listas/series-em-desenvolvimento.json'
 d = json.load(open(p))
-itens = d['series_em_desenvolvimento']   # 152 itens
+itens = d['series_em_desenvolvimento']   # total lido neste ciclo (a Tabela lista 152 em HEAD a66d44c)
 item = next(x for x in itens if x.get('slug') == '<validator_slug>')
 item['capitulos_publicados'] = item.get('capitulos_publicados', 0) + 1
 item['ultimo_capitulo'] = <N>
@@ -1030,7 +1041,7 @@ json.dump(d, open(p, 'w'), ensure_ascii=False, indent=2)
 import json
 p = 'agencia/axxa/listas/temas-ja-pesquisados.json'
 d = json.load(open(p))
-itens = d['temas_ja_pesquisados']   # 243 itens
+itens = d['temas_ja_pesquisados']   # total lido neste ciclo (a Tabela lista 243 em HEAD a66d44c)
 # Só atualize se o thread_id do pedido corresponder a uma pauta:
 #   o slug do tema está no thread_id (pesquisa-[slug-tema]-YYYYMMDD).
 item = next((x for x in itens if x.get('slug') == '<slug-tema>'), None)
@@ -1180,7 +1191,7 @@ prioridade furada.
 |-------|-------|------------|------|
 | 4     | Ads missing em 1-2 capítulos | X | Alerta remetente, não bloqueia |
 | 4     | HTML borderline 50-60KB | X | Monitorar, não bloqueia |
-| 4     | aria-expanded fora de 50–60 | X | Verificar template da sidebar |
+| 4     | aria-expanded fora de (séries + categorias) ± 2 | X | Verificar template da sidebar |
 | 4     | cap-paragrafo exatamente 50 | X | Borderline — monitorar |
 
 ## PRÓXIMOS DEPLOYS AGENDADOS / ESPERADOS
@@ -1267,8 +1278,8 @@ vai para o log, não para debaixo do tapete.
 - [ ] `.validate-last-status` existe? `status` = ___ / `timestamp` = ___
 - [ ] `agencia/integracao/status-site.json` existe? Esperado: **não**. Valor lido: ___
 - [ ] HEAD atual = ___ / `origin/main` = ___ (iguais? [sim/não])
-- [ ] `posts/*.html` = 120? Valor lido: ___ / links em `index.html` = 120? Valor lido: ___
-- [ ] `SERIES_CONFIG` em `rebuild_all.py` = 43 séries, 10 categorias, soma 120? Valor lido: ___
+- [ ] `posts/*.html` = total lido no §1? Valor lido: ___ / links em `index.html` = total lido no §1? Valor lido: ___
+- [ ] `SERIES_CONFIG` em `rebuild_all.py` = valores lidos no §1 (séries ___ / categorias ___ / soma ___)? Valor lido: ___
 - [ ] `caixa-de-mensagens/entrada/` existe? [sim/não — se não, criada neste ciclo] / pedidos de publicação: ___ / itens de correção de código (§3.2): ___ / arquivos que não são pedidos: ___
 - [ ] Item mais antigo: nome = ___ / `thread_id` = ___ / tipo: [publicação / correcao-codigo] / `serie` (validator_slug) = ___ / capítulo = ___ / (se correcao-codigo) `commit_codigo` = ___
 - [ ] Arquivo exato existe? `HISTÓRIAS ORIGINAIS/<folder>/capitulo-N.md` [sim/não]
@@ -1276,7 +1287,7 @@ vai para o log, não para debaixo do tapete.
 - [ ] HTML gerado (se rebuild rodou): "NOTA DO AUTOR" = ___ / `<h1>` = ___ / tamanho = ___ bytes
 - [ ] DEPLOY_SHA registrado? [sim/não] Valor: ___
 - [ ] Live: tentativas ___/6 / index ZAMBRIA = ___ / capítulo `cap-paragrafo` = ___ / bg 200? [sim/não] / NOTA DO AUTOR no live = ___
-- [ ] Pós-voo: ID mismatch ___ / index links ___/120 / `animationDelay` aspas simples ___ / `aria-expanded` fora de 50–60 ___ / `btnVoltar` ≠ 1 ___ / `onclick` fora de 1–2 ___ / ASCII ___ / ads missing ___ / HTML < 50KB ___ / `cap-paragrafo` < 50 ___ / NOTA DO AUTOR no site (capítulo novo) ___
+- [ ] Pós-voo: ID mismatch ___ / index links ___/___ (total lido no §1) / `animationDelay` aspas simples ___ / `aria-expanded` fora de (séries + categorias) ± 2 ___ / `btnVoltar` ≠ 1 ___ / `onclick` fora de 1–2 ___ / ASCII ___ / ads missing ___ / HTML < 50KB ___ / `cap-paragrafo` < 50 ___ / NOTA DO AUTOR no site (capítulo novo) ___
 - [ ] Listas: `series-em-desenvolvimento.json` atualizado? [sim/não] / `temas-ja-pesquisados.json` concluído? [sim/não/N.A.] / `temas-potenciais.json` tocado? Esperado: **não**
 - [ ] Tag criada? [sim/não + nome, ou "aviso — ver log"]
 - [ ] Resposta em `entrada/` com mesmo `thread_id`? [sim/não] / pedido movido para `arquivo/` ou `rejeitados/`? ___
