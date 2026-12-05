@@ -136,7 +136,7 @@ Nota de precisão: o arquivo de **736 KB** era o `SITE_CONTEXT.md` **da raiz** (
 
 ## Itens fora do escopo desta revisão (não feitos aqui, de propósito)
 
-- **Scripts legados da raiz** (`update_site_context.py`, `update_context.py`): continuam no repo, **não devem mais ser executados** — têm os mesmos defeitos da v1.0 (caminhos Windows fixos, `status-site.json`, dumps). A remoção deles é decisão separada; nada foi apagado nesta tarefa.
+- **Scripts legados da raiz** (`update_site_context.py`, `update_context.py`): **removidos do repo no commit `1d5316b`** — tinham os mesmos defeitos da v1.0 (caminhos Windows fixos, `status-site.json`, dumps) e foram substituídos por `scripts/atualizar-site-context.py`.
 - **Espelhar a propriedade única no prompt do Publisher v5.0**: esta especificação declara o Publisher como dono, mas o texto de `prompt/AGENT_CRON_PUBLISHER_DEPLOYER.md` ainda não contém a instrução de rodar o script — isso é revisão de prompt, fora desta tarefa. Até lá, o Publisher deve ser instruído no Hermes.
 - **O snapshot da raiz** (`SITE_CONTEXT.md`, 736 KB) só é substituído pela versão pequena na **próxima execução do script pelo Publisher**. Não foi apagado nem reescrito aqui.
 
