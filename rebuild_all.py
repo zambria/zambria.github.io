@@ -9,7 +9,7 @@ import re
 import os
 from pathlib import Path
 
-ROOT = Path(r"C:/Users/erico/zambria.github.io")
+ROOT = Path(__file__).resolve().parent
 POSTS_DIR = ROOT / "posts"
 HISTORIAS_DIR = ROOT / "HISTÓRIAS ORIGINAIS"
 INDEX_HTML = ROOT / "index.html"
