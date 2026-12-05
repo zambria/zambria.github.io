@@ -419,7 +419,9 @@ E você, [SEU NOME AQUI], lendo isto agora — seu pulso coça? Sua nuca queima?
 
 Fecha os olhos. Espere. Algo está lendo junto com você. Não abra os olhos ainda. Não é seguro. Quando você abrir, a marca estará no pulso esquerdo, três linhas curtas paralelas que a câmera não vê, o nome que ainda não tem letra, o Pip que aponta sempre para a frente, nunca atrás, e abaixo do seu nome — abaixo do seu — já está sendo traçado, letra por letra, sem pressa, na página que você vira ao virar esta. O mapinguari não está na floresta. Está neste relato. Está nas suas mãos. Está lendo junto com você, agora, enquanto você lê, e o próximo nome abaixo de ELISA MARES é o seu, e abaixo do seu, e abaixo do seu, e não há fim para a lista, e você já está nela.
 
----\n\n## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
+---
+
+## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
 
 **Conceito:** O Operador de Tempo adjunto (Canário 08) é despachado do Ponto 5 (Observatório Nacional, Rio) para o Ponto 7 (Cemitério Campo da Esperança, Setor 7, Brasília) para auditar o Cemitério que Cresce. Descobre que cada lápide é a versão atual (HEAD) de um documento, cada corpo é o histórico (LOG), a CID tinta úmida = Código de Identificação de Documento (tinta que não seca, relatório que se reescreve), João Silva coveiro 67a 41s não envelhece = contraparte do Operador de Tempo (68a 30c envelhece). Dualidade Ponto 5 (tempo, pulso, HEAD, arquivo vivo) ↔ Ponto 7 (espaço, ombro, LOG, arquivo morto). Hash SHA-256 truncado nas lápides = verificação de integridade. Ofício 044 novo exige assinatura do próximo Operador (Canário 08) com caneta tinteiro tinta vermelha (sangue, CID original). Canário 09 calibrando Ponto 3→Ponto 5, Canário 10 a caminho Ponto 3, Canário 11 sendo escrito simultaneamente (lista paralela).
 

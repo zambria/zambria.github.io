@@ -279,7 +279,7 @@ E você era o próximo nome abaixo de Raul.
 
 E o próximo nome abaixo de você era ...
 
-—
+---
 
 ## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
 

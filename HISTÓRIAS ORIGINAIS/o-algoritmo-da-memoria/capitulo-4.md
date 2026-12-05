@@ -238,7 +238,7 @@ E você é o próximo nome abaixo de Raul.
 
 E o próximo nome abaixo de você é ...
 
-—
+---
 
 ## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
 

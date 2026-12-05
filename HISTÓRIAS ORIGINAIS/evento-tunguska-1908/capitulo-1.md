@@ -301,7 +301,7 @@ Fechei o livro. Tranquei a gaveta. Devolvi a chave à mesa.
 
 Não, espere. Isso foi Antônio, em mil novecentos e oito. Você não fecha nada. Você continua lendo. O céu da sua janela está claro. O brilho opala está lá fora. O próximo pulso de pressão vem chegando. E você, que leu até aqui, já é a próxima assinatura.
 
-~~~
+---
 
 ## NOTA DO AUTOR
 

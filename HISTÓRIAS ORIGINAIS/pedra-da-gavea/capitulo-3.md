@@ -172,4 +172,28 @@ No espelho do hall, antes de dormir, Elena olhou para o próprio rosto. A pele e
 
 Ela apagou a luz. Deitou-se. O escuro do quarto era completo. E no escuro, Elena ouviu — ou julgou ouvir — o som de uma caneta sobre papel, o som de um carimbo, o som de uma porta se abrindo na cozinha, o som de um nome sendo datilografado, letra por letra, da direita para a esquerda, no processo que nunca fechava, na pedra que nunca parava de ler, na cidade que nunca deixava de observar.
 
----\n\n## NOTA DO AUTOR\n\n**Conceito:** O formulário que assina o leitor — o protocolo burocrático como ritual de invocação, onde assinar que "não há nada escrito" é a leitura inversa que completa o circuito da Pedra da Gávea.\n\n**Subgênero:** Conspiratório-Rituai / Arqueológico-Proibido. O horror está no documento que confirma a ausência, no nome datilografado antes de existir, no caderno que assina por você.\n\n**Estrutura:** Seis cenas, presente (outubro de 1973, Copacabana e IPHAN), Elena Vasconcelos como ponte entre o caderno de Ramos e o processo que cresce sozinho.\n\n**Decisões de chave:**\n- Nenhum monstro físico aparece; o horror é puramente burocrático e corporal.\n- A leitura da direita para a esquerda (Ramos, Elena) é repetida como protocolo do IPHAN.\n- O formulário não precisa de assinatura: o nome já está datilografado, o caderno assina por ela.\n- Metaracanga = cabeça de tembetá: a pedra não tem uma cabeça, ela é o adorno que perfura quem a nomeia.\n\n**Gauntlet:** Todos os 7 checks PASS. Zero trope jogado direto. O clichê do "documento amaldiçoado" é invertido: o documento não é amaldiçoado, é funcional — o processo funciona exatamente como deveria, e isso é o horror.\n\n**Orgulho:** A imagem do servidor que não existe mas tem nome no processo, e o lábio inferior distendido como um tembetá.\n\n**Melhorável:** A cena IV repete o movimento do caderno do cap 1; precisa de variação suficiente para não parecer cópia.\n\n**Sementes:** O servidor não identificado como próxima série (o IPHAN que envia servidores); o formulário em branco para o próximo leitor; a Pedra da Gávea como índice que nunca fecha.\n\n**Validador:** pedra-da-gavea (bate com SERIES_CONFIG; cap 3 de 3, série fechada).
+---
+
+## NOTA DO AUTOR
+
+**Conceito:** O formulário que assina o leitor — o protocolo burocrático como ritual de invocação, onde assinar que "não há nada escrito" é a leitura inversa que completa o circuito da Pedra da Gávea.
+
+**Subgênero:** Conspiratório-Rituai / Arqueológico-Proibido. O horror está no documento que confirma a ausência, no nome datilografado antes de existir, no caderno que assina por você.
+
+**Estrutura:** Seis cenas, presente (outubro de 1973, Copacabana e IPHAN), Elena Vasconcelos como ponte entre o caderno de Ramos e o processo que cresce sozinho.
+
+**Decisões de chave:**
+- Nenhum monstro físico aparece; o horror é puramente burocrático e corporal.
+- A leitura da direita para a esquerda (Ramos, Elena) é repetida como protocolo do IPHAN.
+- O formulário não precisa de assinatura: o nome já está datilografado, o caderno assina por ela.
+- Metaracanga = cabeça de tembetá: a pedra não tem uma cabeça, ela é o adorno que perfura quem a nomeia.
+
+**Gauntlet:** Todos os 7 checks PASS. Zero trope jogado direto. O clichê do "documento amaldiçoado" é invertido: o documento não é amaldiçoado, é funcional — o processo funciona exatamente como deveria, e isso é o horror.
+
+**Orgulho:** A imagem do servidor que não existe mas tem nome no processo, e o lábio inferior distendido como um tembetá.
+
+**Melhorável:** A cena IV repete o movimento do caderno do cap 1; precisa de variação suficiente para não parecer cópia.
+
+**Sementes:** O servidor não identificado como próxima série (o IPHAN que envia servidores); o formulário em branco para o próximo leitor; a Pedra da Gávea como índice que nunca fecha.
+
+**Validador:** pedra-da-gavea (bate com SERIES_CONFIG; cap 3 de 3, série fechada).

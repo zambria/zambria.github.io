@@ -178,7 +178,7 @@ Mas isso era futuro. Em 1952, Assis Mendes desceu as escadas do Ministério e nu
 
 O sulco, entretanto, não esperava. O sulco já estava sendo lido, em algum lugar entre 1887 e 1952, por mãos que Ramos nunca viu, por olhos que nunca abriram seu caderno, por uma presença que lia o monólito enquanto o monólito lia de volta.
 
----\
+---
 
 ## NOTA DO AUTOR
 

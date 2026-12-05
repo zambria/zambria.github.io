@@ -411,6 +411,7 @@ O dossiê precisa de você gravar.
 
 A fita está sendo gravada, e você está nela.
 
+---
 ## NOTA DO AUTOR
 
 **Conceito:** O dossiê da Operação Prato deixa o arquivo institucional de Belém (onde se passaram os caps 1-5) e chega, via correio sem remetente, a um apartamento doméstico em Fortaleza. Uma recepcionista aposentada compra um videocassete de brechó, assiste a fita VHS, entra no dossiê, faz uma cópia (cópia = assinatura), deixa a cópia na portaria do prédio, e o ciclo escapa do arquivo para o lar — a TV de tubo, a parede branca, a sala de estar se tornam o "prato". O horror não vem mais de naves nem de luzes no céu: vem de uma fita que chega pelo correio, de um aparelho comprado em um brechó, de uma imagem que se複製 no aparelho de quem assiste e que pede, por fim, que o leitor seja o próximo espectador.

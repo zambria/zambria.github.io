@@ -209,6 +209,7 @@ Não olhe para o espelho agora. Não, olhe. Olhe e veja o que a água já escrev
 
 E quando a próxima seca vier, quando o nível do reservatório baixar, quando o leito expor o que a água esconde, lembre-se: a marca já está nas suas costas. A água já tem o seu nome. E a água, agora, está olhando de volta. Está sempre olhando de volta.
 
+---
 ## NOTA DO AUTOR
 
 **Conceito:** A barragem de Sobradinho (rio São Francisco, norte da Bahia, inaugurada em 1977 pela CHESF) inundou cidades inteiras — entre elas o velho Remanso — deslocando setenta mil pessoas e substituindo o mapa por um reservatório. Este capítulo ficticiona o arquivo da inundação: o que a água conserva, o que a seca revela, o que o leito exposto devolve. O horror não vem de uma entidade, mas da memória submersa que chama pelo nome de quem olha.

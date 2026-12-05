@@ -249,7 +249,7 @@ Apenas o livro de couro branco no chão. Apenas o cartão cinza sobre a mesa. Ap
 
 ---
 
-### NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
+## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
 
 **Conceito:** A escolhida se torna escolhhedora; o apagamento acelera de 52% a 92%; o leitor é colocado como próximo nome abaixo de Marina Silva Santos, invertendo a cadeia de arquivo.
 

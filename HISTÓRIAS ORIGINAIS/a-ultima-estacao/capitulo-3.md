@@ -191,4 +191,30 @@ A estação não fecha. Ela apenas espera o próximo agente. E quem fecha a esta
 
 Será o seu.
 
----\n\n## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)\n\n**Conceito:** A estação consome o terceiro agente — você. O nome no livro de tráfego, no formulário 049/2026 e no quadro de horários já está escrito antes que você toque a caneta. Segunda pessoa como protagonista: o leitor é o passageiro e o agente.\n\n**Subgênero:** Quiet / Fenomenológico-Íntimo / O Arquiteto do Medo (mito inventado). O horror não vem do trem como monstro, mas da estação como protocolo que consome o agente — o arquivo ferroviário que lê de volta quem o preenche, agora com o leitor como arquivo.\n\n**Estrutura:** Seis cenas em arco clássico + coda em segunda pessoa direta ao leitor (todo o capítulo em segunda pessoa, evolução da coda dos caps 1–2). Cada cena ≈ 4–5 mil caracteres; coda ≈ 4 mil. Total alvo ≥ 30.000 caracteres (wc -m).\n\n**Decisões de chave:**\n- Capítulo inteiro em segunda pessoa: o "próximo nome abaixo de X" vira "o próximo nome abaixo de você", weaponizando o trope do escolhido contra o leitor.\n- Nenhuma entidade física; o trem é luz e apito, nunca mostrado por inteiro.\n- O formulário 049/2026 fecha a sequência 047 (Antônio) / 048 (Manoel) / 049 (você).\n- O relógio parado em 03:17 é eco com colares-prato, hora-oficial e biblioteca-dos-nomes-apagados.\n- Segunda pessoa na coda fecha o ciclo: leitor como próximo agente e próximo transmissor.\n\n**Gauntlet:** Check 1 — validator_slug a-ultima-estacao exato; cap 3 de 3; total_capitulos: 3 confere com chapters: 3. Checks 2–7 após o rebuild e validação.\n\n**Orgulho:** O apito saindo da própria garganta do leitor-agente e o nome no quadro de horários sendo o dele.\n\n**Melhorável:** Revisar a repetição do apito entre cenas II e V para evitar redundância exata; mitigar com a variação do ponto de origem (trilho morto vs garganta do leitor).\n\n**Sementes:** Leitor como próximo agente e transmissor de nova cadeia; elo fraco com Elena Vasconcelos / Arquivo Municipal entrada 44.385; próxima série possível sobre arquivistas que somem.\n\n**Validador:** validator_slug a-ultima-estacao (bate com SERIES_CONFIG); front matter 7 campos completos; fontes reais verificáveis listadas.\n\n
+---
+
+## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
+
+**Conceito:** A estação consome o terceiro agente — você. O nome no livro de tráfego, no formulário 049/2026 e no quadro de horários já está escrito antes que você toque a caneta. Segunda pessoa como protagonista: o leitor é o passageiro e o agente.
+
+**Subgênero:** Quiet / Fenomenológico-Íntimo / O Arquiteto do Medo (mito inventado). O horror não vem do trem como monstro, mas da estação como protocolo que consome o agente — o arquivo ferroviário que lê de volta quem o preenche, agora com o leitor como arquivo.
+
+**Estrutura:** Seis cenas em arco clássico + coda em segunda pessoa direta ao leitor (todo o capítulo em segunda pessoa, evolução da coda dos caps 1–2). Cada cena ≈ 4–5 mil caracteres; coda ≈ 4 mil. Total alvo ≥ 30.000 caracteres (wc -m).
+
+**Decisões de chave:**
+- Capítulo inteiro em segunda pessoa: o "próximo nome abaixo de X" vira "o próximo nome abaixo de você", weaponizando o trope do escolhido contra o leitor.
+- Nenhuma entidade física; o trem é luz e apito, nunca mostrado por inteiro.
+- O formulário 049/2026 fecha a sequência 047 (Antônio) / 048 (Manoel) / 049 (você).
+- O relógio parado em 03:17 é eco com colares-prato, hora-oficial e biblioteca-dos-nomes-apagados.
+- Segunda pessoa na coda fecha o ciclo: leitor como próximo agente e próximo transmissor.
+
+**Gauntlet:** Check 1 — validator_slug a-ultima-estacao exato; cap 3 de 3; total_capitulos: 3 confere com chapters: 3. Checks 2–7 após o rebuild e validação.
+
+**Orgulho:** O apito saindo da própria garganta do leitor-agente e o nome no quadro de horários sendo o dele.
+
+**Melhorável:** Revisar a repetição do apito entre cenas II e V para evitar redundância exata; mitigar com a variação do ponto de origem (trilho morto vs garganta do leitor).
+
+**Sementes:** Leitor como próximo agente e transmissor de nova cadeia; elo fraco com Elena Vasconcelos / Arquivo Municipal entrada 44.385; próxima série possível sobre arquivistas que somem.
+
+**Validador:** validator_slug a-ultima-estacao (bate com SERIES_CONFIG); front matter 7 campos completos; fontes reais verificáveis listadas.
+

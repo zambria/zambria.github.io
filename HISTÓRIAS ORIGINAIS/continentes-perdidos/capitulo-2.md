@@ -232,6 +232,7 @@ Ela não vestiu as luvas. Não fechou o envelope. Deixou as folhas sobre a mesa,
 
 Ela se deitou. Fechou os olhos. O nome abaixo de Elena Vasconcelos. O leitor. Você.
 
+---
 ## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
 
 **Conceito:** Lemúria não como continente perdido, mas como erro zoogeográfico que acerta uma crosta real (Mauritia/zircões) — a batimetria que lê de volta quem a sonda.

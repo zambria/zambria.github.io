@@ -191,6 +191,7 @@ Ela não vestiu as luvas. Não fechou o envelope. Deixou as folhas sobre a mesa,
 
 Ela se deitou. Fechou os olhos. O nome abaixo de Elena Vasconcelos. O leitor. Você.
 
+---
 ## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
 
 **Conceito:** Atlântida não como lugar perdido, mas como arquivo que lê de volta quem o lê — a inscrição que regrava o leitor.
