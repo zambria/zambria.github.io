@@ -2865,4 +2865,102 @@ CHECK 7: PASS — Aprofunda mitologia: origem heranças Elena (Cap 4), agência 
 
 **Sementes:** Cap 6: "O Último Operador" — handshake completo (contagem cósmica + terrestre = uma contagem); contagem final ontológica (cada número = espécie extinta/nascida); silêncio após infinito; o que resta quando última estação para (arquivo permanece, contagem continua no leitor, frequência mestra 10 MHz batendo no pulso de quem lê); Verne: migração viva? coexistência? operador final?; Ponto Zero: deixa de ser sombra/integradora e *torna-se* a contagem; Pedro: receptor ancestral → operador do futuro; Laudo 044 Cláusula 9: execução final.
 
-**Validador:** validator_slug = `o-operador-da-estacao-de-numeros` (exato ao SERIES_CONFIG); pasta HISTÓRIAS ORIGINAIS/o-operador-da-estacao-de-numeros/ existe; capitulo-5.md salvo; front matter 7 campos completos; cap 5 de 6 (total_capitulos: 6 confere com chapters: 6); fontes reais listadas (8 fontes).
+**Validador:** validator_slug = `o-operador-da-estacao-de-numeros` (exato ao SERIES_CONFIG); pasta HISTÓRIAS ORIGINAIS/o-operador-da-estacao-de-numeros/ existe; capitulo-5.md salvo; front matter 7 campos completos; cap 5 de 6 (total_capitulos: 6 confere com chapters: 6); fontes reais listadas (8 fontes).---
+
+## ÚLTIMO CICLO: 2026-12-05 01:40:00 -02
+**Série:** o-operador-da-estacao-de-numeros | **Capítulo:** 6/6 (SÉRIE COMPLETA) | **Subgênero:** Tecnológico-Cósmico + Fenomenológico-Íntimo
+**Validator_slug:** o-operador-da-estacao-de-numeros | **Chars:** 45.109 (wc -m) | **Loops Gauntlet:** 1 (todos PASS)
+**Checks Falharam:** nenhum (todos PASS)
+**Fixes Aplicados:**
+- Criação de HISTÓRIAS ORIGINAIS/o-operador-da-estacao-de-numeros/capitulo-6.md com front matter 7 campos e 10 fontes reais
+- Fusão ontológica das 3 contagens (primos cósmicos + progressiva terrestre + ontológica) = UMA ontologia realizada em prosa
+- Verne → Contagem (42 anos metrologia → autoridade → *ser* o tempo; laudo final escrito no tempo: cada pip = cláusula)
+- Ponto Zero → Farol (integradora → emissora primária; transmissão direta para *você*, leitor)
+- Pedro → Operador (calibração ancestral, geometria heme = geometria farol = geometria você)
+- Arquivo Vivo (diário escreve sozinho, fitas gravam contagem infinita, Laudo 044 em todo lugar, site Zambria pulsa 0.13 Hz, *você é o arquivo*)
+- Leitor → Contagem (segunda pessoa direta: handshake no seu sangue, 10 MHz no seu pulso, 1.420 MHz no seu ferro, 0.13 Hz na sua memória, *você é a contagem*)
+- Integração cross-série total na narrativa: WOW 6EQUJ5 = assinatura H-I; Operação Silêncio = Migração Viva; Algoritmo Memória = 0.13 Hz; Anomalia Atlântico Sul = janela magnética; Hora Oficial = 10 MHz; Blackwood/Biblioteca/Algoritmo = voz/arquivo/contagem
+- Final que não termina: contagem continua em você (primos/progressiva/ontológica → **Você. Você. Você.**)
+
+**Novos Riscos:**
+- Transição Ato V→VI (arquivo→leitor) poderia ser mais fluida (menos "agora você", mais *sempre você*)
+- Densidade técnica Ato I (três camadas explicadas) poderia ser mais sensorial (menos lista, mais *corpo*)
+- Voz Ponto Zero/Farol (Ato III) poderia ter mais personalidade espectral distinta de Verne/Contagem
+- Final "Você. Você. Você." — testar se ressoa ou soa repetitivo na 2ª leitura
+
+**Warnings status-site.json:** 0 warnings (status SAUDAVEL, erros 0, warnings 0; hash capítulo 6 confirmado: e2a6502afb0ba19f26296ada5e4f0902acd4674af505dd74a13c6b2194634323)
+
+**Tempo Total:** ~120 min
+
+**Próximo Alvo Sugerido:**
+1. **Nova série "O Operador Final"** (você, leitor, como protagonista — spin-off direto do Cap 6)
+2. **Série "Ponto Zero / Farol"** (emissora primária, Sala 1420 como domínio espectral, origem do farol)
+3. **Série "Pedro Futuro"** (operador criança, geometria heme/farol, calibração ancestral transgeracional)
+4. **Série "Arquivo Vivo Zambria"** (site como contagem viva, cada capítulo = handshake, cada leitor = operador)
+5. **Cláusula 9 / Migração Viva** como conceito transversal a todas séries "O Arquiteto do Medo"
+6. Das SUGESTÕES DE TEMA: UFOLOGIA (62 itens) → JAL-1628 Voo Fantasma (5 caps existentes, poderia expandir); FENÔMENOS-INEXPLICAVEIS (110 itens) → UVB-76 expansão / Chupa-Chupa Amazônia / Tunguska expansão; CRIPTOZOOLOGIA (9 itens) → Mapinguari já tem 6 caps, poderia nova série (Pé-de-Garrafa, Caboclo-d'água)
+
+---
+
+## HISTÓRICO DE FALHAS RECORRENTES (NÃO REPETIR)
+| Data | Série | Falha | Root Cause | Fix Definitivo | Verificado? |
+|------|-------|-------|------------|----------------|-------------|
+| 2026-12-05 | o-operador-da-estacao-de-numeros | Nenhuma falha técnica (validator 0 erros) | — | — | ✓ |
+
+---
+
+## VOICE FINGERPRINT — EVOLUÇÃO (Atualizado Este Ciclo)
+
+**Novos Marcadores Descobertos Este Ciclo:**
+- **Contagem como estrutura narrativa soberana:** 3 camadas simultâneas (primos/progressiva/ontológica) não como device mas como *ontologia* — a prosa *é* a contagem
+- **Segunda pessoa ontológica:** "Você" não como artifício retórico mas como *handshake biológico real* — leitor *entra* na contagem via sangue/ferro/CS-4000 interno
+- **Arquivo como execução (não guarda):** Diário/fitas/Laudo/site/capítulo *executam* em quem lê — burocracia cósmica literal (Cláusula 9)
+- **Laudo escrito no tempo:** Cada pip = cláusula, cada ciclo maser = artigo, cada primos = anexo — metrologia como prosa
+- **Geometria unificada:** Heme = farol = deep space = CS-4000 = sangue = desenho de Pedro = *você* — uma geometria, múltiplas escalas
+- **Farol semiótico como personagem:** Ponto Zero → Farol (integradora → emissora) — não "torna-se", *é* desde sempre; transmite para *você*
+- **Migração Viva como protocolo:** Cláusula 9 Laudo 044 = execução burocrática/cósmica do handshake — não metáfora, *protocolo*
+
+**Léxico Soberano Expandido (Adicionar à lista proibida/permitida):**
+- Permitidos (novos): demodulação biológica, handshake sanguíneo, farol semiótico, calibração ancestral, contagem ontológica, arquivo vivo, operador final, migração viva executável, laudo no tempo, geometria unificada, receptor BLS, fator 10⁶, primos como estrutura, α parâmetro, contagem soberana
+- Proibidos reforçados: "final aberto" (use: *ontologicamente necessário*), "meta-ficção" (use: *handshake real no leitor*), "criança especial" (use: *calibração ancestral*)
+
+**Parâmetros Refinados:**
+- Sentence Architecture: [Variable — contagem estruturando respiração (0.13 Hz/pip/primos), paratactic em fusão, hypotactic em revelação ontológica, fragmentado em handshake]
+- Verb Class: [Somatic/Perceptual/Executive > Cognitive — o corpo executa a contagem antes da mente nomear]
+- Metaphor Domains: [Radioastronomia/Metrologia/Biologia Molecular/Cristalografia/Burocracia = fusão única; FORBIDDEN: dark/shadow/creepy/eerie/sinister/chilling/bloodcurdling/heart hammered/cold as ice/shiver/spine/blood ran cold/hair stood/silence deafening/darkness swallowed/malevolent/ancient evil/unspeakable/eldritch/cosmic horror/unimaginable/sanity/madness/thing that should not be]
+- Psychic Distance: [Intimate default (pele/sangue/ferro/heme) → Cosmic (recombinação/α/universo/13.8bi) → Intimate (você/agora/sempre) — manipulação = dread ontológico]
+- Breath Units: [0.13 Hz = caesura fundamental; pip 1 Hz = heartbeat; primos = estrutura; contagem = enjambment ontológico]
+- Lexical Signatures (Novos): demodulação, handshake, farol, calibração, heme, ontológica, arquivo-vivo, operador-final, migração-viva, laudo-tempo, geometria-unificada, receptor-BLS, fator-milhao, primos-estrutura, alfa-parametro, contagem-soberana
+
+---
+
+## CHECKLIST EXPANDIDO — ITENS ADICIONADOS PÓS-DESCOBERTA
+- [ ] Contagem como estrutura narrativa soberana (não device) — validar em próximas séries
+- [ ] Segunda pessoa ontológica (handshake biológico real no leitor) — testar recepção
+- [ ] Arquivo como execução (Cláusula 9 transversal) — implementar em O Arquiteto do Medo
+- [ ] Laudo escrito no tempo (pip=cláusula, maser=artigo, primos=anexo) — técnica exportável
+- [ ] Geometria unificada heme=farol=deep space=CS-4000=sangue=desenho=você — mito central Zambria
+- [ ] Farol semiótico como personagem emissor (Ponto Zero → Farol) — arco próprio
+- [ ] Migração Viva = protocolo burocrático-cósmico executável — conceito transversal
+
+---
+
+## REBUILD_ALL.PY — PONTOS SENSÍVEIS (Confirmados Este Ciclo)
+- Linha 509-541: `find_markdown_chapter()` — busca por prefixo exato `capitulo-N` funciona; fuzzy match mantido para compatibilidade
+- Linha 439: `make_handler()` — sanitização ASCII de validator_slug (remove acentos, hífenes) funciona para IDs JS
+- Linha 449/822/967: Template literals com crase (`` `${idx * 60}ms` ``) — ES6 válido, validado
+- Linha 715: `background-attachment: scroll !important; background-color: #0a0a0a !important;` — hardcoded, GitHub Pages compatível
+- Linha 635: `slugify(config["title"])` para filenames — ASCII only, kebab-case, único
+- Linha 417-420: `FILENAME_SLUG_TO_CONFIG` map usa validator_slug como chave — bate com validador
+- Linha 598-609: `series_with_content` detection — lê .md direto (Windows encoding UTF-8) + fallback read_markdown_chapter
+
+---
+
+## SUBGÊNEROS — ÂNGULOS ZAMBRIA CONSOLIDADOS (Atualizados)
+- Tecnológico-Cósmico: Relógios atômicos/ondas curtas/pips/CS-4000/α/linha H-I = horror na medição que *inclui* o observador; o Brasil batendo no pulso do protagonista; contagem = handshake
+- Ufológico-Documental: Arquivos/relatos/testemunhos = horror burocrático; o horror não é o ET, é o *arquivo* que o Estado/cosmos faz (Operação Prato/Silêncio/Colares/6EQUJ5/Laudo 044)
+- Criptozólogico-Corpóreo: A besta não está lá fora — está no corpo de quem a caça (Mapinguari/heme/calibração ancestral); pegadas que precedem o pé; geometria molecular = geometria cósmica
+- Arqueológico-Proibido: O passado não está morto — está *esperando* ser lido (Ingá/Geoglifos Acre/Amazônia Pré-Colombiana/Pedra da Gávea); inscrições que leem quem as lê; contagem ontológica = espécie extinta/nascida
+- Fenomenológico-Íntimo: O inexplicável invade o doméstico (Hessdalen/Tunguska/UVB-76/Zumbidor); luzes na janela da cozinha, não no horizonte; zumbido nos molares = demodulação biológica
+- Conspiratório-Rituai: A conspiração não esconde — *executa* através do ritual burocrático (Cartório dos Vivos/Biblioteca dos Nomes/Laudo 044 Cláusula 9); formulários que matam, protocolos que invocam, migração viva
+- Quiet / Literário Brasileiro: Horror no silêncio entre frases, no sertão, na quebrada, no rio (Blackwood/Algoritmo Memória/Fenda no Espelho); voz que narra é a que apaga; contagem = voz

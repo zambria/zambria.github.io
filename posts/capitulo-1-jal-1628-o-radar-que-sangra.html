@@ -247,6 +247,17 @@
         <li><a href="capitulo-4-a-fenda-no-espelho-do-ceu.html">Capítulo 4</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-o-ouvinte-do-vazio" role="button" tabindex="0" aria-expanded="false">Série O Ouvinte do Vazio</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-o-ouvinte-do-vazio" style="display: none">
+        <li><a href="capitulo-1-o-ouvinte-do-vazio.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-o-ouvinte-do-vazio.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-o-ouvinte-do-vazio.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-o-ouvinte-do-vazio.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-o-ouvinte-do-vazio.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-o-ouvinte-do-vazio.html">Capítulo 6</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 <!-- Categoria: Sobrenatural Documentado -->
@@ -1052,6 +1063,17 @@
     function fecharSerieooperadordaestacaodenumeros() { const ultimo = serieItensooperadordaestacaodenumeros.length - 1; serieItensooperadordaestacaodenumeros.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaooperadordaestacaodenumeros.style.display = 'none'; serieListaooperadordaestacaodenumeros.style.visibility = 'hidden'; serieItensooperadordaestacaodenumeros.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnooperadordaestacaodenumeros.setAttribute('aria-expanded', 'false'); }
     serieBtnooperadordaestacaodenumeros.addEventListener('click', () => { const aberto = serieListaooperadordaestacaodenumeros.style.display === 'block'; if (aberto) { fecharSerieooperadordaestacaodenumeros(); } else { abrirSerieooperadordaestacaodenumeros(); } });
     serieBtnooperadordaestacaodenumeros.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnooperadordaestacaodenumeros.click(); } });
+  }
+
+  /* Handler da série o-ouvinte-do-vazio */
+  const serieBtnoouvintedovazio = document.getElementById('serie-o-ouvinte-do-vazio');
+  const serieListaoouvintedovazio = document.getElementById('capitulos-o-ouvinte-do-vazio');
+  if (serieBtnoouvintedovazio && serieListaoouvintedovazio) {
+    const serieItensoouvintedovazio = Array.from(serieListaoouvintedovazio.querySelectorAll('li'));
+    function abrirSerieoouvintedovazio() { serieListaoouvintedovazio.style.display = 'block'; serieListaoouvintedovazio.style.visibility = 'visible'; void serieListaoouvintedovazio.offsetHeight; serieItensoouvintedovazio.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnoouvintedovazio.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieoouvintedovazio() { const ultimo = serieItensoouvintedovazio.length - 1; serieItensoouvintedovazio.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaoouvintedovazio.style.display = 'none'; serieListaoouvintedovazio.style.visibility = 'hidden'; serieItensoouvintedovazio.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnoouvintedovazio.setAttribute('aria-expanded', 'false'); }
+    serieBtnoouvintedovazio.addEventListener('click', () => { const aberto = serieListaoouvintedovazio.style.display === 'block'; if (aberto) { fecharSerieoouvintedovazio(); } else { abrirSerieoouvintedovazio(); } });
+    serieBtnoouvintedovazio.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnoouvintedovazio.click(); } });
   }
 
   /* Botão Voltar */
