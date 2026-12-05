@@ -1013,20 +1013,14 @@ Corpo mínimo:
 - Não reverter o commit de código sem falar com o humano.
 ```
 
-> **NOTA — emenda pendente no Publisher v5.0.** O Publisher
-> v5.0, como está escrito, só espera pedidos de publicação do
-> Writer em `entrada/` (`YYYYMMDD_HHMM_publicacao_[slug]-cap-[N].md`,
-> `de: escritor`). **Ele vai precisar de um parágrafo de emenda
-> para aceitar itens de correção de código** (`de: depuracao`,
-> `para: publicador`, `tipo: correcao-codigo`) — e para distinguir
-> "rebuild por correção de código" de "rebuild por capítulo novo".
-> **Não reescreva o Publisher v5.0 aqui.** Registre a emenda
-> como item pendente no log (§11) e no handoff, com esta nota
-> copiada. A emenda é uma frase no prompt dele; o handoff é
-> seu. Até a emenda existir, o Publisher pode tratar o seu
-> handoff como pedido válido se ele seguir este formato — e,
-> se ele o rejeitar por formato, a rejeição volta para você
-> como diagnóstico (§2, fonte 4), não como falha sua.
+> **NOTA — emenda do Publisher v5.0 JÁ EXISTE e está no ar.** O Publisher
+> v5.0 (§3.2 "Correção de código", commit 8f35f570) já aceita itens de
+> correção de código (`de: depuracao`, `para: publicador`,
+> `tipo: correcao-codigo`) em `entrada/` e distingue "rebuild por correção
+> de código" de "rebuild por capítulo novo". **Não reescreva o Publisher
+> v5.0 aqui.** Envie o handoff no formato desta §8 e, se o Publisher o
+> rejeitar por formato, a rejeição volta para você como diagnóstico (§2,
+> fonte 4), não como falha sua.
 
 ### 8.2 Handoff de fonte ao Writer
 
