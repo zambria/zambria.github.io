@@ -230,7 +230,7 @@ SERIES_CONFIG = {
     },
     "forte-itaipu-1957": {
         "title": "Forte Itaipu 1957",
-        "category": "Ufologia (Brasil)",
+        "category": "Ufologia Brasileira",
         "chapters": 1,
         "folder": "forte-itaipu-1957",
         "chapter_prefix": "capitulo-",
@@ -248,7 +248,7 @@ SERIES_CONFIG = {
     },
     "ilha-da-trindade": {
         "title": "Ilha da Trindade",
-        "category": "Ufologia (Brasil)",
+        "category": "Ufologia Brasileira",
         "chapters": 1,
         "folder": "ilha-da-trindade",
         "chapter_prefix": "capitulo-",
@@ -275,7 +275,7 @@ SERIES_CONFIG = {
     },
     "uap-itaborai-rj": {
         "title": "UAP Itaboraí",
-        "category": "Ufologia (Brasil)",
+        "category": "Ufologia Brasileira",
         "chapters": 4,
         "folder": "uap-itaborai-rj",
         "chapter_prefix": "capitulo-",
@@ -284,7 +284,7 @@ SERIES_CONFIG = {
     },
     "mascaras-de-chumbo": {
         "title": "Máscaras de Chumbo",
-        "category": "Ufologia (Brasil)",
+        "category": "Ufologia Brasileira",
         "chapters": 1,
         "folder": "mascaras-de-chumbo",
         "chapter_prefix": "capitulo-",
@@ -293,7 +293,7 @@ SERIES_CONFIG = {
     },
     "ubatuba-1957": {
         "title": "O Fragmento de Ubatuba",
-        "category": "Ufologia (Brasil)",
+        "category": "Ufologia Brasileira",
         "chapters": 1,
         "folder": "ubatuba-1957",
         "chapter_prefix": "capitulo-",
@@ -302,7 +302,7 @@ SERIES_CONFIG = {
     },
     "caso-pedro-de-toledo": {
         "title": "Caso Pedro de Toledo",
-        "category": "Ufologia (Brasil)",
+        "category": "Ufologia Brasileira",
         "chapters": 1,
         "folder": "caso-pedro-de-toledo",
         "chapter_prefix": "capitulo-",
@@ -311,7 +311,7 @@ SERIES_CONFIG = {
     },
     "caso-vilas-boas-1957": {
         "title": "Caso Vilas-Boas 1957",
-        "category": "Ufologia (Brasil)",
+        "category": "Ufologia Brasileira",
         "chapters": 1,
         "folder": "caso-vilas-boas-1957",
         "chapter_prefix": "capitulo-",
@@ -579,7 +579,6 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
     # Category order (must match validator expectations) — usa categorias REAIS do SERIES_CONFIG
     category_order = [
         "Ufologia Brasileira",
-        "Ufologia (Brasil)",
         "Ufologia Internacional",
         "Continentes Perdidos",
         "Criptozoologia",
