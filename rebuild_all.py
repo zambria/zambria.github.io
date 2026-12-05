@@ -419,6 +419,33 @@ SERIES_CONFIG = {
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
         "validator_slug": "o-ouvinte-do-vazio"
+    },
+    "helios-522-voo-fantasma": {
+        "title": "Helios 522 — Voo Fantasma de Atenas",
+        "category": "Fenômenos Inexplicáveis",
+        "chapters": 3,
+        "folder": "helios-522-voo-fantasma",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "helios-522-voo-fantasma"
+    },
+    "ilha-marambaia": {
+        "title": "Ilha de Marambaia",
+        "category": "Fenômenos Inexplicáveis",
+        "chapters": 3,
+        "folder": "ilha-marambaia",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "ilha-marambaia"
+    },
+    "corpos-do-pantano-tollund-man": {
+        "title": "Corpos do Pântano: Tollund Man",
+        "category": "Arqueologia Proibida",
+        "chapters": 3,
+        "folder": "corpos-do-pantano-tollund-man",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "corpos-do-pantano-tollund-man"
     }
 }
 

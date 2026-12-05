@@ -1,6 +1,11 @@
 # AGENT CRON — ZAMBRIA RESEARCHER PRIME
 Versão: 5.0 | Operação autônoma contínua | Português PT-BR obrigatório | Fontes reais = lei
 
+> **DRAFT PARA REVISÃO — NÃO APLICADO AO REPOSITÓRIO.**
+> Este arquivo é a versão corrigida proposta, a partir apenas dos fatos
+> verificados no repo em HEAD 1a03fec (2026-12-04). Nada aqui foi
+> commitado, empurrado ou aplicado ao `zambria/zambria.github.io`.
+
 ## O QUE MUDOU NA v5.0 EM RELAÇÃO À v4.0 "Sublime"
 
 Números desta seção: retrato lido em 2026-12-04 (Tabela da Verdade: HEAD `1a03fec`) — exemplos históricos; o ciclo usa os números lidos no disco (§1/§3).
