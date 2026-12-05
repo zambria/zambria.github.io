@@ -43,23 +43,6 @@
       </ul>
     </li>
     <li>
-      <div class="categoria-titulo nivel-2" id="serie-operacao-silencio" role="button" tabindex="0" aria-expanded="false">Série Operação Silêncio</div>
-      <ul class="lista-topicos nivel-2" id="capitulos-operacao-silencio" style="display: none">
-        <li><a href="capitulo-1-operacao-silencio.html">Capítulo 1</a></li>
-        <li><a href="capitulo-2-operacao-silencio.html">Capítulo 2</a></li>
-        <li><a href="capitulo-3-operacao-silencio.html">Capítulo 3</a></li>
-        <li><a href="capitulo-4-operacao-silencio.html">Capítulo 4</a></li>
-        <li><a href="capitulo-5-operacao-silencio.html">Capítulo 5</a></li>
-        <li><a href="capitulo-6-operacao-silencio.html">Capítulo 6</a></li>
-      </ul>
-    </li>
-  </ul>
-</div>
-<!-- Categoria: Ufologia (Brasil) -->
-<div class="categoria-grupo">
-  <div class="categoria-titulo" id="categoria-ufologia-brasil" role="button" tabindex="0" aria-expanded="false">Ufologia (Brasil)</div>
-  <ul class="lista-topicos" id="lista-ufologia-brasil" style="display: none">
-    <li>
       <div class="categoria-titulo nivel-2" id="serie-forte-itaipu-1957" role="button" tabindex="0" aria-expanded="false">Série Forte Itaipu 1957</div>
       <ul class="lista-topicos nivel-2" id="capitulos-forte-itaipu-1957" style="display: none">
         <li><a href="capitulo-1-forte-itaipu-1957.html">Capítulo 1</a></li>
@@ -102,6 +85,17 @@
       <div class="categoria-titulo nivel-2" id="serie-caso-vilas-boas-1957" role="button" tabindex="0" aria-expanded="false">Série Caso Vilas-Boas 1957</div>
       <ul class="lista-topicos nivel-2" id="capitulos-caso-vilas-boas-1957" style="display: none">
         <li><a href="capitulo-1-caso-vilas-boas-1957.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-operacao-silencio" role="button" tabindex="0" aria-expanded="false">Série Operação Silêncio</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-operacao-silencio" style="display: none">
+        <li><a href="capitulo-1-operacao-silencio.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-operacao-silencio.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-operacao-silencio.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-operacao-silencio.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-operacao-silencio.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-operacao-silencio.html">Capítulo 6</a></li>
       </ul>
     </li>
   </ul>
@@ -511,16 +505,16 @@
 <div class="cap-paragrafo">Ela abriu o <em>Python</em>. Carregou os dados do magnetômetro de chão do telhado do LIT (buffer circular, 10 Hz, últimas 24 horas). <code>scipy.signal.welch</code>. PSD. Pico em 7,7 Hz. Amplitude 0,048 nT. Coerência tri-eixo 0,87. Vetor rotacional. Mesmo sentido do SCD-2. Mesma fase (diff &lt; 5°).</div>
 <div class="cap-paragrafo">Ela sobrepôs a órbita do Amazônia-1 na passagem 03h17. A órbita cruzou o centro da anomalia. Lat -22.4, Lon -45.1. F_TOTAL 22.837 nT. <em>Dentro</em> do dente. <em>No</em> antinodo.</div>
 <div class="cap-paragrafo">Ela carregou o <em>flight software</em> versão 3.2.1 do <em>safe mode</em>. O código fonte (C, <em>MISRA C:2012</em>, compilador <em>GCC 9.2.1 -O2 -fstack-protector-strong</em>). A lógica:</div>
-<div class="codehilite"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mag_data</span><span class="p">.</span><span class="n">f_total</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">SAFE_MODE_F_THRESHOLD_NT</span><span class="w"> </span><span class="o">&amp;&amp;</span>
-<span class="w">    </span><span class="n">mag_data</span><span class="p">.</span><span class="n">df_dt</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">SAFE_MODE_DFDT_THRESHOLD_NT_S</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="n">safe_mode_arm</span><span class="p">();</span>
-<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">watchdog_check</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="n">safe_mode_execute</span><span class="p">();</span>
-<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="n">log_event</span><span class="p">(</span><span class="s">"SAFE_MODE_ABORTED"</span><span class="p">,</span><span class="w"> </span><span class="s">"REASON=MAG_THRESHOLD_NOT_MET"</span><span class="p">);</span>
-<span class="w">    </span><span class="p">}</span>
-<span class="p">}</span>
-</code></pre></div>
+<pre class="codehilite"><code class="language-c">if (mag_data.f_total &lt; SAFE_MODE_F_THRESHOLD_NT &amp;&amp;
+    mag_data.df_dt &lt; SAFE_MODE_DFDT_THRESHOLD_NT_S) {
+    safe_mode_arm();
+    if (watchdog_check()) {
+        safe_mode_execute();
+    } else {
+        log_event(&quot;SAFE_MODE_ABORTED&quot;, &quot;REASON=MAG_THRESHOLD_NOT_MET&quot;);
+    }
+}
+</code></pre>
 
 <div class="cap-paragrafo">O <code>watchdog_check()</code> verifica: <em>integrity check</em> da memória do OBC (CRC32), <em>stack pointer</em> dentro dos limites, <em>heap</em> não corrompido, <em>task scheduler</em> responsivo. Se <em>qualquer</em> um falhar → <em>abort</em>.</div>
 <div class="cap-paragrafo">Mas o log dizia <code>REASON=MAG_THRESHOLD_NOT_MET</code>. Não <code>CRC_ERROR</code>. Não <code>STACK_OVERFLOW</code>. Não <code>HEAP_CORRUPT</code>. Não <code>SCHEDULER_HANG</code>. <em>MAG_THRESHOLD_NOT_MET</em>.</div>
@@ -532,14 +526,14 @@
 <div class="cap-paragrafo">Mas o <em>interrupt</em> do magnetômetro roda a 10 Hz = 100 ms. O <code>mag_data</code> é atualizado a cada 100 ms. O <code>if</code> principal lê <code>mag_data</code> <em>antes</em> do <em>interrupt</em> atualizar. O <code>watchdog_check()</code> lê <em>depois</em>. Se o <em>interrupt</em> ocorrer <em>entre</em> os dois... o <code>mag_data</code> muda.</div>
 <div class="cap-paragrafo">Mas 100 ms vs 0,5 µs. Probabilidade: 0,5 µs / 100 ms = 5×10⁻⁶. Uma em duzentas mil passagens. 1.487 passagens sem falha. Probabilidade de falha agora: 0,7%. Possível. Mas <em>conveniente</em>.</div>
 <div class="cap-paragrafo">Carla abriu o log de <em>interrupts</em> do OBC. <code>/var/log/obc/interrupts_20251103.log</code>. Linhas:</div>
-<div class="codehilite"><pre><span></span><code><span class="mf">03</span><span class="p">:</span><span class="mf">17</span><span class="p">:</span><span class="mf">11.999872</span><span class="w"> </span><span class="n">MAG_INT</span><span class="w"> </span><span class="n">f_total</span><span class="o">=</span><span class="mf">22837.2</span><span class="w"> </span><span class="n">df_dt</span><span class="o">=</span><span class="mf">2.1</span>
-<span class="mf">03</span><span class="p">:</span><span class="mf">17</span><span class="p">:</span><span class="mf">12.000123</span><span class="w"> </span><span class="n">SAFE_MODE_IF_EVAL</span><span class="w"> </span><span class="n">true</span>
-<span class="mf">03</span><span class="p">:</span><span class="mf">17</span><span class="p">:</span><span class="mf">12.000124</span><span class="w"> </span><span class="n">WATCHDOG_CHECK_START</span>
-<span class="mf">03</span><span class="p">:</span><span class="mf">17</span><span class="p">:</span><span class="mf">12.000124</span><span class="w"> </span><span class="n">MAG_INT</span><span class="w"> </span><span class="n">f_total</span><span class="o">=</span><span class="mf">22837.2</span><span class="w"> </span><span class="n">df_dt</span><span class="o">=</span><span class="mf">2.1</span>
-<span class="mf">03</span><span class="p">:</span><span class="mf">17</span><span class="p">:</span><span class="mf">12.000125</span><span class="w"> </span><span class="n">WATCHDOG_MAG_READ</span><span class="w"> </span><span class="n">f_total</span><span class="o">=</span><span class="mf">22837.2</span>
-<span class="mf">03</span><span class="p">:</span><span class="mf">17</span><span class="p">:</span><span class="mf">12.000126</span><span class="w"> </span><span class="n">WATCHDOG_EVAL</span><span class="w"> </span><span class="n">false</span>
-<span class="mf">03</span><span class="p">:</span><span class="mf">17</span><span class="p">:</span><span class="mf">12.000126</span><span class="w"> </span><span class="n">SAFE_MODE_ABORTED</span><span class="w"> </span><span class="n">REASON</span><span class="o">=</span><span class="n">MAG_THRESHOLD_NOT_MET</span>
-</code></pre></div>
+<pre class="codehilite"><code>03:17:11.999872 MAG_INT f_total=22837.2 df_dt=2.1
+03:17:12.000123 SAFE_MODE_IF_EVAL true
+03:17:12.000124 WATCHDOG_CHECK_START
+03:17:12.000124 MAG_INT f_total=22837.2 df_dt=2.1
+03:17:12.000125 WATCHDOG_MAG_READ f_total=22837.2
+03:17:12.000126 WATCHDOG_EVAL false
+03:17:12.000126 SAFE_MODE_ABORTED REASON=MAG_THRESHOLD_NOT_MET
+</code></pre>
 
 <div class="cap-paragrafo">O <code>MAG_INT</code> às 03:17:11.999872: <em>antes</em> do <code>if</code>. Valor: 22837.2 nT.
 O <code>MAG_INT</code> às 03:17:12.000124: <em>durante</em> o <code>watchdog_check()</code>. Valor: 22837.2 nT. <em>Igual</em>.
@@ -548,15 +542,15 @@ O <code>WATCHDOG_EVAL</code>: avalia <code>22837.2 &lt; 24000</code> → <strong
 <div class="cap-paragrafo">Carla leu três vezes. Quatro. Cinco.</div>
 <div class="cap-paragrafo"><code>WATCHDOG_EVAL false</code>. Mas 22837.2 &lt; 24000 é <strong>true</strong>.</div>
 <div class="cap-paragrafo">Ela abriu o <em>source</em> do <code>watchdog_check()</code>. Arquivo <code>obc_watchdog.c</code>, linha 247:</div>
-<div class="codehilite"><pre><span></span><code><span class="kt">bool</span><span class="w"> </span><span class="nf">watchdog_check</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="c1">// ... integrity checks ...</span>
-<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mag_data</span><span class="p">.</span><span class="n">f_total</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="n">SAFE_MODE_F_THRESHOLD_NT</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="n">log_event</span><span class="p">(</span><span class="s">"WATCHDOG_EVAL"</span><span class="p">,</span><span class="w"> </span><span class="s">"false"</span><span class="p">);</span>
-<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="nb">false</span><span class="p">;</span>
-<span class="w">    </span><span class="p">}</span>
-<span class="w">    </span><span class="c1">// ...</span>
-<span class="p">}</span>
-</code></pre></div>
+<pre class="codehilite"><code class="language-c">bool watchdog_check() {
+    // ... integrity checks ...
+    if (mag_data.f_total &gt;= SAFE_MODE_F_THRESHOLD_NT) {
+        log_event(&quot;WATCHDOG_EVAL&quot;, &quot;false&quot;);
+        return false;
+    }
+    // ...
+}
+</code></pre>
 
 <div class="cap-paragrafo"><code>&gt;=</code>. <strong>Maior ou igual</strong>. Não <code>&lt;</code>. <strong>Maior ou igual</strong>.</div>
 <div class="cap-paragrafo">O <code>if</code> principal usa <code>&lt;</code>. O <code>watchdog_check()</code> usa <code>&gt;=</code>. Lógica invertida.</div>
@@ -566,11 +560,11 @@ O <code>WATCHDOG_EVAL</code>: avalia <code>22837.2 &lt; 24000</code> → <strong
 <div class="cap-paragrafo"><em>Fail-safe</em> que falha <em>unsafe</em>.</div>
 <div class="cap-paragrafo">Carla sentiu o frio na espinha. Não arrepio. <em>Vasoconstrição periférica</em>. Simpático. O corpo prioritizando núcleo. Sobrevivência.</div>
 <div class="cap-paragrafo">Ela verificou o <em>git history</em> do <code>obc_watchdog.c</code>. <code>git log --oneline -20 obc_watchdog.c</code>.</div>
-<div class="codehilite"><pre><span></span><code><span class="n">a1b2c3d</span><span class="w"> </span><span class="p">(</span><span class="n">HEAD</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">flight</span><span class="o">-</span><span class="mf">3.2</span><span class="o">.</span><span class="mi">1</span><span class="p">)</span><span class="w"> </span><span class="n">Merge</span><span class="w"> </span><span class="n">pull</span><span class="w"> </span><span class="n">request</span><span class="w"> </span><span class="c1">#1245: Update watchdog threshold logic</span>
-<span class="n">e4f5g6h</span><span class="w"> </span><span class="n">Fix</span><span class="p">:</span><span class="w"> </span><span class="n">inverted</span><span class="w"> </span><span class="n">comparison</span><span class="w"> </span><span class="ow">in</span><span class="w"> </span><span class="n">watchdog_check</span><span class="w"> </span><span class="p">(</span><span class="n">was</span><span class="w"> </span><span class="o">&gt;=</span><span class="p">,</span><span class="w"> </span><span class="n">now</span><span class="w"> </span><span class="o">&lt;</span><span class="p">)</span>
-<span class="n">i7j8k9l</span><span class="w"> </span><span class="n">Refactor</span><span class="p">:</span><span class="w"> </span><span class="n">extract</span><span class="w"> </span><span class="n">threshold</span><span class="w"> </span><span class="n">constants</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="n">config</span><span class="w"> </span><span class="n">header</span>
-<span class="n">m0n1o2p</span><span class="w"> </span><span class="n">Test</span><span class="p">:</span><span class="w"> </span><span class="n">add</span><span class="w"> </span><span class="n">watchdog_check</span><span class="w"> </span><span class="n">unit</span><span class="w"> </span><span class="n">tests</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">boundary</span><span class="w"> </span><span class="n">conditions</span>
-</code></pre></div>
+<pre class="codehilite"><code>a1b2c3d (HEAD -&gt; flight-3.2.1) Merge pull request #1245: Update watchdog threshold logic
+e4f5g6h Fix: inverted comparison in watchdog_check (was &gt;=, now &lt;)
+i7j8k9l Refactor: extract threshold constants to config header
+m0n1o2p Test: add watchdog_check unit tests for boundary conditions
+</code></pre>
 
 <div class="cap-paragrafo">O commit <code>e4f5g6h</code>: <em>Fix: inverted comparison in watchdog_check (was &gt;=, now &lt;)</em>. <strong>Data</strong>: 2025-11-03 02:14:12 UTC. <strong>Autor</strong>: <code>carla.ferreira@inpe.br</code>. <strong>Mensagem</strong>: <em>Fix: inverted comparison in watchdog_check (was &gt;=, now &lt;)</em>.</div>
 <div class="cap-paragrafo"><strong>Duas horas e três minutos ANTES da passagem 03h17.</strong></div>
@@ -667,30 +661,30 @@ Versão 3.2.1: <code>watchdog_check()</code> com <code>&lt;</code> → <em>execu
 <div class="cap-paragrafo">O padrão de 2,3 km no solo = frequência espacial <em>baixa</em> na imagem. <em>Preservado</em>.
 - <em>Conclusão</em>: O pulso magnético de 7,7 Hz <strong>gera um padrão de interferência coerente na imagem WFI</strong>, amplitude ~19 LSB (12 bits = 4096 níveis → 0,46% <em>full scale</em>), frequência espacial determinada pela geometria orbital + <em>TDI</em> + <em>binning</em> + pulso 7,7 Hz.</div>
 <div class="cap-paragrafo"><strong>Carla calculou no <em>Python</em> (no helicóptero mental, não real):</strong></div>
-<div class="codehilite"><pre><span></span><code><span class="n">f_pulse</span> <span class="o">=</span> <span class="mf">7.7</span>  <span class="c1"># Hz</span>
-<span class="n">T_pulse</span> <span class="o">=</span> <span class="mi">1</span><span class="o">/</span><span class="n">f_pulse</span>  <span class="c1"># 130 ms</span>
-<span class="n">t_int</span> <span class="o">=</span> <span class="mf">2.56e-3</span>  <span class="c1"># TDI integration time (s)</span>
-<span class="n">line_rate</span> <span class="o">=</span> <span class="mf">12.5e3</span>  <span class="c1"># lines/s</span>
-<span class="n">t_line</span> <span class="o">=</span> <span class="mi">1</span><span class="o">/</span><span class="n">line_rate</span>  <span class="c1"># 80 µs</span>
-<span class="n">n_lines</span> <span class="o">=</span> <span class="mi">4096</span>
-<span class="n">n_tdi</span> <span class="o">=</span> <span class="mi">32</span>
-<span class="n">binning</span> <span class="o">=</span> <span class="mi">2</span>
-<span class="n">altitude</span> <span class="o">=</span> <span class="mf">752e3</span>  <span class="c1"># m</span>
-<span class="n">focal</span> <span class="o">=</span> <span class="mf">1.2</span>  <span class="c1"># m</span>
-<span class="n">pixel</span> <span class="o">=</span> <span class="mf">13.5e-6</span>  <span class="c1"># m</span>
-<span class="c1"># Phase shift per line</span>
-<span class="n">dphi_line</span> <span class="o">=</span> <span class="mi">2</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="n">t_line</span> <span class="o">/</span> <span class="n">T_pulse</span>  <span class="c1"># 0.00386 rad</span>
-<span class="c1"># Phase shift per TDI stage</span>
-<span class="n">dphi_tdi</span> <span class="o">=</span> <span class="mi">2</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="n">t_int</span> <span class="o">/</span> <span class="n">T_pulse</span>  <span class="c1"># 0.124 rad</span>
-<span class="c1"># Spatial frequency on focal plane (TDI direction)</span>
-<span class="c1"># TDI sums n_tdi stages with phase progression dphi_tdi</span>
-<span class="c1"># Array factor peak at spatial freq where phase matches</span>
-<span class="c1"># Ground projected spatial period</span>
-<span class="n">ground_period</span> <span class="o">=</span> <span class="n">altitude</span> <span class="o">*</span> <span class="n">pixel</span> <span class="o">*</span> <span class="n">n_tdi</span> <span class="o">/</span> <span class="p">(</span><span class="n">focal</span> <span class="o">*</span> <span class="n">dphi_tdi</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">))</span>
-<span class="c1"># = 752e3 * 13.5e-6 * 32 / (1.2 * 0.124 / (2*np.pi))</span>
-<span class="c1"># = 752e3 * 13.5e-6 * 32 * 2*np.pi / (1.2 * 0.124)</span>
-<span class="c1"># ≈ 2.3 km</span>
-</code></pre></div>
+<pre class="codehilite"><code class="language-python">f_pulse = 7.7  # Hz
+T_pulse = 1/f_pulse  # 130 ms
+t_int = 2.56e-3  # TDI integration time (s)
+line_rate = 12.5e3  # lines/s
+t_line = 1/line_rate  # 80 µs
+n_lines = 4096
+n_tdi = 32
+binning = 2
+altitude = 752e3  # m
+focal = 1.2  # m
+pixel = 13.5e-6  # m
+# Phase shift per line
+dphi_line = 2*np.pi * t_line / T_pulse  # 0.00386 rad
+# Phase shift per TDI stage
+dphi_tdi = 2*np.pi * t_int / T_pulse  # 0.124 rad
+# Spatial frequency on focal plane (TDI direction)
+# TDI sums n_tdi stages with phase progression dphi_tdi
+# Array factor peak at spatial freq where phase matches
+# Ground projected spatial period
+ground_period = altitude * pixel * n_tdi / (focal * dphi_tdi / (2*np.pi))
+# = 752e3 * 13.5e-6 * 32 / (1.2 * 0.124 / (2*np.pi))
+# = 752e3 * 13.5e-6 * 32 * 2*np.pi / (1.2 * 0.124)
+# ≈ 2.3 km
+</code></pre>
 
 <div class="cap-paragrafo"><strong>2,3 km. Exato. O tamanho dos hexágonos.</strong></div>
 <div class="cap-paragrafo">Carla não precisou calcular. O corpo <em>sabia</em>. A peristalse. O vago. A taquicardia. A <em>ressonância</em>.</div>
@@ -752,17 +746,17 @@ Versão 3.2.1: <code>watchdog_check()</code> com <code>&lt;</code> → <em>execu
 <div class="cap-paragrafo">No monitor principal: telemetria nominal. <em>Housekeeping</em> estável. <em>ADCS</em> quaternion error &lt; 0,001 deg. <em>EPS</em> battery SOC 98,3%. <em>OBC</em> uptime 1,206 days. Próxima passagem SAA: 23h17 (em 1h17min). Versão <em>flight software</em>: 3.2.1. <em>Safe mode</em>: <strong>ARMED</strong>.</div>
 <div class="cap-paragrafo">No monitor secundário: terminal aberto. <code>ssh storage-controller</code>. <code>curl -X GET "http://10.0.1.100/api/v1/orphan-inodes?path=/data/amazonia1/l1a/20251103/0317/" -H "Authorization: Bearer $(cat ~/.storage_token)"</code>.</div>
 <div class="cap-paragrafo">Resposta JSON:</div>
-<div class="codehilite"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"orphan_inodes"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
-<span class="w">    </span><span class="p">{</span><span class="nt">"inode"</span><span class="p">:</span><span class="w"> </span><span class="mi">1245789</span><span class="p">,</span><span class="w"> </span><span class="nt">"size"</span><span class="p">:</span><span class="w"> </span><span class="mi">47123456</span><span class="p">,</span><span class="w"> </span><span class="nt">"ctime"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2025-11-03T04:45:12Z"</span><span class="p">,</span><span class="w"> </span><span class="nt">"blocks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">102456789</span><span class="p">,</span><span class="w"> </span><span class="mi">102456790</span><span class="p">,</span><span class="w"> </span><span class="err">...</span><span class="p">]},</span>
-<span class="w">    </span><span class="p">{</span><span class="nt">"inode"</span><span class="p">:</span><span class="w"> </span><span class="mi">1245790</span><span class="p">,</span><span class="w"> </span><span class="nt">"size"</span><span class="p">:</span><span class="w"> </span><span class="mi">47123456</span><span class="p">,</span><span class="w"> </span><span class="nt">"ctime"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2025-11-03T04:45:13Z"</span><span class="p">,</span><span class="w"> </span><span class="nt">"blocks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">102456791</span><span class="p">,</span><span class="w"> </span><span class="mi">102456792</span><span class="p">,</span><span class="w"> </span><span class="err">...</span><span class="p">]},</span>
-<span class="w">    </span><span class="err">...</span>
-<span class="w">    </span><span class="p">{</span><span class="nt">"inode"</span><span class="p">:</span><span class="w"> </span><span class="mi">1245932</span><span class="p">,</span><span class="w"> </span><span class="nt">"size"</span><span class="p">:</span><span class="w"> </span><span class="mi">47123456</span><span class="p">,</span><span class="w"> </span><span class="nt">"ctime"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2025-11-03T05:12:08Z"</span><span class="p">,</span><span class="w"> </span><span class="nt">"blocks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">102458234</span><span class="p">,</span><span class="w"> </span><span class="mi">102458235</span><span class="p">,</span><span class="w"> </span><span class="err">...</span><span class="p">]}</span>
-<span class="w">  </span><span class="p">],</span>
-<span class="w">  </span><span class="nt">"total"</span><span class="p">:</span><span class="w"> </span><span class="mi">144</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">"total_bytes"</span><span class="p">:</span><span class="w"> </span><span class="mi">6785777664</span>
-<span class="p">}</span>
-</code></pre></div>
+<pre class="codehilite"><code class="language-json">{
+  &quot;orphan_inodes&quot;: [
+    {&quot;inode&quot;: 1245789, &quot;size&quot;: 47123456, &quot;ctime&quot;: &quot;2025-11-03T04:45:12Z&quot;, &quot;blocks&quot;: [102456789, 102456790, ...]},
+    {&quot;inode&quot;: 1245790, &quot;size&quot;: 47123456, &quot;ctime&quot;: &quot;2025-11-03T04:45:13Z&quot;, &quot;blocks&quot;: [102456791, 102456792, ...]},
+    ...
+    {&quot;inode&quot;: 1245932, &quot;size&quot;: 47123456, &quot;ctime&quot;: &quot;2025-11-03T05:12:08Z&quot;, &quot;blocks&quot;: [102458234, 102458235, ...]}
+  ],
+  &quot;total&quot;: 144,
+  &quot;total_bytes&quot;: 6785777664
+}
+</code></pre>
 
 <div class="cap-paragrafo">Cento e quarenta e quatro <em>inodes</em> órfãos. 6,8 GB. Todos lá. Intactos. Recuperáveis.</div>
 <div class="cap-paragrafo">Carla digitou: <code>curl -X POST "http://10.0.1.100/api/v1/recover" -H "Authorization: Bearer $(cat ~/.storage_token)" -H "Content-Type: application/json" -d '{"inodes": [1245789, 1245790, ...], "target": "/tmp/recover_0317/"}'</code>.</div>
