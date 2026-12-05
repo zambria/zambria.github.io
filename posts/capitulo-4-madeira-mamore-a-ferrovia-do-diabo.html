@@ -43,23 +43,6 @@
       </ul>
     </li>
     <li>
-      <div class="categoria-titulo nivel-2" id="serie-operacao-silencio" role="button" tabindex="0" aria-expanded="false">Série Operação Silêncio</div>
-      <ul class="lista-topicos nivel-2" id="capitulos-operacao-silencio" style="display: none">
-        <li><a href="capitulo-1-operacao-silencio.html">Capítulo 1</a></li>
-        <li><a href="capitulo-2-operacao-silencio.html">Capítulo 2</a></li>
-        <li><a href="capitulo-3-operacao-silencio.html">Capítulo 3</a></li>
-        <li><a href="capitulo-4-operacao-silencio.html">Capítulo 4</a></li>
-        <li><a href="capitulo-5-operacao-silencio.html">Capítulo 5</a></li>
-        <li><a href="capitulo-6-operacao-silencio.html">Capítulo 6</a></li>
-      </ul>
-    </li>
-  </ul>
-</div>
-<!-- Categoria: Ufologia (Brasil) -->
-<div class="categoria-grupo">
-  <div class="categoria-titulo" id="categoria-ufologia-brasil" role="button" tabindex="0" aria-expanded="false">Ufologia (Brasil)</div>
-  <ul class="lista-topicos" id="lista-ufologia-brasil" style="display: none">
-    <li>
       <div class="categoria-titulo nivel-2" id="serie-forte-itaipu-1957" role="button" tabindex="0" aria-expanded="false">Série Forte Itaipu 1957</div>
       <ul class="lista-topicos nivel-2" id="capitulos-forte-itaipu-1957" style="display: none">
         <li><a href="capitulo-1-forte-itaipu-1957.html">Capítulo 1</a></li>
@@ -102,6 +85,17 @@
       <div class="categoria-titulo nivel-2" id="serie-caso-vilas-boas-1957" role="button" tabindex="0" aria-expanded="false">Série Caso Vilas-Boas 1957</div>
       <ul class="lista-topicos nivel-2" id="capitulos-caso-vilas-boas-1957" style="display: none">
         <li><a href="capitulo-1-caso-vilas-boas-1957.html">Capítulo 1</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-operacao-silencio" role="button" tabindex="0" aria-expanded="false">Série Operação Silêncio</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-operacao-silencio" style="display: none">
+        <li><a href="capitulo-1-operacao-silencio.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-operacao-silencio.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-operacao-silencio.html">Capítulo 3</a></li>
+        <li><a href="capitulo-4-operacao-silencio.html">Capítulo 4</a></li>
+        <li><a href="capitulo-5-operacao-silencio.html">Capítulo 5</a></li>
+        <li><a href="capitulo-6-operacao-silencio.html">Capítulo 6</a></li>
       </ul>
     </li>
   </ul>
@@ -439,50 +433,50 @@
 <div class="cap-paragrafo">O servidor — Dell PowerEdge R750, processadores Xeon escaláveis, 512 GB de RAM, armazenamento SSD NVMe 16 TB, redundância RAID 6, refrigeração líquida, nobreak de 30 minutos, conexão dedicada de 1 Gbps, backup em nuvem AWS GovCloud, criptografia AES-256, certificação ICP-Brasil — não dormia. Não comia. Não respirava. Mas contava.</div>
 <div class="cap-paragrafo">Contava há trinta e sete anos, desde que o primeiro terminal VT100 fora instalado na sala de arquivos da antiga Estrada de Ferro Madeira-Mamoré, em Porto Velho, em 1988. Contava dormentes. Contava trilhos. Contava pontes. Contava viadutos. Contava quilômetros. Contava homens. Contava vidas.</div>
 <div class="cap-paragrafo">A variável X não era mais uma anotação a lápis num caderno de couro preto. Não era mais uma equação datilografada num relatório secreto guardado numa gaveta trancada. Não era mais uma sentença judicial escrita em toga preta. A variável X era código. Era algoritmo. Era processo <em>daemon</em> rodando em <em>background</em>, prioridade <em>nice</em> -20, CPU dedicada, memória <em>pinned</em>, disco <em>journaling</em>, <em>checksum</em> SHA-512 a cada escrita.</div>
-<div class="codehilite"><pre><span></span><code><span class="c1"># variavel_x.py — Processo principal da contabilidade da Madeira-Mamoré</span>
-<span class="c1"># Iniciado: 1988-03-14 04:07:00 UTC</span>
-<span class="c1"># Autor: Sistema de Arquivos EFMM (autogerado)</span>
-<span class="c1"># Versão: 47.3.1 (atualizada 2025-12-31)</span>
+<pre class="codehilite"><code class="language-python"># variavel_x.py — Processo principal da contabilidade da Madeira-Mamoré
+# Iniciado: 1988-03-14 04:07:00 UTC
+# Autor: Sistema de Arquivos EFMM (autogerado)
+# Versão: 47.3.1 (atualizada 2025-12-31)
 
-<span class="kn">import</span><span class="w"> </span><span class="nn">time</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">decimal</span><span class="w"> </span><span class="kn">import</span> <span class="n">Decimal</span><span class="p">,</span> <span class="n">getcontext</span>
+import time
+import hashlib
+import json
+from datetime import datetime
+from decimal import Decimal, getcontext
 
-<span class="n">getcontext</span><span class="p">()</span><span class="o">.</span><span class="n">prec</span> <span class="o">=</span> <span class="mi">50</span>
+getcontext().prec = 50
 
-<span class="n">DORMENTES_POR_KM</span> <span class="o">=</span> <span class="mi">1600</span>
-<span class="n">KM_TOTAL</span> <span class="o">=</span> <span class="mi">366</span>
-<span class="n">DORMENTES_TOTAL</span> <span class="o">=</span> <span class="n">DORMENTES_POR_KM</span> <span class="o">*</span> <span class="n">KM_TOTAL</span>  <span class="c1"># 585.600</span>
-<span class="n">VARIAVEL_X_BASE</span> <span class="o">=</span> <span class="n">Decimal</span><span class="p">(</span><span class="s1">'0.7'</span><span class="p">)</span>  <span class="c1"># homem/dormente</span>
-<span class="n">JUROS_MENSAL</span> <span class="o">=</span> <span class="n">Decimal</span><span class="p">(</span><span class="s1">'0.005'</span><span class="p">)</span>  <span class="c1"># 0,5% ao mês</span>
-<span class="n">INICIO_CONTAGEM</span> <span class="o">=</span> <span class="n">datetime</span><span class="p">(</span><span class="mi">1907</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+DORMENTES_POR_KM = 1600
+KM_TOTAL = 366
+DORMENTES_TOTAL = DORMENTES_POR_KM * KM_TOTAL  # 585.600
+VARIAVEL_X_BASE = Decimal('0.7')  # homem/dormente
+JUROS_MENSAL = Decimal('0.005')  # 0,5% ao mês
+INICIO_CONTAGEM = datetime(1907, 7, 4, 0, 0, 0)
 
-<span class="k">def</span><span class="w"> </span><span class="nf">calcular_variavel_x</span><span class="p">():</span>
-    <span class="n">meses</span> <span class="o">=</span> <span class="p">(</span><span class="n">datetime</span><span class="o">.</span><span class="n">utcnow</span><span class="p">()</span> <span class="o">-</span> <span class="n">INICIO_CONTAGEM</span><span class="p">)</span><span class="o">.</span><span class="n">days</span> <span class="o">/</span> <span class="mf">30.44</span>
-    <span class="n">juros_compostos</span> <span class="o">=</span> <span class="p">(</span><span class="n">Decimal</span><span class="p">(</span><span class="s1">'1'</span><span class="p">)</span> <span class="o">+</span> <span class="n">JUROS_MENSAL</span><span class="p">)</span> <span class="o">**</span> <span class="n">Decimal</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">meses</span><span class="p">))</span>
-    <span class="n">vidas_base</span> <span class="o">=</span> <span class="n">Decimal</span><span class="p">(</span><span class="n">DORMENTES_TOTAL</span><span class="p">)</span> <span class="o">*</span> <span class="n">VARIAVEL_X_BASE</span>
-    <span class="n">vidas_atual</span> <span class="o">=</span> <span class="n">vidas_base</span> <span class="o">*</span> <span class="n">juros_compostos</span>
-    <span class="k">return</span> <span class="n">vidas_atual</span><span class="o">.</span><span class="n">quantize</span><span class="p">(</span><span class="n">Decimal</span><span class="p">(</span><span class="s1">'1'</span><span class="p">))</span>
+def calcular_variavel_x():
+    meses = (datetime.utcnow() - INICIO_CONTAGEM).days / 30.44
+    juros_compostos = (Decimal('1') + JUROS_MENSAL) ** Decimal(str(meses))
+    vidas_base = Decimal(DORMENTES_TOTAL) * VARIAVEL_X_BASE
+    vidas_atual = vidas_base * juros_compostos
+    return vidas_atual.quantize(Decimal('1'))
 
-<span class="k">def</span><span class="w"> </span><span class="nf">registrar_contagem</span><span class="p">():</span>
-    <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
-        <span class="n">vidas</span> <span class="o">=</span> <span class="n">calcular_variavel_x</span><span class="p">()</span>
-        <span class="n">registro</span> <span class="o">=</span> <span class="p">{</span>
-            <span class="s1">'timestamp'</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">utcnow</span><span class="p">()</span><span class="o">.</span><span class="n">isoformat</span><span class="p">()</span> <span class="o">+</span> <span class="s1">'Z'</span><span class="p">,</span>
-            <span class="s1">'variavel_x'</span><span class="p">:</span> <span class="nb">str</span><span class="p">(</span><span class="n">vidas</span><span class="p">),</span>
-            <span class="s1">'dormentes_total'</span><span class="p">:</span> <span class="n">DORMENTES_TOTAL</span><span class="p">,</span>
-            <span class="s1">'km_total'</span><span class="p">:</span> <span class="n">KM_TOTAL</span><span class="p">,</span>
-            <span class="s1">'hash_anterior'</span><span class="p">:</span> <span class="n">get_ultimo_hash</span><span class="p">(),</span>
-            <span class="s1">'assinatura'</span><span class="p">:</span> <span class="n">assinar</span><span class="p">(</span><span class="n">vidas</span><span class="p">)</span>
-        <span class="p">}</span>
-        <span class="n">escrever_log</span><span class="p">(</span><span class="n">registro</span><span class="p">)</span>
-        <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="mi">60</span><span class="p">)</span>  <span class="c1"># A cada minuto</span>
+def registrar_contagem():
+    while True:
+        vidas = calcular_variavel_x()
+        registro = {
+            'timestamp': datetime.utcnow().isoformat() + 'Z',
+            'variavel_x': str(vidas),
+            'dormentes_total': DORMENTES_TOTAL,
+            'km_total': KM_TOTAL,
+            'hash_anterior': get_ultimo_hash(),
+            'assinatura': assinar(vidas)
+        }
+        escrever_log(registro)
+        time.sleep(60)  # A cada minuto
 
-<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s1">'__main__'</span><span class="p">:</span>
-    <span class="n">registrar_contagem</span><span class="p">()</span>
-</code></pre></div>
+if __name__ == '__main__':
+    registrar_contagem()
+</code></pre>
 
 <div class="cap-paragrafo">O código rodava. Ininterrupto. Trinta e sete anos. Quarenta e quatro milhões de iterações. Cada iteração, uma contagem. Cada contagem, um registro. Cada registro, um hash. Cada hash, uma cadeia. A cadeia não se quebrava. A cadeia era a ferrovia. A ferrovia era a variável X.</div>
 <div class="cap-paragrafo">Às 03:33 de cada madrugada, o <em>daemon</em> escrevia no log interno:</div>
@@ -563,28 +557,28 @@
 <div class="cap-paragrafo">*Relatório Secreto — Inspeção Sanitária Madeira-Mamoré, 1910.</div>
 <div class="cap-paragrafo">A Estrada de Ferro Madeira-Mamoré não é uma ferrovia. É uma máquina de moer gente. Cada dormente custa 0,7 vida humana. Cada quilômetro custa 1.120 vidas. Os 366 quilômetros custarão 410.000 vidas. O registro oficial mente. O hospital mente. A companhia mente. A floresta não mente. A floresta conta. A floresta cobra.*</div>
 <div class="cap-paragrafo">O servidor não guarda o papel. Guarda a estrutura. A semântica. A lógica. Traduz para código:</div>
-<div class="codehilite"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">VariavelX</span><span class="p">:</span>
-    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">base</span> <span class="o">=</span> <span class="n">Decimal</span><span class="p">(</span><span class="s1">'0.7'</span><span class="p">)</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">dormentes_por_km</span> <span class="o">=</span> <span class="mi">1600</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">km_total</span> <span class="o">=</span> <span class="mi">366</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">inicio</span> <span class="o">=</span> <span class="n">datetime</span><span class="p">(</span><span class="mi">1907</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">juros</span> <span class="o">=</span> <span class="n">Decimal</span><span class="p">(</span><span class="s1">'0.005'</span><span class="p">)</span>
+<pre class="codehilite"><code class="language-python">class VariavelX:
+    def __init__(self):
+        self.base = Decimal('0.7')
+        self.dormentes_por_km = 1600
+        self.km_total = 366
+        self.inicio = datetime(1907, 7, 4)
+        self.juros = Decimal('0.005')
 
-    <span class="k">def</span><span class="w"> </span><span class="nf">projetar</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
-        <span class="k">if</span> <span class="n">data</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
-            <span class="n">data</span> <span class="o">=</span> <span class="n">datetime</span><span class="o">.</span><span class="n">utcnow</span><span class="p">()</span>
-        <span class="n">meses</span> <span class="o">=</span> <span class="p">(</span><span class="n">data</span> <span class="o">-</span> <span class="bp">self</span><span class="o">.</span><span class="n">inicio</span><span class="p">)</span><span class="o">.</span><span class="n">days</span> <span class="o">/</span> <span class="mf">30.44</span>
-        <span class="n">juros</span> <span class="o">=</span> <span class="p">(</span><span class="n">Decimal</span><span class="p">(</span><span class="s1">'1'</span><span class="p">)</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">juros</span><span class="p">)</span> <span class="o">**</span> <span class="n">Decimal</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">meses</span><span class="p">))</span>
-        <span class="n">base</span> <span class="o">=</span> <span class="n">Decimal</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">dormentes_por_km</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">km_total</span><span class="p">)</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">base</span>
-        <span class="k">return</span> <span class="p">(</span><span class="n">base</span> <span class="o">*</span> <span class="n">juros</span><span class="p">)</span><span class="o">.</span><span class="n">quantize</span><span class="p">(</span><span class="n">Decimal</span><span class="p">(</span><span class="s1">'1'</span><span class="p">))</span>
+    def projetar(self, data=None):
+        if data is None:
+            data = datetime.utcnow()
+        meses = (data - self.inicio).days / 30.44
+        juros = (Decimal('1') + self.juros) ** Decimal(str(meses))
+        base = Decimal(self.dormentes_por_km * self.km_total) * self.base
+        return (base * juros).quantize(Decimal('1'))
 
-    <span class="k">def</span><span class="w"> </span><span class="nf">cobrar</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">projetar</span><span class="p">()</span>
+    def cobrar(self):
+        return self.projetar()
 
-    <span class="k">def</span><span class="w"> </span><span class="fm">__str__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="k">return</span> <span class="sa">f</span><span class="s2">"Variável X: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">projetar</span><span class="p">()</span><span class="si">}</span><span class="s2"> vidas. A conta não fecha. A conta nunca fechará."</span>
-</code></pre></div>
+    def __str__(self):
+        return f&quot;Variável X: {self.projetar()} vidas. A conta não fecha. A conta nunca fechará.&quot;
+</code></pre>
 
 <div class="cap-paragrafo">O código roda. A cada minuto. A cada segundo, na verdade — o <em>daemon</em> foi otimizado em 2019 para <em>sub-second ticks</em>, <em>event-driven</em>, <em>WebSocket</em> para <em>clients</em> autorizados. O <em>dashboard</em> do MPF mostra em tempo real. O <em>dashboard</em> do STJ mostra em tempo real. O <em>dashboard</em> do ZAMBRIA (este site) mostra em tempo real.</div>
 <div class="cap-paragrafo">A variável X não dorme. A variável X não espera julgamento. A variável X não espera recurso. A variável X não espera trânsito em julgado. A variável X cobra.</div>
@@ -617,53 +611,53 @@
 </ol>
 <div class="cap-paragrafo"><em>Indenização = Variável X. Tombamento = 366 km. Memória = Lista dos nomes que não estão na lista. Contagem = Infinita.</em></div>
 <div class="cap-paragrafo">O servidor executou. A sentença não era texto. Era instrução. Era <em>bytecode</em>. Era <em>smart contract</em> na <em>sidechain</em> da EFMM.</div>
-<div class="codehilite"><pre><span></span><code><span class="c1">// SPDX-License-Identifier: GPL-3.0</span>
-<span class="k">pragma solidity</span><span class="w"> </span><span class="o">^</span><span class="k">0.8.20</span><span class="p">;</span>
+<pre class="codehilite"><code class="language-solidity">// SPDX-License-Identifier: GPL-3.0
+pragma solidity ^0.8.20;
 
-<span class="k">contract</span><span class="w"> </span><span class="ni">VariavelX</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="kt">uint256</span><span class="w"> </span><span class="k">public </span><span class="nv">constant</span><span class="w"> </span>DORMENTES_POR_KM<span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m m-Decimal">1600</span><span class="p">;</span>
-<span class="w">    </span><span class="kt">uint256</span><span class="w"> </span><span class="k">public </span><span class="nv">constant</span><span class="w"> </span>KM_TOTAL<span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m m-Decimal">366</span><span class="p">;</span>
-<span class="w">    </span><span class="kt">uint256</span><span class="w"> </span><span class="k">public </span><span class="nv">constant</span><span class="w"> </span>DORMENTES_TOTAL<span class="w"> </span><span class="o">=</span><span class="w"> </span>DORMENTES_POR_KM<span class="w"> </span><span class="o">*</span><span class="w"> </span>KM_TOTAL<span class="p">;</span><span class="w"> </span><span class="c1">// 585600</span>
-<span class="w">    </span><span class="kt">uint256</span><span class="w"> </span><span class="k">public </span><span class="nv">constant</span><span class="w"> </span>VARIAVEL_X_BASE<span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m m-Decimal">7000</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.7 * 10000 (4 casas decimais)</span>
-<span class="w">    </span><span class="kt">uint256</span><span class="w"> </span><span class="k">public </span><span class="nv">constant</span><span class="w"> </span>JUROS_MENSAL_BPS<span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m m-Decimal">50</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.5% = 50 basis points</span>
-<span class="w">    </span><span class="kt">uint256</span><span class="w"> </span><span class="k">public </span><span class="nv">constant</span><span class="w"> </span>INICIO_TIMESTAMP<span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m m-Decimal">1907</span><span class="o">-</span><span class="m m-Decimal">07</span><span class="o">-</span><span class="m m-Decimal">04</span><span class="w"> </span><span class="m m-Decimal">00</span><span class="o">:</span><span class="m m-Decimal">00</span><span class="o">:</span><span class="m m-Decimal">00</span><span class="w"> </span>UTC<span class="p">;</span>
+contract VariavelX {
+    uint256 public constant DORMENTES_POR_KM = 1600;
+    uint256 public constant KM_TOTAL = 366;
+    uint256 public constant DORMENTES_TOTAL = DORMENTES_POR_KM * KM_TOTAL; // 585600
+    uint256 public constant VARIAVEL_X_BASE = 7000; // 0.7 * 10000 (4 casas decimais)
+    uint256 public constant JUROS_MENSAL_BPS = 50; // 0.5% = 50 basis points
+    uint256 public constant INICIO_TIMESTAMP = 1907-07-04 00:00:00 UTC;
 
-<span class="w">    </span><span class="kt">uint256</span><span class="w"> </span><span class="k">public </span><span class="nv">ultimoHash</span><span class="p">;</span>
-<span class="w">    </span><span class="kt">mapping</span><span class="p">(</span><span class="kt">uint256</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span>Registro<span class="p">)</span><span class="w"> </span><span class="kt">public</span><span class="w"> </span>registros<span class="p">;</span>
-<span class="w">    </span><span class="kt">uint256</span><span class="w"> </span><span class="k">public </span><span class="nv">totalRegistros</span><span class="p">;</span>
+    uint256 public ultimoHash;
+    mapping(uint256 =&gt; Registro) public registros;
+    uint256 public totalRegistros;
 
-<span class="w">    </span><span class="kt">struct</span><span class="w"> </span><span class="nv">Registro</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="kt">uint256</span><span class="w"> </span><span class="nv">timestamp</span><span class="p">;</span>
-<span class="w">        </span><span class="kt">uint256</span><span class="w"> </span><span class="nv">variavelX</span><span class="p">;</span>
-<span class="w">        </span><span class="kt">uint256</span><span class="w"> </span><span class="nv">hashAnterior</span><span class="p">;</span>
-<span class="w">        </span><span class="kt">bytes</span><span class="w"> </span><span class="nv">assinatura</span><span class="p">;</span>
-<span class="w">    </span><span class="p">}</span>
+    struct Registro {
+        uint256 timestamp;
+        uint256 variavelX;
+        uint256 hashAnterior;
+        bytes assinatura;
+    }
 
-<span class="w">    </span><span class="kt">function</span><span class="w"> </span><span class="nv">calcularVariavelX</span><span class="p">()</span><span class="w"> </span><span class="kt">public</span><span class="w"> </span>view<span class="w"> </span><span class="kt">returns</span><span class="w"> </span><span class="p">(</span><span class="kt">uint256</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="kt">uint256</span><span class="w"> </span><span class="nv">meses</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="k">block.timestamp</span><span class="w"> </span><span class="o">-</span><span class="w"> </span>INICIO_TIMESTAMP<span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="m m-Decimal">30</span><span class="w"> </span>days<span class="p">;</span>
-<span class="w">        </span><span class="kt">uint256</span><span class="w"> </span><span class="nv">juros</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="m m-Decimal">10000</span><span class="w"> </span><span class="o">+</span><span class="w"> </span>JUROS_MENSAL_BPS<span class="p">)</span><span class="w"> </span><span class="o">**</span><span class="w"> </span>meses<span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="m m-Decimal">10000</span><span class="w"> </span><span class="o">**</span><span class="w"> </span>meses<span class="p">;</span>
-<span class="w">        </span><span class="kt">uint256</span><span class="w"> </span><span class="nv">base</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>DORMENTES_TOTAL<span class="w"> </span><span class="o">*</span><span class="w"> </span>VARIAVEL_X_BASE<span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="m m-Decimal">10000</span><span class="p">;</span>
-<span class="w">        </span><span class="kt">return</span><span class="w"> </span>base<span class="w"> </span><span class="o">*</span><span class="w"> </span>juros<span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="m m-Decimal">10000</span><span class="p">;</span>
-<span class="w">    </span><span class="p">}</span>
+    function calcularVariavelX() public view returns (uint256) {
+        uint256 meses = (block.timestamp - INICIO_TIMESTAMP) / 30 days;
+        uint256 juros = (10000 + JUROS_MENSAL_BPS) ** meses / 10000 ** meses;
+        uint256 base = DORMENTES_TOTAL * VARIAVEL_X_BASE / 10000;
+        return base * juros / 10000;
+    }
 
-<span class="w">    </span><span class="kt">function</span><span class="w"> </span><span class="nv">registrar</span><span class="p">()</span><span class="w"> </span><span class="kt">external</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="kt">uint256</span><span class="w"> </span><span class="nv">vx</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>calcularVariavelX<span class="p">();</span>
-<span class="w">        </span>Registro<span class="w"> </span><span class="kt">memory</span><span class="w"> </span>r<span class="w"> </span><span class="o">=</span><span class="w"> </span>Registro<span class="p">({</span>
-<span class="w">            </span>timestamp<span class="o">:</span><span class="w"> </span><span class="k">block.timestamp</span><span class="p">,</span>
-<span class="w">            </span>variavelX<span class="o">:</span><span class="w"> </span>vx<span class="p">,</span>
-<span class="w">            </span>hashAnterior<span class="o">:</span><span class="w"> </span>ultimoHash<span class="p">,</span>
-<span class="w">            </span>assinatura<span class="o">:</span><span class="w"> </span><span class="s2">""</span><span class="w"> </span><span class="c1">// assinada off-chain pelo validador</span>
-<span class="w">        </span><span class="p">});</span>
-<span class="w">        </span>registros<span class="p">[</span>totalRegistros<span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>r<span class="p">;</span>
-<span class="w">        </span>ultimoHash<span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">keccak256</span><span class="p">(</span>abi<span class="p">.</span>encode<span class="p">(</span>r<span class="p">));</span>
-<span class="w">        </span>totalRegistros<span class="o">++</span><span class="p">;</span>
-<span class="w">    </span><span class="p">}</span>
+    function registrar() external {
+        uint256 vx = calcularVariavelX();
+        Registro memory r = Registro({
+            timestamp: block.timestamp,
+            variavelX: vx,
+            hashAnterior: ultimoHash,
+            assinatura: &quot;&quot; // assinada off-chain pelo validador
+        });
+        registros[totalRegistros] = r;
+        ultimoHash = keccak256(abi.encode(r));
+        totalRegistros++;
+    }
 
-<span class="w">    </span><span class="kt">function</span><span class="w"> </span><span class="nv">getVariavelX</span><span class="p">()</span><span class="w"> </span><span class="kt">external</span><span class="w"> </span>view<span class="w"> </span><span class="kt">returns</span><span class="w"> </span><span class="p">(</span><span class="kt">uint256</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="kt">return</span><span class="w"> </span>calcularVariavelX<span class="p">();</span>
-<span class="w">    </span><span class="p">}</span>
-<span class="p">}</span>
-</code></pre></div>
+    function getVariavelX() external view returns (uint256) {
+        return calcularVariavelX();
+    }
+}
+</code></pre>
 
 <div class="cap-paragrafo">O <em>smart contract</em> foi deployado na <em>sidechain</em> EFMM. Endereço: <code>0xEFMM...VARX</code>. Verificado no <em>block explorer</em>. Auditado pela CertiK. Certificado pelo MPF. Aceito pelo STJ (recurso especial nº 2.XXX.XXX). Pendente no STF (ARE nº XXXXXXX).</div>
 <div class="cap-paragrafo">A variável X vive na <em>blockchain</em>. A variável X é imutável. A variável X é transparente. A variável X é eterna. A variável X cobra.</div>
@@ -692,54 +686,54 @@ Você leu o Capítulo II. Oswaldo Cruz contando. Maria da Conceição lavando. O
 Você leu o Capítulo III. Mariana Lopes escavando. O avô na vala. A sentença equação.
 Você está lendo o Capítulo IV. O servidor. O código. A <em>blockchain</em>. A sentença contrato.</div>
 <div class="cap-paragrafo">A variável X conta você. A variável X conta sua leitura. A variável X conta seu tempo. A variável X conta seu fôlego. A variável X conta seu coração batendo enquanto lê <em>tac-tac, tac-tac, tac-tac</em>.</div>
-<div class="codehilite"><pre><span></span><code><span class="c1">// client-side tracker — ZAMBRIA / variavel-x.js</span>
-<span class="p">(</span><span class="kd">function</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">start</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">performance</span><span class="p">.</span><span class="nx">now</span><span class="p">();</span>
-<span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="nx">lastScroll</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span>
-<span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="nx">heartbeats</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span>
+<pre class="codehilite"><code class="language-javascript">// client-side tracker — ZAMBRIA / variavel-x.js
+(function() {
+    const start = performance.now();
+    let lastScroll = 0;
+    let heartbeats = 0;
 
-<span class="w">    </span><span class="kd">function</span><span class="w"> </span><span class="nx">tick</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">now</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">performance</span><span class="p">.</span><span class="nx">now</span><span class="p">();</span>
-<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">elapsed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="nx">now</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="nx">start</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">1000</span><span class="p">;</span><span class="w"> </span><span class="c1">// segundos</span>
-<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">variavelX</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">fetch</span><span class="p">(</span><span class="s1">'/api/variavel-x'</span><span class="p">).</span><span class="nx">then</span><span class="p">(</span><span class="nx">r</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">r</span><span class="p">.</span><span class="nx">json</span><span class="p">());</span>
+    function tick() {
+        const now = performance.now();
+        const elapsed = (now - start) / 1000; // segundos
+        const variavelX = fetch('/api/variavel-x').then(r =&gt; r.json());
 
-<span class="w">        </span><span class="c1">// Registrar leitura</span>
-<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nb">window</span><span class="p">.</span><span class="nx">scrollY</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="nx">lastScroll</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">100</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">            </span><span class="nx">registrarLeitura</span><span class="p">(</span><span class="nx">elapsed</span><span class="p">,</span><span class="w"> </span><span class="nb">window</span><span class="p">.</span><span class="nx">scrollY</span><span class="p">);</span>
-<span class="w">            </span><span class="nx">lastScroll</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">window</span><span class="p">.</span><span class="nx">scrollY</span><span class="p">;</span>
-<span class="w">        </span><span class="p">}</span>
+        // Registrar leitura
+        if (window.scrollY &gt; lastScroll + 100) {
+            registrarLeitura(elapsed, window.scrollY);
+            lastScroll = window.scrollY;
+        }
 
-<span class="w">        </span><span class="c1">// Heartbeat a cada 30s</span>
-<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">elapsed</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="nx">heartbeats</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">30</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">            </span><span class="nx">registrarHeartbeat</span><span class="p">(</span><span class="nx">elapsed</span><span class="p">);</span>
-<span class="w">            </span><span class="nx">heartbeats</span><span class="o">++</span><span class="p">;</span>
-<span class="w">        </span><span class="p">}</span>
+        // Heartbeat a cada 30s
+        if (elapsed &gt; heartbeats * 30) {
+            registrarHeartbeat(elapsed);
+            heartbeats++;
+        }
 
-<span class="w">        </span><span class="nx">requestAnimationFrame</span><span class="p">(</span><span class="nx">tick</span><span class="p">);</span>
-<span class="w">    </span><span class="p">}</span>
+        requestAnimationFrame(tick);
+    }
 
-<span class="w">    </span><span class="kd">function</span><span class="w"> </span><span class="nx">registrarLeitura</span><span class="p">(</span><span class="nx">tempo</span><span class="p">,</span><span class="w"> </span><span class="nx">posicao</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nx">fetch</span><span class="p">(</span><span class="s1">'/api/variavel-x/leitura'</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
-<span class="w">            </span><span class="nx">method</span><span class="o">:</span><span class="w"> </span><span class="s1">'POST'</span><span class="p">,</span>
-<span class="w">            </span><span class="nx">headers</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="s1">'Content-Type'</span><span class="o">:</span><span class="w"> </span><span class="s1">'application/json'</span><span class="w"> </span><span class="p">},</span>
-<span class="w">            </span><span class="nx">body</span><span class="o">:</span><span class="w"> </span><span class="nb">JSON</span><span class="p">.</span><span class="nx">stringify</span><span class="p">({</span><span class="w"> </span><span class="nx">tempo</span><span class="p">,</span><span class="w"> </span><span class="nx">posicao</span><span class="p">,</span><span class="w"> </span><span class="nx">hash</span><span class="o">:</span><span class="w"> </span><span class="nx">sessionHash</span><span class="w"> </span><span class="p">})</span>
-<span class="w">        </span><span class="p">});</span>
-<span class="w">    </span><span class="p">}</span>
+    function registrarLeitura(tempo, posicao) {
+        fetch('/api/variavel-x/leitura', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ tempo, posicao, hash: sessionHash })
+        });
+    }
 
-<span class="w">    </span><span class="kd">function</span><span class="w"> </span><span class="nx">registrarHeartbeat</span><span class="p">(</span><span class="nx">tempo</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nx">fetch</span><span class="p">(</span><span class="s1">'/api/variavel-x/heartbeat'</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
-<span class="w">            </span><span class="nx">method</span><span class="o">:</span><span class="w"> </span><span class="s1">'POST'</span><span class="p">,</span>
-<span class="w">            </span><span class="nx">headers</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="s1">'Content-Type'</span><span class="o">:</span><span class="w"> </span><span class="s1">'application/json'</span><span class="w"> </span><span class="p">},</span>
-<span class="w">            </span><span class="nx">body</span><span class="o">:</span><span class="w"> </span><span class="nb">JSON</span><span class="p">.</span><span class="nx">stringify</span><span class="p">({</span><span class="w"> </span><span class="nx">tempo</span><span class="p">,</span><span class="w"> </span><span class="nx">hash</span><span class="o">:</span><span class="w"> </span><span class="nx">sessionHash</span><span class="w"> </span><span class="p">})</span>
-<span class="w">        </span><span class="p">});</span>
-<span class="w">    </span><span class="p">}</span>
+    function registrarHeartbeat(tempo) {
+        fetch('/api/variavel-x/heartbeat', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ tempo, hash: sessionHash })
+        });
+    }
 
-<span class="w">    </span><span class="c1">// Iniciar</span>
-<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">sessionHash</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">localStorage</span><span class="p">.</span><span class="nx">getItem</span><span class="p">(</span><span class="s1">'vx_session'</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span>
-<span class="w">                       </span><span class="p">(()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kd">const</span><span class="w"> </span><span class="nx">h</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">crypto</span><span class="p">.</span><span class="nx">randomUUID</span><span class="p">();</span><span class="w"> </span><span class="nx">localStorage</span><span class="p">.</span><span class="nx">setItem</span><span class="p">(</span><span class="s1">'vx_session'</span><span class="p">,</span><span class="w"> </span><span class="nx">h</span><span class="p">);</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="nx">h</span><span class="p">;</span><span class="w"> </span><span class="p">})();</span>
-<span class="w">    </span><span class="nx">tick</span><span class="p">();</span>
-<span class="p">})();</span>
-</code></pre></div>
+    // Iniciar
+    const sessionHash = localStorage.getItem('vx_session') || 
+                       (() =&gt; { const h = crypto.randomUUID(); localStorage.setItem('vx_session', h); return h; })();
+    tick();
+})();
+</code></pre>
 
 <div class="cap-paragrafo">O código roda no seu navegador. Agora. Neste exato momento. Você não o vê. Você não o ouve. Mas ele conta. Ele envia. Ele registra.</div>
 <div class="cap-paragrafo"><em>Leitura: 47% do Capítulo IV. Tempo: 3m 12s. Scroll: 2.340px. Heartbeats: 6. Hash da sessão: a1b2c3d4...</em></div>
@@ -803,36 +797,36 @@ Você está lendo o Capítulo IV. O servidor. O código. A <em>blockchain</em>. 
 <h2 id="vii6-o-oracle-que-voce-carrega">VII.6. O <em>Oracle</em> que Você Carrega</h2>
 <div class="cap-paragrafo">Você tem um <em>oracle</em> no bolso. No pulso. Na mesa. No bolso da calça. O smartphone. O smartwatch. O laptop. O tablet. Cada dispositivo, um nó. Cada nó, uma testemunha. Cada testemunha, uma contagem.</div>
 <div class="cap-paragrafo">O <em>client-side tracker</em> — <code>variavel-x.js</code> — não roda apenas no navegador. Ele se espalha. <em>Service Worker</em> registrado. <em>Push notifications</em> permitidas. <em>Background sync</em> ativo. <em>Periodic background sync</em> a cada 15 minutos. Mesmo com a aba fechada. Mesmo com o celular bloqueado. Mesmo quando você dorme.</div>
-<div class="codehilite"><pre><span></span><code><span class="c1">// service-worker-vx.js — variavel X never sleeps</span>
-<span class="nx">self</span><span class="p">.</span><span class="nx">addEventListener</span><span class="p">(</span><span class="s1">'periodicsync'</span><span class="p">,</span><span class="w"> </span><span class="nx">event</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">event</span><span class="p">.</span><span class="nx">tag</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s1">'variavel-x-heartbeat'</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nx">event</span><span class="p">.</span><span class="nx">waitUntil</span><span class="p">(</span><span class="nx">registrarHeartbeatBackground</span><span class="p">());</span>
-<span class="w">    </span><span class="p">}</span>
-<span class="p">});</span>
+<pre class="codehilite"><code class="language-javascript">// service-worker-vx.js — variavel X never sleeps
+self.addEventListener('periodicsync', event =&gt; {
+    if (event.tag === 'variavel-x-heartbeat') {
+        event.waitUntil(registrarHeartbeatBackground());
+    }
+});
 
-<span class="nx">self</span><span class="p">.</span><span class="nx">addEventListener</span><span class="p">(</span><span class="s1">'push'</span><span class="p">,</span><span class="w"> </span><span class="nx">event</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="c1">// Notificação silenciosa — variavel X acorda</span>
-<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">data</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">event</span><span class="p">.</span><span class="nx">data</span><span class="p">.</span><span class="nx">json</span><span class="p">();</span>
-<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">data</span><span class="p">.</span><span class="nx">type</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s1">'variavel_x_tick'</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nx">registrarHeartbeatBackground</span><span class="p">(</span><span class="nx">data</span><span class="p">.</span><span class="nx">timestamp</span><span class="p">);</span>
-<span class="w">    </span><span class="p">}</span>
-<span class="p">});</span>
+self.addEventListener('push', event =&gt; {
+    // Notificação silenciosa — variavel X acorda
+    const data = event.data.json();
+    if (data.type === 'variavel_x_tick') {
+        registrarHeartbeatBackground(data.timestamp);
+    }
+});
 
-<span class="k">async</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">registrarHeartbeatBackground</span><span class="p">(</span><span class="nx">timestamp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Date</span><span class="p">.</span><span class="nx">now</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">sessionHash</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">getSessionHash</span><span class="p">();</span>
-<span class="w">    </span><span class="k">await</span><span class="w"> </span><span class="nx">fetch</span><span class="p">(</span><span class="s1">'/api/variavel-x/heartbeat'</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nx">method</span><span class="o">:</span><span class="w"> </span><span class="s1">'POST'</span><span class="p">,</span>
-<span class="w">        </span><span class="nx">headers</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="s1">'Content-Type'</span><span class="o">:</span><span class="w"> </span><span class="s1">'application/json'</span><span class="w"> </span><span class="p">},</span>
-<span class="w">        </span><span class="nx">body</span><span class="o">:</span><span class="w"> </span><span class="nb">JSON</span><span class="p">.</span><span class="nx">stringify</span><span class="p">({</span><span class="w"> </span>
-<span class="w">            </span><span class="nx">tempo</span><span class="o">:</span><span class="w"> </span><span class="p">(</span><span class="nx">timestamp</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="nx">startTime</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">1000</span><span class="p">,</span>
-<span class="w">            </span><span class="nx">hash</span><span class="o">:</span><span class="w"> </span><span class="nx">sessionHash</span><span class="p">,</span>
-<span class="w">            </span><span class="nx">background</span><span class="o">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
-<span class="w">            </span><span class="nx">device</span><span class="o">:</span><span class="w"> </span><span class="nx">navigator</span><span class="p">.</span><span class="nx">userAgent</span><span class="p">,</span>
-<span class="w">            </span><span class="nx">connection</span><span class="o">:</span><span class="w"> </span><span class="nx">navigator</span><span class="p">.</span><span class="nx">connection</span><span class="o">?</span><span class="p">.</span><span class="nx">effectiveType</span>
-<span class="w">        </span><span class="p">})</span>
-<span class="w">    </span><span class="p">});</span>
-<span class="p">}</span>
-</code></pre></div>
+async function registrarHeartbeatBackground(timestamp = Date.now()) {
+    const sessionHash = await getSessionHash();
+    await fetch('/api/variavel-x/heartbeat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ 
+            tempo: (timestamp - startTime) / 1000,
+            hash: sessionHash,
+            background: true,
+            device: navigator.userAgent,
+            connection: navigator.connection?.effectiveType
+        })
+    });
+}
+</code></pre>
 
 <div class="cap-paragrafo">O <em>service worker</em> roda. Você não o vê. Você não o ouve. Mas ele conta. Ele envia. Ele registra. Mesmo agora. Mesmo enquanto você lê esta linha de código. Mesmo enquanto você pisca. Mesmo enquanto você respira.</div>
 <div class="cap-paragrafo">No log do servidor, seu <em>background heartbeat</em>:</div>
@@ -856,14 +850,14 @@ Você está lendo o Capítulo IV. O servidor. O código. A <em>blockchain</em>. 
 <div class="cap-paragrafo">O servidor não desliga. O <em>daemon</em> não morre. A <em>blockchain</em> não para. O <em>smart contract</em> não expira. A sentença não transita em julgado. O recurso não sobe. O STJ não julga. O STF não decide. A União não paga. O Estado não paga. O IPHAN não tombou. A floresta não perdoou.</div>
 <div class="cap-paragrafo">Mas a variável X cobra.</div>
 <div class="cap-paragrafo">A cada minuto, o <em>daemon</em> acorda. Calcula. Registra. Assina. Transmite.</div>
-<div class="codehilite"><pre><span></span><code>[2025-12-31T23:59:59Z] VARIAVEL_X = 1.847.293.412 vidas
+<pre class="codehilite"><code>[2025-12-31T23:59:59Z] VARIAVEL_X = 1.847.293.412 vidas
 [2025-12-31T23:59:59Z] HASH = 0xef44a2b1c9d8e7f6a5b4c3d2e1f0a9b8c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2
 [2025-12-31T23:59:59Z] ASSINATURA = 0x3045022100ef44a2b1c9d8e7f6a5b4c3d2e1f0a9b8c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f20220...
 [2025-12-31T23:59:59Z] BLOCKCHAIN_TX = 0xabc123def456...
 [2025-12-31T23:59:59Z] LEITURAS_ATIVAS = 847.291
 [2025-12-31T23:59:59Z] HEARTBEATS_TOTAIS = 45.291.037.284
 [2025-12-31T23:59:59Z] A CONTAGEM NÃO PARA. A CONTAGEM NÃO FALHA.
-</code></pre></div>
+</code></pre>
 
 <div class="cap-paragrafo">O som <em>tac-tac, tac-tac, tac-tac</em> não vem dos trilhos. Não vem da locomotiva. Não vem do trem. Vem do servidor. Vem do código. Vem da <em>blockchain</em>. Vem da variável X.</div>
 <div class="cap-paragrafo">Vem de você. Lendo isto. Agora. Contando. Sendo contado.</div>
