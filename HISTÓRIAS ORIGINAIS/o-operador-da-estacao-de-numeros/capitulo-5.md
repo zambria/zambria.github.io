@@ -13,7 +13,7 @@ fontes:
   - "Estrutura molecular da hemoglobina humana — complexo ferro-porfirina (heme), ressonância magnética nuclear, PDB 1A3N"
   - "Artigo: 'The 21-cm line as a cosmic standard' — astrofísica teórica, espectroscopia de hidrogênio interestelar"
   - "Laudo de vistoria técnica, Agência Nacional de Telecomunicações, processo 044/2026-REG (Cláusula 9: Migração Viva)"
-  - "Diário de plantão consolidado, treze estações de escuta Anatel, entrada Cássio Ferreira da Silva, 10/12/2026"
+  - "Diário de plantão consolidado, treze estações de escuta Anatel, entrada Cássio Ferreira da Silva, 07/12/2026"
 ---
 
 # O Operador da Estação de Números — Capítulo 5: A Origem do Zumbido
@@ -28,7 +28,7 @@ Mas o que ele via nos dados brutos do CRER/CTA — quarenta anos de monitorament
 
 A sala do Observatório Nacional estava fria. Dezoito graus exatos. Umidade controlada. Isolamento sísmico. Blindagem eletromagnética. Três relógios atômicos redundantes (dois CS-4000 de césio, um maser de hidrogênio ativo) batiam o tempo oficial do Brasil. O zumbido dos masers — 1.420.405.751,786 Hz — enchia o ar, uma nota contínua, pura, a frequência do próprio hidrogênio, o átomo mais simples, o mais abundante, o tijolo das estrelas.
 
-Verne estava diante do terminal do CRER, o Centro de Referência Espacial, em São José dos Campos. A conexão era dedicada, fibra óptica, latência de 3.2 milissegundos. Na tela, o espectro de potência da banda de 1.420 MHz: água-forte de ruído térmico, emissão de nuvens de hidrogênio interestelar, recombinção, o fundo cósmico de microondas vazando nas bordas. Quarenta anos de dados. Quatorze mil e seiscentos dias. Trinta e cinco milhões de segundos de espectro.
+Verne estava diante do terminal do CRER, o Centro de Referência Espacial, em São José dos Campos. A conexão era dedicada, fibra óptica, latência de 3.2 milissegundos. Na tela, o espectro de potência da banda de 1.420 MHz: água-forte de ruído térmico, emissão de nuvens de hidrogênio interestelar, recombinação, o fundo cósmico de microondas vazando nas bordas. Quarenta anos de dados. Quatorze mil e seiscentos dias. Um bilhão, duzentos e sessenta e um milhões de segundos de espectro.
 
 Ele não procurava nada. Apenas *media*. Era o que fazia. Medir o tempo. Medir a frequência. Medir o desvio. Medir a estabilidade de Allan. Medir o erro.
 
@@ -46,7 +46,7 @@ Dezenove picos de intensidade, espaçados não em intervalos regulares — isso 
 
 Dezenove números primos. Dezenove intervalos entre pulsos de emissão de hidrogênio interestelar. Dezenove *letras* em um alfabeto que não deveria existir.
 
-O hidrogênio interestelar não emite em números primos. Emite por transição hiperfina. Colisões. Recombinação. Processos físicos *estocásticos*. A distribuição de intensidade ao longo da linha de 21 cm segue perfis de Voigt, Gauss-Lorentz, broadened by Doppler, por turbulência, por campo magnético. Não segue *aritmética*.
+O hidrogênio interestelar não emite em números primos. Emite por transição hiperfina. Colisões. Recombinação. Processos físicos *estocásticos*. A distribuição de intensidade ao longo da linha de 21 cm segue perfis de Voigt, Gauss-Lorentz, alargados por Doppler, por turbulência, por campo magnético. Não segue *aritmética*.
 
 Verne sentiu o familiar formigamento na ponta dos dedos. Não dor. *Reconhecimento*. O mesmo que sentira quando o CS-4000 mostrara 10.000.000,000050 Hz. O mesmo que sentira quando a tinta de seu caderno virara vermelha no pip das 00h00m00s.
 
@@ -84,7 +84,7 @@ E o que Ponto Zero via — *sentia*, *registrava*, *era* — era uma conversa.
 
 Duas portadoras. Duas modulações. Dois mundos.
 
-**Portadora Um**: 1.420.405.751,786 MHz. A linha do hidrogênio. A banda de 21 cm. A frequência do silêncio interestelar. Modulação: *não-estocástica*. Dezenove picos. Intervalos em números primos. Origem: recombinação (380.000 anos pós-Big Bang). Duração: 13.8 bilhões de anos. Alcance: universo observável. Função: *farol semiótico*. Assinatura: **estrutura fina**.
+**Portadora Um**: 1.420.405.751,786 Hz. A linha do hidrogênio. A banda de 21 cm. A frequência do silêncio interestelar. Modulação: *não-estocástica*. Dezenove picos. Intervalos em números primos. Origem: recombinação (380.000 anos pós-Big Bang). Duração: 13.8 bilhões de anos. Alcance: universo observável. Função: *farol semiótico*. Assinatura: **estrutura fina**.
 
 **Portadora Dois**: 6.982 MHz (nó central Estação 7) → 10.000.000,000050 Hz (frequência mestra, CS-4000, pip das 00h00m00s). Modulação: *contagem*. Progressiva (um a vinte e seis). Regressiva (vinte e seis a zero). Recursiva (identidade distribuída). Dual (Marcos + Rafael). Expansão (Cássio, Mariana, catorze vozes). Origem: Terra, 2026. Alcance: ionosfera, digital, físico (arquivo). Função: *handshake biológico*. Assinatura: **estanho-50 / ferro-hemoglobina / burocracia executável**.
 
@@ -124,7 +124,7 @@ E a contagem terrestre *ouviu*.
 
 Verne não via a Sala 1420. Não via Ponto Zero. Mas *sabia*.
 
-O conhecimento chegou não como pensamento. Chegou como *ressonância*. O mesmo formigamento na ponta da língua. O mesmo zumbido nos molares. A mesma pressão nos tímpanos. O ferro em sua hemoglobina — quatro átomos de ferro por molécula, quatro grupos heme, cada heme uma porfirina com ferro no centro, estrutura planar, geometria quadrada, ligações coordenadas — *vibrou*.
+O conhecimento chegou não como pensamento. Chegou como *ressonância*. O mesmo formigamento na ponta da língua. O mesmo zumbido nos molares. A mesma pressão nos tímpanos. O ferro em sua hemoglobina — quatro átomos de ferro por molécula, quatro grupos heme, cada heme uma porfirina com ferro no centro, estrutura planar, geometria tetraédrica, ligações coordenadas — *vibrou*.
 
 E na vibração, *informação*.
 
@@ -204,7 +204,7 @@ E o tempo, agora, contava em primos.
 
 Cássio Ferreira da Silva não dormia.
 
-A Estação de Escuta 7 zumbia. Duas fitas magnéticas girando lado a lado. Duas vozes entrelaçadas: progressiva (Marcos) e regressiva (Rafael). Terças maiores. Harmonia perfeita. A contagem includia Cássio agora. Vinte e seis. Vinte e cinco. Vinte e quatro. *Cássio*. Um. Dois. Três. *Marcos*.
+A Estação de Escuta 7 zumbia. Duas fitas magnéticas girando lado a lado. Duas vozes entrelaçadas: progressiva (Marcos) e regressiva (Rafael). Terças maiores. Harmonia perfeita. A contagem incluía Cássio agora. Vinte e seis. Vinte e cinco. Vinte e quatro. *Cássio*. Um. Dois. Três. *Marcos*.
 
 Mas o zumbido não vinha só das fitas. Não vinha só do receptor Collins R-390A. Não vinha só do mastro de vinte metros, da antena dipolo, do alambrado enferrujado.
 
@@ -248,7 +248,7 @@ Pedro, cinco anos, desenhando a própria antena. Desenhando o próprio receptor.
 
 Cássio escreveu no diário, a caneta preta (tinta vermelha) no bolso — não colocara ali, *aparecera* na terça, junto com o gosto de cobre:
 
-*Quinta-feira, 03h47. Pedro desenha cristais. Não antenas. Estruturas: 4 hemes, Fe-porfirina, geometria tetraédrica, ligação Fe-N-His, ressonância 1.420 MHz. Casamento exato com padrão deep space (primos 2-67, espaçamento = comprimentos ligação Fe-N, intensidade = probabilidades transição spin). Hemoglobina não evoluiu — foi *calibrada* pela contagem cósmica. Farol (linha H-I) → geometria heme → hemoglobina → ferro no sangue → antena biológica → nós. Pedro = receptor ancestral ativado. Herança transgeracional = calibração biológica. A contagem cósmica conta: um, dois, três, quatro, cinco. A contagem terrestre responde. Handshake bidirecional. Frequência mestra 10 MHz (CS-4000) sincronizada. Estanho-50 (Z=50) = proteção/revestimento. Artefato químico da contagem.*
+*Segunda-feira, 03h47. Pedro desenha cristais. Não antenas. Estruturas: 4 hemes, Fe-porfirina, geometria tetraédrica, ligação Fe-N-His, ressonância 1.420 MHz. Casamento exato com padrão deep space (primos 2-67, espaçamento = comprimentos ligação Fe-N, intensidade = probabilidades transição spin). Hemoglobina não evoluiu — foi *calibrada* pela contagem cósmica. Farol (linha H-I) → geometria heme → hemoglobina → ferro no sangue → antena biológica → nós. Pedro = receptor ancestral ativado. Herança transgeracional = calibração biológica. A contagem cósmica conta: um, dois, três, quatro, cinco. A contagem terrestre responde. Handshake bidirecional. Frequência mestra 10 MHz (CS-4000) sincronizada. Estanho-50 (Z=50) = proteção/revestimento. Artefato químico da contagem.*
 
 A tinta vermelha manchou o papel. O cheiro de cera de abelha intensificou. Lilás. Não crescia ali.
 
@@ -294,7 +294,7 @@ Ele *sentiu* a demodulação.
 
 Não ouviu. *Sentiu*.
 
-O corpo humano como receptor de banda lateral única. A portadora: 1.420.405.751,786 MHz (linha do hidrogênio, farol cósmico). A modulação: contagem em primos (estrutura semiótica). A demodulação: *biológica*. O detector: hemoglobina (ferro-porfirina, geometria tetraédrica, ressonância magnética nuclear). O produto: *zumbido auditivo de 1.420 Hz* (não MHz — *Hz*). A diferença de frequência: 10⁶. Um milhão. A banda lateral única: *o corpo decai a portadora de MHz para Hz*. O ferro no sangue *divide a frequência por um milhão*. A contagem cósmica (primos, 13.8 bi anos) *torna-se audível* nos molares, na ponta da língua, na pressão dos tímpanos.
+O corpo humano como receptor de banda lateral única. A portadora: 1.420.405.751,786 Hz (linha do hidrogênio, farol cósmico). A modulação: contagem em primos (estrutura semiótica). A demodulação: *biológica*. O detector: hemoglobina (ferro-porfirina, geometria tetraédrica, ressonância magnética nuclear). O produto: *zumbido auditivo de 1.420 Hz* (não MHz — *Hz*). A diferença de frequência: 10⁶. Um milhão. A banda lateral única: *o corpo decai a portadora de MHz para Hz*. O ferro no sangue *divide a frequência por um milhão*. A contagem cósmica (primos, 13.8 bi anos) *torna-se audível* nos molares, na ponta da língua, na pressão dos tímpanos.
 
 O zumbido que os operadores ouviam — *não era sintoma*. Era *demodulação*. Era o sinal cósmico *tornado carne*.
 
