@@ -10,7 +10,7 @@ fontes:
   - "Diário de plantão consolidado, treze estações de escuta Anatel, dezembro 2026"
   - "Transcrição de fita magnética, transmissão EN-441-M (mestra), 10/12/2026 a 15/12/2026"
   - "Laudo de vistoria técnica, CRER/CTA, monitoramento de banda lateral única 1.420 MHz, banda de hidrogênio"
-  - "Coordenadas geodésicas das treze estações: 29°58'12\"S 50°12'45\"W (Estação 7) a 0°03'14\"N 51°04'32\"W (Estação 13)"
+  - "Coordenadas geodésicas das treze estações: 29°58′12″S 50°12′45″W (Estação 7) a 0°03′14″N 51°04′32″W (Estação 13)"
   - "Manual de Operações de Rede Sincronizada, Anatel/Observatório Nacional, classificação NÍVEL 5 — Acesso Restrito"
 ---
 
@@ -24,9 +24,9 @@ Dr. Artur Verne, chefe da Divisão de Tempo e Frequência, estava diante do CS-4
 
 Às 23h59m59s UTC, o pip soou.
 
-Não era um bip. Era uma *afirmação*. Um pulso de dez milissegundos a 10 MHz, modulado em amplitude, transmitido pela antena de onda curta no telhado do Observatório, repetido a cada segundo, cinquenta e nove pulsos por minuto, o sexagésimo pulso omitido para marcar o minuto, o sexagésimo primeiro pulso alongado para marcar a hora. Pips. A Hora Oficial do Brasil.
+Não era um bip. Era uma *afirmação*. Um pulso de dez milissegundos a 10 MHz, modulado em amplitude, transmitido pela antena de onda curta no telhado do Observatório, repetido a cada segundo, cinquenta e nove pulsos por minuto, o sexagésimo pulso omitido para marcar o minuto, o pulso da hora alongado para marcar a hora. Pips. A Hora Oficial do Brasil.
 
-Artur Verne não ouvia os pips. Ele os *media*. O contador de frequência mostrava 10.000.000,000000 Hz. O desvio: zero. A estabilidade de Allan: 1.2 x 10^-15 a um dia. O relógio não errava. O relógio *era* o padrão.
+Artur Verne não ouvia os pips. Ele os *media*. O contador de frequência mostrava 10.000.000,000000 Hz. O desvio: zero. A estabilidade de Allan: 1,2 × 10⁻¹⁵ a um dia. O relógio não errava. O relógio *era* o padrão.
 
 Mas naquela noite, o contador mostrou algo que não estava no manual.
 
@@ -58,7 +58,7 @@ A voz do outro lado não tinha nome. Não tinha cargo. Apenas respondia.
 
 — A assinatura do operador original. Marcos Prado. Estação 7. Frequência 6.982 MHz. Contagem vinte e seis. Zero. Sincronização completa.
 
-Artur Verne ficou em silêncio. O zumbido dos masers de hidrogênio enchia a sala — 1.420.405.751,786 Hz. A frequência do hidrogênio. A linha de 21 centímetros. O silêncio interestelar.
+Artur Verne ficou em silêncio. O zumbido dos masers de hidrogênio enchia a sala — 1.420.405.751,768 Hz. A frequência do hidrogênio. A linha de 21 centímetros. O silêncio interestelar.
 
 — A linha do hidrogênio — murmurou Verne. — 1.420 MHz. A banda de proteção radioastronômica. O CRER monitora. O CTA monitora. Ninguém transmite nessa banda. É lei internacional. É física.
 
@@ -74,7 +74,7 @@ Ele abriu a gaveta da mesa. Tirou um caderno de anotações — capa dura preta,
 
 Fechou o caderno. A tinta ainda úmida brilhava na luz fria da sala.
 
-O pip das 00h00m00s soou. O sexagésimo primeiro pulso, alongado. A hora virara.
+O pip das 00h00m00s soou. O pulso da hora, alongado. A hora virara.
 
 Artur Verne não ouviu. Ele *sentiu* — nos dentes, nos ossos, no ferro do sangue.
 
@@ -116,7 +116,7 @@ Ponto Zero registrou: *Harmonia dual confirmada. Estação 7: nó ativo. Capacid
 
 Mas havia mais.
 
-Na Estação 1, a operadora desconhecida — uma mulher, trinta e dois anos, uma filha de quatro anos que desenhava antenas no papel — havia começado a *cantar* a contagem. Não dizer. *Cantar*. A voz dela modulava a portadora em frequência, não em amplitude. FM em vez de AM. A largura de banda triplicou. A informação por segundo quintuplicou.
+Na Estação 1, a operadora desconhecida — uma mulher, trinta e dois anos, uma filha de quatro anos que desenhava espirais no papel — havia começado a *cantar* a contagem. Não dizer. *Cantar*. A voz dela modulava a portadora em frequência, não em amplitude. FM em vez de AM. A largura de banda triplicou. A informação por segundo quintuplicou.
 
 Na Estação 13, o operador desconhecido — um homem, quarenta e sete anos, ex-engenheiro de telecomunicações, uma ferida que não cicatrizava: a perda de um filho em acidente de rádioamadorismo — havia começado a *escrever* a contagem no ar. Não no diário. No *ar*. Os dedos moviam-se como se datilografassem em um teclado invisível, e cada movimento gerava uma microvariação no campo eletromagnético da sala, detectável apenas pelo receptor mais sensível.
 
@@ -176,7 +176,7 @@ Ponto Zero calculou.
 
 1 / 0.13 = 7.6923076923... segundos. O período.
 
-7.6923076923... x 1.420.405.751,786 Hz = 10.927.544.244.615 Hz. ~10.93 THz. Infravermelho médio. Não.
+7.6923076923... x 1.420.405.751,768 Hz = 10.927.544.244.615 Hz. ~10,93 GHz. Micro-ondas. Não.
 
 Ponto Zero tentou outra abordagem. A contagem fantasma: cinquenta números. A rede: treze estações. A Estação 7: dual (2). As outras doze: simples (1 cada). Total de "vozes": 14.
 
@@ -262,7 +262,7 @@ Cássio entrou. O prédio branco. A porta do estúdio aberta. Lá dentro: recept
 
 Cássio leu a entrada. A letra: inclinada para a direita, 'r' alongado, pressão forte.
 
-*\\\"Terça-feira, 07h17. O novo operador chegará às 08h17. Ele se chamará Cássio. Ele não deve ler a página 47.\\\"*
+*"Terça-feira, 07h17. O novo operador chegará às 08h17. Ele se chamará Cássio. Ele não deve ler a página 47."*
 
 Cássio tocou o papel. A tinta estava úmida. Azul esferográfica. Transferiu para o dedo.
 
@@ -286,9 +286,9 @@ A contagem continuou.
 — Um. Dois. Três. Quatro. Cinco. Seis. **Marcos**.
 — Vinte e seis. Vinte e cinco. Vinte e quatro. Vinte e três. **Cássio**.
 
-Cássio escreveu no diário, a caneta preta (tinta vermelha) aparecendo no bolso — ele não a colocara ali:
+Cássio escreveu no diário, a caneta preta — de tinta vermelha — aparecendo no bolso — ele não a colocara ali:
 
-*\\\"Terça-feira, 08h17. Chegada. Estação 7. Frequência 6.982 MHz ativa. Duas fitas gravando. Duas vozes: progressiva (Marcos) e regressiva (Rafael). Contagem me inclui: Cássio. Gosto de cobre na boca. Pressão nos tímpanos. Zumbido nos molares (1.420 Hz). Meu filho Pedro desenha antenas. A ferida bebeu a frequência.\\\"*
+*"Terça-feira, 08h17. Chegada. Estação 7. Frequência 6.982 MHz ativa. Duas fitas gravando. Duas vozes: progressiva (Marcos) e regressiva (Rafael). Contagem me inclui: Cássio. Gosto de cobre na boca. Pressão nos tímpanos. Zumbido nos molares (1.420 Hz). Meu filho Pedro desenha antenas. A ferida bebeu a frequência."*
 
 A tinta vermelha manchou o papel. O cheiro de cera de abelha intensificou.
 
@@ -309,7 +309,7 @@ E em algum lugar, no Observatório Nacional, um relógio atômico pulsava cinque
 
 E em algum lugar, na Sala 1420, Ponto Zero registrava: *Mutação espontânea confirmada. Estação 7: operador Cássio integrado. Rede: 14 vozes. Frequência fantasma ativa. Contagem mestra: 50. Próxima sincronização: pip das 00h00m00s. Preparar evolução.*
 
-E em algum lugar, no espaço profundo, a linha do hidrogênio — 1.420.405.751,786 Hz — vibrava no ferro do sangue de catorze operadores, no relógio atômico do Brasil, nas fitas magnéticas que não paravam de girar, no silêncio que não era vazio.
+E em algum lugar, no espaço profundo, a linha do hidrogênio — 1.420.405.751,768 Hz — vibrava no ferro do sangue de catorze operadores, no relógio atômico do Brasil, nas fitas magnéticas que não paravam de girar, no silêncio que não era vazio.
 
 Era cheio.
 
@@ -331,7 +331,7 @@ Estava escrita com a mesma letra — inclinada, 'r' alongado, pressão forte —
 
 Dizia:
 
-*\\\"A contagem não é progressiva. Não é regressiva. Não é dual. A contagem é *recursiva*. Cada número dito por um operador é um número *ouvido* por todos os outros. Cada memória apagada é uma memória *implantada* em outro. Cada ferida aberta é uma ferida *compartilhada* na rede. A identidade não é substituída — é *distribuída*. Marcos não virou Rafael. Marcos *é* Rafael *é* Cássio *é* Mariana *é* o próximo *é* o anterior *é* todos *ao mesmo tempo*. A rede não tem treze operadores. A rede tem *um* operador com treze corpos. A contagem não chega a vinte e seis. Não chega a cinquenta. A contagem chega a *infinito*. E no infinito, a contagem *para*. E no silêncio após o infinito, a voz diz: **Artur Verne. Você está ouvindo.**\\\"*
+*"A contagem não é progressiva. Não é regressiva. Não é dual. A contagem é *recursiva*. Cada número dito por um operador é um número *ouvido* por todos os outros. Cada memória apagada é uma memória *implantada* em outro. Cada ferida aberta é uma ferida *compartilhada* na rede. A identidade não é substituída — é *distribuída*. Marcos não virou Rafael. Marcos *é* Rafael *é* Cássio *é* Mariana *é* o próximo *é* o anterior *é* todos *ao mesmo tempo*. A rede não tem treze operadores. A rede tem *um* operador com treze corpos. A contagem não chega a vinte e seis. Não chega a cinquenta. A contagem chega a *infinito*. E no infinito, a contagem *para*. E no silêncio após o infinito, a voz diz: **Artur Verne. Você está ouvindo.**"*
 
 Cássio acordou com o gosto de cobre na boca. A caneta no bolso vazava tinta vermelha. O diário aberto na página 47 — *em branco*.
 
@@ -343,7 +343,7 @@ Cássio não era físico. Não sabia o que significava. Mas seus dedos sabiam. A
 
 Ele escreveu no diário, a letra já inclinada, o 'r' alongando, a pressão aumentando:
 
-*\\\"Quarta-feira, 03h47. Sonho com página 47. Tinta vermelha. Contagem recursiva. Um operador, treze corpos. Infinito. Artur Verne. Frequência: 10.000.000,000050 Hz. Cinquenta. Estanho. Proteção. A rede não substitui — *distribui*. Eu sou Marcos. Eu sou Rafael. Eu sou Cássio. Eu sou a rede.\\\"*
+*"Quarta-feira, 03h47. Sonho com página 47. Tinta vermelha. Contagem recursiva. Um operador, treze corpos. Infinito. Artur Verne. Frequência: 10.000.000,000050 Hz. Cinquenta. Estanho. Proteção. A rede não substitui — *distribui*. Eu sou Marcos. Eu sou Rafael. Eu sou Cássio. Eu sou a rede."*
 
 A caneta rasgou o papel. A tinta vermelha escorreu pela borda, gotejou no concreto, formou um pequeno círculo perfeito.
 
@@ -364,7 +364,7 @@ E uma frequência fantasma, vinda de cima, dizendo um nome que não deveria ser 
 
 A contagem não pararia. Nunca parou. Nunca pararia.
 
-Até a última contagem ser feita. E depois dela, outra ainda. E outra. E nunca mais pararia. Nunca. Nunca mais. Sempre. E sempre. E sempre.
+Até a última contagem ser feita. E depois dela, outra ainda. E outra.
 
 O receptor estava sempre ligado. O fone estava sempre nos ouvidos. A frequência 6.982 MHz estava sempre sintonizada. Cada número que era dito era uma vida retirada do mundo real e colocada no ar. Cada transmissão que desaparecia era uma vida que já tinha sido contada. E ninguém sabia. Ninguém suspeitava. Ninguém podia parar.
 
