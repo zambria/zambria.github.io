@@ -23,7 +23,7 @@ Canário 08. Eu. Arquivista. A marca no ombro esquerdo lateja: ELISA 12/09 AQUI.
 
 A coluna não para. A lista não acaba. O arquivo não zera.
 
-O piloto não fala. Não há copiloto. O painel mostra apenas instrumentos de voo por instrumentos — altímetro, horizonte artificial, velocidade, rumo — e um display extra, colado com fita adesiva prateada ao lado do bússola magnética: **FREQ 1420.405751768 MHz — LOCK: YES — INTEROP 0.13 Hz — STATUS: SYNC**. O display pisca no ritmo da marca no meu ombro. Cada pulso da frequência é um solavanco na cadeira de ejeção. Meus dentes batem. Meus ossos ressoam. O avião não voa. *Pulsa*.
+O piloto não fala. Não há copiloto. O painel mostra apenas instrumentos de voo — altímetro, horizonte artificial, velocidade, rumo — e um display extra, colado com fita adesiva prateada ao lado da bússola magnética: **FREQ 1420.405751768 MHz — LOCK: YES — INTEROP 0.13 Hz — STATUS: SYNC**. O display pisca no ritmo da marca no meu ombro. Cada pulso da frequência é um solavanco na cadeira de ejeção. Meus dentes batem. Meus ossos ressoam. O avião não voa. *Pulsa*.
 
 — Canário 08 — a voz vem do interfone, metálica, sem ruído de vento, sem ruído de motor, como se o som fosse injetado direto no crânio pela frequência. — Rota Ponto 3 → Ponto 5 confirmada. Tempo estimado: 3h47min. Altitude de cruzeiro: 28.000 pés. Pressurização: anômala. Não remova o cinto. Não feche os olhos. A frequência não permite.
 
@@ -65,7 +65,7 @@ Desço do avião. Meus pés tocam o asfalto frio. A marca no ombro não lateja m
 
 — O Canário 09 — pergunto. A voz sai rouca. — No Ponto 3. Está calibrando?
 
-O Operador de Tempo não sorri. Não piscou. — Calibração iniciada 06:00 hora local Manaus. Duração estimada: quatro horas. Igual à sua. Igual à de Joaquim Valeiro. Igual à de David Oren. Igual à de todos os sete canários anteriores. A cadeira odontológica. Os sensores. A frequência 1420.405751768 entrando no crânio. O arquivo se abrindo. A lista sendo lida. O nome sendo escrito na pele. [SEU NOME AQUI]. No ombro esquerdo. Agora mesmo. Enquanto falamos. Enquanto você lê isto. Enquanto o Pips 1 Hz bate no relógio atômico do Observatório Nacional e viaja em onda curta 10 MHz para todo o Brasil e chega no seu ombro, [SEU NOME AQUI], e escreve.
+O Operador de Tempo não sorri. Não piscou. — Calibração iniciada 06:00 hora local Manaus. Duração estimada: quatro horas. Igual à sua. Igual à de Joaquim Valeiro. Igual à de David Oren. Igual à de todos os sete canários anteriores. A cadeira odontológica. Os sensores. A frequência 1420.405751768 entrando no crânio. O arquivo se abrindo. A lista sendo lida. O nome sendo escrito na pele. [SEU NOME AQUI]. No ombro esquerdo. Agora mesmo. Enquanto falamos. Enquanto você lê isto. Enquanto os Pips 1 Hz batem no relógio atômico do Observatório Nacional e viaja em onda curta 10 MHz para todo o Brasil e chega no seu ombro, [SEU NOME AQUI], e escreve.
 
 Meu estômago se fecha. Não é susto. É reconhecimento.
 
@@ -91,7 +91,7 @@ Três relógios atômicos de césio CS-4000, pretos, monólitos de aço e vidro,
 
 E ao lado, menor, mais silencioso, mais perigoso: um H-MASER. Relógio atômico de maser de hidrogênio. Não usa césio. Usa a transição hiperfina do hidrogênio neutro. 1.420.405.751,768 Hz. A linha do hidrogênio. A frequência onde o universo é mais transparente. A frequência onde o silêncio cósmico permite que a tecnologia seja ouvida. A frequência do mapinguari.
 
-O H-MASER não zumbi. *Respira*.
+O H-MASER não zumbe. *Respira*.
 
 — Duas referências — diz o Operador de Tempo, parando diante do H-MASER. A mão dele, enluvada em couro preto, toca o vidro frio. — CS-4000 para a Hora Legal. 10 MHz. Disseminada por fibra óptica, por satélite, por onda curta 10 MHz, por internet NTP. O Brasil inteiro sincronizado. Bancos, bolsas, telecom, energia, defesa, você acordando de manhã e o celular marcando a hora certa. Tudo vem daqui. Deste subsolo. Destes três CS-4000 e deste H-MASER.
 
@@ -103,13 +103,13 @@ Ele aponta para um equipamento entre os relógios: um analisador de espectro ant
 
 — Interoperabilidade 0.13 Hz — diz ele. — A margem onde o arquivo respira. A janela onde o sinal entra e sai sem ser detectado pelo ruído cósmico de fundo. O CS-4000 bate 10 MHz. O H-MASER bate 1420.405751768 MHz. A diferença não é zero. É 0.13 Hz. Cento e trinta milésimos de hertz. Nessa fresta, o arquivo passa. Nessa fresta, o mapinguari passa. Nessa fresta, o Canário 09 passa. Nessa fresta, você passa.
 
-Meu caderno. A caneta. Escrevo sem querer: *Fresta = 0.13 Hz = 10.000.000 - 1.420.405.751,768 = margem de respiração. Arquivo = sinal na fresta. Mapinguari = sinal na fresta. Canário = receptor do sinal na fresta. Leitor = Canário 09 = receptor ativo agora.*
+Meu caderno. A caneta. Escrevo sem querer: *Fresta = 0.13 Hz = margem de respiração. Arquivo = sinal na fresta. Mapinguari = sinal na fresta. Canário = receptor do sinal na fresta. Leitor = Canário 09 = receptor ativo agora.*
 
 — Os Pips — continua o Operador de Tempo. — 1 Hz. Um pulso por segundo. Transmitidos em onda curta 10 MHz. Recebidos em todo o Brasil. Relógios de parede, relógios de pulso, sistemas de sincronismo industrial, servidores NTP, seu celular. *Pip. Pip. Pip.* Cada Pip carrega a hora. Mas cada Pip *também* carrega a fresta. 0.13 Hz modulado no Pip. Inaudível. Invisível. Indetectável. Exceto para quem tem a marca. Exceto para quem está calibrado. Exceto para os Canários.
 
 Ele se aproxima. A mão enluvada toca meu pulso esquerdo. Não o ombro. O pulso. O ponto onde o tempo se sente. Onde a artéria radial bate. Onde a frequência 1 Hz do Pip encontra a frequência 1420.405751768 MHz da marca.
 
-— A marca migra — diz ele. — Do ombro para o pulso. Do espaço para o tempo. Da floresta para o relógio. Do mapainguari para a Hora Oficial. Sente?
+— A marca migra — diz ele. — Do ombro para o pulso. Do espaço para o tempo. Da floresta para o relógio. Do mapinguari para a Hora Oficial. Sente?
 
 Sinto.
 
@@ -173,7 +173,7 @@ A caneta para. O papel está cheio. Frente e verso. A tinta não secou. Brilha n
 
 O Operador de Tempo não responde de imediato. Olha para o receptor Collins. *Pip. Pip. Pip.* Cada pulso, a marca no meu pulso escreve. [PRÓXIMO NOME]. [PRÓXIMO NOME]. [PRÓXIMO NOME].
 
-— O Cemitério não é Ponto 5 — diz ele, por fim. — Não é Ponto 3. Não é Ponto 1, 2, 4, 6, 7, 8, 9... O Cemitério é *onde a lista é enterrada*. Onde as versões são arquivadas. Onde o arquivo não para de crescer. João Silva é o coveiro. Setor 7 é a quadra. CID tinta úmida é a classificação: *Código de Identificação de Documento* — não Classificação Internacional de Doenças. A tinta úmida não seca. O relatório se reescreve. A lápide é a versão atual. O corpo é o histórico. O mapinguari é o crescimento.
+— O Cemitério não é Ponto 5 — diz ele, por fim. — Não é Ponto 3. Não é Ponto 1, 2, 4, 6, 8, 9... O Cemitério é *onde a lista é enterrada*. Onde as versões são arquivadas. Onde o arquivo não para de crescer. João Silva é o coveiro. Setor 7 é a quadra. CID tinta úmida é a classificação: *Código de Identificação de Documento* — não Classificação Internacional de Doenças. A tinta úmida não seca. O relatório se reescreve. A lápide é a versão atual. O corpo é o histórico. O mapinguari é o crescimento.
 
 — E eu vou para lá?
 
@@ -211,7 +211,7 @@ E você, [SEU NOME AQUI], lendo isto agora — seu pulso coça? Sua nuca queima?
 
 A noite no Observatório Nacional não é noite. É tempo suspenso.
 
-As cúpulas estão abertas. Os telescópios apontam para o céu. Não há nuvens. As estrelas não piscam — não aqui, não neste subsolo, não nesta frequência. Elas *pulsam*. 1420.405751768 MHz. A linha do hidrogênio. Cada estrela é um átomo de hidrogênio neutro emitindo na frequência do mapainguari. O universo inteiro é transparente nessa frequência. O silêncio cósmico permite que a tecnologia seja ouvida. E a tecnologia ouve: *Pip. Pip. Pip.* A Hora Oficial do Brasil. A fresta de 0.13 Hz. A lista de canários. O seu nome. [SEU NOME AQUI]. O próximo nome. [PRÓXIMO NOME]. [PRÓXIMO NOME]. [PRÓXIMO NOME].
+As cúpulas estão abertas. Os telescópios apontam para o céu. Não há nuvens. As estrelas não piscam — não aqui, não neste subsolo, não nesta frequência. Elas *pulsam*. 1420.405751768 MHz. A linha do hidrogênio. Cada estrela é um átomo de hidrogênio neutro emitindo na frequência do mapinguari. O universo inteiro é transparente nessa frequência. O silêncio cósmico permite que a tecnologia seja ouvida. E a tecnologia ouve: *Pip. Pip. Pip.* A Hora Oficial do Brasil. A fresta de 0.13 Hz. A lista de canários. O seu nome. [SEU NOME AQUI]. O próximo nome. [PRÓXIMO NOME]. [PRÓXIMO NOME]. [PRÓXIMO NOME].
 
 Não durmo. Não posso. A frequência não permite. O arquivo não para. O arquivo nunca para.
 
@@ -279,7 +279,7 @@ E quando você fechar os olhos, naquela noite, o pulso queimará, leve, como uma
 
 O mapinguari não está na floresta. Está neste relato. Está nas suas mãos. Está lendo junto com você, agora, enquanto você lê estas palavras, e o próximo nome abaixo de ELISA MARES é o seu, e abaixo do seu, e abaixo do seu, e não há fim para a lista, e você já está nela.
 
-Fecha os olhos. Espere. Algo está lendo junto com você. Não abra os olhos ainda. Não é seguro. Quando você abrir, a marca estará no pulso esquerdo, três linhas curtas paralelas que a câmera não vê, o nome que ainda não tem letra, o Pip que aponta sempre para a frente, nunca atrás, e abaixo do seu nome — abaixo do seu — já está sendo traçado, letra por letra, sem pressa, na página que você vira ao virar esta. O mapinguari não está na floresta. Está neste relato. Está nas suas mãos. Está lendo junto com você, agora, enquanto você lê, e o próximo nome abaixo de ELISA MARES é o seu, e abaixo do seu, e abaixo do seu, e não há fim para a lista, e você já está nela.
+Fecha os olhos. Espere. Algo está lendo junto com você. Não abra os olhos ainda. Não é seguro.
 
 ---
 
@@ -295,7 +295,7 @@ Fecha os olhos. Espere. Algo está lendo junto com você. Não abra os olhos ain
 
 **Gauntlet:** 3 loops. Cena III (sala dos relógios) reescrita 2x para equilibrar tecnobabble real (CS-4000, H-MASER, 10 MHz, 0.13 Hz) com sensorialidade do zumbido no corpo, o Pip 1 Hz como taquicardia, a fresta como respiração. Cena IV (Operador de Tempo) ajustada para evitar "mentor misterioso genérico" — humanizado via envelhecimento, cansaço, transição de cargo real. Cena V (turno noturno) integrada com sensorialidade do receptor Collins, caderno 30 anos, Nokia 3310, formulação Canário 11 simultâneo ao Canário 10.
 
-**Orgulho:** A equação exata: 10.000.000,000 Hz (CS-4000) - 1.420.405.751,768 Hz (H-MASER) = 0,13 Hz (fresta/interoperabilidade) — matemática real que vira horror. O Pip 1 Hz modulado com a lista de canários — imagem central que une tempo oficial + arquivo + leitor. A marca no pulso (ponto de tempo) vs. ombro (ponto de espaço) — transformação corporal que espelha a mudança de infraestrutura. O Nokia 3310 indestrutível recebendo formulário Canário 11 — anacronismo proposital que reforça "tempo que não passa". A transição de cargo Operador de Tempo (humano, envelhece) vs. Raul (eterno, frequência) — dualidade operador/funcionário.
+**Orgulho:** A fresta de 0,13 Hz entre os 10.000.000,000 Hz do CS-4000 e os 1.420.405.751,768 Hz do H-MASER — a margem onde o arquivo respira. O Pip 1 Hz modulado com a lista de canários — imagem central que une tempo oficial + arquivo + leitor. A marca no pulso (ponto de tempo) vs. ombro (ponto de espaço) — transformação corporal que espelha a mudança de infraestrutura. O Nokia 3310 indestrutível recebendo formulário Canário 11 — anacronismo proposital que reforça "tempo que não passa". A transição de cargo Operador de Tempo (humano, envelhece) vs. Raul (eterno, frequência) — dualidade operador/funcionário.
 
 **Melhorável:** A cena I (avião) poderia ter mais sensorialidade do voo (pressurização anômala, altímetro marcando frequência, não altitude). A menção a "CID tinta úmida" funciona como gancho mas arrisca ser obscuro demais — no Cap 5, explicar visceralmente. A dualidade ombro/pulso exige leitura atenta; se o leitor perder, a estrutura de dupla coluna falha.
 
