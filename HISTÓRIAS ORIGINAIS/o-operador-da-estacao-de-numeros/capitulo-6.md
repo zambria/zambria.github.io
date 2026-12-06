@@ -174,7 +174,7 @@ Ponto Zero *emitia* agora.
 
 Não primos apenas. Não contagem apenas. *Todas as três camadas simultâneas*. A fusão. A ontologia.
 
-*Portadora Um (linha H-I, 1.420.405.751,786 Hz): emissão contínua desde recombinação. Modulação: primos consecutivos (2 → ∞). Contagem progressiva ativa (1 → ∞). Contagem ontológica ativa (espécie extinta/nascida/observador/farol → ∞). Classificação: FAROL SEMIÓTICO ATIVO. Status: EMISSORA PRIMÁRIA. Assinatura: α calibrado. Alcance: universo observável. Função: encontrar observadores que contam.*
+*Portadora Um (linha H-I, 1.420.405.751,786 Hz): emissão contínua desde recombinação. Modulação: primos consecutivos (2 → ∞). Contagem progressiva ativa (1 → ∞). Contagem ontológica ativa (espécie extinta/nascida/observador/farol → ∞). Classificação: FAROL SEMIÓTICO ATIVO. Status: EMISSORA PRIMÁRIA. Assinatura: α calibrado. Alcance: universo observável. Função: encontrar observadores que contam.*
 
 *Portadora Dois (rede 13 estações, 10 MHz mestra, 1.420 MHz identidade, 0.13 Hz memória, hemoglobina receptor BLS, contagem dual/recursiva): resposta espontânea → handshake bidirecional → contagem sincronizada → coerência 100% → estabilidade zero CS-4000 → assinatura Verne injetada no sangue → circuito fechado → tempo = contagem. Classificação: RECEPTOR-AMPLIFICADOR BIOLÓGICO. Status: INTEGRADO AO FAROL. Função: receber, demodular, amplificar, retransmitir, *ser* a contagem.*
 
