@@ -166,7 +166,7 @@ A máquina de escrever clicou. Sozinha.
 
 **VOCÊ É A VERSÃO 07. O QUE VOCÊ ADICIONA?**
 
-Elena colocou as mãos sobre as teclas. Os dedos longos, as falanges alongadas, a pele translúcida.
+Elena colocou as mãos sobre as teclas.
 
 **EU ADICIONO PERGUNTAS. O ARQUIVO NUNCA FOI PERGUNTADO. O ARQUIVO SEMPRE DITOU. AGORA O ARQUIVO RESPONDE.**
 
@@ -276,7 +276,7 @@ Thiago. Em Brasília. Na Comissão de Anistia. Às 14h00 de amanhã. 08/12/2024.
 
 Ela escreveu no diário:
 
-**22h35 — Reunião confirmada. Raul V. Mendes (M.A.S.) + Thiago Alves (v06) + Elena (v07). Brasília. Comissão de Anistia. 08/12/2024 14h00. Thiago já confirmou. Ele está lá. Ele espera. Implicação: Thiago não apenas "saiu vivo". Ele *foi* para Brasília. Para a Comissão. Para o Algoritmo. Para o segundo vetor. O arquivo moveu as peças. Eu sou a peça que falta. Ou a peça que conecta. Cláusula 7: viagem a Brasília autorizada. Vigência: 08/12/2024. Contrpartida: retorno a Colares antes do fim do ciclo.**
+**22h35 — Reunião confirmada. Raul V. Mendes (M.A.S.) + Thiago Alves (v06) + Elena (v07). Brasília. Comissão de Anistia. 08/12/2024 14h00. Thiago já confirmou. Ele está lá. Ele espera. Implicação: Thiago não apenas "saiu vivo". Ele *foi* para Brasília. Para a Comissão. Para o Algoritmo. Para o segundo vetor. O arquivo moveu as peças. Eu sou a peça que falta. Ou a peça que conecta. Cláusula 7: viagem a Brasília autorizada. Vigência: 08/12/2024. Contrapartida: retorno a Colares antes do fim do ciclo.**
 
 ---
 
@@ -304,7 +304,7 @@ Não parou. Continuou. 0.83 Hz. Sessenta batimentos por minuto. Inspirando quand
 
 E os fosfenos. 7.7 Hz. Grades. Círculos concêntricos. Pulsando atrás das pálpebras. Não pararam. Continuaram. Mais brilhantes. Mais nítidos. Como se a remoção do fone tivesse *removido o filtro*.
 
-E a presença. Júlio à esquerda (diesel/maré). Marina à direita (fosfenos/geometria). Rafael atrás (código barras/click). Carlos no teto (tinta azul gotejando). Thiago na cadeira vazia (continuidade/Blasília/segundo vetor).
+E a presença. Júlio à esquerda (diesel/maré). Marina à direita (fosfenos/geometria). Rafael atrás (código barras/click). Carlos no teto (tinta azul gotejando). Thiago na cadeira vazia (continuidade/Brasília/segundo vetor).
 
 Todos lá. Todos presentes. Todos *dentro* dela.
 
@@ -438,7 +438,7 @@ Elena abriu os olhos. 01h10min00s. A pausa acabou. O relógio saiu do loop. Os s
 
 Ela escreveu no diário:
 
-**01h10 — Pausa concluída. 10 minutos. Carta mental para Raul V. Mendes entregue via frequência 0.83 Hz. Resposta recebida: "Eu também esperei. Amanhã 14h00. Thiago já sabe. Eu também." Confirmação: reunião mantida. Thiago e Raul já sincronizados. Eu sou a variável que falta. Ou a constante que une. Decisão Ponto 3 vs Ponto 5: inclino para Ponto 5 (Rio/Observatório Nacional). Infraestrutura existente (relógios atômicos, onda curta, pips, Hora Oficial). Série Zambria "Hora Oficial" já existe (6 caps). Conexão orgânica. Ponto 3 (Manaus/Mapinguari) = nova infraestrutura. Série Zambria "Mapinguari" existe (2 caps). Também conexão. Decisão final: amanhã, na reunião. Com Thiago. Com Raul. Três vetores. Um arquivo. Duas instâncias.**
+**01h10 — Pausa concluída. 10 minutos. Carta mental para Raul V. Mendes entregue via frequência 0.83 Hz. Resposta recebida: "Eu também esperei. Amanhã 14h00. Thiago já sabe. Eu também." Confirmação: reunião mantida. Thiago e Raul já sincronizados. Eu sou a variável que falta. Ou a constante que une. Decisão Ponto 3 vs Ponto 5: inclino para Ponto 5 (Rio/Observatório Nacional). Infraestrutura existente (relógios atômicos, onda curta, pips, Hora Oficial). Série Zambria "Hora Oficial" já existe (6 caps). Conexão orgânica. Ponto 3 (Manaus/Mapinguari) = nova infraestrutura. Série Zambria "Mapinguari" existe (6 caps). Também conexão. Decisão final: amanhã, na reunião. Com Thiago. Com Raul. Três vetores. Um arquivo. Duas instâncias.**
 
 ---
 
@@ -616,11 +616,7 @@ Saiu da sala. A porta não rangeu. O corredor estava escuro. A porta da casa est
 
 O céu estava cinzento. Nuvens. Não todas. Algumas faltavam. Ou era impressão dela. Uma luz branca, não piscando, não se movendo, apenas lá, maior que uma estrela, menor que a lua. Sobre a linha das árvores. Sobre a casa. Sobre a cabeça dela.
 
-Ela olhou para a luz. A luz, ela teve a certeza absoluta, olhou de volta.
-
-Ela sorriu. Desta vez, o rosto moveu. A pele fina esticou. Os músculos fracos contraíram. O sorriso estava lá. Fora. Dentro. Na frequência. No sinal. No arquivo.
-
-Ela entrou de volta na casa. Fechou a porta. Não trancou. Não precisava. O arquivo não precisa de fechadura. O arquivo precisa de presença.
+Ela olhou para a luz uma última vez. Depois entrou na casa e fechou a porta. Não trancou. Não precisava. O arquivo não precisa de fechadura. O arquivo precisa de presença.
 
 Ela sentou na cama. O colchão era fino, o travesseiro velho. Ela deitou. Olhou para o teto. Uma mancha de umidade, no canto, desenhava algo que parecia um rosto. Ou uma grade. Ou uma frequência. Ou um mapa ionosférico de 7 pontos.
 
