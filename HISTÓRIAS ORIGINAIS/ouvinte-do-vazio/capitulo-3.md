@@ -327,7 +327,7 @@ Ele encontrou uma fita DAT, etiqueta: *GRAVAÇÃO DE CAMPO - 1998 - RIO NEGRO - 
 
 Colocou no deck DAT. Apertou *Play*.
 
-Ruído digital. Depois, vozes. Duas vozas masculinas, português com sotaque militar.
+Ruído digital. Depois, vozes. Duas vozes masculinas, português com sotaque militar.
 
 *— Capitão, o equipamento não desliga. O disjuntor está desarmado, a chave geral está aberta, e a antena continua girando. O transmissor continua transmitindo. O que a gente faz?*
 
@@ -543,6 +543,6 @@ A transmissão continua.
 
 **Sementes:** Cap 4 — origem do sinal na estação SIPAM (conexão com Rafael/Cap 1); Cap 5 — espalhamento além do Alto Rio Negro (ondas curtas, internet, satélite); Cap 6 — o "arquivo" como entidade viva que não espera — *executa*.
 
-**Validador:** validator_slug: ouvinte-do-vazio (confere com SERIES_CONFIG)
+**Validador:** validator_slug: o-ouvinte-do-vazio (confere com SERIES_CONFIG)
 
 *Fim do Capítulo 3*
