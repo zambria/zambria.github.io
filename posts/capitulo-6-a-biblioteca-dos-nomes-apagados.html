@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>A Biblioteca dos Nomes Apagados — Capítulo 6: Capítulo 6 — ZAMBRIA</title>
+  <title>A Biblioteca dos Nomes Apagados — Capítulo 6 — ZAMBRIA</title>
   <link rel="stylesheet" href="../style.css">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4937131805632227" crossorigin="anonymous"></script>
   <style>
@@ -247,9 +247,13 @@
         <li><a href="capitulo-1-o-ouvinte-do-vazio.html">Capítulo 1</a></li>
         <li><a href="capitulo-2-o-ouvinte-do-vazio.html">Capítulo 2</a></li>
         <li><a href="capitulo-3-o-ouvinte-do-vazio.html">Capítulo 3</a></li>
-        <li><a href="capitulo-4-o-ouvinte-do-vazio.html">Capítulo 4</a></li>
-        <li><a href="capitulo-5-o-ouvinte-do-vazio.html">Capítulo 5</a></li>
-        <li><a href="capitulo-6-o-ouvinte-do-vazio.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-villisca-assassinatos-do-machado-1912" role="button" tabindex="0" aria-expanded="false">Série Villisca — Assassinatos do Machado 1912</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-villisca-assassinatos-do-machado-1912" style="display: none">
+        <li><a href="capitulo-1-villisca-assassinatos-do-machado-1912.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-villisca-assassinatos-do-machado-1912.html">Capítulo 2</a></li>
       </ul>
     </li>
   </ul>
@@ -426,7 +430,7 @@
 <article class="post">
 <div class="post-meta"><span class="categoria">Ficção Original</span><span>Capítulo 6 de 6</span><span>2026-11-30</span></div>
 <h1>A Biblioteca dos Nomes Apagados — Capítulo 6</h1>
-<h2>Capítulo 6</h2>
+
 <div class="texto">
 <h1 id="o-nome-abaixo-do-seu-e-voce">O Nome Abaixo do Seu É Você</h1>
 <h2 id="i-setenta-e-cinco-por-cento-de-arquivo">I. Setenta e Cinco Por Cento de Arquivo</h2>
@@ -1061,6 +1065,17 @@ Marina vira mais páginas. Vargem Grande, Paulista, Pernambuco, 2025. "O Arquivo
     function fecharSerieoouvintedovazio() { const ultimo = serieItensoouvintedovazio.length - 1; serieItensoouvintedovazio.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaoouvintedovazio.style.display = 'none'; serieListaoouvintedovazio.style.visibility = 'hidden'; serieItensoouvintedovazio.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnoouvintedovazio.setAttribute('aria-expanded', 'false'); }
     serieBtnoouvintedovazio.addEventListener('click', () => { const aberto = serieListaoouvintedovazio.style.display === 'block'; if (aberto) { fecharSerieoouvintedovazio(); } else { abrirSerieoouvintedovazio(); } });
     serieBtnoouvintedovazio.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnoouvintedovazio.click(); } });
+  }
+
+  /* Handler da série villisca-assassinatos-do-machado-1912 */
+  const serieBtnvilliscaassassinatosdomachado1912 = document.getElementById('serie-villisca-assassinatos-do-machado-1912');
+  const serieListavilliscaassassinatosdomachado1912 = document.getElementById('capitulos-villisca-assassinatos-do-machado-1912');
+  if (serieBtnvilliscaassassinatosdomachado1912 && serieListavilliscaassassinatosdomachado1912) {
+    const serieItensvilliscaassassinatosdomachado1912 = Array.from(serieListavilliscaassassinatosdomachado1912.querySelectorAll('li'));
+    function abrirSerievilliscaassassinatosdomachado1912() { serieListavilliscaassassinatosdomachado1912.style.display = 'block'; serieListavilliscaassassinatosdomachado1912.style.visibility = 'visible'; void serieListavilliscaassassinatosdomachado1912.offsetHeight; serieItensvilliscaassassinatosdomachado1912.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnvilliscaassassinatosdomachado1912.setAttribute('aria-expanded', 'true'); }
+    function fecharSerievilliscaassassinatosdomachado1912() { const ultimo = serieItensvilliscaassassinatosdomachado1912.length - 1; serieItensvilliscaassassinatosdomachado1912.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListavilliscaassassinatosdomachado1912.style.display = 'none'; serieListavilliscaassassinatosdomachado1912.style.visibility = 'hidden'; serieItensvilliscaassassinatosdomachado1912.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnvilliscaassassinatosdomachado1912.setAttribute('aria-expanded', 'false'); }
+    serieBtnvilliscaassassinatosdomachado1912.addEventListener('click', () => { const aberto = serieListavilliscaassassinatosdomachado1912.style.display === 'block'; if (aberto) { fecharSerievilliscaassassinatosdomachado1912(); } else { abrirSerievilliscaassassinatosdomachado1912(); } });
+    serieBtnvilliscaassassinatosdomachado1912.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnvilliscaassassinatosdomachado1912.click(); } });
   }
 
   /* Botão Voltar */
