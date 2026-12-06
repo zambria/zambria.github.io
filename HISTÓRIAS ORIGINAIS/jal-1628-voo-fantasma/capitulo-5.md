@@ -93,7 +93,8 @@ O cheiro não era um. Eram *quatro*. Simultâneos. Na têmpora de Corona.
 
 **Quantico, FBI Laboratory, Sala 317.** Hélio líquido. Ozônio. Epóxi. Suor. Café. Dra. Arlene Voss, 42 anos, STM Nanoscope IIIa, amostra Q-8704421 no cofre (TOP SECRET//SI//TK//GAMMA, combinação 14-28-42). Seu relatório FD-302 *escreveu sozinho* em março: *"THE NEXT ANALYST IS THE ONE WHO READS THIS."* Ela leu. Ela *tornou-se* a próxima analista. Sua têmpora latejava. **0.83 Hz**. Sincronizada com Gakona. Sincronizada com a ionosfera. Ela não analisava mais. *Era analisada*. O cursor do VT220 (âmbar, 530 ms blink) *parou de piscar*. Bloco fixo. █. O texto aparecia. *Não digitado*. *Ditado*.
 
-```THE ANALYST READS. THE IONOSPHERE WRITES.
+```
+THE ANALYST READS. THE IONOSPHERE WRITES.
 THE LETTER Q-8704421 PULSES IN THE VAULT.
 FE₃O₄ SRR. 0.83 GHZ MAGNETIC. 0.83 HZ MODULATION.
 THE VAULT IS NOT SHIELDED. NO FARADAY CAGE STOPS 0.83 HZ.
@@ -143,7 +144,8 @@ Dr. Corona no container. Sozinho. Marina foi embora (ordens: retorno INPE Brasí
 
 Corona digitou no terminal VT220. Seus dedos *não tremiam*. A têmpora latejava. **0.83 Hz**. *Sempre*.
 
-```IONOSPHERIC RESPONSE CONFIRMED.
+```
+IONOSPHERIC RESPONSE CONFIRMED.
 DATE: 15 JUL 1987 03:17:00 UTC (EXACTLY 1 YEAR AFTER SUZANO FLUXGATE EVENT)
 TRANSMITTER: HAARP PROTOTYPE, 18 ELEMENTS, 2.7 KW, 7.8 MHz
 MODULATION: 0.83 HZ + 0.13 HZ + 0.016 HZ
