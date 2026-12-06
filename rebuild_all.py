@@ -1003,13 +1003,3 @@ def rebuild_index():
 if __name__ == "__main__":
     rebuild_index()
     build_all()
-# ============ ADICIONADO PELO CRON: ouvinte-do-vazio ============
-SERIES_CONFIG["ouvinte-do-vazio"] = {
-    "title": "O Ouvinte do Vazio",
-    "category": "Fenômenos Inexplicáveis",
-    "chapters": 6,
-    "folder": "ouvinte-do-vazio",
-    "chapter_prefix": "capitulo-",
-    "other_series": "operacao-prato",
-    "validator_slug": "ouvinte-do-vazio",
-}
