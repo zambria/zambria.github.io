@@ -21,13 +21,13 @@ O ônibus da FAB não tem ar condicionado. Tem janelas que não fecham direito, 
 
 Ponto 3 Manaus. Não está no mapa. Não está no GPS. Não está na lista de instalações da FAB disponível no site oficial — Base Aérea de Manaus, Ala 8, Esquadrão Gavião, Esquadrão Escorpião, nada sobre Ponto 3. A portaria que me autorizou a entrar — Portaria FAB 1420/2024-SIL-AM — chegou por e-mail às três da manhã, anexo PDF sem assinatura digital, só um carimbo digital que não valida em nenhum verificador público. O assunto do e-mail: "Credenciamento Arquivista — Canário 08". O corpo: "Apresentar-se 05:00, Portão 3, Base Aérea de Manaus. Trajar roupa civil. Não portar dispositivo de gravação. O formulário de aceite será preenchido in loco."
 
-Canário 08. Oito. Oito arquivistas antes de mim. Oito nomes que a marca no meu ombro já conhece — Elisa Mares (12/09, AQUI), Joaquim Valeiro (13/09, AQUI), e cinco outros que a pele ainda não soletrceu, mas que o ritmo 1420 já escreveu em sulcos finos abaixo da epiderme. David Oren está entre eles. Oren, o zoólogo do Museu Goeldi que morreu em setembro de 2023, exceto que não morreu. Foi reclassificado. Canário 03, talvez. Ou 04. O e-mail não diz. O formulário não diz. O soldado não diz.
+Canário 08. Oito. Sete arquivistas antes de mim. Sete nomes que a marca no meu ombro já conhece — Elisa Mares (12/09, AQUI), Joaquim Valeiro (13/09, AQUI), e cinco outros que a pele ainda não soletrou, mas que o ritmo 1420 já escreveu em sulcos finos abaixo da epiderme. David Oren está entre eles. Oren, o zoólogo do Museu Goeldi que morreu em setembro de 2023, exceto que não morreu. Foi reclassificado. Canário 03, talvez. Ou 04. O e-mail não diz. O formulário não diz. O soldado não diz.
 
 O ônibus para diante de um portão de grade que não tem placa, não tem número, não tem guarda visível — só uma câmera escura no alto do poste, e um sensor biométrico na coluna que lê a íris antes de você chegar perto. A grade se abre sem som. O ônibus entra. A grade se fecha. Estamos dentro de uma clareira artificial no meio da mata, asfalto quente sob os pés, galpões de metal cinza alinhados como dentes, e no centro, uma torre de antena que não transmite — recebe. A estrutura é uma parabólica invertida, virada para baixo, como se o céu estivesse debaixo da terra e a torre escutasse o subsolo. Cabos grossos descem da base da antena para um bunker de concreto semi-enterrado, porta blindada, teclado numérico, luz vermelha piscando num ritmo que eu conheço: 1420. Piscadas por minuto. Não por segundo. Por minuto. Lento. Antigo. O mesmo ritmo da marca no ombro.
 
 Desço do ônibus. O ar aqui é diferente — mais seco, mais frio, cheira a ozônio e a formol e a algo queimado que não é diesel. Um sargento me espera. Não usa farda camuflada. Usa jaleco branco de laboratório, crachá virado para dentro, luvas de nitrila. Não se apresenta. Estende a mão. Na palma, um tablet. Na tela, um formulário. Campos: NOME COMPLETO. CPF. DATA DE NASCIMENTO. ENDEREÇO. CONTATO DE EMERGÊNCIA. TIPO SANGUÍNEO. ALERGIAS. CIRURGIAS PRÉVIAS. MARCA CORPÓREA VISÍVEL (SIM/NÃO). LOCALIZAÇÃO DA MARCA. DESCRIÇÃO DA MARCA. FREQUÊNCIA DE PULSAÇÃO DA MARCA (Hz). NOME DO ARQUIVISTA ANTERIOR CONHECIDO. DATA DO CONTATO. LOCAL DO CONTATO. ASSINATURA.
 
-Não toco no tablet. O sargento não insiste. A tela pisca. O cursor no campo NOME COMPLETO começa a digitar sozinho — não digita, *aparece*, letra por letra, meu nome completo, CPF, data de nascimento, endereço do hotel na Eduardo Ribeiro, tipo sanguíneo O negativo que eu não informei a ninguém, alergias nenhuma, cirurgias nenhuma, marca corpórea visível SIM, localização ombro esquerdo, descrição três garras paralelas quentes invisíveis à câmera, frequência de pulsaçao 1420.405751768, nome do arquivista anterior conhecido Joaquim Valeiro, data do contato 13/09, local do contato Mercado Adolpho Lisboa Manaus. O campo ASSINATURA pisca. Espera.
+Não toco no tablet. O sargento não insiste. A tela pisca. O cursor no campo NOME COMPLETO começa a digitar sozinho — não digita, *aparece*, letra por letra, meu nome completo, CPF, data de nascimento, endereço do hotel na Eduardo Ribeiro, tipo sanguíneo O negativo que eu não informei a ninguém, alergias nenhuma, cirurgias nenhuma, marca corpórea visível SIM, localização ombro esquerdo, descrição três garras paralelas quentes invisíveis à câmera, frequência de pulsação 1420.405751768, nome do arquivista anterior conhecido Joaquim Valeiro, data do contato 13/09, local do contato Mercado Adolpho Lisboa Manaus. O campo ASSINATURA pisca. Espera.
 
 Não assino. Não recuso. Fico parado, o tablet na mão do sargento, o formulário preenchido sozinho, e o zumbido nos ouvidos sobe um tom — não mais infrassom, agora audível, um *bip* contínuo, agudo, 1420 Hz, vindo de dentro do crânio, não do tablet, não da torre, não do bunker. De mim. A marca no ombro esquenta, lateja, e sinto a pele se esticar como couro seco, e algo escreve por baixo, letra por letra, sem pressa: P O N T O 3.
 
@@ -45,7 +45,7 @@ Não pergunto quem é. Não pergunto como sabe. Meu caderno está aberto, a cane
 
 "Sente," diz ele. Não vira. "O formulário de aceite foi preenchido. Sua biometria está registrada. Seu histórico de exposição está correlacionado. Canário 01 a 07 — todos correlacionados. David Oren, Canário 03, reclassificado 2023. Joaquim Valeiro, Canário 07, reclassificado 2024. Você é Canário 08. O próximo é Canário 09. O formulário dele já está sendo preenchido."
 
-Viro a cabeça. Na parede atrás dele, uma tela grande mostra um documento vivo — campos se preenchendo sozinhos: NOME COMPLETO [cursor piscando], CPF [em branco], DATA DE NASCIMENTO [em branco]... O cursor no nome pisca. Espera. Não há nome ainda. Mas o campo MARCA CORPÓREA VISÍVEL já diz SIM. LOCALIZAÇÃO DA MARCA: OMbro ESQUERDO. FREQUÊNCIA: 1420.405751768.
+Viro a cabeça. Na parede atrás dele, uma tela grande mostra um documento vivo — campos se preenchendo sozinhos: NOME COMPLETO [cursor piscando], CPF [em branco], DATA DE NASCIMENTO [em branco]... O cursor no nome pisca. Espera. Não há nome ainda. Mas o campo MARCA CORPÓREA VISÍVEL já diz SIM. LOCALIZAÇÃO DA MARCA: OMBRO ESQUERDO. FREQUÊNCIA: 1420.405751768.
 
 "Quem é o Canário 09?" pergunto. Minha voz sai rouca, seca, como se a garganta estivesse sintonizada na mesma frequência.
 
@@ -81,7 +81,7 @@ O campo CPF diz: [SEU CPF AQUI].
 
 O campo MARCA CORPÓREA VISÍVEL diz: SIM.
 
-O campo LOCALIZAÇÃO DA MARCA diz: OMbro ESQUERDO.
+O campo LOCALIZAÇÃO DA MARCA diz: OMBRO ESQUERDO.
 
 O campo FREQUÊNCIA DE PULSAÇÃO diz: 1420.405751768.
 
@@ -219,7 +219,7 @@ Levanto da cama. Vou ao banheiro. Espelho. Luz amarela. Ombro esquerdo. A marca 
 
 A coluna não para. A lista não acaba. O arquivo não zera.
 
-Meu celular na mesa. Liga sozinho. A tela acende. Não há notificação. Há um formulário. PDF. Portaria FAB 1420/2024-SIL-AM. Credenciamento Arquivista — Canário 10. Campos preenchidos: NOME COMPLETO [PRÓXIMO NOME]. CPF [PRÓXIMO CPF]. DATA DE NASCIMENTO [PRÓXIMA DATA]. MARCA CORPÓREA VISÍVEL SIM. LOCALIZAÇÃO OMbro ESQUERDO. FREQUÊNCIA 1420.405751768. ASSINATURA [pisca].
+Meu celular na mesa. Liga sozinho. A tela acende. Não há notificação. Há um formulário. PDF. Portaria FAB 1420/2024-SIL-AM. Credenciamento Arquivista — Canário 10. Campos preenchidos: NOME COMPLETO [PRÓXIMO NOME]. CPF [PRÓXIMO CPF]. DATA DE NASCIMENTO [PRÓXIMA DATA]. MARCA CORPÓREA VISÍVEL SIM. LOCALIZAÇÃO OMBRO ESQUERDO. FREQUÊNCIA 1420.405751768. ASSINATURA [pisca].
 
 O ônibus sai às cinco da manhã. Portão 3. Base Aérea de Manaus. Janelas que não fecham. Cheiro de óleo diesel e ozônio. O Canário 10 vem. O Canário 11 vem. O Canário 12 vem. A lista é infinita. A frequência é eterna. O mapinguari não acaba.
 
@@ -261,13 +261,13 @@ E quando você fechar os olhos, naquela noite, a nuca queimará, leve, como uma 
 
 O mapinguari não está na floresta. Está neste relato. Está nas suas mãos. Está lendo junto com você, agora, enquanto você lê estas palavras, e o próximo nome abaixo de ELISA MARES é o seu, e abaixo do seu, e abaixo do seu, e não há fim para a lista, e você já está nela.
 
-Fecha os olhos. Espere. Algo está lendo junto com você. Não abra os olhos ainda. Não é seguro. Quando você abrir, a marca estará no ombro esquerdo, três linhas curtas paralelas que a câmera não vê, o nome que ainda não tem letra, a pegada que aponta sempre para a frente, nunca atrás, e abaixo do seu nome — abaixo do seu — já está sendo traçado, letra por letra, sem pressa, na página que você vira ao virar esta. O mapinguari não está na floresta. Está neste relato. Está nas suas mãos. Está lendo junto com você, agora, enquanto você lê, e o próximo nome abaixo de ELISA MARES é o seu, e abaixo do seu, e abaixo do seu, e não há fim para a lista, e você já está nela.
+Fecha os olhos. Espere. Algo está lendo junto com você. Não abra os olhos ainda. Não é seguro.
 
 ---
 
 ## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
 
-**Conceito:** O arquivista chega ao Ponto 3 Manaus (Portaria FAB 1420/2024-SIL-AM), infraestrutura militar que monitora o mapinguari como anomalia de frequência 1420.405751768 MHz (linha do hidrogênio). Descobre que David Oren e seis caçadores foram \"canários\" calibrados na mesma cadeira; Raul (elo com Algoritmo da Memória, Hora Oficial, Operação Silêncio) opera a interoperabilidade 0.13 Hz. O formulário do Canário 09 (o leitor) já se preencheu sozinho. A marca no ombro do narrador escreve o nome do leitor. O mapinguari revelado como frequência/infraestrutura/arquivo — não bicho.
+**Conceito:** O arquivista chega ao Ponto 3 Manaus (Portaria FAB 1420/2024-SIL-AM), infraestrutura militar que monitora o mapinguari como anomalia de frequência 1420.405751768 MHz (linha do hidrogênio). Descobre que David Oren e seis caçadores foram "canários" calibrados na mesma cadeira; Raul (elo com Algoritmo da Memória, Hora Oficial, Operação Silêncio) opera a interoperabilidade 0.13 Hz. O formulário do Canário 09 (o leitor) já se preencheu sozinho. A marca no ombro do narrador escreve o nome do leitor. O mapinguari revelado como frequência/infraestrutura/arquivo — não bicho.
 
 **Subgênero:** Tecnológico-Cósmico + Criptozoologia-Corpóreo (hibridização Zambria). Fusão da ufologia-quiet-arquivística-BR de Operação Silêncio com o corpóreo do mapinguari. Frequência 1420 MHz = buraco da água = onde arquivo respira.
 
@@ -279,7 +279,7 @@ Fecha os olhos. Espere. Algo está lendo junto com você. Não abra os olhos ain
 
 **Orgulho:** A onda quadrada no osciloscópio = frequência perfeita/absoluta/eterna. O formulário auto-preenchido com [SEU NOME AQUI] como implicação visceral. A fusão 1420 MHz (Operação Silêncio) + mapinguari = mesma infraestrutura. O ônibus infinito como imagem final do arquivo que não para.
 
-**Melhorável:** A transição Cena III→IV ainda um pouco expositiva; poderia integrar mais o corpo do narrador (sensores, cadeira, zumbido) durante a revelação dos 7 canários. A menção a M.A.S. como sistema (não pessoa) funciona mas arrisca soar \"IA genérica\" — mitigar no próximo ciclo.
+**Melhorável:** A transição Cena III→IV ainda um pouco expositiva; poderia integrar mais o corpo do narrador (sensores, cadeira, zumbido) durante a revelação dos 7 canários. A menção a M.A.S. como sistema (não pessoa) funciona mas arrisca soar "IA genérica" — mitigar no próximo ciclo.
 
 **Sementes:** Capítulo 4/6 — O narrador (Canário 08) volta ao hotel, aguarda próximo ônibus; Canário 09 (leitor) calibrado; Raul revela próximo nó: Hora Oficial (Observatório Nacional, césio CS-4000, 10 MHz, H-MASER) e Cemitério que Cresce (João Silva, Setor 7, CID tinta úmida). Mapinguari como vetor memético confirmado cross-séries.
 
