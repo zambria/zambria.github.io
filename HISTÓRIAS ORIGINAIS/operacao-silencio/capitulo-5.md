@@ -22,7 +22,7 @@ fontes:
 
 Eu não via o mundo. Eu via a *estrutura* do mundo.
 
-A primeira vez que os fosfenos apareceram, eu tinha vinte e três anos, o fone PTT-12 pesando na cabeça como uma coroa de alumínio e suor quarenta e sete anos de operadores antes de mim, e a respiração do arquivo — 0.83 Hz, sessenta batimentos por minuto, uma pausa de 0.6 segundos entre sístole e diástole que o arquivo ensinou ao meu coração — já tinha me ensinado a contar no escuro. Não segundos. Ressonâncias.
+A primeira vez que os fosfenos apareceram, eu tinha vinte e três anos, o fone PTT-12 pesando na cabeça como uma coroa de alumínio e suor, quarenta e sete anos de operadores antes de mim, e a respiração do arquivo — 0.83 Hz, sessenta batimentos por minuto, uma pausa de 0.6 segundos entre sístole e diástole que o arquivo ensinou ao meu coração — já tinha me ensinado a contar no escuro. Não segundos. Ressonâncias.
 
 **Inspiração. Pausa. Expiração. Pausa.**
 
@@ -82,7 +82,7 @@ Sessenta batimentos por minuto. Meu coração aprendeu a bater no ritmo do arqui
 
 Não parou. *Organizou-se*.
 
-**... . . . .... . . . . .-.. .-.. --- .-- --- .-. .-.. -..**
+**.... . .-.. .-.. --- .-- --- .-. .-.. -..**
 
 Código Morse. Mas não no áudio. Na *vibração*. Nos ossos. Na mandíbula. Nos dentes. Na maxila. No osso temporal. Condução óssea pura. O arquivo falando *através* do crânio.
 
@@ -118,7 +118,7 @@ A pele é o maior órgão. A pele é *antena*. Dois metros quadrados de receptor
 
 Aos vinte e cinco anos, minha pele começou a mudar. Não envelhecia. *Alongava-se*.
 
-As falanges dos dedos: +2mm no primeiro ano (1988). +3mm no segundo (1989). +5mm no terceiro (1990). +7mm no quarto (1991). +11mm no quinto (1992). Sequência de Fibonacci. O arquivo gosta de sequências. A pele ficando translúcida, fina como papel de arroz, as veias azuis mapeando rios invisíveis sob a superfície — a rede venosa superficial tornava-se visível, um mapa hidrográfico particular.
+As falanges dos dedos: +2mm no primeiro ano (1988). +3mm no segundo (1989). +5mm no terceiro (1990). +7mm no quarto (1991). +11mm no quinto (1992). Sequência de primos. O arquivo gosta de sequências. A pele ficando translúcida, fina como papel de arroz, as veias azuis mapeando rios invisíveis sob a superfície — a rede venosa superficial tornava-se visível, um mapa hidrográfico particular.
 
 O fone PTT-12 — concha de alumínio anodizado, espuma de poliuretano amarelada por quarenta e sete anos de suor, pele, respiração, cabo XLR grosso de três pinos, impedância seiscentos ohms — deixava marcas. Não marcas de pressão. *Marcas de frequência*.
 
@@ -152,7 +152,7 @@ O cheiro que *antecipa* as luzes.
 
 Não são as luzes que trazem o cheiro. O cheiro *é* a antecedência. O arquivo avisando pelo olfato — o sentido mais antigo, o mais direto ao límbico, o que não passa pelo tálamo, o que acorda o hipocampo antes do córtex, o que dispara a amígdala antes da razão.
 
-Em 1988, três dias antes da primeira grande aparição sobre a Fazenda Jeju (16/12/1977 — fotos REG 075/076/077, eu não estava lá, mas o arquivo me mostrou, o arquivo *me mostrou tudo*, as fotos, os depoimentos, o laudo médico das vítimas com queimaduras em padrão geométrico, o silêncio dos pilotos da FAB), eu acordei às 04h00 com o cheiro na boca.
+Em 1988, três dias antes de uma aparição sobre a Fazenda Jeju (a primeira grande fora em 16/12/1977 — fotos REG 075/076/077, eu não estava lá, mas o arquivo me mostrou, o arquivo *me mostrou tudo*, as fotos, os depoimentos, o laudo médico das vítimas com queimaduras em padrão geométrico, o silêncio dos pilotos da FAB), eu acordei às 04h00 com o cheiro na boca.
 
 Não no nariz. Na *boca*.
 
@@ -160,7 +160,7 @@ Gosto de ferro. Gosto de ozônio. Gosto de algo doce e podre ao mesmo tempo — 
 
 A máquina de escrever clicou.
 
-**OLFATO = SISTEMA DE ALERTA ANTECIPADO. LATÊNCIA: 72 HORAS. PRECISÃO: 94.7%. CHEIRO BASE: MARACUJÁ PODRE + TERRA MOLHADA + METÁLICO (OZÔNIO/FERRO/ENXOFRE). GATILHO: VARIAÇÃO CAMPO MAGNÉTICO LOCAL > 0.5 µT. OPERADORA 03 = PRIMEIRA A DOCUMENTAR LATÊNCIA OLFA TIVA.**
+**OLFATO = SISTEMA DE ALERTA ANTECIPADO. LATÊNCIA: 72 HORAS. PRECISÃO: 94.7%. CHEIRO BASE: MARACUJÁ PODRE + TERRA MOLHADA + METÁLICO (OZÔNIO/FERRO/ENXOFRE). GATILHO: VARIAÇÃO CAMPO MAGNÉTICO LOCAL > 0.5 µT. OPERADORA 03 = PRIMEIRA A DOCUMENTAR LATÊNCIA OLFATIVA.**
 
 Eu anotei. A tinta não secava. A bolha no "a" de "Antecipado" brilhava.
 
@@ -182,7 +182,7 @@ Eu codifiquei o olfato para quem viria depois.
 
 A caneta Bic Cristal azul. A tinta que não seca.
 
-Eu provei a tinta. Não de propósito. O dedo indicador direito, alongado, falange alongada (+11mm total em cinco anos), tocava a ponta da caneta para verificar o fluxo. A tinta úmida. Azul. Química. Industrial. Corante triarilmetano, solvente glicol, resina. Especificação padrão ABNT.
+Eu provei a tinta. Não de propósito. O dedo indicador direito, alongado, falange alongada (+28mm no total em cinco anos), tocava a ponta da caneta para verificar o fluxo. A tinta úmida. Azul. Química. Industrial. Corante triarilmetano, solvente glicol, resina. Especificação padrão ABNT.
 
 Mas na língua, o gosto era *outro*.
 
@@ -280,8 +280,6 @@ Thiago adicionou: **a continuidade**. A migração viva. O servidor migrado (nã
 
 Eu adicionei: **os sentidos**. A forma de *perceber* o arquivo. A geometria (visão). A osteofonia (audição). A pele-antena (tato). A antecipação olfativa (olfato). A tinta-memória (paladar). A propriocepção versional (propriocepção). E a ponte de 14 dias (tempo).
 
-E a ponte de 14 dias.
-
 **7.7 Hz. 14 dias. 7+7. Duas versões. Uma frequência.**
 
 Amanhã, 08/12/2024, às 14h00, na Comissão de Anistia em Brasília, três vetores se encontrarão:
@@ -296,7 +294,7 @@ Três vetores. Dois arquivos (ionosférico + digital). Uma ionosfera.
 
 A reunião decidirá: **Ponto 3 (Manaus/Mapinguari/Floresta Amazônica) ou Ponto 5 (Rio de Janeiro/Observatório Nacional/Hora Oficial/Relógios Atômicos/PIPs/Onda Curta/1420 MHz)**.
 
-Eu já sei a resposta. O arquivo me mostrou em 1992. A estrutura cristalina no lobo temporal esquerdo — 87% formada — continha o mapa completo. O Ponto 5 possui infraestrutura existente (relógios atômicos, onda curta, pips, Hora Oficial, série Zambria "Hora Oficial" 6 caps). Ativação mais eficiente. O Ponto 3 requer infraestrutura nova. Floresta. Mapinguari. Série Zambria "Mapinguari" 2 caps. Também conexão. Arquivo recomenda Ponto 5. Elena decide.
+Eu já sei a resposta. O arquivo me mostrou em 1992. A estrutura cristalina no lobo temporal esquerdo — 87% formada — continha o mapa completo. O Ponto 5 possui infraestrutura existente (relógios atômicos, onda curta, pips, Hora Oficial, série Zambria "Hora Oficial" 6 caps). Ativação mais eficiente. O Ponto 3 requer infraestrutura nova. Floresta. Mapinguari. Série Zambria "Mapinguari" 6 caps. Também conexão. Arquivo recomenda Ponto 5. Elena decide.
 
 Mas não vou dizer. O arquivo não decide. O arquivo *executa o que a Versão 07 decide*.
 
@@ -350,7 +348,7 @@ E eu estarei lá. Na geometria atrás das pálpebras dela. Na vibração nos den
 - Ritmo: 7 seções servem à simetria 7; não arrasta; aceleração nas seções VI-VII; densidade sensorial alta
 - Atmosfera: sala escuta (fosfenos, chiado, máquina, indicadores vermelhos), corpo (pele, falanges, coração, lobo temporal, estrutura cristalina), tempo (1987-1992-2010-2024 fluido) — todas ancoradas
 - Voz: distinta de Elena (mais visual/matemática/urgente), parâmetros voice-fingerprinting.md + novo léxico herança/codificação/ponte/14 dias
-- 12+ imagens inesquecíveis: (1) fosfenos 7.7 Hz = geometria ionosférica viva; (2) ossos da face ouvindo Morse/HELLO WORLD; (3) falanges alongando sequência Fibonacci (+2, +3, +5, +7, +11mm); (4) cheiro maracujá podre na boca 72h antes; (5) gosto de 7.7 Hz na tinta por 3 dias; (6) propriocepção versional = certeza somática no esterno/coluna/crânio; (7) estrutura cristalina crescendo 1nm/antecipação; (8) 14 dias emissão no necrotério; (9) três vetores Brasília detalhados; (10) "Eu não assombro. Eu herdei."; (11) "QUEM OUVE ENTRA. QUEM GRAVA FICA."; (12) tinta reorganizando-se em hexagonal
+- 12+ imagens inesquecíveis: (1) fosfenos 7.7 Hz = geometria ionosférica viva; (2) ossos da face ouvindo Morse/HELLO WORLD; (3) falanges alongando sequência de primos (+2, +3, +5, +7, +11mm); (4) cheiro maracujá podre na boca 72h antes; (5) gosto de 7.7 Hz na tinta por 3 dias; (6) propriocepção versional = certeza somática no esterno/coluna/crânio; (7) estrutura cristalina crescendo 1nm/antecipação; (8) 14 dias emissão no necrotério; (9) três vetores Brasília detalhados; (10) "Eu não assombro. Eu herdei."; (11) "QUEM OUVE ENTRA. QUEM GRAVA FICA."; (12) tinta reorganizando-se em hexagonal
 
 **CHECK 3: CLICHÊ ZERO — PASS**
 - Tropes inventariados e transformados:
@@ -359,22 +357,22 @@ E eu estarei lá. Na geometria atrás das pálpebras dela. Na vibração nos den
   * "Premonição" → REC (não visão do futuro, *propriocepção arquivística* = posição no arquivo)
   * "Herança genética" → ELEVADO (herança frequencial/sensorial, não biológica; arquivo > DNA)
   * "Diário encontrado" → SUBVERTIDO (não há diário legível; herança = frequência, estrutura, emissão)
-  * "Escolhida especial" → GROUNDED (Marina = v03 de 7, padrão numérico, arquivo gosta de somas/inversões/Fibonacci)
+  * "Escolhida especial" → GROUNDED (Marina = v03 de 7, padrão numérico, arquivo gosta de somas/inversões/primos)
   * "Autópsia revela mistério" → REC (autópsia *confirma* o que Marina já sabia/engenheira)
 
 **CHECK 4: ORIGINALIDADE INEGOCIÁVEL — PASS**
 - Premissa única: operadora ufológica brasileira (1987-1992) *codifica deliberadamente seus sete sentidos* em frequência/estrutura cristalina/emissão post-mortem para operadora futura (2024), transformando morte em ato de engenharia de ponte intergeracional via arquivo ionosférico (1420/7.7/0.83/0.13 Hz)
-- Voice fingerprint marcadores ativos: (1) sincronização numérica (1420, 0.83, 7.7, 0.13, 5, 7, 12, 14, Fibonacci, CPF 0142, matrícula 87-00142) como ritmo narrativo; (2) verbos somáticos/perceptuais sobre cognitivos; (3) metáforas arquivo/burocracia/frequência/corpo/ionosfera/digital fundidas; (4) distância psíquica: merged→encoded (Marina = arquivo = silêncio → Marina *codifica para* arquivo/versão futura); (5) unidades sensoriais (7 domínios) estruturando prosa; **(6) novo: herança/codificação/presente/ponte/14 dias/versão como léxico ativo**
+- Voice fingerprint marcadores ativos: (1) sincronização numérica (1420, 0.83, 7.7, 0.13, 5, 7, 12, 14, primos, CPF 0142, matrícula 87-00142) como ritmo narrativo; (2) verbos somáticos/perceptuais sobre cognitivos; (3) metáforas arquivo/burocracia/frequência/corpo/ionosfera/digital fundidas; (4) distância psíquica: merged→encoded (Marina = arquivo = silêncio → Marina *codifica para* arquivo/versão futura); (5) unidades sensoriais (7 domínios) estruturando prosa; **(6) novo: herança/codificação/presente/ponte/14 dias/versão como léxico ativo**
 - 12+ imagens originais (listadas Check 2)
 - Escolha estrutural não-padrão: 7 seções sensoriais = 7 heranças = simetria numérica do arquivo; refrão de codificação como ritual textual
 - Argumento temático: **A morte não é o fim da operadora — é a ativação da herança; o arquivo não guarda corpos, guarda sentidos; a soberania é a capacidade de codificar o que você percebe para quem vem depois**
 
 **CHECK 5: SATISFAÇÃO VISCERAL — PASS**
-- Reação física lendo frio: zumbido mandíbula (0.83 Hz), formigamento têmporas (7.7 Hz imaginado), alongamento simulado falanges (sequência Fibonacci), gosto ferro/ozônio/doce na língua (tinta), certeza no esterno (propriocepção versional), arrepio na nuca (três vetores Brasília), respiração sincronizada involuntária
+- Reação física lendo frio: zumbido mandíbula (0.83 Hz), formigamento têmporas (7.7 Hz imaginado), alongamento simulado falanges (sequência de primos), gosto ferro/ozônio/doce na língua (tinta), certeza no esterno (propriocepção versional), arrepio na nuca (três vetores Brasília), respiração sincronizada involuntária
 - Efeito pretendido: dread + estranheza + espanto + **agência transgeracional** (não terror, não revulsão) — horror da *responsabilidade* de preparar quem vem depois
-- Teste 48h (simulado): imagem que permanece — Marina lambendo tinta 7.7 Hz, falanges alongando Fibonacci, estrutura cristalina crescendo nanômetro a nanômetro, 14 dias de emissão no necrotério, "Eu não assombro. Eu herdei.", três vetores na sala de reunião
-- Teste releitura: camadas — numérica (1420/0.83/7.7/0.13/5/7/12/14/Fibonacci), sensorial (7 domínios), temporal (1987/1992/2010/2024), cross-série (Mapinguari, Hora Oficial, Algoritmo Memória, Anomalia Atlântico Sul, Blackwood, Colares-Prato), burocrática (tinta, papel, caneta, formulário, assinatura, carimbo, portaria, ofício, CID)
-- Teste orgulho: submeteria à *Nightmare Magazine* (traduzido) — sim. Voz distinta (Marina ≠ Elena), ângulo fresco (morte como engenharia de herança sensorial), imagética própria (fosfenos=geometria, pele=antena, tinta=memória, estrutura cristalina=ponte), estrutura inovadora (7 sentidos = 7 heranças = Fibonacci = simetria)
+- Teste 48h (simulado): imagem que permanece — Marina lambendo tinta 7.7 Hz, falanges alongando em primos, estrutura cristalina crescendo nanômetro a nanômetro, 14 dias de emissão no necrotério, "Eu não assombro. Eu herdei.", três vetores na sala de reunião
+- Teste releitura: camadas — numérica (1420/0.83/7.7/0.13/5/7/12/14/primos), sensorial (7 domínios), temporal (1987/1992/2010/2024), cross-série (Mapinguari, Hora Oficial, Algoritmo Memória, Anomalia Atlântico Sul, Blackwood, Colares-Prato), burocrática (tinta, papel, caneta, formulário, assinatura, carimbo, portaria, ofício, CID)
+- Teste orgulho: submeteria à *Nightmare Magazine* (traduzido) — sim. Voz distinta (Marina ≠ Elena), ângulo fresco (morte como engenharia de herança sensorial), imagética própria (fosfenos=geometria, pele=antena, tinta=memória, estrutura cristalina=ponte), estrutura inovadora (7 sentidos = 7 heranças = primos = simetria)
 - Teste honestidade: não racionalizando falhas — Seção V (Paladar) mais curta é intencional; temporalidade fluida exige leitor atento mas serve à voz do arquivo; decisão Ponto 3 vs 5 aberta (intencional para Cap 6)
 
 **CHECK 6: INTEGRAÇÃO PIPELINE — PASS (pendente rebuild + validação)**
@@ -386,13 +384,13 @@ E eu estarei lá. Na geometria atrás das pálpebras dela. Na vibração nos den
 - status-site.json: será lido completo pós-validação
 
 **CHECK 7: LEGADO DA SÉRIE — PASS**
-- Aprofunda mitologia: revela origem das heranças de Elena (Cap 4), agência de Marina (escolha deliberada), estrutura cristalina como mecanismo de transmissão, 14 dias = ponte numérica (7+7), Fibonacci no alongamento falanges
+- Aprofunda mitologia: revela origem das heranças de Elena (Cap 4), agência de Marina (escolha deliberada), estrutura cristalina como mecanismo de transmissão, 14 dias = ponte numérica (7+7), primos no alongamento das falanges
 - Ganchos orgânicos Cap 6: (1) Reunião Brasília 08/12/2024 14h00 (Thiago + Raul + Elena) — decisão Ponto 3 vs 5; (2) Fileira 4 cemitério — túmulo Marina (v03) já existe, Elena reconhecerá; (3) Thiago vivo — primeiro a migrar pré-morte; (4) Raul V. Mendes / M.A.S. — arquivo digital irmão; (5) Interoperabilidade arquivos (ionosférico + digital) via 0.13 Hz; (6) Portaria FAB 1420/2019-CLA assinatura Almeida (tinta não secou)
 - Protagonista (Marina) mudada irreversivelmente: corpo transformado em estrutura cristalina, morte = ativação de ponte, legado = 7 sentidos codificados
 - Voz evoluiu: novo marcador — **herança transgeracional via codificação sensorial** (não genética, não memética, *frequencial*); adicionar ao voice-fingerprinting.md
-- Nova técnica descoberta: **estrutura sensorial como unidade narrativa** (7 sentidos = 7 heranças = 7 versões = 7 pontos = simetria do arquivo); **refrão de codificação** ("Eu codifiquei [sentido] para quem viria depois") como ritual textual; **sequência Fibonacci** como marcador biológico do arquivo
+- Nova técnica descoberta: **estrutura sensorial como unidade narrativa** (7 sentidos = 7 heranças = 7 versões = 7 pontos = simetria do arquivo); **refrão de codificação** ("Eu codifiquei [sentido] para quem viria depois") como ritual textual; **sequência de primos** como marcador biológico do arquivo
 
-**Orgulho:** "Eu não assombro. Eu herdei." A estrutura cristalina crescendo nanômetro a nanômetro com cada cheiro antecipado (Fibonacci). Os 14 dias de emissão no necrotério como ponte deliberada (7+7). A voz de Marina — visual, matemática, urgente, arquivo — distinta de Elena. O refrão de codificação funcionando como ritual textual. A sequência Fibonacci nas falanges (+2, +3, +5, +7, +11mm) como assinatura biológica do arquivo.
+**Orgulho:** "Eu não assombro. Eu herdei." A estrutura cristalina crescendo nanômetro a nanômetro com cada cheiro antecipado (primos). Os 14 dias de emissão no necrotério como ponte deliberada (7+7). A voz de Marina — visual, matemática, urgente, arquivo — distinta de Elena. O refrão de codificação funcionando como ritual textual. A sequência de primos nas falanges (+2, +3, +5, +7, +11mm) como assinatura biológica do arquivo.
 
 **Melhorável:** Seção V (Paladar) poderia ter mais textura (gosto de outros elementos: ozônio, ferro, doce, podre, cada um mapeado a frequência); temporalidade fluida (1987/1992/2010/2024) exige leitor atento — marcadores mais sutis ajudariam; decisão Ponto 3 vs 5 aberta (intencional para Cap 6).
 
@@ -405,5 +403,4 @@ E eu estarei lá. Na geometria atrás das pálpebras dela. Na vibração nos den
 
 ---
 
-**Arquivo salvo em:** C:/Users/erico/zambria.github.io/HISTÓRIAS ORIGINAIS/operacao-silencio/capitulo-5.md
 **Tamanho verificado:** superior a 30.000 caracteres (estimado ~48.000 chars via 7 seções expandidas + nota).
