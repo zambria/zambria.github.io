@@ -680,6 +680,64 @@ def extract_chapter_name(md_text, chapter_num):
     return name or None
 
 
+def _to_roman(n):
+    """Converte inteiro 1-3999 em numeral romano."""
+    table = [(1000, "M"), (900, "CM"), (500, "D"), (400, "CD"),
+             (100, "C"), (90, "XC"), (50, "L"), (40, "XL"),
+             (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")]
+    out = []
+    for value, numeral in table:
+        while n >= value:
+            out.append(numeral)
+            n -= value
+    return "".join(out)
+
+
+def strip_leading_title_heading(md_text, chapter_num, chapter_title, series_title):
+    """Remove a primeira linha do corpo quando ela é um H1 de título.
+
+    O template já renderiza H1 "Série — Capítulo N" + H2 (nome real)
+    acima do corpo; quando o .md também começa com "# Série —
+    Capítulo N: Nome", essa linha vira um segundo <h1> dentro de
+    <div class="texto"> e o título aparece duas vezes na página.
+
+    Remove SOMENTE a primeira linha não-vazia do corpo, e só quando:
+      (a) o heading contém "Capítulo <n>" (arábico ou romano);
+      (b) chapter_title não é None e está contido no heading;
+      (c) o heading é EXATAMENTE o título da série.
+    Nos demais casos (ex.: H1-título de capítulo sem chapter_title,
+    que é o único lugar onde o nome aparece na página) devolve o
+    texto intacto. O resto do .md sai byte-idêntico.
+    """
+    m = re.match(r'^\s*---\s*\n.*?\n---\s*\n', md_text, flags=re.DOTALL)
+    body_start = m.end() if m else 0
+    body = md_text[body_start:]
+    # primeira linha não-vazia do corpo
+    pos = 0
+    line = None
+    for line in body.splitlines(keepends=True):
+        if line.strip():
+            break
+        pos += len(line)
+    else:
+        return md_text
+    if not line.startswith("# "):
+        return md_text
+    heading = line[2:].strip()
+    roman = _to_roman(chapter_num)
+    if re.search(r'Cap[ií]tulo\s+(%d(?!\d)|%s(?![IVXLCDM\d]))' % (chapter_num, roman),
+                 heading, flags=re.IGNORECASE):
+        pass
+    elif chapter_title is not None and chapter_title in heading:
+        pass
+    elif series_title is not None and heading == series_title.strip():
+        pass
+    else:
+        return md_text
+    # remove só essa linha (com a quebra de linha, se houver)
+    return md_text[:body_start + pos] + md_text[body_start + pos + len(line):]
+
+
 def generate_chapter_html(series_key, chapter_num):
     config = SERIES_CONFIG[series_key]
     series_title = config["title"]
@@ -704,7 +762,11 @@ def generate_chapter_html(series_key, chapter_num):
         chapter_title = config["chapter_titles"][chapter_num]
     
     sources = extract_sources(md_content)
-    content_html = md_to_html(md_content)
+    # O .md pode começar com um H1 de título ("# Série — Capítulo N:
+    # Nome") que o template já renderiza como H1+H2 acima do corpo:
+    # sem o strip, o título apareceria duas vezes na página.
+    content_html = md_to_html(strip_leading_title_heading(
+        md_content, chapter_num, chapter_title, series_title))
     
     sources_html = ''
     for src in sources:
