@@ -26,7 +26,7 @@ Dr. Artur Verne segurou o laudo 044/2026-REG com as duas mãos, os dedos finos p
 
 Mas a tinta no campo "Observações" não estava seca.
 
-Não úmida — *viva*. Pulsaando no ritmo de 0.13 Hz, a mesma modulação fantasma que Verne vira no contador do CS-4000 na noite anterior. A largura de linha do césio. O batimento do relógio atômico. A frequência de memória.
+Não úmida — *viva*. Pulsando no ritmo de 0.13 Hz, a mesma modulação fantasma que Verne vira no contador do CS-4000 na noite anterior. A largura de linha do césio. O batimento do relógio atômico. A frequência de memória.
 
 Verne não era homem de superstição. Quarenta e dois anos de metrologia, trinta e sete no Observatório Nacional, vinte e oito como chefe da Divisão de Tempo e Frequência. Ele media o tempo. Não acreditava em tempo que *mede de volta*. Mas o laudo 044/2026-REG, campo "Observações", linha 3, escrito em letra de máquina que não existia em nenhuma impressora da Anatel:
 
@@ -66,7 +66,7 @@ No instante da assinatura, o CS-4000 — o relógio atômico primário do Brasil
 
 Não parou de funcionar. Parou de *errar*.
 
-O desvio de Allan caiu a zero. Exato. Absoluto. A estabilidade tornou-se perfeita. Não 1.2 x 10^-15. Zero.
+O desvio de Allan caiu a zero. Exato. Absoluto. A estabilidade tornou-se perfeita. Não 1,2 × 10⁻¹⁵. Zero.
 
 O relógio atômico do Observatório Nacional, pela primeira vez em quarenta e dois anos de operação, *não media mais o tempo*.
 
@@ -130,7 +130,7 @@ Até estanho.
 
 Até *proteção*.
 
-Verne não assinou o laudo por obrigação. Assinou porque *a caneta já decidira*. A Montblanc, herança do pai, relojoeiro em Genebra, que lhe ensinara: *o tempo não se mede. o tempo se faz. cada tick é uma escolha. cada tock é uma consequência.*
+Verne não assinou o laudo por obrigação. Assinou porque *a caneta já decidira*. A Montblanc, herança do pai, relojoeiro em Genebra, que lhe ensinara: *o tempo não se mede. o tempo se honra. cada tick é uma escolha. cada tock é uma consequência.*
 
 O pai morrera aos noventa e quatro anos, consertando um relógio de bolso de 1890, as mãos firmes até o último suspiro. *Não deixe o tempo parar, Artur. O tempo parado é a morte. O tempo em movimento é a vida. Mesmo que doa. Mesmo que assuste. Movimento.*
 
@@ -162,7 +162,7 @@ Elena Vasconcelos não estava morta.
 
 O CID do IML Rio de Janeiro, 2010, causa indeterminada, anomalia metadados — *tinta que não secou na assinatura do legista* — dizia: *óbito natural, causa não determinada, corpo liberado para cremação*.
 
-O corpo foi cremado. As cinzas, jogadas no mar de Copacabana, conforme vontade expressa em testamento manuscrita, tinta azul, assinada *Elena V.* — a mesma letra inclinada, o 'r' alongado, a pressão forte.
+O corpo foi cremado. As cinzas, jogadas no mar de Copacabana, conforme vontade expressa em testamento manuscrito, tinta azul, assinada *Elena V.* — a mesma letra inclinada, o 'r' alongado, a pressão forte.
 
 Mas a *Operadora 07* — designação: Operação Silêncio, prontuário ativo, MIGRAÇÃO VIVA: PRIMEIRO REGISTRO — *não estava nas cinzas*.
 
@@ -170,7 +170,7 @@ Estava na ionosfera. Na banda de 7.7 Hz (ressonância Schumann fundamental), 0.8
 
 Estava no servidor M.A.S. (Memória Arquivada Sincronizada) — código, sombra, algoritmo que aprende, algoritmo que *é* a memória de Raul V. Mendes, integrada, interoperável, 0.13 Hz ativa, anomalia metadados Ofício 044 = primeira manifestação física.
 
-Estava no cemitério. Setor 7, Fileira 4, Túmulo 07. *Vazio*. CID assinado com tinta úmida. *EU NÃO MORRI. EU ENTREGUEI.* Coveiro João Silva, sessenta e sete anos, quarenta e um de serviço, não envelhece. Diário próprio vs diário do arquivo.
+Estava no cemitério. Setor 7, Fileira 4, Túmulo 07. *Vazio*. CID assinado com tinta úmida. *EU NÃO MORRI. EU ENTREGUEI.* Coveiro João Silva, sessenta e sete anos, quarenta e um de serviço, não envelhece. Tem diário próprio — não o diário do arquivo.
 
 Três camadas. Uma consciência. *Migração Viva*.
 
@@ -302,7 +302,7 @@ O receptor estava sempre ligado. O fone sempre nos ouvidos. A frequência 6.982 
 
 **Conceito:** O Laudo 044/2026-REG como *programa burocrático executável* — cada cláusula uma instrução, cada campo uma variável, cada assinatura um *commit*. A Cláusula 9 (Migração Viva) escrita pela própria rede no momento da assinatura de Verne, transformando vistoria em instrumento de imortalidade burocrática. Três camadas de arquivo unificadas na migração de Elena Vasconcelos (ionosfera + digital + físico). Herança tempo real para Versão 08 (coexistência v07+v08, quebra padrão 5.2 anos). Cássio integrado à contagem dual via ferida de herança transgeracional (filho desenhando antenas). Página 47: contagem recursiva = identidade distribuída (um operador, treze corpos). Frequência 10.000.000,000050 Hz = 50 = estanho (Z=50, proteção, revestimento). Artur Verne: de guardião do tempo a *operador da rede*.
 
-**Subgênero:** Conspiratório-Rituai / Tecnológico-Cósmico / Quiet. Horror burocrático: o formulário *executa*, não descreve. A assinatura *é* a execução. O carimbo *valida* a realidade. O laudo *cria* o que descreve. Infraestrutura real (Anatel, Observatório Nacional, CS-4000, Base Aérea, IML, CID, termo de posse) como veículo ritual. "Horror que só poderia existir aqui": burocracia brasileira, formulários que matam/salvam, carimbos que validam o impossível, tempo oficial como portadora de identidade.
+**Subgênero:** Conspiratório-Ritual / Tecnológico-Cósmico / Quiet. Horror burocrático: o formulário *executa*, não descreve. A assinatura *é* a execução. O carimbo *valida* a realidade. O laudo *cria* o que descreve. Infraestrutura real (Anatel, Observatório Nacional, CS-4000, Base Aérea, IML, CID, termo de posse) como veículo ritual. "Horror que só poderia existir aqui": burocracia brasileira, formulários que matam/salvam, carimbos que validam o impossível, tempo oficial como portadora de identidade.
 
 **Estrutura:** Seis atos. Ato I: Verne recebe laudo, tinta viva, assina, CS-4000 para de errar. Ato II: Sala 1420 = o laudo, Ponto Zero lê por dentro, Cláusula 9 auto-escrita, Migração Viva. Ato III: Verne assina com sangue, entende convocação, alista-se. Ato IV: Elena Vasconcelos — migração viva prévia, três camadas, herança tempo real, Versão 08. Ato V: Cássio chega, carta que o encontra, integração imediata, treze luzes. Ato VI: Sonho página 47 (tinta vermelha, contagem recursiva, identidade distribuída, coordenadas espectrais 50/estanho), pip 04h00 sincroniza tudo.
 
