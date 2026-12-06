@@ -423,7 +423,7 @@ SERIES_CONFIG = {
     "villisca-assassinatos-do-chao": {
         "title": "Villisca — Assassinatos do Machado 1912",
         "category": "Fenômenos Inexplicáveis",
-        "chapters": 2,
+        "chapters": 3,
         "folder": "villisca-assassinatos-do-chao",
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
