@@ -446,6 +446,15 @@ SERIES_CONFIG = {
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
         "validator_slug": "corpos-do-pantano-tollund-man"
+    },
+    "villisca-assassinatos-do-chao": {
+        "title": "Villisca — Assassinatos do Machado 1912",
+        "category": "Fenômenos Inexplicáveis",
+        "chapters": 2,
+        "folder": "villisca-assassinatos-do-chao",
+        "chapter_prefix": "capitulo-",
+        "other_series": "operacao-prato",
+        "validator_slug": "villisca-assassinatos-do-machado-1912"
     }
 }
 
