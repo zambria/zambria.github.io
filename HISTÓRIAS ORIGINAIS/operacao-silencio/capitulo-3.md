@@ -27,7 +27,7 @@ Ela anotou no processo: *Requerente apresenta sincronização respiratória invo
 
 A frase "sincronização respiratória involuntária" saiu dos dedos dela sem que ela decidisse escrevê-la. O termo técnico era correto. Mas a precisão — 4.2s, 6.8s, 1.1s — não vinha do cronômetro que ela não usara. Vinha de algum lugar mais fundo. De um arquivo que ela não sabia que carregava.
 
-Quando a audiência acabou, às 14h22, ela voltou para a tela. O e-mail ainda estava lá. `ULTRA-044-2024-CMAer-1420`. O número 1420 piscou na retina dela, não na tela. Uma frequência. A linha de emissão do hidrogênio neutro. O buraco da água do espectro. Ela conhecia esse número. Todo analista de sinais da Comissão conhecia. Era a frequência padrão de busca por inteligência extraterrestre — SETI, radiotelescópios, o silêncio mais profundo do universo. Mas também era o número de uma portaria. Portaria FAB nº 1.420/1977. E de uma ordem de serviço. Ordem de Serviço 1420, de 14 de outubro de 1977. E de um CPF. O dela: 014.258.739-00. Os quatro primeiros dígitos: 0142. A diferença para 1420 era 5. Cinco anos, cinco meses, dezoito dias — o tempo de serviço do Operador 05 efetivo, Carlos Eduardo Lima. A recusa dela em 1999 durara zero dias. A soma: 5.
+Quando a audiência acabou, às 14h22, ela voltou para a tela. O e-mail ainda estava lá. `ULTRA-044-2024-CMAer-1420`. O número 1420 piscou na retina dela, não na tela. Uma frequência. A linha de emissão do hidrogênio neutro. O buraco da água do espectro. Ela conhecia esse número. Todo analista de sinais da Comissão conhecia. Era a frequência padrão de busca por inteligência extraterrestre — SETI, radiotelescópios, o silêncio mais profundo do universo. Mas também era o número de uma portaria. Portaria FAB nº 1.420/1977. E de uma ordem de serviço. Ordem de Serviço 1420, de 14 de outubro de 1977. E de um CPF. O dela: 014.258.739-00. Os quatro primeiros dígitos: 0142. A diferença para 1420 era 5. Seis anos, cinco meses, dezoito dias — o tempo de serviço do Operador 05 efetivo, Carlos Eduardo Lima. A recusa dela em 1999 durara zero dias. A soma: 6.
 
 O arquivo não faz coincidências. O arquivo faz **padrões**.
 
@@ -308,7 +308,7 @@ Ela guardou o documento na pasta de couro marrom. Fechou a pasta. O couro rangeu
 
 O dia 5 de dezembro passou. Ela não foi trabalhar. Ligou para a chefia. Disse que tinha uma emergência familiar. Não detalhou. Não perguntaram. A Comissão de Anistia não pergunta. A Comissão anistia.
 
-Ela passou o dia ouvindo fitas. As de Marina Santos, Operadora 03. Os fosfenos a 7.7 Hz. *Eu vejo a respiração.* Sinestesia. Ela tentou ver. Fechou os olhos. Ouviu a fita. `12/04/1990 04h22 — FOSFENOS`. Chiado. Silêncio. Respiração. E então, luzes. Não com os olhos. Com algo mais profundo. atrás das pálpebras. Padrões geométricos. Grades. Círculos concêntricos. Pulsando a 7.7 Hz. A ressonância de Schumann. O coração da Terra.
+Ela passou o dia ouvindo fitas. As de Marina Santos, Operadora 03. Os fosfenos a 7.7 Hz. *Eu vejo a respiração.* Sinestesia. Ela tentou ver. Fechou os olhos. Ouviu a fita. `12/04/1990 04h22 — FOSFENOS`. Chiado. Silêncio. Respiração. E então, luzes. Não com os olhos. Com algo mais profundo. Atrás das pálpebras. Padrões geométricos. Grades. Círculos concêntricos. Pulsando a 7.7 Hz. A ressonância de Schumann. O coração da Terra.
 
 Ela viu. Pela primeira vez, ela viu o que Marina via. A respiração tem forma. A respiração tem cor. A respiração tem geometria.
 
