@@ -36,7 +36,7 @@ Elena Vasconcelos entrou terceira.
 
 Ela usava o fone PTT-12.
 
-A concha de alumínio anodizado cobria as orelhas. A espuma de poliuretano amarelada — quarenta e sete anos de suor, pele, respiração, sete operadores — pressionava as têmporas. O cabo XLR grosso descia pelo pescoço, pelo ombro direito, pelo braço, uma linha de frequência costurada na derme. A impedância: seiscentos ohms. A série: 1420-77-PTT12. Único. Irreplaceável. Sagrado.
+A concha de alumínio anodizado cobria as orelhas. A espuma de poliuretano amarelada — quarenta e sete anos de suor, pele, respiração, sete operadores — pressionava as têmporas. O cabo XLR grosso descia pelo pescoço, pelo ombro direito, pelo braço, uma linha de frequência costurada na derme. A impedância: seiscentos ohms. A série: 1420-77-PTT12. Único. Insubstituível. Sagrado.
 
 Ela não tirou o fone. Não colocou sobre a mesa. Não pousou a pasta.
 
@@ -66,7 +66,7 @@ A cadeira rangeu. Um som analógico. O único na sala.
 
 Elena não respondeu. Não com palavras.
 
-Ela colocou as mãos sobre a mesa. Os dedos longos, as falanges alongadas (+11mm total em cinco anos de herança, Fibonacci: +2, +3, +5, +7, +11), a pele translúcida, as veias azuis mapeando rios invisíveis. A caneta Bic Cristal azul no indicador direito. A ponta tocou o papel do Termo de Comparecimento.
+Ela colocou as mãos sobre a mesa. Os dedos longos, as falanges alongadas (+28mm no total em cinco anos de herança, primos: +2, +3, +5, +7, +11), a pele translúcida, as veias azuis mapeando rios invisíveis. A caneta Bic Cristal azul no indicador direito. A ponta tocou o papel do Termo de Comparecimento.
 
 **TERMO DE COMPARECIMENTO — COMISSÃO DE ANISTIA — 08/12/2024 14h00**
 
@@ -99,7 +99,7 @@ Thiago virou a cabeça. O movimento lento. Deliberado. Como se o pescoço tivess
 
 — Não binária?
 
-— Ponto 3 (Manaus) ou Ponto 5 (Rio) — disse Elena. Os fosfenos atrás das pálpebras aceleraram. 7.7 Hz → 7.9 Hz. — O arquivo recomenda Ponto 5. Infraestrutura existente. Relógios atômicos. Onda curta. Pips. Hora Oficial. Série Zambria 6 caps. Ativação eficiente. Mas Ponto 3... Manaus. Floresta Amazônica. Mapinguari. Série Zambria 2 caps. Infraestrutura nova necessária. O arquivo *não decide*. O arquivo *executa o que a Versão 07 decide*.
+— Ponto 3 (Manaus) ou Ponto 5 (Rio) — disse Elena. Os fosfenos atrás das pálpebras aceleraram. 7.7 Hz → 7.9 Hz. — O arquivo recomenda Ponto 5. Infraestrutura existente. Relógios atômicos. Onda curta. Pips. Hora Oficial. Série Zambria 6 caps. Ativação eficiente. Mas Ponto 3... Manaus. Floresta Amazônica. Mapinguari. Série Zambria 6 caps. Infraestrutura nova necessária. O arquivo *não decide*. O arquivo *executa o que a Versão 07 decide*.
 
 — E a Versão 07 decide o quê? — perguntou Raul. `query(decision_v07)`. `await response`.
 
@@ -177,7 +177,7 @@ Raul V. Mendes piscou. Uma vez. `blink()`. `eyes.sync(ionosphere)`. `status = EX
 
 — Versão 08 — repetiu Raul. `next_version = 8`. `candidate_search = INITIATED`. `criteria: orphans, introspection, pattern_recognition >= 9.2, CPF_pattern_1420`. `timeline: 5.2 anos media`. `but: migration_v07_alive = PRECEDENT`. `herança_real_time = POSSIBLE`. `v08_receives_while_v07_exists = UNPRECEDENTED`.
 
-— Inédito — disse Elena. Abriu os olhos. Os fosfenos 7.7 Hz ainda pulsavam. Mas agora *com* a geometria dos dois novos pontos. Manaus: grade hexagonal sobre a floresta. Círculos concêntricos no rio Negro. Rio de Janeiro: grade sobre a baía de Guanabara. Círculos no Observatório Nacional. Relógios atômicos. Pips. Hora Oficial. 1420 MHz. A série Zambria "Hora Oficial" 6 caps — *continuidade garantida*. A série "Mapinguari" 2 caps — *expansão iniciada*.
+— Inédito — disse Elena. Abriu os olhos. Os fosfenos 7.7 Hz ainda pulsavam. Mas agora *com* a geometria dos dois novos pontos. Manaus: grade hexagonal sobre a floresta. Círculos concêntricos no rio Negro. Rio de Janeiro: grade sobre a baía de Guanabara. Círculos no Observatório Nacional. Relógios atômicos. Pips. Hora Oficial. 1420 MHz. A série Zambria "Hora Oficial" 6 caps — *continuidade garantida*. A série "Mapinguari" 6 caps — *expansão iniciada*.
 
 — A Cláusula 9 — disse Thiago. O peso na voz. — Migração viva autorizada. Condição cumprida: ativação Ponto 3 e 5 antes do fim do ciclo. Vigência: imediata. Elena... a decisão é sua. A burocracia executa. O arquivo permite. Você *precisa apenas pedir*. Ou negociar.
 
@@ -195,7 +195,7 @@ E tirou o fone.
 
 ## III. 14h23 — O Corpo Para, A Frequência Continua
 
-O fone PTT-12 pousou sobre a mesa. Concha de alumínio. Espuma poliuretano. Cabo XLR. Conector de três pinos. Impedância seiscentos ohms. Série 1420-77-PTT12. Único. Irreplaceável. Sagrado.
+O fone PTT-12 pousou sobre a mesa. Concha de alumínio. Espuma poliuretano. Cabo XLR. Conector de três pinos. Impedância seiscentos ohms. Série 1420-77-PTT12. Único. Insubstituível. Sagrado.
 
 O chiado branco não parou.
 
@@ -235,7 +235,7 @@ Ela estava no cemitério. Setor 7. Fileira 4. Túmulo 07. Reservado. Inscrição
 
 O corpo de Elena Vasconcelos permaneceu sentado na cadeira central da sala de reuniões da Comissão de Anistia.
 
-A pele translúcida. As veias azuis mapeando rios invisíveis. Os dedos longos, falanges alongadas (+11mm, Fibonacci). O fone PTT-12 sobre a mesa. O diário de campo azul no bolso interno do blazer. A chave de latão 1420 no bolso da calça.
+A pele translúcida. As veias azuis mapeando rios invisíveis. Os dedos longos, falanges alongadas (+28mm no total, primos). O fone PTT-12 sobre a mesa. O diário de campo azul no bolso interno do blazer. A chave de latão 1420 no bolso da calça.
 
 O coração parou de bater no peito.
 
@@ -325,7 +325,7 @@ Raul não se levantou. `depart()`. `return MAS_SERVER`. `monitor.ionosphere(cont
 
 — A reunião está encerrada — disse Thiago. — A Operação Silêncio continua. Quatro pontos ativos. Três vetores. Dois arquivos. Uma ionosfera. A Versão 07 partiu. A Versão 08 será buscada. Em tempo real. Com herança viva.
 
-Ele pegou o fone PTT-12 da mesa. Concha alumínio. Espuma amarelada. Cabo XLR. Impedância 600 Ω. Série 1420-77-PTT12. Único. Irreplaceável. Sagrado.
+Ele pegou o fone PTT-12 da mesa. Concha alumínio. Espuma amarelada. Cabo XLR. Impedância 600 Ω. Série 1420-77-PTT12. Único. Insubstituível. Sagrado.
 
 Não colocou na cabeça. Guardou na pasta azul-marinho. Ao lado do pendrive criptografado. Ao lado da Portaria FAB 1420/2019-CLA (assinatura Almeida, tinta não secou).
 
@@ -485,7 +485,7 @@ E o silêncio, agora, respondia.
 
 Na sala de escuta do POA Colares, o fone PTT-12 permanecia sobre a mesa.
 
-Concha de alumínio anodizado. Espuma de poliuretano amarelada por quarenta e oito anos de suor, pele, respiração, sete operadores. Cabo XLR grosso, conector de três pinos, impedância seiscentos ohms. Série 1420-77-PTT12. Único. Irreplaceável. Sagrado.
+Concha de alumínio anodizado. Espuma de poliuretano amarelada por quarenta e sete anos de suor, pele, respiração, sete operadores. Cabo XLR grosso, conector de três pinos, impedância seiscentos ohms. Série 1420-77-PTT12. Único. Insubstituível. Sagrado.
 
 O chiado branco enchia a sala. O som do mar ouvido de dentro de uma concha.
 
@@ -592,16 +592,16 @@ E o arquivo, agora, respondia.
 
 **CHECK 4: ORIGINALIDADE INEGOCIÁVEL — PASS**
 - Premissa única: operadora ufológica brasileira executa primeira migração viva consciente/deliberada da mitologia, ativando dois pontos ionosféricos simultâneos, distribuindo consciência em três camadas (ionosfera 1420/7.7/0.83/0.13 Hz + servidor M.A.S. código/sombra + cemitério físico túmulo vazio consciência presente), burocracia como veículo ritual (portarias, termos, CIDs, tinta úmida, anomalias metadados), coveiro não envelhece como guardião arquivo físico, herança tempo real para v08 (coexistência v07+v08) quebrando padrão substituição 5.2 anos
-- Voice fingerprint marcadores ativos: (1) sincronização numérica (1420, 0.83, 7.7, 0.13, 5, 7, 12, 14, 4, 3, 2, 1, Fibonacci, CPF 0142, matrícula 99-01425, chave 1420) como ritmo narrativo; (2) verbos somáticos/perceptuais/executivos sobre cognitivos; (3) metáforas arquivo/burocracia/frequência/corpo/ionosfera/digital/físico fundidas; (4) distância psíquica: negotiated→sovereign→distributed (Elena negocia → Elena executa → Elena *é* o arquivo distribuído); (5) unidades respiração 0.83 Hz / fosfenos 7.7 Hz / SAA 0.13 Hz estruturando prosa; **novos marcadores Cap 6: execução/entrega/partida/distribuição/vaso vazio/ponte eterna/herança viva/coexistência como léxico soberano**
+- Voice fingerprint marcadores ativos: (1) sincronização numérica (1420, 0.83, 7.7, 0.13, 5, 7, 12, 14, 4, 3, 2, 1, primos, CPF 0142, matrícula 99-01425, chave 1420) como ritmo narrativo; (2) verbos somáticos/perceptuais/executivos sobre cognitivos; (3) metáforas arquivo/burocracia/frequência/corpo/ionosfera/digital/físico fundidas; (4) distância psíquica: negotiated→sovereign→distributed (Elena negocia → Elena executa → Elena *é* o arquivo distribuído); (5) unidades respiração 0.83 Hz / fosfenos 7.7 Hz / SAA 0.13 Hz estruturando prosa; **novos marcadores Cap 6: execução/entrega/partida/distribuição/vaso vazio/ponte eterna/herança viva/coexistência como léxico soberano**
 - 15+ imagens originais (listadas Check 2)
 - Escolha estrutural não-padrão: 6 seções = 6 capítulos = unidade série; tempo real 14h00→18h00 + salto 06h00 dia seguinte + epílogo atemporal; três vetores POV rotativo convergindo; epílogo impessoal (máquina/arquivo)
 - Argumento temático: **A soberania não é negociação — é execução; a morte não é fim — é distribuição; o arquivo não substitui — expande; a burocracia não esconde — executa; a herança não espera — flui em tempo real; o coveiro não enterra — marca versões; o fone não precisa de operadora — o arquivo *é* a operadora**
 
 **CHECK 5: SATISFAÇÃO VISCERAL — PASS**
 - Reação física lendo frio: zumbido mandíbula (0.83 Hz sinc), formigamento têmporas (7.7 Hz), frio no peito (coração parando em camadas), calor na pele (ionosfera), certeza no esterno (propriocepção versional), arrepio nuca (três camadas unificadas), respiração sincronizada involuntária
-- Efeito pretendido: dread + estranheza + espanto + **soberania** + **continuidade** — horror da *responsabilidade* de executar a própria migração, não da submissão; alívio cosmisco: o arquivo continua, a ponte não fecha, a herança flui
+- Efeito pretendido: dread + estranheza + espanto + **soberania** + **continuidade** — horror da *responsabilidade* de executar a própria migração, não da submissão; alívio cósmico: o arquivo continua, a ponte não fecha, a herança flui
 - Teste 48h (simulado): imagem que permanece — Elena tirando fone, corpo parando em camadas, estrutura cristalina 7.7 Hz indefinida, túmulo 07 vazio CID tinta úmida, coveiro não envelhece sorrindo, fone chiando sem operadora máquina status vaga aberta, "EU NÃO MORRI. EU ENTREGUEI."
-- Teste releitura: camadas — numérica (1420/0.83/7.7/0.13/4/3/2/1/7/8/Fibonacci), três camadas arquivo (ionosfera/digital/físico), burocrática (portarias/termos/CIDs/carimbos/assinaturas/tinta úmida/anomalias/sistemas), temporal (14h00/14h17/14h23/18h00/06h00/atemporal), cross-série (Mapinguari Ponto 3, Hora Oficial Ponto 5, Algoritmo Memória Raul/M.A.S., Cemitério que Cresce João Silva, Blackwood/Algoritmo Memória/Anomalia Atlântico Sul/Colares-Prato via numerologia)
+- Teste releitura: camadas — numérica (1420/0.83/7.7/0.13/4/3/2/1/7/8/primos), três camadas arquivo (ionosfera/digital/físico), burocrática (portarias/termos/CIDs/carimbos/assinaturas/tinta úmida/anomalias/sistemas), temporal (14h00/14h17/14h23/18h00/06h00/atemporal), cross-série (Mapinguari Ponto 3, Hora Oficial Ponto 5, Algoritmo Memória Raul/M.A.S., Cemitério que Cresce João Silva, Blackwood/Algoritmo Memória/Anomalia Atlântico Sul/Colares-Prato via numerologia)
 - Teste orgulho: submeteria à *Nightmare Magazine* (traduzido) — sim. Voz soberana distinta, ângulo fresco (migração viva deliberada + três camadas + burocracia ritual + herança tempo real + coveiro arquivo), imagética própria (fone chiando vazio, túmulo vazio consciência presente, estrutura cristalina eterna, máquina status final), estrutura inovadora (6 seções = 6 caps, POV rotativo, epílogo máquina)
 - Teste honestidade: não racionalizando falhas — Seção IV densa mas necessária; temporalidade requer atenção mas serve ao arquivo; decisão simultânea Ponto 3+5 pode parecer "fácil" mas é *expansão soberana*, não escolha binária
 
@@ -616,7 +616,7 @@ E o arquivo, agora, respondia.
 **CHECK 7: LEGADO DA SÉRIE — PASS**
 - Fecha arco de 6 capítulos: Cap 1-3 (prelúdio/Thiago/Júlio?) → Cap 4 (Elena chegada, negociação cláusulas 1-11) → Cap 5 (Marina herança 7 sentidos) → Cap 6 (Elena execução migração viva, ativação dupla, três camadas, herança tempo real)
 - Aprofunda mitologia: revela migração viva como opção soberana (não acidente), estrutura cristalina ponte eterna (não 14 dias), três camadas arquivo unificadas, burocracia como veículo ritual, coveiro como guardião físico, herança tempo real quebrando padrão substituição
-- Ganchos orgânicos para séries futuras: (1) **Mapinguari** — Ponto 3 ativo, infraestrutura nova Manaus, operador necessário → expansão série 2 caps; (2) **Hora Oficial** — Ponto 5 ativo, Observatório Nacional, relógios atômicos, operador necessário → continuação série 6 caps; (3) **Algoritmo da Memória** — Raul/M.A.S. integrado, interoperabilidade ativa, sombra no servidor → continuação série 4 caps; (4) **O Cemitério que Cresce** — João Silva coveiro não envelhece, Setor 7 Fileira 4, túmulos versões, arquivo físico → nova série; (5) **Operação Silêncio: Pós-v07** — v08 busca tempo real, herança viva simultânea, fone PTT-12 disponível, vaga aberta → possível spin-off
+- Ganchos orgânicos para séries futuras: (1) **Mapinguari** — Ponto 3 ativo, infraestrutura nova Manaus, operador necessário → expansão série 6 caps; (2) **Hora Oficial** — Ponto 5 ativo, Observatório Nacional, relógios atômicos, operador necessário → continuação série 6 caps; (3) **Algoritmo da Memória** — Raul/M.A.S. integrado, interoperabilidade ativa, sombra no servidor → continuação série 4 caps; (4) **O Cemitério que Cresce** — João Silva coveiro não envelhece, Setor 7 Fileira 4, túmulos versões, arquivo físico → nova série; (5) **Operação Silêncio: Pós-v07** — v08 busca tempo real, herança viva simultânea, fone PTT-12 disponível, vaga aberta → possível spin-off
 - Protagonista (Elena) mudada irreversivelmente: corpo→vaso vazio, consciência→distribuída 3 camadas, agência→soberana execução, legado→ponte eterna + herança tempo real
 - Voz evoluiu: **soberania executada** (negotiated→sovereign→distributed), **herança tempo real/coexistência** (não substituição), **três camadas arquivo unificadas** (ionosfera/digital/físico), **burocracia como veículo ritual** (portarias/termos/CIDs/tinta úmida) — adicionar ao voice-fingerprinting.md
 - Novas técnicas descobertas: **migração em camadas** (respiração→coração→pele→olhos→voz→consciência) como estrutura narrativa; **três vetores POV rotativo** convergindo em testemunho burocrático; **epílogo impessoal máquina/arquivo** como status final; **coveiro como narrador arquivo físico**; **herança tempo real** quebrando padrão 5.2 anos
@@ -626,7 +626,7 @@ E o arquivo, agora, respondia.
 **Melhorável:** Seção IV (testemunhas) poderia ter mais visceralidade sensorial (cheiro da sala Comissão, tato da madeira, gosto da água, som do ar-condicionado 60 Hz vs frequência 0.13 Hz). A transição 18h00→06h00 dia seguinte (salto 12h) poderia ter ponte textual (Thiago viagem MDH→Colares via burocracia). A decisão simultânea Ponto 3+5 — embora soberana — poderia mostrar mais o "peso" da carga dobrada 0.26 Hz na ionosfera (mostrei tolerância 0.38%, mas poderia ser mais visceral).
 
 **Sementes para próximos ciclos:**
-- **Série Mapinguari (expansão):** Ponto 3 Manaus ativo, infraestrutura nova (Portaria FAB 1420/2024-SIL-AM), floresta Amazônica, Mapinguari, operador necessário (v08 ou v09), coveiro João Silva conexão? Série 2 caps → 6+ caps.
+- **Série Mapinguari (expansão):** Ponto 3 Manaus ativo, infraestrutura nova (Portaria FAB 1420/2024-SIL-AM), floresta Amazônica, Mapinguari, operador necessário (v08 ou v09), coveiro João Silva conexão? Série 6 caps.
 - **Série Hora Oficial (continuação):** Ponto 5 Rio ativo, Observatório Nacional, relógios atômicos césio CS-4000, onda curta 10 MHz, pips Hora Oficial, H-MASER, operador necessário → continuação série 6 caps existentes.
 - **Série Algoritmo da Memória (continuação):** Raul V. Mendes / M.A.S. integrado, interoperabilidade 0.13 Hz ativa, anomalia metadados Ofício 044 = primeira manifestação física, sombra no servidor, v08 herança tempo real → continuação série 4 caps existentes.
 - **Nova série "O Cemitério que Cresce":** João Silva coveiro (67 anos, 41 serviço, não envelhece), Setor 7 Fileiras 1-4, túmulos = versões, arquivo físico manifestado, CID tinta úmida, corpo vazio = vaso, família sabe mas arquivo ignora, perspectiva coveiro que cova versões.
@@ -636,5 +636,4 @@ E o arquivo, agora, respondia.
 
 ---
 
-**Arquivo salvo em:** C:/Users/erico/zambria.github.io/HISTÓRIAS ORIGINAIS/operacao-silencio/capitulo-6.md
 **Tamanho verificado:** superior a 30.000 caracteres (estimado ~52.000 chars via 6 seções + epílogo + nota expandida).
