@@ -48,7 +48,7 @@ Fica designado o **Técnico de Rádio SERGIO MORAES**, matrícula FAB 87-04421, 
 a) Manter o receptor sintonizado em 1420 MHz continuamente
 b) Gravar todo sinal, silêncio, padrão, anomalia em fita magnética virgem (fornecimento contínuo via almoxarifado não catalogado)
 c) Transcrever, em diário de campo próprio (fornecido), todo padrão detectado, com data, hora, duração, descrição fenomênica
-e) Manter o fone de ouvido sobre as orelhas durante toda a jornada. A remoção do fone constitui infração gravíssima, passível de sanção prevista no Art. 7º deste documento.
+d) Manter o fone de ouvido sobre as orelhas durante toda a jornada. A remoção do fone constitui infração gravíssima, passível de sanção prevista no Art. 7º deste documento.
 
 **4. PROTOCOLO DE SUBSTITUIÇÃO (ANEXO A — CLASSIFICAÇÃO ULTRA)**
 
@@ -95,7 +95,7 @@ CRM-PA 1.420
 
 **ANOTAÇÃO MARGINAL (LETRA DE ALMEIDA, LÁPIS 2B, ADICIONADA EM 15/10/1977, 03h47):**
 
-*O major Vale assinou sem ler. Bom. Médicos fazem boas testemunhas — acostumados a atestar óbitos que não viram. Sergio moraes assinou "Sergio" sem o acento. O cartório do Pará vai registrar "Sérgio". A diferença de um acento é a diferença entre um homem e um arquivo. O arquivo não tem acento. O arquivo não tem nome. O arquivo tem matrícula: 87-04421. Anotei. O arquivo já começou.*
+*O major Vale assinou sem ler. Bom. Médicos fazem boas testemunhas — acostumados a atestar óbitos que não viram. Sergio Moraes assinou "Sergio" sem o acento. O cartório do Pará vai registrar "Sérgio". A diferença de um acento é a diferença entre um homem e um arquivo. O arquivo não tem acento. O arquivo não tem nome. O arquivo tem matrícula: 87-04421. Anotei. O arquivo já começou.*
 
 ---
 
@@ -264,7 +264,7 @@ CRM-PA 1.420
 
 *Esperei 25 anos. Ela voltou. A Comissão de Anistia. O caso Colares. As fitas. A máquina de escrever. Ela está ouvindo. Ela não sabe ainda. Mas o arquivo sabe. O arquivo sempre soube.*
 
-*CPF 014.258.739-00. Matrícula 99-01425. A matrícula contém 1425. A frequência é 1420. A diferença é 5. O Operador 05 (Carlos) durou 5 anos, 5 meses, 18 dias. Coincidência? O arquivo não faz coincidências. O arquivo faz **padrões**.*
+*CPF 014.258.739-00. Matrícula 99-01425. A matrícula contém 1425. A frequência é 1420. A diferença é 5. O Operador 05 (Carlos) durou 6 anos, 5 meses, 18 dias. Coincidência? O arquivo não faz coincidências. O arquivo faz **padrões**.*
 
 ---
 
@@ -433,7 +433,7 @@ Considerando a **soberania nacional** dependente da manutenção ininterrupta do
 
 *Ela tem 72 horas. 72 horas = 3 dias. 3 dias = 72 horas. 72 = 8 x 9. 8+9=17. 1+7=8. 8 é o número do operador. Ela será a Operadora 07. Mas o sistema conta a recusa de 1999. Então ela é a 08. Ou a 07 que voltou. O arquivo não conta linear. O arquivo conta **ressonâncias**.*
 
-*Elena. CPF 014.258.739-00. Matrícula 99-01425. A matrícula tem 1425. A frequência é 1420. A diferença é 5. O Operador 05 (Carlos) durou 5 anos, 5 meses, 18 dias. O Operador 05 (Elena, primeira designação) durou 0 dias. A soma é 5. O arquivo gosta de somas.*
+*Elena. CPF 014.258.739-00. Matrícula 99-01425. A matrícula tem 1425. A frequência é 1420. A diferença é 5. O Operador 05 (Carlos) durou 6 anos, 5 meses, 18 dias. O Operador 05 (Elena, primeira designação) durou 0 dias. A soma é 6. O arquivo gosta de somas.*
 
 *Ela vai vir. Ela não tem escolha. O arquivo já a escolheu. O e-mail foi apenas a confirmação burocrática. O ritual burocrático. A portaria, o ofício, o carimbo, a assinatura, a tinta que não seca, o e-mail entregue, a notificação do sistema, a anomalia de metadados, o envelope de papel kraft, o cofre ULTRA-07.*
 
