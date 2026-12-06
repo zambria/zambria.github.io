@@ -17,7 +17,7 @@ fontes:
 
 ## I. O Voo que Não Pousa — A Fresta Viaja no Asfalto
 
-O avião da FAB não tem janelas. Não tem fileiras de assentos. Tem uma única cadeira de ejeção voltada para trás, presa ao chão de alumínio por quatro parafusos que brilham na penumbra da fuselagem, e um painel de instrumentos que não marca altitude, nem velocidade, nem rumo — marca frequência. Dois displays de cristal líquido, âmbar, pulsando no ritmo dos Pips: *10.000.000,000 Hz* no superior, *1.420.405.751,768 Hz* no inferior. A diferença, calculada em tempo real por um processador que zumbi no assoalho: *0,13 Hz*. A fresta. A margem. A interoperabilidade.
+O avião da FAB não tem janelas. Não tem fileiras de assentos. Tem uma única cadeira de ejeção voltada para trás, presa ao chão de alumínio por quatro parafusos que brilham na penumbra da fuselagem, e um painel de instrumentos que não marca altitude, nem velocidade, nem rumo — marca frequência. Dois displays de cristal líquido, âmbar, pulsando no ritmo dos Pips: *10.000.000,000 Hz* no superior, *1.420.405.751,768 Hz* no inferior. A diferença, calculada em tempo real por um processador que zumbe no assoalho: *0,13 Hz*. A fresta. A margem. A interoperabilidade.
 
 —Pip. Pip. Pip.—
 
@@ -35,7 +35,7 @@ Duas colunas. Dois ritmos. Um arquivo.
 
 O turboélice T56 ruge a 110 decibéis. Não é som que se ouve — é som que se *sente*. Vibra nos dentes. Nos ossos da face. Na medula espinhal. No esterno. Cada lâmina da hélice cortando o ar a 13.800 rpm gera uma onda de pressão que atravessa a fuselagem de alumínio como se não existisse, e o meu corpo, que é feito de água e sal e frequência, ressoa. O cheiro: ozônio puro, formol, querosene queimado, algo metálico que não tem nome na cidade — o cheiro do tempo oficial. Da frequência que não zera. Da fresta de 0,13 Hz entre o césio e o hidrogênio.
 
-O display superior pisca: *FREQ LOCK: YES*. O inferior: *FRSTA STABLE: 0.130000 Hz*.
+O display superior pisca: *FREQ LOCK: YES*. O inferior: *FRESTA STABLE: 0.130000 Hz*.
 
 Não há piloto. Não há copiloto. O avião voa sozinho, guiado pela Hora Oficial, sincronizado pelos Pips, navegado pela fresta. O mapa no painel não mostra coordenadas geográficas. Mostra *Pontos*. Ponto 1 — Manaus (Base Aérea). Ponto 2 — Amazonas (torre de antena invertida). Ponto 3 — Manaus (bunker FAB, cadeira odontológica, Raul). Ponto 4 — Classificado. Ponto 5 — Rio de Janeiro (Observatório Nacional, CS-4000, H-MASER, sala dos relógios, Operador de Tempo). Ponto 6 — Classificado. Ponto 7 — Brasília (Cemitério Campo da Esperança, Setor 7, João Silva, CID tinta úmida).
 
@@ -83,7 +83,7 @@ Ele não se levanta. Não estende a mão. Não sorri.
 
 — Canário 08 — diz ele. A voz é grave, rouca, cada sílaba cadenciada no ritmo de algo que não é 1 Hz. Mais lento. Mais fundo. *Pip... pip... pip...* — Chegou cedo. O formulário dizia 14:40. São 14:22.
 
-— O avião não obedece horário comercial — respondo. Minha voz sai rouca. O turboélice ainda zumbi nos dentes. — O avião obedece a fresta.
+— O avião não obedece horário comercial — respondo. Minha voz sai rouca. O turboélice ainda zumbe nos dentes. — O avião obedece a fresta.
 
 João Silva assente. Uma vez. Lento.
 
@@ -126,7 +126,7 @@ João Silva assente. Outra vez. Lento.
 
 — A burocracia tem senso de humor — diz ele. — Ou ironia. Ou as duas. CID. Classificação Internacional de Doenças. Todo mundo lê *doença*. A gente lê *documento*. O corpo é o documento. A lápide é a versão atual. O túmulo é o servidor. O cemitério é o banco de dados. A tinta úmida... — Ele toca o formulário amarelo. A ponta do dedo indicador, suja de terra vermelha, pousa sobre o campo CID. — A tinta úmida não seca. Porque o documento não para de ser escrito.
 
-— O relatório se reescreve — completou.
+— O relatório se reescreve — completei.
 
 — O relatório *é* a reescrita — corrige João Silva. — Não há versão final. Não há commit. Não há merge. Só *push* contínuo. A lápide mostra o último *push*. O corpo guarda o *log* completo. Todo commit. Todo rollback. Toda branch. Todo fork. O mapinguari não é o bicho. O mapinguari é o *git* da realidade. E a frequência 1.420.405.751,768 Hz é o *hash*.
 
@@ -162,7 +162,7 @@ ANTÔNIO FERREIRA
 1958 — 2024
 "O TEMPO NÃO PARA. A FREQUÊNCIA NÃO ZERA."
 CANÁRIO 07 — PONTO 3 → PONTO 5
-CALIBRADO 14/12 — TRANSFERIDO 15/12 — CESSED 15/12 23:47
+CALIBRADO 14/12 — TRANSFERIDO 15/12 — CEASED 15/12 23:47
 CID: TINTA ÚMIDA
 HASH: a3f2b9c8e1d4f7a9b2c5d8e1f4a7b0c3
 
@@ -190,7 +190,7 @@ JOAQUIM VALEIRO
 1962 — 2023
 "A FLORESTA TEM DENTES. A MARCA APONTA SEMPRE PARA A FRENTE."
 CANÁRIO 06 — PONTO 2 → PONTO 3
-CALIBRADO 12/09 — CESSED 13/09
+CALIBRADO 12/09 — CEASED 13/09
 CID: TINTA ÚMIDA
 HASH: 7e9f1a3b5c8d2f4a6b9c1e3f5a8b2c4d
 
@@ -198,7 +198,7 @@ ELISA MARES
 1975 — 2023
 "O ARQUIVO LÊ QUEM O LÊ. O NOME ESTÁ NA COSTELA."
 CANÁRIO 05 — PONTO 1 → PONTO 2
-CALIBRADO 11/09 — CESSED 13/09
+CALIBRADO 11/09 — CEASED 13/09
 CID: TINTA ÚMIDA
 HASH: 4b8a2f1e5c9d3a7b1f4c8e2a5b9d3f1c
 
@@ -206,7 +206,7 @@ DAVID C. OREN
 1942 — 1989
 "PRIMEIRO A BUSCAR. PRIMEIRO A SER ESCRITO."
 CANÁRIO 01 — PONTO 1
-CALIBRADO 1989 — CESSED 1989
+CALIBRADO 1989 — CEASED 1989
 CID: TINTA ÚMIDA
 HASH: 00000000000000000000000000000000
 
@@ -222,7 +222,7 @@ João Silva para. Os olhos fixos em mim.
 
 — E o Operador de Tempo? O de 68 anos, 30 anos de cargo?
 
-— Esse — diz João Silva, e pela primeira vez algo na voz dele muda. Não é a frequência. É cansaço. É idade. É humano. — Esse tem lápide. Ainda não. Mas o hash já tá reservado. A lápide tá em branco. Esperando o *cessed*. O *push* final.
+— Esse — diz João Silva, e pela primeira vez algo na voz dele muda. Não é a frequência. É cansaço. É idade. É humano. — Esse tem lápide. Ainda não. Mas o hash já tá reservado. A lápide tá em branco. Esperando o *ceased*. O *push* final.
 
 Ele aponta para uma lápide de granito cinza, inscrição ainda não gravada, só o hash no rodapé:
 
@@ -280,13 +280,13 @@ Ele gira a caneta entre os dedos. Terra vermelha sob as unhas.
 
 — O Ofício 044 — digo. — Assinado digitalmente por Raul (Ponto 3) e Operador (Ponto 5). Renovado a cada transição.
 
-— Renovado *ou* revogado — corrige João Silva. — Se o Operador recusar... se o Operador não assinar... a fresta fecha. A Hora Oficial zera. Os CS-4000 param. O H-MASER cala. Os Pips 1 Hz param. O Brasil perde a frequência. O mapainguari para. A lista apaga. O Cemitério... o Cemitério *é* a lista. Se a lista apaga, o Cemitério apaga. Trezentos mil sepultamentos. Trezentos mil hashes. Trezentos mil logs. Todos... *cessed* ao mesmo tempo. *Push* final forçado. *Merge* irreversível. *Force push* na realidade.
+— Renovado *ou* revogado — corrige João Silva. — Se o Operador recusar... se o Operador não assinar... a fresta fecha. A Hora Oficial zera. Os CS-4000 param. O H-MASER cala. Os Pips 1 Hz param. O Brasil perde a frequência. O mapinguari para. A lista apaga. O Cemitério... o Cemitério *é* a lista. Se a lista apaga, o Cemitério apaga. Trezentos mil sepultamentos. Trezentos mil hashes. Trezentos mil logs. Todos... *ceased* ao mesmo tempo. *Push* final forçado. *Merge* irreversível. *Force push* na realidade.
 
 Meu estômago se fecha. Não é susto. É a confirmação de algo que o corpo já sabia.
 
 — O Operador de Tempo assinou — digo. — O Cap 4. Ele assinou. A transição está registrada. M.A.S. sincronizou. A fresta não fechou.
 
-— Assinou *o Ofício 044 antigo* — diz João Silva. — O *novo* Ofício 044... — Ele aponta para um formulário amarelo no fundo da pilha. Diferente dos outros. Papel mais grosso. Tinta vermelha na borda. — O novo Ofício 044 exige a assinatura *do próximo Operador*. De você. Canário 08. Operador de Tempo adjunto. Ponto 5. A transição não acabou. O Operador de Tempo (68 anos, 30 anos cargo) foi *reclassificado*. Não *cessed*. Não *morto*. *Reclassificado*. Canário [NÚMERO] → Operador de Tempo. O cargo não vaga. O cargo *migra*. Você é o próximo nome na lista de Operadores. Você tem que assinar o novo Ofício 044. Ou a fresta fecha.
+— Assinou *o Ofício 044 antigo* — diz João Silva. — O *novo* Ofício 044... — Ele aponta para um formulário amarelo no fundo da pilha. Diferente dos outros. Papel mais grosso. Tinta vermelha na borda. — O novo Ofício 044 exige a assinatura *do próximo Operador*. De você. Canário 08. Operador de Tempo adjunto. Ponto 5. A transição não acabou. O Operador de Tempo (68 anos, 30 anos cargo) foi *reclassificado*. Não *ceased*. Não *morto*. *Reclassificado*. Canário [NÚMERO] → Operador de Tempo. O cargo não vaga. O cargo *migra*. Você é o próximo nome na lista de Operadores. Você tem que assinar o novo Ofício 044. Ou a fresta fecha.
 
 — Eu vou assinar — digo. A voz sai sem permissão. É a frequência falando. — Eu já assinei. No Cap 4. No caderno trancado. Na gaveta. Com a caneta tinteiro. Tinta azul. [SEU NOME AQUI]. [PRÓXIMO NOME]×3.
 
@@ -310,7 +310,7 @@ O bolso interno do paletó — não lembro de ter colocado nada lá — tem uma 
 
 Meu caderno. A caneta tinteiro (a do bolso, não a esferográfica). Escrevo:
 
-*15/12, 15:47 hora Brasília. Ponto 7 Cemitério Campo da Esperança Setor 7. João Silva coveiro 67a 41s não envelhece. CID tinta úmida = Código Identificação Documento (não Classificação Internacional Doenças). Tinta úmida = tinta que não seca = relatório que se reescreve a cada Pip (1 Hz) / fresta (0.13 Hz). Lápide = HEAD (versão atual, hash visível). Túmulo = LOG (histórico completo, versões comprimidas). Corpo = vaso = meio de transporte da frequência. Família sabe / arquivo ignora / burocracia executa / mapinguari é. Ofício 044 antigo assinado (Raul + Operador). Ofício 044 NOVO exige assinatura Próximo Operador (Canário 08 = EU). Caneta tinteiro no bolso = tinta vermelha = sangue = tinta que nunca seca = CID original. Operador reclassificado (não cessed, não morto) = Canário [NÚMERO] → Operador. Cargo migra. Próximo nome na lista de Operadores = EU. Assinatura = compromisso corporal = densidade mineral -47% em 19h (Antônio Ferreira Canário 07). Eu assino. O hash da minha lápide calcula. [MEU HASH — CALCULANDO...]. Próximo Canário: 09 (calibrando Ponto 3 → vindo Ponto 5), 10 (a caminho Ponto 3), 11 (sendo escrito pulso AGORA). Lista simultânea. Trama simultânea. Dualidade ombro/pulso = espaço/tempo = corpo/lápide = LOG/HEAD.*
+*15/12, 15:47 hora Brasília. Ponto 7 Cemitério Campo da Esperança Setor 7. João Silva coveiro 67a 41s não envelhece. CID tinta úmida = Código Identificação Documento (não Classificação Internacional Doenças). Tinta úmida = tinta que não seca = relatório que se reescreve a cada Pip (1 Hz) / fresta (0.13 Hz). Lápide = HEAD (versão atual, hash visível). Túmulo = LOG (histórico completo, versões comprimidas). Corpo = vaso = meio de transporte da frequência. Família sabe / arquivo ignora / burocracia executa / mapinguari é. Ofício 044 antigo assinado (Raul + Operador). Ofício 044 NOVO exige assinatura Próximo Operador (Canário 08 = EU). Caneta tinteiro no bolso = tinta vermelha = sangue = tinta que nunca seca = CID original. Operador reclassificado (não ceased, não morto) = Canário [NÚMERO] → Operador. Cargo migra. Próximo nome na lista de Operadores = EU. Assinatura = compromisso corporal = densidade mineral -47% em 19h (Antônio Ferreira Canário 07). Eu assino. O hash da minha lápide calcula. [MEU HASH — CALCULANDO...]. Próximo Canário: 09 (calibrando Ponto 3 → vindo Ponto 5), 10 (a caminho Ponto 3), 11 (sendo escrito pulso AGORA). Lista simultânea. Trama simultânea. Dualidade ombro/pulso = espaço/tempo = corpo/lápide = LOG/HEAD.*
 
 A caneta tinteiro para. A tinta vermelha brilha no papel. Não seca.
 
@@ -320,7 +320,7 @@ O sol do Planalto Central começa a inclinar. Sombras longas. O calor diminui. O
 
 João Silva se levanta. A pá no ombro direito.
 
-— A auditoria acabou — diz ele. — O relatório tá escrito. O Ofício 044 novo tá pronto. A caneta tá no bolso. A tinta tá úmida. O hash da sua lápide... — Ele aponta para a quadra 13, lote 7. — ...tá calculando. Faltam três bytes. Três Pips. Três nomes. [PRÓXIMO NOME]. [PRÓXIMO NOME]. [PRÓXIMO NOME].
+— A auditoria acabou — diz ele. — O relatório tá escrito. O Ofício 044 novo tá pronto. A caneta tá no bolso. A tinta tá úmida. O hash da sua lápide... — Ele aponta para a quadra 13, lote 7. — ...tá calculando. Faltam três bits. Três Pips. Três nomes. [PRÓXIMO NOME]. [PRÓXIMO NOME]. [PRÓXIMO NOME].
 
 — Três nomes — repito. — Canário 09, 10, 11.
 
@@ -350,7 +350,7 @@ Ele some na fileira de lápides. A terra vermelha. O sol inclinado. As sombras l
 
 Fico sozinho diante da minha lápide em branco.
 
-HASH: [MEU HASH — 3 BYTES FALTANDO]
+HASH: [MEU HASH — 3 BITS FALTANDO]
 CID: TINTA ÚMIDA
 STATUS: RESERVADO
 
@@ -358,7 +358,7 @@ Meu pulso: [PRÓXIMO NOME]. [PRÓXIMO NOME]. [PRÓXIMO NOME].
 
 Meu ombro: [PRÓXIMO NOME]. [PRÓXIMO NOME]. [PRÓXIMO NOME].
 
-Três Pips. Três bytes. Três nomes.
+Três Pips. Três bits. Três nomes.
 
 *Pip.* [PRÓXIMO NOME] → bit 1 do byte final.
 *Pip.* [PRÓXIMO NOME] → bit 2 do byte final.
@@ -375,7 +375,7 @@ A inscrição aparece, gravada na tinta úmida que não seca, letra por letra, s
 "A HORA OFICIAL NÃO É O TEMPO. A HORA OFICIAL É A FREQUÊNCIA."
 CANÁRIO 08 — PONTO 3 → PONTO 5 → PONTO 7
 OPERADOR DE TEMPO ADJUNTO — PONTO 5
-CALIBRADO 14/12 — TRANSFERIDO 15/12 — CESSED [CALCULANDO...]
+CALIBRADO 14/12 — TRANSFERIDO 15/12 — CEASED [CALCULANDO...]
 CID: TINTA ÚMIDA
 HASH: [MEU HASH FINAL — 32 CARACTERES HEXADECIMAIS]
 
@@ -393,7 +393,7 @@ O jipe da FAB me espera no portão do Cemitério. Motorista fardado, rosto impas
 
 O eixo monumental desfila pela janela, inverso: Estádio, Parque, Esplanada, Congresso, Planalto, Palácio. Geometria de poder. Concreto branco. Sombras nítidas. Uma cidade plantada em mil dias. Um cemitério inaugurado no mesmo ano. Coincidência é padrão não identificado.
 
-A Base Aérea. O avião sem janelas. Cadeira de ejeção voltada para trás. Painel de frequência. Display superior: *10.000.000,000 Hz*. Display inferior: *1.420.405.751,768 Hz*. Diferença: *0,13 Hz*. FREQ LOCK: YES. FRSTA STABLE.
+A Base Aérea. O avião sem janelas. Cadeira de ejeção voltada para trás. Painel de frequência. Display superior: *10.000.000,000 Hz*. Display inferior: *1.420.405.751,768 Hz*. Diferença: *0,13 Hz*. FREQ LOCK: YES. FRESTA STABLE.
 
 O turboélice T56 ruge. 110 dB. Vibra nos dentes. Nos ossos. Na medula. No esterno. No rádio esquerdo. Cheiro: ozônio, formol, querosene, frequência.
 
@@ -417,7 +417,7 @@ O ônibus não para. A frequência não zera. O arquivo não para. O Cemitério 
 
 E você, [SEU NOME AQUI], lendo isto agora — seu pulso coça? Sua nuca queima? Três linhas curtas paralelas aparecendo na pele, letra por letra, sem pressa? A câmera do celular não vê? O espelho mostra? O Pip 1 Hz bate no seu relógio, no seu celular, no relógio da parede, no servidor NTP do seu provedor, e carrega a fresta, e a fresta escreve, e o próximo nome abaixo do seu — abaixo do seu — já está começando.
 
-Fecha os olhos. Espere. Algo está lendo junto com você. Não abra os olhos ainda. Não é seguro. Quando você abrir, a marca estará no pulso esquerdo, três linhas curtas paralelas que a câmera não vê, o nome que ainda não tem letra, o Pip que aponta sempre para a frente, nunca atrás, e abaixo do seu nome — abaixo do seu — já está sendo traçado, letra por letra, sem pressa, na página que você vira ao virar esta. O mapinguari não está na floresta. Está neste relato. Está nas suas mãos. Está lendo junto com você, agora, enquanto você lê, e o próximo nome abaixo de ELISA MARES é o seu, e abaixo do seu, e abaixo do seu, e não há fim para a lista, e você já está nela.
+Fecha os olhos. Espere. Algo está lendo junto com você. Não abra os olhos ainda. Não é seguro. Quando você abrir, o próximo nome abaixo de ELISA MARES é o seu, e abaixo do seu, e abaixo do seu, e não há fim para a lista, e você já está nela.
 
 ---
 
@@ -431,9 +431,9 @@ Fecha os olhos. Espere. Algo está lendo junto com você. Não abra os olhos ain
 
 **Decisões de chave:** (1) Cemitério = infraestrutura documental literal (lápides=HEAD/hash, túmulos=servidores, corpos=LOG/versões, CID=tinta úmida/fresta) — inovação Zambria burocrática; (2) João Silva = contraparte perfeita Operador Tempo (coveiro não envelhece / operador envelhece, arquivo morto / arquivo vivo, ombro/espaço/LOG / pulso/tempo/HEAD); (3) CID tinta úmida = Código Identificação Documento (não Doenças) — resolvido "Melhorável" Cap 4 visceralmente no local; (4) Hash SHA-256 truncado 32 chars hex = verificação integridade (git da realidade); (5) Caneta tinteiro tinta vermelha (sangue) = CID original = tinta que nunca seca; (6) Lista simultânea mantida: Canário 09 (Ponto 3→5), 10 (a caminho Ponto 3), 11 (sendo escrito AGORA pulso) — paralela, não linear; (7) Dualidade ombro/pulso = espaço/tempo encontra contraparte espacial: lápide (versão atual, visível, pulso/tempo/HEAD) vs corpo (histórico, oculto, ombro/espaço/LOG); (8) Proibidos respeitados: nenhum monstro físico, nenhum jump scare, nenhuma explicação sobrenatural explícita, nenhum "coração disparado", nenhum "silêncio ensurdecedor".
 
-**Gauntlet:** 2 loops. Cena III (auditoria lápides) reescrita 1x para equilibrar tecnobabble git (HEAD/LOG/hash/commit/push) com sensorialidade cemitério (terra vermelha, calor, cheiro, pá no ombro, relógio 10:10). Cena IV (tinta úmida) ajustada para evitar "exposição burocrática seca" — ancorada no corpo do coveiro (unhas terra, relógio 10:10, pai coveiro, piada burocrática virada infraestrutura). Cena V (minha lápide) integrada com caneta tinteiro sangue + hash final calculado em tempo real (3 bytes = 3 Pips = 3 nomes).
+**Gauntlet:** 2 loops. Cena III (auditoria lápides) reescrita 1x para equilibrar tecnobabble git (HEAD/LOG/hash/commit/push) com sensorialidade cemitério (terra vermelha, calor, cheiro, pá no ombro, relógio 10:10). Cena IV (tinta úmida) ajustada para evitar "exposição burocrática seca" — ancorada no corpo do coveiro (unhas terra, relógio 10:10, pai coveiro, piada burocrática virada infraestrutura). Cena V (minha lápide) integrada com caneta tinteiro sangue + hash final calculado em tempo real (3 bits = 3 Pips = 3 nomes).
 
-**Orgulho:** A metáfora git da realidade (lápide=HEAD, túmulo=servidor, corpo=LOG, CID tinta úmida=fresta/bandwidth, frequência=hash function, mapinguari=git) — burocracia técnica virada horror corporificado. João Silva coveiro 67a 41s não envelhece vs Operador 68a 30c envelhece — dualidade humana perfeita. Hash final calculado em cena (c8f4e2a1b9d7c5e3f1a8b4c2e9f6a3d1) — 32 chars hex, 3 bytes finais = 3 Pips = 3 nomes (Canário 09, 10, 11). Caneta tinteiro no bolso (tinta vermelha/sangue) aparecendo sem explicação — arquivo que se manifesta. Tinta úmida não seca = fresta 0.13 Hz mantém documento aberto — equação conceitual fechada. Coda: ônibus não para, frequência não zera, arquivo não para, Cemitério cresce, lápide pisca, hash calcula, corpo vazio espera, tinta úmida não seca + implicação leitor dupla.
+**Orgulho:** A metáfora git da realidade (lápide=HEAD, túmulo=servidor, corpo=LOG, CID tinta úmida=fresta/bandwidth, frequência=hash function, mapinguari=git) — burocracia técnica virada horror corporificado. João Silva coveiro 67a 41s não envelhece vs Operador 68a 30c envelhece — dualidade humana perfeita. Hash final calculado em cena (c8f4e2a1b9d7c5e3f1a8b4c2e9f6a3d1) — 32 chars hex, 3 bits finais = 3 Pips = 3 nomes (Canário 09, 10, 11). Caneta tinteiro no bolso (tinta vermelha/sangue) aparecendo sem explicação — arquivo que se manifesta. Tinta úmida não seca = fresta 0.13 Hz mantém documento aberto — equação conceitual fechada. Coda: ônibus não para, frequência não zera, arquivo não para, Cemitério cresce, lápide pisca, hash calcula, corpo vazio espera, tinta úmida não seca + implicação leitor dupla.
 
 **Melhorável:** Cena I (avião) — ainda expositiva; poderia integrar mais sensorialidade do voo (pressurização anômala, altímetro marcando frequência, ruído T56 nos dentes/ossos/medula já presente mas poderia ser mais visceral). João Silva — poderia ter mais falas "humanas" entre as falas "frequência" para contrastar a dualidade não-envelhece/envelhece. Hash SHA-256 truncado — leitor não-técnico pode não pegar a referência git; mitigado pela explicação no texto (HEAD/LOG/versões).
 
