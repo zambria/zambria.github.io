@@ -414,38 +414,11 @@ SERIES_CONFIG = {
     "ouvinte-do-vazio": {
         "title": "O Ouvinte do Vazio",
         "category": "Fenômenos Inexplicáveis",
-        "chapters": 6,
+        "chapters": 3,
         "folder": "ouvinte-do-vazio",
         "chapter_prefix": "capitulo-",
         "other_series": "operacao-prato",
         "validator_slug": "o-ouvinte-do-vazio"
-    },
-    "helios-522-voo-fantasma": {
-        "title": "Helios 522 — Voo Fantasma de Atenas",
-        "category": "Fenômenos Inexplicáveis",
-        "chapters": 3,
-        "folder": "helios-522-voo-fantasma",
-        "chapter_prefix": "capitulo-",
-        "other_series": "operacao-prato",
-        "validator_slug": "helios-522-voo-fantasma"
-    },
-    "ilha-marambaia": {
-        "title": "Ilha de Marambaia",
-        "category": "Fenômenos Inexplicáveis",
-        "chapters": 3,
-        "folder": "ilha-marambaia",
-        "chapter_prefix": "capitulo-",
-        "other_series": "operacao-prato",
-        "validator_slug": "ilha-marambaia"
-    },
-    "corpos-do-pantano-tollund-man": {
-        "title": "Corpos do Pântano: Tollund Man",
-        "category": "Arqueologia Proibida",
-        "chapters": 3,
-        "folder": "corpos-do-pantano-tollund-man",
-        "chapter_prefix": "capitulo-",
-        "other_series": "operacao-prato",
-        "validator_slug": "corpos-do-pantano-tollund-man"
     },
     "villisca-assassinatos-do-chao": {
         "title": "Villisca — Assassinatos do Machado 1912",
@@ -686,6 +659,27 @@ def build_sidebar_html(current_validator_slug=None, for_index=False):
     
     return '\n'.join(html_parts)
 
+def extract_chapter_name(md_text, chapter_num):
+    """Nome real do capítulo a partir do front matter `titulo` do .md.
+
+    Formatos observados no repo:
+      "Série — Capítulo N: Nome do Capítulo"
+      "Série: Capítulo N — Nome do Capítulo"
+    O separador após "Capítulo N" pode ser ":" ou "—". Retorna o nome
+    ou None quando o front matter não traz nome real (nesse caso o
+    template não renderiza o <h2> e não repete "Capítulo N" no <title>).
+    """
+    m = re.search(r'^titulo:\s*["\']?(.*?)["\']?\s*$', md_text, flags=re.MULTILINE)
+    if not m:
+        return None
+    titulo = m.group(1).strip()
+    m2 = re.search(r'Cap[ií]tulo\s+%d(?!\d)\s*(.*)$' % chapter_num, titulo)
+    if not m2:
+        return None
+    name = re.sub(r'^[:\-—\s]+', '', m2.group(1).strip()).strip()
+    return name or None
+
+
 def generate_chapter_html(series_key, chapter_num):
     config = SERIES_CONFIG[series_key]
     series_title = config["title"]
@@ -696,14 +690,18 @@ def generate_chapter_html(series_key, chapter_num):
     other_series = config.get("other_series", "operacao-prato")
     validator_slug = config.get("validator_slug", series_key)
     
-    if "chapter_titles" in config and chapter_num in config["chapter_titles"]:
-        chapter_title = config["chapter_titles"][chapter_num]
-    else:
-        chapter_title = f"Capítulo {chapter_num}"
-    
     md_content = read_markdown_chapter(folder, chapter_num, prefix, series_title)
     if md_content is None:
         return None
+
+    # Nome real do capítulo: primeiro do front matter `titulo` do .md,
+    # depois do chapter_titles do config. Sem nome real, chapter_title é
+    # None: o <title> não repete "Capítulo N" e o <h2> não é renderizado
+    # (o padrão antigo gerava "...— Capítulo 2: Capítulo 2 — ZAMBRIA"
+    # e um H2 "Capítulo 2" duplicando o H1).
+    chapter_title = extract_chapter_name(md_content, chapter_num)
+    if chapter_title is None and "chapter_titles" in config and chapter_num in config["chapter_titles"]:
+        chapter_title = config["chapter_titles"][chapter_num]
     
     sources = extract_sources(md_content)
     content_html = md_to_html(md_content)
@@ -740,13 +738,21 @@ def generate_chapter_html(series_key, chapter_num):
     
     handlers_js = '\n\n'.join(handlers)
     
+    # Título da página e H2 só existem com nome real de capítulo.
+    if chapter_title:
+        page_title = f"{series_title} — Capítulo {chapter_num}: {chapter_title}"
+        h2_html = f"<h2>{chapter_title}</h2>"
+    else:
+        page_title = f"{series_title} — Capítulo {chapter_num}"
+        h2_html = ""
+
     # Complete HTML template
     html = f'''<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{series_title} — Capítulo {chapter_num}: {chapter_title} — ZAMBRIA</title>
+  <title>{page_title} — ZAMBRIA</title>
   <link rel="stylesheet" href="../style.css">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4937131805632227" crossorigin="anonymous"></script>
   <style>
@@ -770,7 +776,7 @@ def generate_chapter_html(series_key, chapter_num):
 <article class="post">
 <div class="post-meta"><span class="categoria">Ficção Original</span><span>Capítulo {chapter_num} de {total_chapters}</span><span>{date_str}</span></div>
 <h1>{series_title} — Capítulo {chapter_num}</h1>
-<h2>{chapter_title}</h2>
+{h2_html}
 <div class="texto">
 {content_html}
 </div>
