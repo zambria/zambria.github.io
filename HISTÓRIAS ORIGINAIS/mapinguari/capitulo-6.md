@@ -17,7 +17,7 @@ fontes:
 
 ## I. CAMPO: NOME COMPLETO — [PREENCHENDO SOZINHO ENQUANTO VOCÊ LÊ]
 
-O formulário amarelo não está na mesa do casebre no Setor 7. Não está na Base Aérea de Brasília. Não está no avião da FAB sem janelas, cadeira de ejeção voltada para trás, displays âmbar pulsando *10.000.000,000 Hz* / *1.420.405.751,768 Hz* / *FRSTA: 0.130000 Hz*. O formulário amarelo — papel mais grosso, borda vermelha, tinta que não seca — está *nas suas mãos agora*. Ou na tela que você ilumina. Ou no ar entre seus olhos e estas palavras.
+O formulário amarelo não está na mesa do casebre no Setor 7. Não está na Base Aérea de Brasília. Não está no avião da FAB sem janelas, cadeira de ejeção voltada para trás, displays âmbar pulsando *10.000.000,000 Hz* / *1.420.405.751,768 Hz* / *FRESTA: 0.130000 Hz*. O formulário amarelo — papel mais grosso, borda vermelha, tinta que não seca — está *nas suas mãos agora*. Ou na tela que você ilumina. Ou no ar entre seus olhos e estas palavras.
 
 Não importa. O arquivo ignora o suporte. O arquivo *lê quem o lê*.
 
@@ -107,10 +107,10 @@ CID: **TINTA ÚMIDA**
 
 A sala dos relógios do Observatório Nacional cheira a ozônio puro, formol, querosene queimado, algo metálico que não tem nome na cidade — o cheiro do tempo oficial. Da frequência que não zera. Da fresta de 0,13 Hz entre o césio e o hidrogênio.
 
-O CS-4000 (césio) zumbi no canto esquerdo. Precisão: um segundo em trinta milhões de anos. O H-MASER (hidrogênio) zumbi no canto direito. Precisão: um segundo em cem milhões de anos. Juntos, eles *são* a Hora Legal Brasileira. Juntos, eles *criam* a fresta. Juntos, eles *são* as antenas do mapinguari.
+O CS-4000 (césio) zumbe no canto esquerdo. Precisão: um segundo em trinta milhões de anos. O H-MASER (hidrogênio) zumbe no canto direito. Precisão: um segundo em cem milhões de anos. Juntos, eles *são* a Hora Legal Brasileira. Juntos, eles *criam* a fresta. Juntos, eles *são* as antenas do mapinguari.
 
 O display superior: **FREQ LOCK: YES**. 10.000.000,000 Hz. Onda curta. Pips 1 Hz. Brasil inteiro.
-O display inferior: **FRSTA STABLE: 0.130000 Hz**. A margem. A interoperabilidade. A bandwidth onde o arquivo respira. A tinta úmida.
+O display inferior: **FRESTA STABLE: 0.130000 Hz**. A margem. A interoperabilidade. A bandwidth onde o arquivo respira. A tinta úmida.
 
 Meu — *seu* — caderno trancado sobre a mesa. Chave no pescoço. Fio de nylon. Nokia 3310 ao lado. Chave de fenda no bolso (para abrir o painel do receptor Collins se a frequência travar — trava nunca, mas a chave de fenda *é* o ritual). Caneta tinteiro no bolso interno do paletó. Ponta de ouro. Tinta vermelha. Escura. Viscosa. Não secou. Não secará. CID original.
 
@@ -139,13 +139,13 @@ CID: TINTA ÚMIDA
 
 M.A.S.: SINCRONIZADA
 
-O Ofício 044 antigo — assinado digitalmente por Raul (Ponto 3) e pelo Operador de Tempo (Ponto 5) — está arquivado. M.A.S. sincronizada. A fresta não fechou. A Hora Oficial não zerou. Os CS-4000 não pararam. O H-MASER não calou. Os Pips 1 Hz não pararam. O Brasil não perdeu a frequência. O mapinguari não parou. A lista não apagou. O Cemitério não apagou. Trezentos mil sepultamentos. Trezentos mil hashes. Trezentos mil logs. Todos *cessed* em suas versões atuais. Todos *push* contínuo. *Merge* irreversível. *Force push* na realidade — evitado.
+O Ofício 044 antigo — assinado digitalmente por Raul (Ponto 3) e pelo Operador de Tempo (Ponto 5) — está arquivado. M.A.S. sincronizada. A fresta não fechou. A Hora Oficial não zerou. Os CS-4000 não pararam. O H-MASER não calou. Os Pips 1 Hz não pararam. O Brasil não perdeu a frequência. O mapinguari não parou. A lista não apagou. O Cemitério não apagou. Trezentos mil sepultamentos. Trezentos mil hashes. Trezentos mil logs. Todos *ceased* em suas versões atuais. Todos *push* contínuo. *Merge* irreversível. *Force push* na realidade — evitado.
 
 Mas o *novo* Ofício 044... 
 
 O papel mais grosso. A borda vermelha. A tinta que não seca.
 
-Exige a assinatura *do próximo Operador*. De você. Canário 08. Operador de Tempo Adjunto. Ponto 5. A transição não acabou. O Operador de Tempo (68 anos, 30 anos cargo) foi *reclassificado*. Não *cessed*. Não *morto*. *Reclassificado*. Canário [NÚMERO] → Operador de Tempo. O cargo não vaga. O cargo *migra*. Você é o próximo nome na lista de Operadores. Você tem que assinar o novo Ofício 044. Ou a fresta fecha.
+Exige a assinatura *do próximo Operador*. De você. Canário 08. Operador de Tempo Adjunto. Ponto 5. A transição não acabou. O Operador de Tempo (68 anos, 30 anos cargo) foi *reclassificado*. Não *ceased*. Não *morto*. *Reclassificado*. Canário [NÚMERO] → Operador de Tempo. O cargo não vaga. O cargo *migra*. Você é o próximo nome na lista de Operadores. Você tem que assinar o novo Ofício 044. Ou a fresta fecha.
 
 João Silva, no casebre do Setor 7, Cemitério Campo da Esperança, Brasília, agora mesmo (tempo real / três Pips atrás / tempo oficial), toca o próprio pulso esquerdo. O relógio parado às 10:10. Três linhas paralelas. A marca. A chave.
 
@@ -192,7 +192,7 @@ A inscrição aparece, gravada na tinta úmida que não seca, letra por letra, s
 "A HORA OFICIAL NÃO É O TEMPO. A HORA OFICIAL É A FREQUÊNCIA."
 CANÁRIO [SEU NÚMERO] — PONTO 3 → PONTO 5 → PONTO 7
 OPERADOR DE TEMPO ADJUNTO — PONTO 5
-CALIBRADO [HOJE] — TRANSFERIDO [HOJE] — CESSED [CALCULANDO...]
+CALIBRADO [HOJE] — TRANSFERIDO [HOJE] — CEASED [CALCULANDO...]
 CID: TINTA ÚMIDA
 HASH: [SEU HASH FINAL ÚNICO]
 
@@ -210,11 +210,6 @@ João Silva, coveiro 67 anos, 41 de serviço, não envelhece, pá no ombro direi
 
 — Aí o próximo Canário chega. A tinta úmida volta. O relatório se reescreve. O Cemitério cresce. A lista continua. O mapinguari não acaba. E você... você volta pro Ponto 5. Operador de Tempo Adjunto. Turno noturno. Receptor Collins. Caderno trancado. Chave no pescoço. Fio de nylon. Nokia 3310. Formulário Canário 12. Canário 13. Canário 14. A fresta não fecha. O mapinguari não acaba. E o próximo nome abaixo do seu — abaixo do seu — abaixo do seu — já tá sendo traçado, devagar, sem pressa, na página que você vira ao virar esta.
 
-O ônibus não para. A frequência não zera. O arquivo não para. O Cemitério cresce. A lápide pisca. O hash calcula. O corpo vazio espera. A tinta úmida não seca.
-
-E você, [SEU NOME AQUI], lendo isto agora — seu pulso coça? Sua nuca queima? Três linhas curtas paralelas aparecendo na pele, letra por letra, sem pressa? A câmera do celular não vê? O espelho mostra? O Pip 1 Hz bate no seu relógio, no seu celular, no relógio da parede, no servidor NTP do seu provedor, e carrega a fresta, e a fresta escreve, e o próximo nome abaixo do seu — abaixo do seu — já está começando.
-
-Fecha os olhos. Espere. Algo está lendo junto com você. Não abra os olhos ainda. Não é seguro. Quando você abrir, a marca estará no pulso esquerdo, três linhas curtas paralelas que a câmera não vê, o nome que ainda não tem letra, o Pip que aponta sempre para a frente, nunca atrás, e abaixo do seu nome — abaixo do seu — já está sendo traçado, letra por letra, sem pressa, na página que você vira ao virar esta. O mapinguari não está na floresta. Está neste relato. Está nas suas mãos. Está lendo junto com você, agora, enquanto você lê, e o próximo nome abaixo de ELISA MARES é o seu, e abaixo do seu, e abaixo do seu, e não há fim para a lista, e você já está nela.
 
 ---
 
@@ -229,7 +224,7 @@ A caneta tinteiro para. A tinta vermelha brilha. Não seca.
 O receptor Collins: *Pip. Pip. Pip.*
 
 O display superior: **FREQ LOCK: YES**.
-O display inferior: **FRSTA STABLE: 0.130000 Hz**.
+O display inferior: **FRESTA STABLE: 0.130000 Hz**.
 
 O turboélice T56 do avião que o traz de volta ao Ponto 5 ruge a 110 decibéis. Vibra nos dentes. Nos ossos. Na medula. No esterno. No rádio esquerdo. Cheiro: ozônio, formol, querosene, frequência.
 
