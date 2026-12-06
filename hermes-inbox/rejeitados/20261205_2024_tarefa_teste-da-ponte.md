@@ -18,7 +18,3 @@ Primeiro teste da ponte Muse → Hermes — verificação somente leitura.
 ## LIMITES
 
 Verificação somente leitura. NÃO editar nenhum prompt, post, arquivo de configuração ou código. NÃO publicar, apagar ou dar force push em nada. NÃO tocar em segredos ou credenciais. Se algo não estiver claro, recusar essa parte e registrar no resultado do outbox em vez de adivinhar.
-
-## MOTIVO DA RECUSA
-
-Campo `data` com formato incompleto: contém `2026-12-05` em vez do formato exigido `2026-12-05T15:30:00-03:00` (falta hora e fuso horário). Além disso, o nome do arquivo `20261205_2024_tarefa_teste-da-ponte.md` não segue o formato `YYYYMMDD_HHMM_tarefa_[slug].md` — o `2024` não corresponde a `HHMM`.
