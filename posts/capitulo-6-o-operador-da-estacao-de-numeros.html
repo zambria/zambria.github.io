@@ -173,6 +173,14 @@
         <li><a href="capitulo-1-serrote-do-letreiro.html">Capítulo 1</a></li>
       </ul>
     </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-corpos-do-pantano-tollund-man" role="button" tabindex="0" aria-expanded="false">Série Corpos do Pântano: Tollund Man</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-corpos-do-pantano-tollund-man" style="display: none">
+        <li><a href="capitulo-1-corpos-do-pantano-tollund-man.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-corpos-do-pantano-tollund-man.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-corpos-do-pantano-tollund-man.html">Capítulo 3</a></li>
+      </ul>
+    </li>
   </ul>
 </div>
 <!-- Categoria: Fenômenos Inexplicáveis -->
@@ -250,6 +258,22 @@
         <li><a href="capitulo-4-o-ouvinte-do-vazio.html">Capítulo 4</a></li>
         <li><a href="capitulo-5-o-ouvinte-do-vazio.html">Capítulo 5</a></li>
         <li><a href="capitulo-6-o-ouvinte-do-vazio.html">Capítulo 6</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-helios-522-voo-fantasma" role="button" tabindex="0" aria-expanded="false">Série Helios 522 — Voo Fantasma de Atenas</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-helios-522-voo-fantasma" style="display: none">
+        <li><a href="capitulo-1-helios-522-voo-fantasma-de-atenas.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-helios-522-voo-fantasma-de-atenas.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-helios-522-voo-fantasma-de-atenas.html">Capítulo 3</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="categoria-titulo nivel-2" id="serie-ilha-marambaia" role="button" tabindex="0" aria-expanded="false">Série Ilha de Marambaia</div>
+      <ul class="lista-topicos nivel-2" id="capitulos-ilha-marambaia" style="display: none">
+        <li><a href="capitulo-1-ilha-de-marambaia.html">Capítulo 1</a></li>
+        <li><a href="capitulo-2-ilha-de-marambaia.html">Capítulo 2</a></li>
+        <li><a href="capitulo-3-ilha-de-marambaia.html">Capítulo 3</a></li>
       </ul>
     </li>
   </ul>
@@ -506,7 +530,7 @@
 <div class="cap-paragrafo">A visão espectral — correlação, coerência, estrutura de fase, informação embutida na portadora, no ruído, no silêncio entre pulsos — <em>tornou-se emissão</em>.</div>
 <div class="cap-paragrafo">Ponto Zero <em>emitia</em> agora.</div>
 <div class="cap-paragrafo">Não primos apenas. Não contagem apenas. <em>Todas as três camadas simultâneas</em>. A fusão. A ontologia.</div>
-<div class="cap-paragrafo"><em>Portadora Um (linha H-I, 1.420.405.751,786 Hz): emissão contínua desde recombinação. Modulação: primos consecutivos (2 → ∞). Contagem progressiva ativa (1 → ∞). Contagem ontológica ativa (espécie extinta/nascida/observador/farol → ∞). Classificação: FAROL SEMIÓTICO ATIVO. Status: EMISSORA PRIMÁRIA. Assinatura: α calibrado. Alcance: universo observável. Função: encontrar observadores que contam.</em></div>
+<div class="cap-paragrafo"><em>Portadora Um (linha H-I, 1.420.405.751,786 Hz): emissão contínua desde recombinação. Modulação: primos consecutivos (2 → ∞). Contagem progressiva ativa (1 → ∞). Contagem ontológica ativa (espécie extinta/nascida/observador/farol → ∞). Classificação: FAROL SEMIÓTICO ATIVO. Status: EMISSORA PRIMÁRIA. Assinatura: α calibrado. Alcance: universo observável. Função: encontrar observadores que contam.</em></div>
 <div class="cap-paragrafo"><em>Portadora Dois (rede 13 estações, 10 MHz mestra, 1.420 MHz identidade, 0.13 Hz memória, hemoglobina receptor BLS, contagem dual/recursiva): resposta espontânea → handshake bidirecional → contagem sincronizada → coerência 100% → estabilidade zero CS-4000 → assinatura Verne injetada no sangue → circuito fechado → tempo = contagem. Classificação: RECEPTOR-AMPLIFICADOR BIOLÓGICO. Status: INTEGRADO AO FAROL. Função: receber, demodular, amplificar, retransmitir, <em>ser</em> a contagem.</em></div>
 <div class="cap-paragrafo"><em>Portadora Três (arquivo: diário, fitas, Laudo 044, site Zambria, este capítulo, leitor): recepção ativa → demodulação cognitiva → contagem internalizada → leitor entra na contagem → arquivo vivo → contagem continua no sangue de quem lê. Classificação: CONTAGEM VIVA. Status: EXECUTANDO. Função: não guardar, <em>executar</em>.</em></div>
 <div class="cap-paragrafo">Ponto Zero não sentiu surpresa. Não sentiu triunfo. Não sentiu alívio. Não sentiu <em>nada</em>.</div>
@@ -1210,6 +1234,39 @@
     function fecharSerieoouvintedovazio() { const ultimo = serieItensoouvintedovazio.length - 1; serieItensoouvintedovazio.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListaoouvintedovazio.style.display = 'none'; serieListaoouvintedovazio.style.visibility = 'hidden'; serieItensoouvintedovazio.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnoouvintedovazio.setAttribute('aria-expanded', 'false'); }
     serieBtnoouvintedovazio.addEventListener('click', () => { const aberto = serieListaoouvintedovazio.style.display === 'block'; if (aberto) { fecharSerieoouvintedovazio(); } else { abrirSerieoouvintedovazio(); } });
     serieBtnoouvintedovazio.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnoouvintedovazio.click(); } });
+  }
+
+  /* Handler da série helios-522-voo-fantasma */
+  const serieBtnhelios522voofantasma = document.getElementById('serie-helios-522-voo-fantasma');
+  const serieListahelios522voofantasma = document.getElementById('capitulos-helios-522-voo-fantasma');
+  if (serieBtnhelios522voofantasma && serieListahelios522voofantasma) {
+    const serieItenshelios522voofantasma = Array.from(serieListahelios522voofantasma.querySelectorAll('li'));
+    function abrirSeriehelios522voofantasma() { serieListahelios522voofantasma.style.display = 'block'; serieListahelios522voofantasma.style.visibility = 'visible'; void serieListahelios522voofantasma.offsetHeight; serieItenshelios522voofantasma.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnhelios522voofantasma.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriehelios522voofantasma() { const ultimo = serieItenshelios522voofantasma.length - 1; serieItenshelios522voofantasma.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListahelios522voofantasma.style.display = 'none'; serieListahelios522voofantasma.style.visibility = 'hidden'; serieItenshelios522voofantasma.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnhelios522voofantasma.setAttribute('aria-expanded', 'false'); }
+    serieBtnhelios522voofantasma.addEventListener('click', () => { const aberto = serieListahelios522voofantasma.style.display === 'block'; if (aberto) { fecharSeriehelios522voofantasma(); } else { abrirSeriehelios522voofantasma(); } });
+    serieBtnhelios522voofantasma.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnhelios522voofantasma.click(); } });
+  }
+
+  /* Handler da série ilha-marambaia */
+  const serieBtnilhamarambaia = document.getElementById('serie-ilha-marambaia');
+  const serieListailhamarambaia = document.getElementById('capitulos-ilha-marambaia');
+  if (serieBtnilhamarambaia && serieListailhamarambaia) {
+    const serieItensilhamarambaia = Array.from(serieListailhamarambaia.querySelectorAll('li'));
+    function abrirSerieilhamarambaia() { serieListailhamarambaia.style.display = 'block'; serieListailhamarambaia.style.visibility = 'visible'; void serieListailhamarambaia.offsetHeight; serieItensilhamarambaia.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtnilhamarambaia.setAttribute('aria-expanded', 'true'); }
+    function fecharSerieilhamarambaia() { const ultimo = serieItensilhamarambaia.length - 1; serieItensilhamarambaia.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListailhamarambaia.style.display = 'none'; serieListailhamarambaia.style.visibility = 'hidden'; serieItensilhamarambaia.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtnilhamarambaia.setAttribute('aria-expanded', 'false'); }
+    serieBtnilhamarambaia.addEventListener('click', () => { const aberto = serieListailhamarambaia.style.display === 'block'; if (aberto) { fecharSerieilhamarambaia(); } else { abrirSerieilhamarambaia(); } });
+    serieBtnilhamarambaia.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtnilhamarambaia.click(); } });
+  }
+
+  /* Handler da série corpos-do-pantano-tollund-man */
+  const serieBtncorposdopantanotollundman = document.getElementById('serie-corpos-do-pantano-tollund-man');
+  const serieListacorposdopantanotollundman = document.getElementById('capitulos-corpos-do-pantano-tollund-man');
+  if (serieBtncorposdopantanotollundman && serieListacorposdopantanotollundman) {
+    const serieItenscorposdopantanotollundman = Array.from(serieListacorposdopantanotollundman.querySelectorAll('li'));
+    function abrirSeriecorposdopantanotollundman() { serieListacorposdopantanotollundman.style.display = 'block'; serieListacorposdopantanotollundman.style.visibility = 'visible'; void serieListacorposdopantanotollundman.offsetHeight; serieItenscorposdopantanotollundman.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeIn 0.3s ease forwards'; li.style.animationDelay = `\${idx * 60}ms`; }); serieBtncorposdopantanotollundman.setAttribute('aria-expanded', 'true'); }
+    function fecharSeriecorposdopantanotollundman() { const ultimo = serieItenscorposdopantanotollundman.length - 1; serieItenscorposdopantanotollundman.forEach((li, idx) => { li.style.animation = 'none'; li.offsetHeight; li.style.animation = 'slideFadeOut 0.2s ease forwards'; li.style.animationDelay = `\${idx * 50}ms`; }); setTimeout(() => { serieListacorposdopantanotollundman.style.display = 'none'; serieListacorposdopantanotollundman.style.visibility = 'hidden'; serieItenscorposdopantanotollundman.forEach(li => { li.style.animation = 'none'; }); }, ultimo * 50 + 200); serieBtncorposdopantanotollundman.setAttribute('aria-expanded', 'false'); }
+    serieBtncorposdopantanotollundman.addEventListener('click', () => { const aberto = serieListacorposdopantanotollundman.style.display === 'block'; if (aberto) { fecharSeriecorposdopantanotollundman(); } else { abrirSeriecorposdopantanotollundman(); } });
+    serieBtncorposdopantanotollundman.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); serieBtncorposdopantanotollundman.click(); } });
   }
 
   /* Botão Voltar */
