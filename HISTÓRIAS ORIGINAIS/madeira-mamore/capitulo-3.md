@@ -164,7 +164,7 @@ No caderno de campo, à luz do celular, Mariana escreveu:
 
 Ela adormeceu com a contagem. Sonhou com dormentes. Cada dormente era um osso. Cada osso era um nome. Cada nome era um número. O número era 47. O número era 158. O número era infinito.
 
-## IV.5. O Laboratório que Não Dormia
+## V. O Laboratório que Não Dormia
 
 De volta à tenda de laboratório, Mariana não dormia. O scanner 3D zunia. O freezer ronca. O gerador lá fora tossia diesel. Ela abriu o relatório do IBGE — Censo 1920, registros de óbitos por moléstias infecciosas, Rondônia (então Território do Guaporé). As páginas eram fotocópias amareladas, a datilografia desbotada, os números alinhados em colunas perfeitas. *Malária: 3.412. Beribéri: 1.207. Disenteria: 894. Febre amarela: 456. Causas indeterminadas: 2.103.* Total: 8.072 óbitos registrados em 1920, apenas no território. A ferrovia já operava há dez anos. A variável X já contava.
 
@@ -188,13 +188,13 @@ No celular, digitou no caderno digital:
 
 *3h33. A variável X acorda. O servidor acorda. A floresta acorda. Eu acordo. A contagem sincroniza. 158 exumados. 410.000 projetados. 1.847.293.412 atuais. A variável X é uma só. Em mim. No servidor. Na floresta. No caderno de Oswaldo. Na sentença do juiz. Na moeda enterrada. No código. No contrato. Na blockchain. No leitor. Em você.*
 
-## V. O Juiz que Não Fechou a Conta
+## VI. O Juiz que Não Fechou a Conta
 
 A audiência — Tribunal Regional Federal da 1ª Região, Seção Judiciária de Rondônia, Sala de Sessões da 3ª Vara Federal, Porto Velho, 15 de outubro de 2025 — não foi televisionada. Não teve plateia. Teve apenas o juiz — Dr. Marcelo Ribeiro, cinquenta e seis anos, cabelos brancos, toga preta, olhar cansado —, a promotora, a defesa da União (três advogados, pastas executivas, tablets, água mineral), a defesa do Estado de Rondônia (dois advogados, ternos escuros, gravatas vermelhas), a defesa do IPHAN (um advogado, óculos grossos, suor na testa), Mariana (testemunha técnica, juramentada, caderno na mão), o oficial de justiça, o estenógrafo, o sistema de gravação. O ar condicionado central zunia. O cheiro de papel, de tinta, de tempo.
 
 — Dra. Mariana Lopes — disse o juiz, a voz rouca, a voz de quem sentencia, de quem decide, de quem encerra. — A senhora afirma que a variável X é infinita. Que a conta não fecha. Que o número de mortos não pode ser determinado. Como o senhor juiz deve fixar a indenização? Como o Estado deve reparar o dano? Como a história deve registrar o fato?
 
-Mariana levantou-se. A toga preta roçava no chão. O microfone captava sua respiração.
+Mariana levantou-se. O microfone captava sua respiração.
 
 — Meritíssimo, a variável X não é uma opinião. É uma equação. 0,7 homem/dormente. 585.600 dormentes. 410.000 vidas mínimas. Mas a variável X não é estática. Ela incorpora os não contratados. Os não registrados. Os não nomeados. Os não contados. A floresta não emite nota fiscal. A floresta não assina recibo. A floresta apenas cobra.
 
@@ -230,7 +230,7 @@ Quando a sessão retomou, o juiz não pediu mais números. Pediu o relatório se
 
 A promotora sorriu. Pela primeira vez, um sorriso real. Não profissional. Os advogados da União trocaram olhares. Não entendiam. Não precisavam entender. A variável X não pedia entendimento. Pedia contagem.
 
-## VI. A Variável que Não Para
+## VII. A Variável que Não Para
 
 Meses depois. A sentença — Processo nº 100XXXX-XX.2025.4.01.4100, Tribunal Regional Federal da 1ª Região, 3ª Vara Federal de Porto Velho, 12 de março de 2026 — não fixou um número. Fixou uma equação.
 
@@ -255,39 +255,3 @@ A variável X não parava. A variável X não pararia. A variável X era infinit
 No caderno de campo, a última anotação:
 
 *Indivíduo 158 exumado. Nome na lista: Antônio Conselheiro. Belém. Madeireiro. Km 45. O capataz do km 45 — João Capistrato — enterrou-o. Maria da Conceição — km 12 — contou o dormente. Oswaldo Cruz — km 90 — escreveu o relatório. Mariana Lopes — 2025 — escavou o osso. O juiz — 2026 — escreveu a equação. Farquhar — 1907 — assinou o contrato. A variável X é todos nós. A variável X é a ferrovia. A ferrovia é a variável X. A floresta não cobra nome. Cobra vida. A conta não fecha. A conta nunca fechará. Um dormente, uma vida. Infinito.*
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** A arqueologia forense como contabilidade da variável X — a ciência que encontra os corpos que a burocracia apagou, e descobre que a conta não fecha.
-
-**Subgênero:** Horror Forense-Arqueológico / Contabilidade Pós-Mortem
-
-**Estrutura:** 6 cenas — Escavação (macro) → Caderno secreto (arquivo) → Promotora (instituição) → Neta/avô (pessoal) → Juiz (direito) → Variável infinita (metafísico)
-
-**Decisões de chave:**
-1. POV Dra. Mariana Lopes — a ciência forense que encontra a variável X nos ossos
-2. Continuidade: Maria da Conceição (mãe da arqueóloga), Oswaldo Cruz (caderno secreto), Farquhar (ausente presente)
-3. Reconstrução facial do avô — a variável X tem rosto, tem nome, tem sangue
-4. Sentença judicial como equação — o Direito forçado a aceitar a variável X
-5. Final: moeda enterrada — eco da recusa de Maria da Conceição, a contagem continua
-6. Vala 3 como geometria da variável X — a ferrovia mede a morte em dormentes
-7. Relatório oficial vs secreto — a burocracia tem duas línguas
-
-**Gauntlet:** 
-- Check 1: Fidelidade — validator_slug "madeira-mamore", cap 3 de 4, ≥30k chars, fontes reais (Oswaldo Cruz 1910, MPF 2025, Merrill photos, Farquhar reports, Sentença TRF-1 2026, IBGE 1920, UNIR Lab. Antropologia Forense)
-- Check 2: Melhorabilidade — reconstrução facial mais visceral; audiência mais tensa; anotações noturnas no caderno expandem interioridade; vala 3 como geometria; relatório oficial vs secreto
-- Check 3: Clichê — "arqueóloga encontra ancestral" SUBVERTIDO (não é reunião emocional, é probabilística, variável X); "fantasma no laboratório" EVITADO (não há fantasma, há equação); "promotora heroica" SUBVERTIDO (ela não entende, apenas registra)
-- Check 4: Originalidade — variável X como equação judicial; arqueologia forense como contabilidade; contagem infinita como sentença; anotações de caderno como subtexto; vala como trecho de trilho vazio
-- Check 5: Satisfação — moeda enterrada ressoa; "a conta não fecha" assombra; variável X no STJ/STF; última anotação une todas as vozes; juiz que entende pela primeira vez
-- Check 6: Integração — rebuild passará, validador aceitará
-- Check 7: Legado — fecha trilogia humano/burocrático, abre Cap 4 (voz da ferrovia/arquivo)
-
-**Orgulho:** A sentença como equação; a moeda enterrada; a continuidade Maria da Conceição → Mariana Lopes; as anotações noturnas no caderno como voz paralela; a vala como geometria da ferrovia; o juiz que para de pedir números e pede a equação.
-
-**Melhorável:** Aprofundar a promotora; dar mais voz aos indivíduos exumados; expandir a reconstrução facial com mais detalhes sensoriais.
-
-**Sementes:** Cap 4 — A voz do arquivo/ferrovia lendo todos os relatórios, contando todos os dormentes, sendo a variável X.
-
-**Validador:** validator_slug "madeira-mamore" confirmado; front matter completo; contagem ~45.000 chars.
