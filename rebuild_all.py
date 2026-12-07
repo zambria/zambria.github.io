@@ -665,19 +665,57 @@ def extract_chapter_name(md_text, chapter_num):
     Formatos observados no repo:
       "Série — Capítulo N: Nome do Capítulo"
       "Série: Capítulo N — Nome do Capítulo"
-    O separador após "Capítulo N" pode ser ":" ou "—". Retorna o nome
-    ou None quando o front matter não traz nome real (nesse caso o
-    template não renderiza o <h2> e não repete "Capítulo N" no <title>).
+    O separador após "Capítulo N" pode ser ":" ou "—". O número pode
+    ser arábico ("Capítulo 2") ou romano ("Capítulo II", como em
+    Madeira-Mamoré e Operação Prato caps 3–6 — sem o romano o nome
+    se perdia: o template não renderizava o <h2> e o strip removia
+    o H1 do corpo, e o nome não aparecia em lugar nenhum da página.
+    Retorna o nome ou None quando o front matter não traz nome real
+    (nesse caso o template não renderiza o <h2> e não repete
+    "Capítulo N" no <title>).
     """
     m = re.search(r'^titulo:\s*["\']?(.*?)["\']?\s*$', md_text, flags=re.MULTILINE)
     if not m:
         return None
     titulo = m.group(1).strip()
-    m2 = re.search(r'Cap[ií]tulo\s+%d(?!\d)\s*(.*)$' % chapter_num, titulo)
+    roman = _to_roman(chapter_num)
+    m2 = re.search(r'Cap[ií]tulo\s+(?:%d(?!\d)|%s(?![IVXLCDM\d]))\s*(.*)$' % (chapter_num, roman), titulo)
     if not m2:
         return None
     name = re.sub(r'^[:\-—\s]+', '', m2.group(1).strip()).strip()
     return name or None
+
+
+def extract_chapter_name_from_heading(md_text, chapter_num):
+    """Nome real do capítulo a partir do H1 inicial do corpo.
+
+    Fallback para capítulos sem front matter `titulo` (ex.: Operação
+    Prato cap 2, cujo .md começa direto com "# Operação Prato —
+    Capítulo II: O Dossiê Precisa de uma Leitora"): o nome só existe
+    nesse H1, que o strip remove — sem este fallback o nome não
+    aparecia em lugar nenhum da página.
+
+    Só aceita o H1 quando ele traz "Capítulo <n>" (arábico ou romano)
+    seguido de separador e nome. H1s que são só o nome do capítulo
+    (ex.: "# O Dente no Campo Magnético") NÃO viram H2: eles continuam
+    intactos no corpo, que é onde o nome aparece nessas páginas.
+    """
+    m = re.match(r'^\s*---\s*\n.*?\n---\s*\n', md_text, flags=re.DOTALL)
+    body_start = m.end() if m else 0
+    body = md_text[body_start:]
+    for line in body.splitlines():
+        if not line.strip():
+            continue
+        if not line.startswith("# "):
+            return None
+        heading = line[2:].strip()
+        roman = _to_roman(chapter_num)
+        m2 = re.search(r'Cap[ií]tulo\s+(?:%d(?!\d)|%s(?![IVXLCDM\d]))\s*[:\-—]\s*(.+)$'
+                       % (chapter_num, roman), heading)
+        if not m2:
+            return None
+        return m2.group(1).strip() or None
+    return None
 
 
 def _to_roman(n):
@@ -760,6 +798,12 @@ def generate_chapter_html(series_key, chapter_num):
     chapter_title = extract_chapter_name(md_content, chapter_num)
     if chapter_title is None and "chapter_titles" in config and chapter_num in config["chapter_titles"]:
         chapter_title = config["chapter_titles"][chapter_num]
+    if chapter_title is None:
+        # Capítulos sem front matter `titulo` (ex.: Operação Prato 2–6):
+        # o nome está no H1 inicial do corpo; promove para H2 do
+        # template (o strip abaixo remove o H1 do corpo, então o nome
+        # passa a aparecer uma vez, como H2, em vez de zero vezes).
+        chapter_title = extract_chapter_name_from_heading(md_content, chapter_num)
     
     sources = extract_sources(md_content)
     # O .md pode começar com um H1 de título ("# Série — Capítulo N:
