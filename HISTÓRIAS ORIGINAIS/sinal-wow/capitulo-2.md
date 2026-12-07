@@ -8,9 +8,9 @@ local: "Observatório de Rádio Big Ear, Delaware, Ohio, EUA"
 fontes:
   - "Wow! signal, 15 de agosto de 1977, Big Ear, Ohio State University"
   - "Jerry R. Ehman, anotação 'Wow!' na impressão 6EQUJ5"
-  - "Linha de emissão do hidrogênio, 1420 MHz, buraco da agua do espectro"
+  - "Linha de emissão do hidrogênio, 1420 MHz, buraco da água do espectro"
   - "Observatórios de rádio SETI, histórico de detecções não repetidas"
-  - "Relatório do Projeto Blue Book sobre sinais de rádio não identificados"
+  - "Relatórios SETI sobre sinais de rádio não repetidos, 1977-2026"
 ---
 
 # 6EQUJ5 - Capítulo 2: O Segundo Nome
@@ -483,22 +483,6 @@ A sala de controle estava vazia. Jerry havia saído, ou nunca estivera ali, ou e
 
 No bolso da casaca, a caneta vermelha continuava úmida. O papel continuava saindo da impressora. O sinal continuava pescando.
 
-Miriam Coelho sentou-se na cadeira giratória, as mãos no colo, e esperou o sol nascer completamente sobre o observatório. Fora, Sagitário já estava quase invisível na luz do dia. Mas ela sabia que ele ainda estava lá. Sempre estaria. Esperando o feixe do telescópio voltar a apontar para ele. Esperando o próximo ouvinte. Esperando o próximo Wow!.
-
-Ela fechou os olhos.
-
-No escuro de suas pálpebras, Miriam viu o sinal. Não como texto. Como luz. Uma frequência estreita, brilhante, vindo de Sagitário, atravessando o vazio, chegando até ela. E dentro dessa luz, um nome.
-
-O dela.
-
-E, abaixo, em letra menor, ainda se formando:
-
-o próximo.
-
-E abaixo de tudo, ainda menor, quase invisível:
-
-você.
-
 Se você leu 6EQUJ5 até aqui, já é tarde.
 
 Você é ouvinte agora.
@@ -506,25 +490,3 @@ Você é ouvinte agora.
 O sinal está pescando.
 
 E você já mordeu o anzol.
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** O sinal Wow! (1977) como pesca memética que não apenas absorve quem o detecta, mas expande para todos os nomes conectados aos ouvintes — família, animais de estimação, ex-parceiros — transformando relações pessoais em vetores do sinal.
-
-**Subgênero:** Cósmico + Quiet/Literário. O horror não está na invasão alienígena, mas na absorção silenciosa: o universo não nos ataca, nos *inclui* em sua rede sem que percebemos.
-
-**Estrutura:** Seis cenas seguindo o arco: reconhecimento (Jerry é o segundo nome) → expansão (o sinal está em tudo) → internalização (a frequência nos ossos) → arquivo (quarenta e nove anos de ouvintes anteriores) → transmissão (os nomes dos entes aparecem) → implicação direta do leitor.
-
-**Decisões de chave:** continuidade imediata com o cap 1 (Jerry já é ouvinte); o sinal não mata, apenas converte; Elena Vasconcelos como primeiro ouvinte anônimo estabelece que o sinal precedeu Miriam; os nomes dos entes de Miriam (Lucia, Rafael, Carlos, Chico) provam que o sinal não respeita fronteiras geográficas nem a morte; final direto ao leitor ("você") fecha o ciclo de pesca iniciado no cap 1.
-
-**Gauntlet:** 1 loop, todos PASS. O maior desafio foi evitar o trope do "monstro que mata" — o sinal não mata Jerry, apenas o retira do jogo, o que é mais inquietante. A imagem de Jerry caindo sem som foi deliberadamente sem teatralidade.
-
-**Orgulho:** A sequência de nomes na impressora (Lucia, Rafael, Carlos, Chico) transforma o horror cósmico em horror pessoal íntimo. A linha "você já mordeu o anzol" dirigida ao leitor fecha o arco de pesca.
-
-**Melhorável:** Mais tempo com a relação Miriam-Jerry antes da conversão dele; o desfecho de Jerry poderia ter mais peso emocional.
-
-**Sementes:** Elena Vasconcelos como gancho para um arquivo anterior; o sinal no telefone (1420 MHz em linha fixa); a possibilidade de alguém encontrar a pasta manila 20 anos depois.
-
-**Validador:** validator_slug 6equj5 — confere com SERIES_CONFIG. Cap 2 de 6.
