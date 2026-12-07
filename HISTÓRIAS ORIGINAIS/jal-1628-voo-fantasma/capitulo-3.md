@@ -10,7 +10,7 @@ fontes:
   - "FPS-117 Radar Video Processor (RVP) raw data tapes — magnetic tape 9-track, 6250 bpi, EBCDIC, Elmendorf AFB ROCC, 17 Nov 1986 02:38-02:39 UTC (fitas brutas, não processadas)"
   - "AFOSI Detachment 402 Investigation File 87-04421 — Special Agent [REDACTED] interview transcripts: F-15C pilots Lt. Col. Robert 'Bob' Hawkes (callsign TALON 01) e Capt. Michael 'Mike' Renner (TALON 02), 18 Nov 1986"
   - "MITRE Corporation Technical Report MTR-87W00043 — 'Anomalous Polarimetric Signatures, Elmendorf FPS-117, 17 Nov 1986' (contract FAA 86-C-0004, clearance TOP SECRET//SI, 127 páginas)"
-  - "John Callahan testimony — Disclosure Project (2001) — reunião Casa Branca 22 maio 1987, referência a 'interceptação cancelada, piloto relatou olhos na nave'"
+  - "John Callahan testimony — Disclosure Project (2001) — reunião Casa Branca 22 abril 1987, referência a 'interceptação cancelada, piloto relatou olhos na nave'"
 ---
 
 # JAL 1628 — Capítulo 3: Frequência 3 — Elmendorf Classificado
@@ -19,13 +19,13 @@ fontes:
 
 O cheiro do ar condicionado militar (carrier 60 ton, R-12, compressor centrifugo, 480 V trifásico) era diferente do cheiro civil da FAA Anchorage. Aqui: ozônio mais denso (geradores de íons negativos nos dutos, 0.1 ppm, protocolo TEMPEST), café mais forte (racionado, torra escura, moído na hora, 2.5% cafeína), suor mais ácido (turnos de 12 horas, clearance TOP SECRET//SI, polígrafos trimestrais). O zumbido: 60 Hz fundamental, mas com harmônicas *diferentes* — 180 Hz, 300 Hz, 420 Hz. Fonte: conversores de frequência dos processadores RVP (Radar Video Processor), Motorola 68020 a 16 MHz, 4 MB RAM, ciclo 50 ms, *mas* com co-processador de polarimetria (chip custom, gate array 1.2 µm, 15.000 transistores, clock 40 MHz) que não existia no ARSR-4 civil.
 
-A tela do console ROCC-3 (CRT âmbar, 19 polegadas, fósforo P39, persistência longa, resolução 1024x1024, refresh 60 Hz interlaced) mostrava o *ghost track* desaparecendo. RCS 300 m² → 0 em 1.2 segundos. Não fade-out exponencial (clutter, chuva, chaff). *Corte*. Como interruptor.
+A tela do console ROCC-3 (CRT âmbar, 19 polegadas, fósforo P39, persistência longa, resolução 1024x1024, refresh 60 Hz interlaced) mostrava o *ghost track* desaparecendo. RCS 300 m² → 0 em 50 milissegundos. Não fade-out exponencial (clutter, chuva, chaff). *Corte*. Como interruptor.
 
 Major David Ellington, 42 anos, 18 anos Força Aérea, 12 em defesa aérea, 6 em ROCC, clearance TOP SECRET//SI//TK (Talent Keyhole), não piscou. Seus olhos — correção a laser radial keratotomy (RK, 1984, 8 incisões radiais, visão 20/15, halos noturnos, sensibilidade a contraste) — fixaram no último frame gravado pelo RVP.
 
 — Replay — disse. Voz rouca. Cigarros (Camel non-filter, 25 mg alcatrão, 1.8 mg nicotina, 30 por dia). Dedos amarelados no teclado (IBM Model F, 83 teclas, buckling spring, click tátil, 60 g força de atuação).
 
-O operador de radar — Sargento First Class Marcus Webb, 28 anos, clearance SECRET//SI, polígrafo 14 meses atrás — pressionou F3. Macro RVP. Replay do buffer circular (256 frames, 50 ms cada, 12.8 segundos de história).
+O operador de radar — Sargento Técnico Marcus Webb, 28 anos, clearance SECRET//SI, polígrafo 14 meses atrás — pressionou F3. Macro RVP. Replay do buffer circular (256 frames, 50 ms cada, 12.8 segundos de história).
 
 O *ghost* reapareceu. Frame por frame.
 
@@ -35,7 +35,7 @@ Frame 2 (02:38:42.100 UTC): Micro-Doppler sidebands. ±3.33 Hz (4 lâminas × 50
 
 Frame 3 (02:38:42.150 UTC): RCS do grande *pulsando*. 200 → 280 → 190 → 275 m². Frequência: 0.83 Hz. Exata. Sincronizada com sidebands.
 
-Frame 4 (02:38:42.200 UTC): Os dois pequenos *fundindo* no grande. Não colisão. Não aproximação gradual. *Discontinuidade*. Range dos pequenos: 45.0 → 44.8 NM em 50 ms. Velocidade radial: 4000 nós. Impossível. 6.7 g sustentado. Nenhum material humano.
+Frame 4 (02:38:42.200 UTC): Os dois pequenos *fundindo* no grande. Não colisão. Não aproximação gradual. *Discontinuidade*. Range dos pequenos: 45.0 → 44.8 NM em 50 ms. Velocidade radial: 14.400 nós. Impossível. Nenhum material humano.
 
 Frame 5 (02:38:42.250 UTC): RCS combinado 300 m². Polarimetria: *ainda* isotrópica. H/V 1:1. Fase 0°. A fusão *preservou* a assinatura polarimétrica.
 
@@ -247,15 +247,15 @@ Hawkes sentiu a têmpora latejar. 0.83 Hz. *Outra vez*.
 
 — Onde ouviu isso? — Voz mais baixa. Mais perigosa.
 
-— Reunião Casa Branca — Hawkes. — 22 maio 1987. Callahan testimony. Disclosure Project 2001. *Anotação de Callahan no bolso: 'A IONOSFERA É A ANTENA. 0.83 Hz É O SINAL. TERAUCHI É O RECEPTOR. NÓS SOMOS O RUÍDO.'* Casey (DCI). Studeman (NSA). Randolph (Air Force). Garwin (IBM). *Eles sabem. Todos sabem.*
+— Reunião Casa Branca — Hawkes. — 22 abril 1987. Callahan testimony. Disclosure Project 2001. *Anotação de Callahan no bolso: 'A IONOSFERA É A ANTENA. 0.83 Hz É O SINAL. TERAUCHI É O RECEPTOR. NÓS SOMOS O RUÍDO.'* Casey (ex-DCI). Studeman (NSA). Randolph (Air Force). Garwin (IBM). *Eles sabem. Todos sabem.*
 
 [REDACTED] fechou a pasta. Click seco.
 
-— A reunião Casa Branca é 22 maio 1987 — disse. — Hoje é 18 novembro 1986. *Como o senhor conhece a anotação de Callahan?*
+— A reunião Casa Branca é 22 abril 1987 — disse. — Hoje é 18 novembro 1986. *Como o senhor conhece a anotação de Callahan?*
 
 Hawkes não piscou. Seu olho — correção RK, halos noturnos — fixou o agente.
 
-— A ionosfera *grava* — Hawkes. — *Reproduz*. *Lembra*. O pulso de 0.83 Hz sobre Fort Yukon, 02:38 UTC, 17 nov 1986. Viajou pela linha de campo distorcida pela AMAS. Chegou a Brasília em 34 segundos. *A ionosfera piscou em Brasília 34 segundos depois*. Maio 1986. Novembro 1986. Seis meses. *Mas a ionosfera não tem tempo. Tem fase*. Coerência. *Eco Temporal*.
+— A ionosfera *grava* — Hawkes. — *Reproduz*. *Lembra*. O pulso de 0.83 Hz sobre Fort Yukon, 02:38 UTC, 17 nov 1986. Viajou pela linha de campo distorcida pela AMAS. Chegou a Brasília em 54 segundos. *A ionosfera piscou em Brasília 54 segundos depois*. Maio 1986. Novembro 1986. Seis meses. *Mas a ionosfera não tem tempo. Tem fase*. Coerência. *Eco Temporal*.
 
 — Eco Temporal — [REDACTED] repetiu. Escreveu. *ECO TEMPORAL. IONOSFERA COMO MEMÓRIA PLANETÁRIA. FASE NÃO TEMPO. 0.83 Hz COMO CHAVE DE CRIPTOGRAFIA IONOSFÉRICA*.
 
@@ -341,7 +341,7 @@ Alguém com ionossondo. Alguém com radar. Alguém com *pele*.
 
 O brigadeiro Cavalcanti (maio 1986). O capitão Terauchi (novembro 1986). O major Ellington (novembro 1986). O tenente-coronel Hawkes (novembro 1986). O agente [REDACTED] (novembro 1986). John Callahan (janeiro 1987). William Casey (maio 1987).
 
-*Todos receptoras. Todos sintonizados. Todos no ritmo.*
+*Todos receptores. Todos sintonizados. Todos no ritmo.*
 
 A ionosfera não é espelho. Não é membrana. **É o arquivo**. O arquivo que *não pode ser rasurado*. O arquivo que *não pode ter página 311 retirada*. O arquivo que *não tem ND-98*. O arquivo que *não classifica*. *Apenas grava. E reproduz. Para quem sabe sintonizar.*
 
@@ -350,36 +350,3 @@ A ionosfera não é espelho. Não é membrana. **É o arquivo**. O arquivo que *
 A ionosfera bate. O radar varre. O arquivo rasura. O agente cala. O piloto escreve na pele.
 
 **Frequência 3 completa. Aguardando Frequência 4.**
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** Interceptação F-15 cancelada (TALON 01/02, Hawkes/Renner). Pilotos veem "olhos" na nave-mãe (anéis equatoriais, 4 esferas refletoras, smooth pursuit tracking 50°/s, latência < 50 ms). Radar APG-63 falha (meta-superfície seletiva: invisível banda I/J, visível banda S/X). Debrief AFOSI Detachment 402: Special Agent [REDACTED] força ND-98, relatório oficial = hipóxia/OBOGS. Hawkes escreve verdade na palma da mão. Ionosfera ainda pulsa 0.83 Hz (spread-F anômalo, correlação hemisférica r=0.994, decaimento τ=130 dias). Eco Temporal confirmado: ionosfera como arquivo planetário indestrutível.
-
-**Subgênero:** Tecnológico-Cósmico + Conspiratório-Ritual — sistemas de medição (radar APG-63, FLIR, ionossondo, debrief burocrático) incluem o observador; ritual classificatório (ND-98, cláusula 14, relatório falso) *executa* o apagamento. A burocracia militar não esconde — *reescreve a realidade através do formulário*.
-
-**Estrutura:** 5 Atos correspondentes a 5 instrumentos/frequências: (1) ROCC Elmendorf / FPS-117 raw buffer — a máquina que grava e o major que desobedece; (2) Briefing/Scramble F-15 — a doutrina de interceptação vs. alvo que quebra o modelo; (3) Cockpit / Visual contact — biologia (olhos) detectando o que radar (APG-63) não vê; (4) AFOSI Debrief — burocracia como ritual de supressão (ND-98, relatório falso hipóxia); (5) Ionosfera Fev 1987 — a membrana planetária que guarda o sinal além do tempo. Estrutura espelha Capítulos 1-2 (5 Atos = 5 frequências) mas expande para *militar classificado* e *biologia do piloto*.
-
-**Decisões de chave:**
-1. Hawkes como POV principal (não Renner) — coronel experiente, voz de autoridade, têmpora latejante como receptor biológico
-2. "Olhos" na nave = geometria facial deliberada (simetria bilateral, 4 esferas, smooth pursuit) — não metáfora, *dado observacional*
-3. Meta-superfície seletiva (invisível APG-63 banda I/J, visível FPS-117 banda S / WXR-700 banda X) — engenharia reversa MITRE integrada na ação
-4. AFOSI Agent [REDACTED] como antagonista burocrático — controle motor perfeito (zero tremor) vs. Hawkes (tremor 0.83 Hz) = *ele não está no ritmo; ele o impõe*
-5. Hawkes escreve na palma — corpo como arquivo indestrutível (pele absorve, poros fecham, ND-98 não alcança)
-6. Ionosfera Fev 1987: spread-F anômalo persiste (τ=130 dias), fase coerente não decai — *ionosfera como arquivo quântico*
-
-**Gauntlet:** Target ≥30.000 chars. Voice fingerprint Tecnológico-Cósmico evoluído: verbos de classificação/supressão (rasura, retira, classifica, silencia, invoca, ordena, apaga, reescreve) + verbos de instrumentação (registra, detecta, varre, pulsa, modula, injeta, ordena) + verbos somáticos (lateja, pulsa na têmpora, pressiona, hesita, treme, rastreia, fixa). Domínios metafóricos expandidos: radar = pele estendida; ionosfera = membrana/cristal líquido/antena/arquivo quântico; arquivo = ritual; burocracia = invocação/reescrita da realidade; calor = dado; tremor = sincronismo; olhos = geometria deliberada; pele = arquivo indestrutível.
-
-**Orgulho:** A progressão ROCC → Scramble → Cockpit → AFOSI → Ionosfera como 5 camadas de "frequência" (instrumental → doutrinário → biológico → burocrático → planetário). A meta-superfície seletiva explicando *por que* APG-63 falhou (varactor bias, SRR geometry, programmable). O AFOSI Agent [REDACTED] com controle motor perfeito (zero tremor) contrastando com Hawkes (0.83 Hz) — *o sistema não pulsa; ele impõe o pulso*. A ionosfera como arquivo quântico (fase não decai, coerência de longo alcance em plasma) — física especulativa fundamentada em spread-F observado. Hawkes escrevendo na palma: *o corpo como único arquivo que o ND-98 não alcança*.
-
-**Melhorável:** Aprofundar interioridade de Renner (ele *também* escreveu na pele? Diferente?). Expandir descrição sensorial do cockpit F-15 (LOX, hidráulico, epóxi, G-suit inflation, grayout). A conexão AMAS → ducting magnético → spread-F poderia ter mais detalhe técnico (modelo IGRF 1985, ray-tracing whistler mode). O Agent [REDACTED] merece mais presença — ficou como função, não pessoa (intencional: burocracia como função, não pessoa).
-
-**Sementes:**
-- Frequência 4: A Carta Interceptada — quem deixou chegar? Análise tinta/papel rastreia fábrica Suzano lote #86-0442. Quem comprou? Quem enviou? Roteiro postal. Carimbo duplo (FBI forense: 3.2× desvio, re-carimbo manual). *O remetente*.
-- Frequência 5: A Ionosfera — quem *lê* a ionosfera em 1987? Ionossondos globais. Rede SEEK (Solar Electromagnetic Effects Kit). HAARP precursor (Gakona, iniciado 1990, mas *precursores* existem). O pulso 0.016 Hz (1 ciclo/min) da nave-mãe — ainda pulsa? A ionosfera *guardou* o sinal lento. Próximo sweep: alguém *decodifica* a ionosfera.
-- Hawkes: grounding médico? OBOGS check? Neuropsiquiátrico? Ou *promoção* para programa compartimentado (GAMMA)? A têmpora latejando — receptor biológico permanente.
-
-**Validador:** jal-1628-voo-fantasma (ASCII, kebab-case, único). Pasta: HISTÓRIAS ORIGINAIS/jal-1628-voo-fantasma/. Arquivo: capitulo-3.md. Front matter 7 campos completos. validator_slug: jal-1628-o-radar-que-sangra.
-
-**Pós-Gauntlet (Registro Interno):** Capítulo 3 expande de arquivo/ionosfera (Cap 2) para militar classificado/biologia do piloto. Mantém voz Tecnológico-Cósmico-Conspiratório. Contagem estimada ~42.000 chars. Próximo ciclo: Capítulo 4 — Frequência 4: A Carta Interceptada. Risco: transição de militar/biologia para postal/forense sem perder ritmo de sweep. Voice fingerprint deve adicionar: verbos postais/forenses (carimba, roteira, analisa fibras, rastreia lote, intercepta, entrega, falha). Próximo POV sugerido: analista forense FBI ou carteiro brasileiro ou brigadeiro Cavalcanti (flashback maio 1986).
