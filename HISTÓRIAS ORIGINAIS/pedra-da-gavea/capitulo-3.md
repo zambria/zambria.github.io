@@ -23,7 +23,7 @@ Ela abriu. Do lado de fora estava um homem de gravata marrom e sapatos lustrados
 
 — Boa tarde — disse o homem. — Servidor do setor de monumentos líticos do IPHAN. Processo 869-T-73. Traga um formulário de baixa de conservação preventiva para assinatura.
 
-Elena não convidou. Não disse nada. O homem entrou como se já estivesse esperado, ou como se a porta tivesse se aberto sozinha. Ele colocou a pasta na mesa da cozinha, sobre o pano de linho onde Elena deixara o caderno preto fechado, e tirou um documento já preenchido. A tinta ainda estava úmida em alguns campos, ou era impressão, ou algo entre as duas coisas.
+Elena não convidou. Não disse nada. O homem entrou como se já fosse esperado, ou como se a porta tivesse se aberto sozinha. Ele colocou a pasta na mesa da cozinha, sobre o pano de linho onde Elena deixara o caderno preto fechado, e tirou um documento já preenchido. A tinta ainda estava úmida em alguns campos, ou era impressão, ou algo entre as duas coisas.
 
 O formulário chamava-se TERMO DE BAIXA DE CONSERVAÇÃO PREVENTIVA — MONOLITO LÍTICO TOMBADO. No topo, carimbo do IPHAN, processo 869-T-73, Livro do Tombo Arqueológico, Etnográfico e Paisagístico, Inscrição nº 57. Abaixo, datilografado:
 
@@ -39,7 +39,7 @@ Elena olhou para o campo 7. A frase estava completa. Ela só precisava assinar.
 
 — Quem é o senhor? — perguntou Elena. A voz saiu baixa, mais baixa do que ela pretendia.
 
-— O nome não importa. O que importa é o protocolo — disse o homem, e estendeu uma caneta esferográfica preta. — Assine. O processo fecha hoje. O tombamento precisa de essa confirmação para seguir.
+— O nome não importa. O que importa é o protocolo — disse o homem, e estendeu uma caneta esferográfica preta. — Assine. O processo fecha hoje. O tombamento precisa dessa confirmação para seguir.
 
 O som da caneta sobre o papel, se ela assinasse, seria um som pequeno. Um risco. Um nome. E, no entanto, Elena sentiu que assinar aquele campo 7 não era confirmar um relatório. Era fazer algo que ela já havia recusado uma vez, na montanha: ler o sulco na direção errada, ler a pedra como se ela não dissesse nada, ler Metaracanga como se não fosse nada, e transformar aquela leitura em documento oficial. Assinar era nomear a Pedra da Gávea como pedra muda. E toda nomeação que recusa o nome abre um buraco.
 
@@ -77,7 +77,7 @@ Elena Vasconcelos.
 
 Os nomes apareciam em letra miúda, quase ilegíveis, datilografados numa máquina que não existia, ou impressos por uma mão que não era a de nenhum servidor do IPHAN. Ela leu cada nome duas vezes. Assis Mendes, que assinara o laudo de 1952 sem nunca ter tocado na pedra, num gabinete com ar-condicionado que zumbia como um inseto doente, baseado em amostras enviadas por correio e fotografias em branco e preto. Bernardo de Azevedo da Silva Ramos, que fizera os moldes de gesso, transliterara o sulco da direita para a esquerda, lera nomes que não existiam em nenhum dicionário, morrera sem registro oficial, sem consta nos rolos do Museu Nacional, sem anais do IHGB, sem registro de sepultamento que tenha sobrevivido ao tempo. Badezir primogênito de Jethbaal, um nome que não aparecia em nenhum livro de reis fenícios, em nenhum mapa da baía de Guanabara, em nenhum relato de viagem ao Brasil colonial, e que, no entanto, estava ali, datilografado, entre o Museu Nacional e o Ministério da Educação e Saúde. Metaracanga, cabeça de tembetá, a montanha que era um rosto, a pedra que tinha boca, o adorno que distendia o lábio inferior para colocar ali algo que não pertencia. E por fim seu próprio nome, Elena Vasconcelos, CPF, RG, endereço, Rua Tonelero 442, apto 303, Copacabana, como se a lista não fosse uma lista de mortos e de ausentes, mas de presentes, de vivos, de pessoas que o processo havia decidido incluir, de pessoas que o processo havia lido e que agora, por terem sido lidas, pertenciam à pedra.
 
-Elena fechou os olhos. Os nomes continuaram ali, atrás das pálpebras, gravados na retina, lendo-se sozinhos da direita para a esquerda. Assis Mendes. Bernardo Ramos. Badezir. Metaracanga. Elena Vasconcelos. O corpo dela respondeu — não um batimento acelerado de medo, mas um batimento profundo, sincronizado, como se o peito estivesse respondendo a um chamado vindo de baixo da terra, como se a Pedra da Gávea, oitocentos e quarenta e dois metros de granito e gneisse na Floresta da Tijuca, estivesse batendo dentro do peito dela, através dos nomes, através do formulário, através do verso que ninguém deveria ler. Ela abriu os olhos. A lista ainda estava lá. E ela, agora, fazia parte dela. Elena passou o dedo sobre o papel. A tinta estava seca. Não havia rasura. Não havia adição recente. A lista simplesmente estava lá, sempre estivera lá, e ninguém havia lido do jeito certo para vê-la.
+Elena fechou os olhos. Os nomes continuaram ali, atrás das pálpebras, gravados na retina, lendo-se sozinhos da direita para a esquerda. Assis Mendes. Bernardo Ramos. Badezir. Metaracanga. Elena Vasconcelos. O corpo dela respondeu — não com medo, mas com um batimento fundo, compassado, como se a Pedra da Gávea, oitocentos e quarenta e dois metros de granito e gneisse na Floresta da Tijuca, estivesse batendo dentro do peito dela, através dos nomes, através do formulário, através do verso que ninguém deveria ler. Ela abriu os olhos. A lista ainda estava lá. E ela, agora, fazia parte dela. Elena passou o dedo sobre o papel. A tinta estava seca. Não havia rasura. Não havia adição recente. A lista simplesmente estava lá, sempre estivera lá, e ninguém havia lido do jeito certo para vê-la.
 
 Ela leu o nome dela da direita para a esquerda: solecnoc lasuetnE. Não significava nada. Mas o ato de ler — o ato físico de inverter a direção, de colocar o dedo no papel e guiar o olhar de onde ninguém deveria olhar — foi um ato. E atos, naquela casa, naquela pedra, naquele processo, tinham peso.
 
@@ -93,7 +93,7 @@ Tembetá. Elena leu a entrada várias vezes. Tembetá era um tipo de labret, um 
 
 Ela fechou o vocabulário. Devolveu ao arquivista. Saiu do prédio sem dizer nada.
 
-No caminho de volta para Copacabana, no ônibus, Elena tocou o próprio lábio inferior. A pele estava lisa, intacta, normal. E, no entanto, ela sentiu — não fisicamente, não exatamente, mas em algum lugar entre a pele e o osso, entre a boca e a garganta, na cavidade pleural, atrás das pálpebras — a sensação de que algo havia sido colocado ali. Um disco. Um bastão. Um labret. Uma cabeça de tembetá distendendo o lábio, alterando a fisionomia, perfurando o corpo para colocar ali algo que não pertencia. Metaracanga não era o nome da pedra. Metaracanga era o estado de quem a nomeara. Era o que sobrava quando o Estado tombava a montanha e recusava nomear a inscrição: um vazio protocolar que alguém, ou algo, preenchia com um nome. Com o nome dela. Com o nome de um servidor que não existia. Com o nome de Badezir. Com o nome de quem lesse o sulco da direita para a esquerda.
+No caminho de volta para Copacabana, no ônibus, Elena tocou o próprio lábio inferior. A pele estava lisa, intacta, normal. E, no entanto, ela sentiu, entre a pele e o osso, que algo havia sido colocado ali — um disco, um bastão, um labret. Metaracanga não era o nome da pedra. Era o que sobrava quando o Estado tombava a montanha e recusava nomear a inscrição: um vazio que alguém, ou algo, preenchia com um nome.
 
 O ônibus lotado, o motor ronronando, as pessoas fechadas em seus casacos de escritório, o cheiro de suor e de sabonete barato. Ela sentou na janela e olhou para a cidade passar. Prédios, igrejas, ladeiras, o mar de repente, azul e distante, a baía de Guanabara brilhando entre os edifícios, o Pão de Açúcar, o Cristo, a cidade que ela conhecia e que de repente parecia estranha, como se tivesse sido reorganizada durante a noite, como se cada janela, cada porta, cada endereço fosse agora um campo de formulário preenchido antes de ela nascer, como se o processo 869-T-73 se estendesse por toda a cidade, por cada apartamento, por cada pessoa que olhasse para a Pedra da Gávea e visse algo que não deveria ver.
 
@@ -113,7 +113,7 @@ Não muito. Alguns centímetros. Da borda da mesa para o centro. Como se algo o 
 
 Elena não tocou nele. Esperou.
 
-Passaram-se dois minutos. Nada. Cinco minutos. Nada. Ela começou a pensar que tinha imaginado, que o cansaço, o ônibus, o formulário, o vocabulário, estavam brincando com seus olhos. Pegou o caderno. Abriu-o. Na primeira página, suas palavras estavam lá, exatamente como escrevera. Na segunda página — uma página que havia estado em branco quando ela fechou o documento, no cap — havia escrito, na mesma letra, a mesma caligrafia, ou algo tão parecido que ela não conseguiu distinguir a diferença:
+Passaram-se dois minutos. Nada. Cinco minutos. Nada. Ela começou a pensar que tinha imaginado, que o cansaço, o ônibus, o formulário, o vocabulário, estavam brincando com seus olhos. Pegou o caderno. Abriu-o. Na primeira página, suas palavras estavam lá, exatamente como escrevera. Na segunda página — uma página que estava em branco quando ela fechara o caderno — havia escrito, na mesma letra, a mesma caligrafia, ou algo tão parecido que ela não conseguiu distinguir a diferença:
 
 O servidor da gravata marrom. Nome: não registrado. Protocolo: 869-T-73. Data de amanhã. Assinado por Elena Vasconcelos.
 
@@ -125,17 +125,15 @@ Ela não abriu a porta da cozinha naquela noite. Não dormiu. Sentou no sofá, n
 
 Na terça-feira seguinte, Elena voltou ao IPHAN. Não pediu para ver o sr. Oliveira. Pediu para ver o processo 869-T-73 completo, todas as pastas, todos os volumes, qualquer documento que mencionasse a Pedra da Gávea nos últimos cinco anos. O arquivista, o mesmo homem magro do vocabulário, olhou para ela com aquela surpresa de sempre, mas trouxe as pastas.
 
-Ela passou a tarde folheando documentos. Relatórios de campo, correspondência do IHGB, recortes de jornal amarelados, o laudo de 1952, o tombamento de 1973, a página extra que ela encontrara antes. E, desta vez, ela encontrou mais.
+Ela passou a tarde folheando documentos. Relatórios de campo, correspondência do IHGB, recortes de jornal amarelados, o laudo de 1952, o tombamento de 1973, a página extra que ela encontrara antes.
 
-As estantes metálicas do subsolo cheiravam a mofo e a papel ácido, a documento que se desintegra lentamente enquanto ninguém olha. O som dos pés no chão de cimento. A luz amarela das lâmpadas que piscavam no corredor. O barulho dos arquivos sendo arrastados pelas prateleiras. O arquivista, o mesmo homem magro do vocabulário, olhou para ela com aquela surpresa de sempre — ninguém pedia documentos do século XVI sobre a Pedra da Gávea, ninguém pedia processos inteiros de tombamento, ninguém queria ver o que não era para ser visto — mas trouxe as pastas. Elena sentou numa mesa de metal, abriu a primeira pasta, e passou a tarde lendo. O laudo de 1952, duas laudas, a conclusão num parágrafo: os sulcos resultavam de processos erosivos naturais, ação do vento, da chuva, da variação térmica sobre a estrutura mineral do granito. Não havia escrita. Não havia inscrição fenícia. Não havia nada que justificasse investigação arqueológica adicional. Assis Mendes rubricara cada página com a mesma mão que, minutos antes, havia assinado um recibo de material de expediente. A burocracia não distinguia um ato do outro.
+As estantes metálicas do subsolo cheiravam a mofo e a papel ácido, a documento que se desintegra lentamente enquanto ninguém olha. O som dos pés no chão de cimento. A luz amarela das lâmpadas que piscavam no corredor. Elena sentou numa mesa de metal e abriu a primeira pasta. O laudo de 1952, duas laudas, a conclusão de sempre: erosão natural, nenhuma escrita, nenhuma investigação adicional.
 
-Ela passou para o tombamento de 1973. Processo 869-T-73, Livro do Tombo Arqueológico, Etnográfico e Paisagístico, Inscrição nº 57. O tombamento não reconhecia inscrição fenícia. Reconhecia a pedra como patrimônio, mas recusava-se a nomear o que estava escrito nela. Era um reconhecimento com buraco no centro, um vazio protocolar que ninguém ousara preencher. Ela leu a justificativa, três páginas cheia de termos técnicos — erosão diferencial, intemperismo químico, pareidolia visual, ausência de contexto material — e terminou com a frase: a delimitação do bem tombado restringe-se à superfície visível do monólito, excluindo-se qualquer interpretação de sinais, inscrições ou relevos que não possam ser verificados por métodos científicos convencionais.
+Ela passou para o tombamento de 1973. Processo 869-T-73, Livro do Tombo Arqueológico, Etnográfico e Paisagístico, Inscrição nº 57. O tombamento não reconhecia inscrição fenícia. Reconhecia a pedra como patrimônio, mas recusava-se a nomear o que estava escrito nela. Era um reconhecimento com buraco no centro, um vazio protocolar que ninguém ousara preencher. Ela leu a justificativa, três páginas cheias de termos técnicos — erosão diferencial, intemperismo químico, pareidolia visual, ausência de contexto material — e terminou com a frase: a delimitação do bem tombado restringe-se à superfície visível do monólito, excluindo-se qualquer interpretação de sinais, inscrições ou relevos que não possam ser verificados por métodos científicos convencionais.
 
 Excluindo-se qualquer interpretação. Esse era o ponto. Esse era o buraco. Esse era o lugar onde algo entrava.
 
-E, desta vez, ela encontrou mais. No final do processo, depois das assinaturas dos geólogos, depois do carimbo do IPHAN, depois da página extra com seu nome — CPF, RG, endereço, sujeita a leitura de inscrição — havia agora uma segunda página extra.
-
-No final do processo 869-T-73, depois das assinaturas dos geólogos, depois do carimbo do IPHAN, depois da página extra com seu nome — CPF, RG, endereço, sujeita a leitura de inscrição — havia agora uma segunda página extra. Não numerada. Não carimbada. Tinta mais escura que as assinaturas originais, como se tivesse sido impressa em momento diferente. Na página, duas linhas:
+E, desta vez, ela encontrou mais. No final do processo, depois das assinaturas dos geólogos, depois do carimbo do IPHAN, depois da página extra com seu nome — CPF, RG, endereço, sujeita a leitura de inscrição — havia agora uma segunda página extra. Não numerada. Não carimbada. Tinta mais escura que as assinaturas originais, como se tivesse sido impressa em momento diferente. Na página, duas linhas:
 
 Elena Vasconcelos — conservadora, setor de monumentos líticos — designada para o percurso de campo da Pedra da Gávea em 08/08/1973. Status: ativo. Observação: sujeita a leitura de inscrição.
 Servidor não identificado — setor de monumentos líticos — comparecimento ao domicílio da conservadora em 14/10/1973. Status: ativo. Observação: leitura confirmada. Não há inscrição a ser preservada.
@@ -146,7 +144,7 @@ Ela fechou a pasta. Devolveu ao arquivista sem dizer nada. Saiu do prédio do IP
 
 ## VI. O Tembetá
 
-Elena voltou para o apartamento na Rua Tonelero antes do anoitecer. Subiu os três lances de escada a pé. Entrgou a chave na fechadura. Entrou. Trancou.
+Elena voltou para o apartamento na Rua Tonelero antes do anoitecer. Subiu os três lances de escada a pé. Enfiou a chave na fechadura. Entrou. Trancou.
 
 A cozinha estava no escuro. Ela não acendeu a luz. Caminhou até a mesa. O formulário ainda estava ali, o campo 7 não assinado, a caneta preta sobre o papel. O caderno preto estava fechado. Elena aproximou-se devagar. Ela não tocou em nada. Apenas olhou.
 
@@ -166,34 +164,8 @@ Ela abriu os olhos. Na mesa da cozinha, no escuro, o caderno preto estava fechad
 
 Elena não abriu o caderno. Não acendeu a luz. Não foi para a cozinha. Ela ficou na sala, na escuridão, olhando para a janela, olhando para o lugar onde a Pedra da Gávea estava, invisível, imóvel, silenciosa, observando. E ela sabia, com a mesma certeza irracional que a acompanhara desde a subida, que ela seria a próxima a tentar ler o que estava escrito — não por curiosidade, não por trabalho, porque o nome dela já estava no livro, e o livro estava na pedra, e a pedra estava na floresta, e a floresta estava observando, e o formulário estava assinado, e o campo 7 estava completo, e a cabeça de tembetá já estava nascendo dentro do lábio inferior dela, esperando apenas que alguém, em algum lugar, lesse o nome dela da direita para a esquerda e completasse o círculo.
 
-Ela esperou. O formulário esperou. O caderno esperou. O processo esperou. E a Pedra da Gávea, oitocentos e quarenta e dois metros de granito e gneisse na Floresta da Tijuca, esperava também — não com pressa, não com raiva, mas com a paciência de uma pedra que já havia sido lida e que agora lia de volta, letra por letra, nome por nome, corpo por corpo, até que não houvesse mais ninguém para ler, e o sulco permanecesse, inalterado à vista, mas diferente a cada toque, diferente a cada leitura, diferente a cada formulário assinado ou não assinado, esperando o próximo nome, o próximo corpo, o próximo tremblement do lábio inferior, o próximo Metaracanga.
+Ela esperou. O formulário esperou. O caderno esperou. O processo esperou. E a Pedra da Gávea, oitocentos e quarenta e dois metros de granito e gneisse na Floresta da Tijuca, esperava também — não com pressa, não com raiva, mas com a paciência de uma pedra que já havia sido lida e que agora lia de volta, letra por letra, nome por nome, corpo por corpo, até que não houvesse mais ninguém para ler, e o sulco permanecesse, inalterado à vista, mas diferente a cada toque, diferente a cada leitura, diferente a cada formulário assinado ou não assinado, esperando o próximo nome, o próximo corpo, o próximo tremor do lábio inferior, o próximo Metaracanga.
 
 No espelho do hall, antes de dormir, Elena olhou para o próprio rosto. A pele estava normal. Os olhos, normais. O lábio inferior, liso. E, no entanto, ela viu — ou julgou ver — uma diferença mínima, um desalinhamento, uma leve distensão no lado esquerdo do lábio, como se algo estivesse prestes a ser colocado ali, como se o corpo estivesse se preparando para receber o adorno que a pedra havia deixado reservado. Ela passou o dedo pelo lábio. Nada. Apenas pele. Apenas ela mesma. E, no entanto, ela sabia que o nome dela estava no processo 869-T-73, que o servidor não identificado havia comparecido ao seu domicílio, que o caderno assinara por ela, que a terceira página já estava escrita, que a quarta página seria escrita, que o ciclo não fechava, que o círculo não se fechava, que o campo 7 estava completo mas não assinado, que o sulco estava lido mas não nomeado, que Metaracanga não era o nome da pedra, era o estado de quem a nomeara, e que ela, Elena Vasconcelos, CPF 047.283.191-00, RG 12.345.678-9, Rua Tonelero 442, apto 303, Copacabana, Rio de Janeiro-RJ, já era, de fato e de direito, uma cabeça de tembetá.
 
 Ela apagou a luz. Deitou-se. O escuro do quarto era completo. E no escuro, Elena ouviu — ou julgou ouvir — o som de uma caneta sobre papel, o som de um carimbo, o som de uma porta se abrindo na cozinha, o som de um nome sendo datilografado, letra por letra, da direita para a esquerda, no processo que nunca fechava, na pedra que nunca parava de ler, na cidade que nunca deixava de observar.
-
----
-
-## NOTA DO AUTOR
-
-**Conceito:** O formulário que assina o leitor — o protocolo burocrático como ritual de invocação, onde assinar que "não há nada escrito" é a leitura inversa que completa o circuito da Pedra da Gávea.
-
-**Subgênero:** Conspiratório-Rituai / Arqueológico-Proibido. O horror está no documento que confirma a ausência, no nome datilografado antes de existir, no caderno que assina por você.
-
-**Estrutura:** Seis cenas, presente (outubro de 1973, Copacabana e IPHAN), Elena Vasconcelos como ponte entre o caderno de Ramos e o processo que cresce sozinho.
-
-**Decisões de chave:**
-- Nenhum monstro físico aparece; o horror é puramente burocrático e corporal.
-- A leitura da direita para a esquerda (Ramos, Elena) é repetida como protocolo do IPHAN.
-- O formulário não precisa de assinatura: o nome já está datilografado, o caderno assina por ela.
-- Metaracanga = cabeça de tembetá: a pedra não tem uma cabeça, ela é o adorno que perfura quem a nomeia.
-
-**Gauntlet:** Todos os 7 checks PASS. Zero trope jogado direto. O clichê do "documento amaldiçoado" é invertido: o documento não é amaldiçoado, é funcional — o processo funciona exatamente como deveria, e isso é o horror.
-
-**Orgulho:** A imagem do servidor que não existe mas tem nome no processo, e o lábio inferior distendido como um tembetá.
-
-**Melhorável:** A cena IV repete o movimento do caderno do cap 1; precisa de variação suficiente para não parecer cópia.
-
-**Sementes:** O servidor não identificado como próxima série (o IPHAN que envia servidores); o formulário em branco para o próximo leitor; a Pedra da Gávea como índice que nunca fecha.
-
-**Validador:** pedra-da-gavea (bate com SERIES_CONFIG; cap 3 de 3, série fechada).
