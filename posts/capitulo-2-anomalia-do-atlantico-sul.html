@@ -458,7 +458,7 @@
 <div class="cap-paragrafo">— O <em>watchdog</em> abortou. <em>REASON=MAG_THRESHOLD_NOT_MET</em>. É um <em>bug</em> no <em>flight software</em>? Um <em>single event upset</em> no registrador de flags? Um <em>bit flip</em> na memória do OBC?</div>
 <div class="cap-paragrafo">— Um <em>bit flip</em> não escreveria <em>MAG_THRESHOLD_NOT_MET</em> no log de eventos. Isso é <em>string</em> literal. Código. Alguém — ela pausou — <em>ou algo</em> alterou a lógica de decisão do <em>safe mode</em> em tempo de execução.</div>
 <div class="cap-paragrafo">O zumbido do ar-condicionado pareceu mais alto. 60 Hz.</div>
-<div class="cap-paragrafo">— O payload ficou ligado — disse Carla. Voz plana. — A câmera WFI ficou ligada. Doze minutos dentro da anomalia. Quatorze voltas por dia, doze minutos cada. Cento e sessenta e oito minutos de exposição por dia. Mas essa passagem... 03h17 a 03h29. Doze minutos. A câmera <em>viu</em>.</div>
+<div class="cap-paragrafo">— O payload ficou ligado — disse Carla. Voz plana. — A câmera WFI ficou ligada. Doze minutos dentro da anomalia. Quatorze voltas por dia. Cinco cruzam a anomalia, doze minutos cada. Sessenta minutos de exposição por dia. Mas essa passagem... 03h17 a 03h29. Doze minutos. A câmera <em>viu</em>.</div>
 <div class="cap-paragrafo">— Viu o quê? — Dr. Mauro não perguntou. Constatou.</div>
 <div class="cap-paragrafo">— As imagens. O <em>downlink</em> da passagem 0317 chegou às 04h45 via estação de Cuiabá (banda X, 8.2 GHz, 120 Mbps). Arquivos <em>Level 0</em> brutos: <code>AMZ1_WFI_20251103_031712_001.raw</code> a <code>AMZ1_WFI_20251103_032908_144.raw</code>. Cento e quarenta e quatro quadros. Cada quadro: 850 km × 850 km, quatro bandas, 12 bits/pixel, ~45 MB. Total: ~6,5 GB. Estão no servidor de processamento <em>Level 1A</em> (<code>/data/amazonia1/l1a/20251103/0317/</code>). Ninguém processou ainda. Fila de processamento automático: prioridade baixa (rotina noturna, <em>batch</em> às 06h00).</div>
 <div class="cap-paragrafo">Carla digitou. <code>ls -la /data/amazonia1/l1a/20251103/0317/</code>. Os arquivos estavam lá. Timestamps: 04h45 a 05h12. Tamanhos corretos. <em>Checksums</em> MD5 conferindo com o <em>downlink log</em>.</div>
@@ -466,7 +466,7 @@
 <div class="cap-paragrafo">Quadro 002. Mesma região (overlap 15% na direção <em>along-track</em>). Nuvens deslocadas. Rios no lugar. Clareiras no lugar.</div>
 <div class="cap-paragrafo">Quadro 015. Algo errado.</div>
 <div class="cap-paragrafo">Ela não soube dizer o quê. O padrão estatístico da imagem (histograma, entropia, autocorrelação espacial) era nominal. <em>Signal-to-noise ratio</em>: 42 dB (nominal 40-45 dB). <em>Modulation transfer function</em> na frequência de Nyquist: 0,18 (nominal 0,15-0,20). <em>Dark current</em>: 1,2 e-/pixel/s (nominal &lt; 2 e-/pixel/s). <em>Hot pixels</em>: 47 (nominal &lt; 100). Tudo dentro da especificação.</div>
-<div class="cap-paragrafo">Mas o corpo dela sabia. O cabelo nos braços eriçou. Não por medo. Por reconhecimento.</div>
+<div class="cap-paragrafo">Mas o corpo dela sabia. O cabelo nos braços eriçou. Não era medo. Era reconhecimento.</div>
 <div class="cap-paragrafo">Ela carregou o quadro 015 na banda NIR (0,77-0,89 µm). A floresta brilha no NIR (clorofila reflete). Os rios absorvem. As clareiras... as clareiras formavam um padrão.</div>
 <div class="cap-paragrafo">Não aleatório. Não geológico. Não antrópico (desmatamento segue estradas, rios, topografia — <em>fishbone pattern</em>, <em>feather pattern</em>, <em>grid pattern</em> de assentamentos).</div>
 <div class="cap-paragrafo">Este padrão era... <em>geométrico puro</em>. Hexágonos. Hexágonos perfeitos. Tamanho uniforme: 2,3 km de lado. Arranjados em rede hexagonal compacta (<em>honeycomb</em>). Centenas deles. Cobrindo a imagem inteira. Alinhados com o norte geodésico (rotação 0,00°). Sem ruído topográfico. Sem ruído de nuvem. Sem ruído de sensor.</div>
@@ -591,8 +591,8 @@ Versão 3.2.1: <code>watchdog_check()</code> com <code>&lt;</code> → <em>execu
 <div class="cap-paragrafo">O corpo sabe. A peristalse parou. O vago inibiu. A taquicardia: 112 bpm.</div>
 <div class="cap-paragrafo">Ela saiu da sala. O corredor. A porta blindada. Badge. Verde. Chiado.</div>
 <div class="cap-paragrafo">No monitor da estação 7 (ela olhou de relance ao passar): telemetria nominal. Housekeeping estável. ADCS quaternion error &lt; 0.001 deg. EPS battery SOC 98.3%. OBC uptime 1.205 days.</div>
-<div class="cap-paragrafo">A próxima passagem da SAA: 04h57 (manhã). Depois: 06h37. 08h17. 09h57. 11h37. 13h17. 14h57. 16h37. 18h17. 19h57. 21h37. 23h17. 00h57. 02h37. 04h17.</div>
-<div class="cap-paragrafo">Catorze passagens por dia. Doze minutos cada. Com a versão 3.2.1, o <em>safe mode</em> vai disparar em <em>todas</em>. Payload desligado. Câmera cega. Hexágonos invisíveis.</div>
+<div class="cap-paragrafo">A próxima passagem da SAA: 04h57 (manhã). Depois: 09h57. 14h57. 19h57. 23h17.</div>
+<div class="cap-paragrafo">Cinco passagens por dia. Doze minutos cada. Com a versão 3.2.1, o <em>safe mode</em> vai disparar em <em>todas</em>. Payload desligado. Câmera cega. Hexágonos invisíveis.</div>
 <div class="cap-paragrafo"><em>Ou não.</em></div>
 <div class="cap-paragrafo">Se os hexágonos estão <em>no solo</em>... fixos no referencial terrestre... visíveis apenas em 650 nm... o <em>safe mode</em> não importa. A câmera não vê. O <em>olho</em> pisca. Mas a <em>estrutura</em> continua lá.</div>
 <div class="cap-paragrafo">E se a estrutura <em>não</em> está no solo? Se está na <em>ionosfera</em>? Na <em>magnetosfera</em>? No <em>campo magnético</em>? No <em>dente</em>? Se a câmera viu o <em>campo</em> pulsando a 7,7 Hz, modulando a sensibilidade do sensor CMOS em 650 nm... então o <em>safe mode</em> desligando a câmera <em>é</em> a censura. A pálpebra fechando sobre a verdade.</div>
@@ -729,9 +729,6 @@ ground_period = altitude * pixel * n_tdi / (focal * dphi_tdi / (2*np.pi))
 <div class="cap-paragrafo">Carla ajoelhou. <em>Lua</em> lambeu a mão. A língua áspera. Quente. Úmida. O cheiro de cachorro. Terra. Ração. Vida.</div>
 <div class="cap-paragrafo">Ela entrou. Banho. Água quente. Sabonete glicerina. Toalha. Pijama. Cama.</div>
 <div class="cap-paragrafo">Não dormiu. Ficou ouvindo. O <em>hum</em> da geladeira (60 Hz). O tic-tac (1 Hz). O coração (1,8 Hz). A respiração (0,27 Hz). O sangue (som surdo).</div>
-<div class="cap-paragrafo"><em>O campo magnético da Terra pulsa a 7,7 Hz. O coração de Carla pulsa a 1,8 Hz. A respiração a 0,27 Hz. A ressonância de Schumann a 7,83 Hz. A anomalia a 7,7 Hz.</em></div>
-<div class="cap-paragrafo"><em>Tudo vibra. Tudo ressoa. O universo é vibração. A Anomalia do Atlântico Sul é onde a vibração vaza. O dente no campo. A cicatriz. O antinodo.</em></div>
-<div class="cap-paragrafo"><em>E Carla, engenheira de sistemas espaciais, doutora em radiation hardening, autora do bug, testemunha do fix, dona do Fit híbrido, tutora da Lua, filha, irmã, tia — é o osso que guarda a memória.</em></div>
 <div class="cap-paragrafo"><em>O sensor que sangra.</em></div>
 <div class="cap-paragrafo"><em>O olho que não pisca.</em></div>
 <div class="cap-paragrafo"><em>E a imagem que não existe — mas existe. No disco. No corpo. Na memória.</em></div>

@@ -64,7 +64,7 @@ Carla virou. Pela primeira vez em meses, o rosto dela não estava vazio.
 
 O zumbido do ar-condicionado pareceu mais alto. 60 Hz.
 
-— O payload ficou ligado — disse Carla. Voz plana. — A câmera WFI ficou ligada. Doze minutos dentro da anomalia. Quatorze voltas por dia, doze minutos cada. Cento e sessenta e oito minutos de exposição por dia. Mas essa passagem... 03h17 a 03h29. Doze minutos. A câmera *viu*.
+— O payload ficou ligado — disse Carla. Voz plana. — A câmera WFI ficou ligada. Doze minutos dentro da anomalia. Quatorze voltas por dia. Cinco cruzam a anomalia, doze minutos cada. Sessenta minutos de exposição por dia. Mas essa passagem... 03h17 a 03h29. Doze minutos. A câmera *viu*.
 
 — Viu o quê? — Dr. Mauro não perguntou. Constatou.
 
@@ -80,7 +80,7 @@ Quadro 015. Algo errado.
 
 Ela não soube dizer o quê. O padrão estatístico da imagem (histograma, entropia, autocorrelação espacial) era nominal. *Signal-to-noise ratio*: 42 dB (nominal 40-45 dB). *Modulation transfer function* na frequência de Nyquist: 0,18 (nominal 0,15-0,20). *Dark current*: 1,2 e-/pixel/s (nominal < 2 e-/pixel/s). *Hot pixels*: 47 (nominal < 100). Tudo dentro da especificação.
 
-Mas o corpo dela sabia. O cabelo nos braços eriçou. Não por medo. Por reconhecimento.
+Mas o corpo dela sabia. O cabelo nos braços eriçou. Não era medo. Era reconhecimento.
 
 Ela carregou o quadro 015 na banda NIR (0,77-0,89 µm). A floresta brilha no NIR (clorofila reflete). Os rios absorvem. As clareiras... as clareiras formavam um padrão.
 
@@ -294,9 +294,9 @@ Ela saiu da sala. O corredor. A porta blindada. Badge. Verde. Chiado.
 
 No monitor da estação 7 (ela olhou de relance ao passar): telemetria nominal. Housekeeping estável. ADCS quaternion error < 0.001 deg. EPS battery SOC 98.3%. OBC uptime 1.205 days.
 
-A próxima passagem da SAA: 04h57 (manhã). Depois: 06h37. 08h17. 09h57. 11h37. 13h17. 14h57. 16h37. 18h17. 19h57. 21h37. 23h17. 00h57. 02h37. 04h17.
+A próxima passagem da SAA: 04h57 (manhã). Depois: 09h57. 14h57. 19h57. 23h17.
 
-Catorze passagens por dia. Doze minutos cada. Com a versão 3.2.1, o *safe mode* vai disparar em *todas*. Payload desligado. Câmera cega. Hexágonos invisíveis.
+Cinco passagens por dia. Doze minutos cada. Com a versão 3.2.1, o *safe mode* vai disparar em *todas*. Payload desligado. Câmera cega. Hexágonos invisíveis.
 
 *Ou não.*
 
@@ -490,12 +490,6 @@ Ela entrou. Banho. Água quente. Sabonete glicerina. Toalha. Pijama. Cama.
 
 Não dormiu. Ficou ouvindo. O *hum* da geladeira (60 Hz). O tic-tac (1 Hz). O coração (1,8 Hz). A respiração (0,27 Hz). O sangue (som surdo).
 
-*O campo magnético da Terra pulsa a 7,7 Hz. O coração de Carla pulsa a 1,8 Hz. A respiração a 0,27 Hz. A ressonância de Schumann a 7,83 Hz. A anomalia a 7,7 Hz.*
-
-*Tudo vibra. Tudo ressoa. O universo é vibração. A Anomalia do Atlântico Sul é onde a vibração vaza. O dente no campo. A cicatriz. O antinodo.*
-
-*E Carla, engenheira de sistemas espaciais, doutora em radiation hardening, autora do bug, testemunha do fix, dona do Fit híbrido, tutora da Lua, filha, irmã, tia — é o osso que guarda a memória.*
-
 *O sensor que sangra.*
 
 *O olho que não pisca.*
@@ -675,43 +669,3 @@ O sensor que sangra.
 O olho que piscou — mas *viu*.
 
 E vai ver de novo.
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** O Amazônia-1 (primeiro satélite brasileiro de observação da Terra projetado, integrado e testado no INPE) tem *safe mode* automático na Anomalia do Atlântico Sul (desliga payload na anomalia). Um *bug* de quatro anos (comparação invertida no *watchdog*) impedia o *safe mode* de executar. Na passagem 03h17 de 03/11/2025, o *bug* permitiu que a câmera WFI ficasse ligada. A câmera capturou 144 quadros mostrando uma rede hexagonal perfeita (2,3 km, alinhada ao norte geodésico) *apenas na banda RED (650 nm)*. Análise revela: o padrão é a assinatura do pulso magnético de 7,7 Hz no sensor CMOS (CCD47-20 BI) via *stochastic resonance* no *TDI* + *binning*. O *fix* do *bug* (uplink de emergência Nível 2 pelo Dr. Mauro duas horas antes da passagem) restaura o *safe mode* — o olho pisca de novo. Mas a testemunha (Carla, engenheira, autora do *bug*) guarda a imagem. E o *prompt* do terminal pisca 7,7 Hz.
-
-**Subgênero:** Tecnológico-Cósmico / Fenomenológico-Íntimo / Arquivístico-Burocrático — horror vem da medição instrumental, do corpo sentindo o campo, da burocracia que classifica e *corrige* (o *fix* como censura), do *bug* que protegeu a verdade por quatro anos. Não há monstro. Há silício, radiação, campo magnético, núcleo externo, satélite que vê o invisível.
-
-**Estrutura:** Capítulo 2 = POV rotativo (Carla, engenheira Amazônia-1) — descoberta do *bug* + *fix* + imagens hexagonais + análise física do sensor + revelação: hexágonos = pulso magnético no silício. Não linear: flashback técnico (sensor CMOS, radiação, *stochastic resonance*), depoimento orbital (reconstrução dos quadros recuperados). Final: *safe mode* executa, câmera cega, mas *prompt* do terminal pisca 7,7 Hz — a testemunha viu, o osso guarda.
-
-**Decisões de chave:**
-1. POV rotativo por capítulo (Cap 1: Mello/técnico SCD-2; Cap 2: Carla/engenheira Amazônia-1; Cap 3: astronauta brasileira; Cap 4: geofísico ON/África) — fio condutor: a anomalia.
-2. *Bug* de quatro anos como *protetor* da verdade — inversão irônica: o erro salvou, o acerto cega.
-3. *Fix* de emergência (Nível 2, sem review, sem teste) como *censura burocrática* — Dr. Mauro como agente duplo (protege INPE / expõe ao risco).
-4. Análise física rigorosa do sensor CMOS (TDI, binning, stochastic resonance, magnetorresistência, Hall effect) — zero *handwaving*, toda engenharia real.
-5. Hexágonos 2,3 km = *array factor* do TDI (32 estágios) × pulso 7,7 Hz × geometria orbital — derivação matemática no texto.
-6. Fase do padrão = fase do pulso no chão (diff 0,023°) — prova de ressonância, não aliasing.
-7. Final: *safe mode* executa (engenharia correta), mas *prompt* pisca 7,7 Hz (a verdade vazou no instrumento de controle).
-
-**Gauntlet:**
-- Check 1: validator_slug `anomalia-do-atlantico-sul` confere; front matter 7 campos; cap 2 de 4; ≥30.000 chars (wc -m); pasta `anomalia-atlantico-sul` existe; capitulo-2.md salvo; 5 fontes reais (INPE Amazônia-1 specs, AEB relatório anomalia voo, NASA SEE in CMOS, ESA SWARM L1b, Teledyne e2v rad test).
-- Check 2: cena mais forte = IV (sensor que sangra — densidade técnica real, derivação matemática) + VI (final no turno, prompt piscando); cena mais fraca = III (reunião que não aconteceu) — expandida sensorial (cheiro sala, textura badge, peso tablet, zumbido projetor, gosto café).
-- Check 3: "Satélite que vê o invisível" subvertido (não é o satélite, é o *bug*; não é descoberta científica, é vazamento instrumental); "Engenheira brilhante" subvertido (ela *criou* o bug, não o fix; o fix veio de cima, sem review); "Imagem misteriosa" subvertido (não é no solo, é no sensor; não é alien, é física do silício).
-- Check 4: Ângulo BR único (INPE/Amazônia-1/LIT/CCM, engenheira mulher, endometriose como pano de fundo não-dito, *bug* real como metáfora, burocracia Nível 2 como horror), POV técnico não-cientista (engenharia de sistemas, não astrofísica), corpo como instrumento (endometriose, tendinite, taquicardia, peristalse), burocracia como horror (classificação, uplink de emergência, exclusão de autora do paper).
-- Check 5: Prompt piscando 7,7 Hz no final ressoa; Carla como testemunha/osso ressoa; "Sensor que sangra" como imagem central ressoa; *Bug* como protetor irônico ressoa.
-- Check 6: Rebuild + validador = próximo passo.
-- Check 7: Ganchos para Cap 3: Astronauta brasileira (fictícia, primeira brasileira na ISS) cruza SAA — fosfenos *não aleatórios* — formam sequência: números, coordenadas, *nome dela*; conexão com Carla via *prompt* piscando / hexágonos / fase ancorada; segundo núcleo na África (frequência diferente, batimento 0,13 Hz); PNAMS operacional — equipe designada, monitoramento contínuo.
-
-**Orgulho:** Cena IV (sensor que sangra) — densidade técnica real (TDI, binning, stochastic resonance, array factor, derivação 2,3 km), narrativa fluida, zero handwaving. Flashback técnico do sensor CMOS como *horror corporal* (silício sangrando). Final: prompt piscando — imagem que assombra, vazamento no instrumento de controle.
-
-**Melhorável:** Cena III (reunião que não aconteceu) — estrutura meta-ficcional arriscada, pode confundir. Diálogos funcionais, pouco sensorial (mitigado no Pass 2: cheiro de café ruim, textura do badge, peso do tablet, zumbido do projetor, gosto de pão de queijo frio).
-
-**Sementes:**
-1. Cap 3: Astronauta brasileira (comandante da ISS, fictícia, primeira brasileira no espaço) cruza SAA — fosfenos formam sequência: números (coordenadas), *nome dela*, *CPF*, *data de nascimento* — o pulso *lê* o corpo dela.
-2. Cap 4: Geofísico do ON (Dr. Soares neto, ou novo personagem) vai à África (Namíbia/Botswana) instalar magnetômetro no segundo núcleo — descobre frequência diferente (7,57 Hz?) — batimento com 7,7 Hz = 0,13 Hz (7,7 s) — *o pulso bate no coração*.
-3. Carla/Mello: troca de e-mails (ela enviou para ele) — ele responde do turno noturno SCD-2 — *prompt* dele também pisca — eles *se reconhecem* como testemunhas.
-4. Dr. Mauro: *duplo agente* — fez uplink do fix (cega o olho) mas *sabia* do bug (protegia o olho) — motivação ambígua — PNAMS como fachada / controle real.
-
-**Validador:** `anomalia-do-atlantico-sul` — confirmação de bate com SERIES_CONFIG.
