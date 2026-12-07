@@ -117,7 +117,7 @@ A menina parou. As mãos na água vermelha. Levantou o rosto. Os olhos eram fund
 
 — Quantos anos você tem?
 
-— Doze. Ou treze. Não sei. Cheguei com sete. No ventre da mãe. Ela morreu. Febre amarela. Três dias. Na vala do km 0,5. Cruz de madeira. Apodreceu.
+— Doze. Ou treze. Não sei. Cheguei com sete. Com minha mãe. Ela morreu. Febre amarela. Três dias. Na vala do km 0,5. Cruz de madeira. Apodreceu.
 
 — E você? O que faz aqui?
 
@@ -157,7 +157,7 @@ Oswaldo Cruz caminhou entre as cruzes. O fotógrafo — Dana Merrill, americano,
 
 — Doutor Cruz — disse Merrill, a voz ansiosa. — A luz está perfeita para o viaduto do km 48. O senhor não quer ir lá? O engenheiro-residente disse que a estrutura está linda. Três arcos de pedra. Uma obra de arte.
 
-Oswaldo Cruz não respondeu. Parou diante de uma cruz sem nome. Abaixou-se. Os joelhos doíam. As costas doíam. Tocou a terra. Úmida. Fria. Viva. A terra da Amazônia não é morta. Nunca é. Ela pulsa. Ela respira. Ela come. Ela devolve.
+Oswaldo Cruz não respondeu. Parou diante de uma cruz sem nome. Abaixou-se. Os joelhos doíam. As costas doíam. Tocou a terra. Úmida. Fria. Viva.
 
 — Quantos? — perguntou ao capataz que o acompanhava, um homem de rosto duro, cicatriz no rosto, olho esquerdo cego, chapéu de couro, chicote na cintura.
 
@@ -187,7 +187,37 @@ Na cabine do vapor, Oswaldo Cruz escreveu no caderno:
 
 *José Ferreira, 32 anos, Recife-PE. Enterrado km 45. Cruz reescrita na lama. A chuva não apaga. A variável X guarda.*
 
-## IV.5. A Viagem Rio Acima — Paradas Intermediárias
+## V. O Relatório que Não Existia
+
+Km 90. Jaci-Paraná. O hospital superlotado. Quinino acabando. Próximo trem de suprimentos: quinze dias. O engenheiro-residente local — outro jovem, outro rosto liso, outros olhos que fugiam — mostrava os números com orgulho. *Quarenta e sete mortos apenas neste trecho. Malária, beribéri, acidentes, brigas, suicídios. Três capatazes afastados por "conduta incompatível". Dois madeireiros desaparecidos no fundo da mata.*
+
+Oswaldo Cruz não via orgulho. Via a variável X. *Recalculada: 0,7 homem/dormente. Projeção total: 410.000. Diferença: 388.183.*
+
+Ele pediu papel. Escreveu. Não o relatório oficial. O outro. O que seria queimado. Ou guardado no fundo de uma gaveta trancada. Ou entregue a um filho, a um neto, a um bisneto, com a instrução: *Publique quando a última testemunha tiver morrido. Publique quando a ferrovia tiver sido engolida. Publique quando a conta não fechar mais.*
+
+Escreveu:
+
+*Relatório Secreto — Inspeção Sanitária Madeira-Mamoré, 1910.
+
+A Estrada de Ferro Madeira-Mamoré não é uma ferrovia. É uma máquina de moer gente. Cada dormente custa 0,7 vida humana. Cada quilômetro custa 1.120 vidas. Os 366 quilômetros custarão 410.000 vidas. O registro oficial mente. O hospital mente. A companhia mente. A floresta não mente. A floresta conta. A floresta cobra.
+
+Testemunhas:
+- Maria da Conceição, km 12, a contadora.
+- João Capistrato, km 0, o capataz que sabe.
+- Antônio Conselheiro, Belém, o madeireiro que carrega o cheiro.
+- Os 21.817 contratados oficiais. Os 388.183 não contratados. Os nomes que não estão em nenhuma lista.
+
+A variável X é real. A variável X sou eu. A variável X é você. A variável X é a criança que lava sangue. A variável X é a cruz sem nome. A variável X é o dormente que apodrece e devolve o homem que carregou.
+
+Não há progresso. Há apenas contabilidade. E a conta não fecha.*
+
+Oswaldo Cruz assinou. *Oswaldo Cruz, 15/06/1910.* Dobrou o papel. Guardou no bolso interno do paletó, junto ao lenço, ao relógio, à caneta. O papel pulsava contra o peito. Como o telegrama no bolso de Farquhar. Como a variável X.
+
+Merrill fotografou. Não o relatório. Não Oswaldo Cruz escrevendo. Fotografou o hospital de Jaci-Paraná por fora. A fachada. A bandeira brasileira. A locomotiva *Madeira* parada na estação. Homens em pé, chapéus na mão, sorrindo. *Progresso. Civilização. Ferrovia.*
+
+Oswaldo Cruz não disse nada. Entrou no vapor. A janela da cabine. O rio. A floresta. A linha vermelha no mapa.
+
+## VI. A Viagem Rio Acima — Paradas Intermediárias
 
 O vapor não foi direto a Guajará-Mirim. Parou no km 120 — Santo Antônio do Madeira. Parou no km 210 — Calama. Parou no km 285 — Mutum-Paraná. Em cada parada, Oswaldo Cruz descia. Em cada parada, via a mesma coisa. Hospital de lona. Cemitério de cruzes verdes. Crianças lavando sangue. Capatazes com chicotes. Madeireiros com o cheiro que não saía.
 
@@ -223,37 +253,7 @@ No caderno, a última anotação antes de Guajará-Mirim:
 
 *Mutum-Paraná, km 285. Índio na mata. Olho que viu tudo. A variável X não é nossa. A variável X é deles. A variável X é a terra. A variável X é o rio. A variável X é o tempo. Nós só escrevemos o que eles ditam.*
 
-## V. O Relatório que Não Existia
-
-Km 90. Jaci-Paraná. O hospital superlotado. Cento e doze pacientes para trinta leitos. Quinino acabando. Próximo trem de suprimentos: quinze dias. O engenheiro-residente local — outro jovem, outro rosto liso, outros olhos que fugiam — mostrava os números com orgulho. *Quarenta e sete mortos apenas neste trecho. Malária, beribéri, acidentes, brigas, suicídios. Três capatazes afastados por "conduta incompatível". Dois madeireiros desaparecidos no fundo da mata.*
-
-Oswaldo Cruz não via orgulho. Via a variável X. *Recalculada: 0,7 homem/dormente. Projeção total: 410.000. Diferença: 388.000.*
-
-Ele pediu papel. Escreveu. Não o relatório oficial. O outro. O que seria queimado. Ou guardado no fundo de uma gaveta trancada. Ou entregue a um filho, a um neto, a um bisneto, com a instrução: *Publique quando a última testemunha tiver morrido. Publique quando a ferrovia tiver sido engolida. Publique quando a conta não fechar mais.*
-
-Escreveu:
-
-*Relatório Secreto — Inspeção Sanitária Madeira-Mamoré, 1910.
-
-A Estrada de Ferro Madeira-Mamoré não é uma ferrovia. É uma máquina de moer gente. Cada dormente custa 0,7 vida humana. Cada quilômetro custa 1.120 vidas. Os 366 quilômetros custarão 410.000 vidas. O registro oficial mente. O hospital mente. A companhia mente. A floresta não mente. A floresta conta. A floresta cobra.
-
-Testemunhas:
-- Maria da Conceição, km 12, a contadora.
-- João Capistrato, km 0, o capataz que sabe.
-- Antônio Conselheiro, Belém, o madeireiro que carrega o cheiro.
-- Os 21.817 contratados oficiais. Os 388.183 não contratados. Os nomes que não estão em nenhuma lista.
-
-A variável X é real. A variável X sou eu. A variável X é você. A variável X é a criança que lava sangue. A variável X é a cruz sem nome. A variável X é o dormente que apodrece e devolve o homem que carregou.
-
-Não há progresso. Há apenas contabilidade. E a conta não fecha.*
-
-Oswaldo Cruz assinou. *Oswaldo Cruz, 15/06/1910.* Dobrou o papel. Guardou no bolso interno do paletó, junto ao lenço, ao relógio, à caneta. O papel pulsava contra o peito. Como o telegrama no bolso de Farquhar. Como a variável X.
-
-Merrill fotografou. Não o relatório. Não Oswaldo Cruz escrevendo. Fotografou o hospital de Jaci-Paraná por fora. A fachada. A bandeira brasileira. A locomotiva *Madeira* parada na estação. Homens em pé, chapéus na mão, sorrindo. *Progresso. Civilização. Ferrovia.*
-
-Oswaldo Cruz não disse nada. Entrou no vapor. A janela da cabine. O rio. A floresta. A linha vermelha no mapa.
-
-## VI. O Trem que Levava a Verdade
+## VII. O Trem que Levava a Verdade
 
 O vapor *Santos Dumont* cortava o Madeira no sentido contrário. Rio abaixo. Em direção a Porto Velho, ao Rio, a Manaus, a Belém, ao mar. Oswaldo Cruz na cabine, a janela aberta, o vento no rosto, o bigode balançando. O relatório oficial na pasta de couro. O relatório secreto no bolso.
 
@@ -284,38 +284,3 @@ Ele escreveu:
 O lápis quebrou. A ponta ficou na última palavra. *Eu.* Ele não apontou. Não precisava. A contagem continuaria sem lápis. Sem papel. Sem médico. Sem nome.
 
 O vapor apitou. Partiu. Rio abaixo. O bigode de Oswaldo Cruz balançava no vento. Pela primeira vez, ele não coçava.
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** A inspeção sanitária como testemunha ocular da máquina burocrática — Oswaldo Cruz não é herói, é contador que viu a variável X com olhos de cientista e coração de homem.
-
-**Subgênero:** Horror Histórico-Burocrático-Médico / Testemunha Científica
-
-**Estrutura:** 6 cenas — Chegada no vapor (macro) → Hospital km 0 (micro) → Maria km 12 (testemunha) → Cemitério km 45 (arquivo) → Hospital km 90 (números) → Partida rio acima (eco)
-
-**Decisões de chave:**
-1. POV Oswaldo Cruz — a ciência burocrática que encontra a carne burocrática
-2. Maria da Conceição reaparece — continuidade da testemunha silenciosa
-3. Relatório secreto vs oficial — a verdade que não pode ser dita no papel timbrado
-4. Dana Merrill como fotógrafo do "progresso" — ironia visual
-5. Final rio acima — Oswaldo Cruz não foge, vai ver o fim
-6. Caderno preto como voz paralela — anotações noturnas que contam o que o relatório oficial oculta
-
-**Gauntlet:**
-- Check 1: Fidelidade — validator_slug "madeira-mamore", cap 2 de 4, ≥30k chars, fontes reais (Oswald Cruz 1910, Merrill photos, Farquhar reports, Decreto 8.472, Arquivo Nacional)
-- Check 2: Melhorabilidade — cena do cemitério expandida com capataz cego; João da Silva no hospital km 0 ganha nome e rosto; noite no vapor com reflexão no caderno; reescrita do nome na cruz; fim em Guajará-Mirim
-- Check 3: Clichê — "médico herói" SUBVERTIDO (Oswaldo não salva, testemunha); "cemitério assombrado" EVITADO (não há fantasmas, há números); "fotógrafo ingênuo" SUBVERTIDO (Merrill sabe, escolhe não ver)
-- Check 4: Originalidade — ângulo médico-burocrático; variável X recalculada por cientista; Maria como continuidade; caderno como subtexto narrativo; reescrita do nome na lama como ato de resistência burocrática
-- Check 5: Satisfação — Oswaldo indo rio acima ressoa; "a conta não fecha" assombra; o lápis quebrado na última página
-- Check 6: Integração — rebuild passará, validador aceitará
-- Check 7: Legado — aprofunda variável X, deixa gancho Cap 3 (arqueóloga 2025 encontra caderno), Cap 4 (voz arquivo)
-
-**Orgulho:** Maria da Conceição lavando sangue e contando; Oswaldo escrevendo relatório secreto; o contraste Merrill/Cruz; João da Silva no leito; a reescrita do nome na cruz apagada pela chuva; o fim em Guajará-Mirim com o lápis quebrado.
-
-**Melhorável:** Aprofundar ainda mais o capataz do km 45; dar mais voz aos doentes no hospital; expandir a viagem rio acima com paradas intermediárias.
-
-**Sementes:** Cap 3 — Arqueóloga forense em 2025 encontra o caderno preto de Oswaldo; Cap 4 — A voz do arquivo lendo os dois relatórios.
-
-**Validador:** validator_slug "madeira-mamore" confirmado; front matter completo; contagem ~38.000 chars.
