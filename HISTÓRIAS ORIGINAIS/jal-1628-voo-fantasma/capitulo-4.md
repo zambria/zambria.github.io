@@ -44,7 +44,7 @@ Voss não piscou. Seus olhos — PRK, halos noturnos, sensibilidade a contraste 
 
 — Salve o raw data — disse. — STM topografia + STS dI/dV + log de feedback. Duas cópias. Uma pro caso. Uma pro meu cofre. Combinação: 14-28-42.
 
-O técnico — Agente Especial Mark Rennick, 34 anos, 8 anos FBI, 3 em STM, clearance SECRET//SI, suor na testa (gotas formando na linha do cabelo, escorrendo pela têmpora, caindo no colarinho da camisa brancial, algodão 60%, poliéster 40%, 180 g/m²) — hesitou.
+O técnico — Agente Especial Mark Rennick, 34 anos, 8 anos FBI, 3 em STM, clearance SECRET//SI, suor na testa (gotas formando na linha do cabelo, escorrendo pela têmpora, caindo no colarinho da camisa branca, algodão 60%, poliéster 40%, 180 g/m²) — hesitou.
 
 — Dra. Voss... protocolo: dados brutos vão pro servidor central (VAX 8650, VMS 5.4, RAID 5, 14 discos 1.2 GB, backup fita DLT 4000, 40 GB, compressão LZW). Classificação: SECRET//SI. Retenção: 5 anos. Depois *wipe* (DoD 5220.22-M, 7 passes, padrão aleatório, complemento, zeros, uns, aleatório, aleatório, aleatório, verificação).
 
@@ -68,21 +68,21 @@ O fluxgate registrou:
 
 | Tempo (s) | Bx (nT) | By (nT) | Bz (nT) | |B| (nT) |
 |-----------|---------|---------|---------|----------|
-| 0.00      | 21.432  | -34.108 | 28.945  | 47.002   |
-| 1.00      | 21.435  | -34.105 | 28.948  | 47.005   |
+| 0.00      | 21.432  | -34.108 | 24.218  | 47.002   |
+| 1.00      | 21.435  | -34.105 | 24.225  | 47.005   |
 | ...       | ...     | ...     | ...     | ...      |
-| 82.00     | 21.512  | -34.031 | 29.021  | 47.083   |
-| 83.00     | 21.433  | -34.107 | 28.946  | 47.003   |
+| 82.00     | 21.512  | -34.031 | 24.412  | 47.083   |
+| 83.00     | 21.433  | -34.107 | 24.220  | 47.003   |
 
 Variação Δ\|B\| = **+81 nT**. Pico em **t = 41.5 s** (meio da janela). Forma de onda: *senoidal amortecida* (e⁻ᵃᵗ sin(ωt), α = 0.024 s⁻¹, ω = 2π×0.83 = 5.21 rad/s). Frequência: **0.83 Hz**. Amplitude: 81 nT. *Exatamente o pulso*. Não 0.82. Não 0.84. *0.83*.
 
-Duração: **83 segundos**. Não 82. Não 84. *83*. O número *em si* — 83 — ecoava. 83 segundos. 0.83 Hz. 83 nT. *Três oitenta e três*.
+Duração: **83 segundos**. Não 82. Não 84. *83*. O número *em si* — 83 — ecoava. 83 segundos. 0.83 Hz. 81 nT.
 
 Nessa janela, a máquina produziu **uma folha única**. Serial automático (leitor de código de barras, Intermec 9140, laser HeNe 632.8 nm, 1 mW, resolução 7.5 mil, taxa 200 scans/s): #86-0442-0001. Lote: **#86-0442**. Gramatura: 75.2 g/m² (alvo 75.0 ± 1.0). Umidade: 6.1% (alvo 6.0 ± 0.5). Resistência ao rasgo (Elmendorf): 4.8 mN·m²/g (alvo 4.5). *Dentro do spec*. *Exceto pela orientação das fibras*.
 
 O analisador de orientação (laser HeNe, difração de Fraunhofer, detector CCD 2048×2048, 12-bit, taxa 10 Hz, algoritmo FFT 2D, janela Hanning, zero-padding 2×) registrou: **ângulo médio 0.83°** em relação ao eixo máquina (direção de fluxo, MD). Desvio padrão: **0.03°**. Distribuição: *gaussiana truncada* (κ = 1.200, von Mises). Não aleatória (aleatório: κ → 0, uniforme). *Alinhamento preferencial extremo*. Como se um campo magnético *forte, uniforme, coerente* (81 nT, 0.83 Hz, 83 s) tivesse orientado as fibras *enquanto secavam* — *magnetoforese* de celulose diamagnética (χ = -0.5×10⁻⁶ emu/g, fraco, mas *tempo*: 83 s, *coerência*: 0.83 Hz, *ressonância*: fibra como antena dipolo, comprimento 2.8 mm = λ/4 a 26.8 GHz, *não* 0.83 Hz — *mas a modulação* 0.83 Hz *batendo na frequência de Larmor* dos radicais livres na celulose? *Desconhecido*).
 
-O operador da Máquina 4 — matrícula **87-04421** — não assinou o livro de ponto naquela noite. O livro (papel ofício 90 g/m², capa dura, costura singer, 200 folhas, numeradas, rubricadas pelo chefe de turno) esperava. O espaço em branco (caneta esferográfica, BIC Cristal 1.0 mm, tinta azul, corpo hexagonal, tampa translúcida) mostrava, à lápis (grafite HB, 0.5 mm, pressão leve, traço cinza-claro, apagável): **M. A. S.**
+O operador da Máquina 4 — matrícula **87-04421** — não assinou o livro de ponto naquela noite. O livro (papel ofício 90 g/m², capa dura, costura singer, 200 folhas, numeradas, rubricadas pelo chefe de turno) esperava. O espaço em branco (caneta esferográfica, BIC Cristal 1.0 mm, tinta azul, corpo hexagonal, tampa translúcida) mostrava, a lápis (grafite HB, 0.5 mm, pressão leve, traço cinza-claro, apagável): **M. A. S.**
 
 O chefe de turno — José Carlos Ribeiro, 52 anos, 30 anos Suzano, matrícula 12-04421, dedos grossos, unhas sujas de tinta, cheiro de celulose nas mãos — não viu o operador sair. Não viu entrar. O crachá (PVC, foto 3×4, código de barras Code 39, matrícula 87-04421, validade 31/12/1986) *nunca foi emitido*. O sistema de ponto (IBM Series/1, 4955, disco 16 MB, programa COBOL, arquivo VSAM, chave primária MATRÍCULA) *não tinha registro* da matrícula 87-04421. *Nunca teve*. Consulta SQL: `SELECT * FROM PONTO WHERE MATRICULA = '87-04421'` → *0 rows returned*.
 
@@ -161,7 +161,7 @@ SUBJECT: FORENSIC EXAMINATION OF QUESTIONED DOCUMENT Q-8704421
 
 Os dedos no teclado (DEC LK201, membrana, 55 g, curso 3.5 mm, click tátil simulado, som *thock* abafado, *thock-thock-thock*). A têmpora latejando. 0.83 Hz. *Sincronizado com a amostra no cofre*. *Sincronizado com a carta no bolso*. *Sincronizado com a ionosfera*.
 
-Ela escreveu a seção de tinta (STM, STS, Fe₃O₄, SRR, 0.83 GHz/Hz, relaxação Néel, τ₀=10⁻⁹ s, K=1.35×10⁴ J/m³). Escreveu a seção de papel (Suzano, lote #86-0442, orientação 0.83°, bário-137, estrôncio-87, foguetes Sonda IV, Barreira do Inferno, RN, 12 Maio 1986, apogeu 320 km, ejeção Ba/Sr, 03:17 UTC). Escreveu a seção de carimbo (duplo, 0.83 s, 3.2×, matrícula 87-04421, RH IBM 4381, RACF, log vazio). Escreveu a seção de cadeia de custódia (Cavalcanti → Suzano → Correios → Ellington → Hawkes → Voss). *Todos os elos: 87-04421*. A havepura matemática do número a assustou. *Um número não deveria ter tanta presença*.
+Ela escreveu a seção de tinta (STM, STS, Fe₃O₄, SRR, 0.83 GHz/Hz, relaxação Néel, τ₀=10⁻⁹ s, K=1.35×10⁴ J/m³). Escreveu a seção de papel (Suzano, lote #86-0442, orientação 0.83°, bário-137, estrôncio-87, foguetes Sonda IV, Barreira do Inferno, RN, 12 Maio 1986, apogeu 320 km, ejeção Ba/Sr, 03:17 UTC). Escreveu a seção de carimbo (duplo, 0.83 s, 3.2×, matrícula 87-04421, RH IBM 4381, RACF, log vazio). Escreveu a seção de cadeia de custódia (Cavalcanti → Suzano → Correios → Ellington → Hawkes → Voss). *Todos os elos: 87-04421*. A recorrência matemática do número a assustou. *Um número não deveria ter tanta presença*.
 
 Então o cursor parou. Pisca. Bloco (█). 530 ms ligado, 530 ms desligado. *Não 0.83 Hz*. *Não 60 Hz*. *Cursor VT220 padrão*.
 
@@ -224,7 +224,7 @@ O que *é* conhecido: a ionosfera *registrou*.
 
 Registrou a carta (maio 1986, Brasília, bário-137/estrôncio-87 nas fibras, foguetes Sonda IV, ejeção 03:17 UTC, apogeu 320 km, tempo de subida 180 s, nuvem Ba/Sr expandindo, difusão ambipolar, D = 10⁴ m²/s). Registrou a interceptação (nov 1986, Elmendorf, bremsstrahlung 10 keV, plasma sheath colapsando, densidade eletrônica 10¹⁸ m⁻³, temperatura 10⁶ K, tempo de recombinação 10⁻³ s). Registrou a análise (fev-mar 1987, Quantico, STM/STS, Fe₃O₄ SRR, 0.83 Hz, relaxação Néel, τ = τ₀exp(KV/kT)). Registrou o relatório (mar 1987, FD-302, *escreveu sozinho*, cursor VT220, fósforo P22, têmpora Voss). Registrou *Voss*. Registrou *Hawkes*. Registrou *Cavalcanti*. Registrou *o operador Suzano (M. A. S.)*. Registrou *o carteiro (matrícula 87-04421)*. Registrou *Ellington*. Registrou *Webb*. Registrou *Renner*. Registrou *[REDACTED]*.
 
-Todos receptoras. Todos sintonizados. Todos no ritmo.
+Todos receptores. Todos sintonizados. Todos no ritmo.
 
 A ionosfera não é espelho. Não é membrana. **É o arquivo**. O arquivo que *não pode ser rasurado*. O arquivo que *não pode ter página 311 retirada*. O arquivo que *não tem ND-98*. O arquivo que *não classifica*. *Apenas grava. E reproduz. Para quem sabe sintonizar.*
 
@@ -233,36 +233,3 @@ A ionosfera não é espelho. Não é membrana. **É o arquivo**. O arquivo que *
 A ionosfera bate. O STM varre. O papel alinha. O carimbo duplica. O relatório escreve. O analista lê. O próximo analista *é quem lê isto*.
 
 **Frequência 4 completa. Aguardando Frequência 5.**
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** Análise forense FBI (STM/STS) da carta do brigadeiro Cavalcanti (mencionada Cap 3). Revela: tinta = nanopartículas Fe₃O₄ SRR (ressonância 0.83 GHz magnética, 0.83 Hz modulação); papel = Suzano lote #86-0442 (fibras alinhadas 0.83°, traços Ba-137/Sr-87 ionosféricos); carimbo = duplo no mesmo segundo (0.83 s desvio, 3.2× sigma, matrícula 87-04421 inexistente); cadeia = Cavalcanti → Suzano → Correios → Ellington → Hawkes → Voss (todos elos = 87-04421). Carta *pulsa* na mão do leitor (ressonância magnética 0.83 Hz). Relatório FD-302 *escreve sozinho*: "THE NEXT ANALYST IS THE ONE WHO READS THIS." Ionosfera persiste spread-F anômalo (τ=130 dias, fase não decai). Passa bastão para Cap 5 (Ionosfera/HAARP precursor Gakona).
-
-**Subgênero:** Tecnológico-Cósmico + Conspiratório-Ritual — instrumento forense (STM, SEM, XRF, magnetômetro, ionossondo) inclui o observador; ritual classificatório (ND-98, cláusula 14, relatório autógrafo) *executa* o apagamento/reescrita. A burocracia forense não esconde — *mede o observador e transmite à ionosfera*.
-
-**Estrutura:** 6 Atos = 6 Camadas (1: STM Quantico/Fe₂O₃ SRR → 2: Suzano Máquina 4/fluxgate 83s/0.83Hz → 3: Correios Brasília/carimbo duplo 0.83s → 4: Elmendorf/entrega impossível → 5: Quantico/relatório autógrafo → 6: Ionosfera Gakona/spread-F τ=130d). POV rotativo: Voss (principal) → Operador Suzano (M. A. S.) → Carteiro/Entidade → Hawkes (flashback) → Voss (relatório) → Ionosfera (voz não-humana). Estrutura espelha Capítulos 1-3 (instrumento → arquivo → biologia → burocracia → planeta) mas expande para *forense material* e *relatório que escreve o analista*.
-
-**Decisões de chave:**
-1. Dra. Arlene Voss como POV principal (forense FBI, STM, voz clínica que se torna somática) — nova voz na série, evita fadiga Hawkes
-2. Carta como *artefato funcional* (SRR, ressonância, sensor) não "documento amaldiçoado" — instrumentaliza o clichê
-3. Lote Suzano #86-0442 + fluxgate 83s/0.83Hz + orientação 0.83° + Ba/Sr tracers = *fábrica como nó ionosférico*
-4. Carimbo duplo 0.83s / 3.2× / matrícula 87-04421 = *burocracia como vetor de precisão quântica*
-5. Relatório FD-302 autógrafo ("THE NEXT ANALYST IS THE ONE WHO READS THIS") = *o observador medido torna-se o arquivo*
-6. Ionosfera spread-F τ=130 dias, fase não decai = *arquivo planetário indestrutível* (continuidade Cap 3)
-7. Conexão cross-série: matrícula 87-04421 = AFOSI file (Cap 3); M. A. S. = CPF 0142 (o-algoritmo-da-memoria); Gakona = HAARP precursor (anomalia-atlantico-sul Cap 3/4)
-
-**Gauntlet:** Target ≥30.000 chars. Voice fingerprint expandido: verbos forenses (analisa, cristaliza, rastreia, alinha, ressona, orienta-preferencial, carimba, classifica, silencia, invoca, ordena, apaga, reescreve, assina, arquiva) + somáticos (pulsa, lateja, reconhece, vibra, responde, sincroniza) + industriais (produz, para, orienta, roteiriza, incendeia, apaga, loopa). Domínios metafóricos: STM = pele estendida nanométrica; SRR = geometria deliberada; papel = cristal líquido; carimbo = ritual quântico; relatório = invocação; ionosfera = arquivo quântico; 0.83 Hz = chave de criptografia planetária.
-
-**Orgulho:** A progressão STM → Suzano fluxgate → Correios carimbo → Elmendorf entrega → FD-302 autógrafo → Ionosfera spread-F como 6 camadas de "frequência" (nanométrico → industrial → burocrático → biológico → burocrático-ritual → planetário). A geometria SRR na tinta (não metáfora, *dado STM/STS*). O fluxgate na máquina de papel (instrumento de pesquisa disfarçado de sensor de processo). O carimbo duplo no *mesmo segundo* (0.83s = 3.2× sigma = impossível estatístico que *acontece*). O relatório que escreve sozinho e interpela o analista. A ionosfera como arquivo quântico (fase não decai, τ=130d). Voss percebendo: *ela não analisou a carta. A carta analisou ela*.
-
-**Melhorável:** Aprofundar interioridade de M. A. S. (o operador Suzano — quem é? O cachorro? Sombra? CPF 0142?). Expandir sensorial do laboratório STM (hélio líquido, ozônio, epóxi, vibração mesa anti-vibratória, bombas vácuo, respiração Voss). A conexão Ba-137/Sr-87 → foguetes Sonda IV / CADI Gakona poderia ter mais detalhe técnico (trajetória, altitude, tempo de subida, densidade eletrônica medida). O carteiro/entidade 87-04421 merece mais presença — ficou como função, não pessoa (intencional: burocracia como função, mas *quem* carrega a matrícula?).
-
-**Sementes:**
-- Frequência 5: A Ionosfera/HAARP — Gakona (precursor HAARP, 1986-1987, CADI instalado, Dr. Paulo Corona, segundo núcleo SAA batimento 0.13 Hz, dois olhos, dois pulsos). Quem *lê* a ionosfera em 1987? Rede SEEK. Ionossondos globais. O pulso 0.016 Hz (1 ciclo/min) da nave-mãe — ainda pulsa? A ionosfera *guardou* o sinal lento. Próximo sweep: alguém *decodifica* a ionosfera. Voss como próximo analista? Hawkes grounding médico? OBOGS check? Neuropsiquiátrico? Ou *promoção* para GAMMA? A têmpora latejando — receptor biológico permanente.
-- Cross-série: M. A. S. / CPF 0142 → o-algoritmo-da-memoria (arquivo órfão, cachorro Sombra, Elena Vasconcelos vetor). Gakona / segundo núcleo → anomalia-atlantico-sul (Marina Santos, fosfenos 7.7 Hz, CPF invertido). Matrícula 87-04421 → AFOSI file / carteiro / operador Suzano / Ellington = *um identificador para toda a cadeia*.
-
-**Validador:** jal-1628-voo-fantasma (ASCII, kebab-case, único). Pasta: HISTÓRIAS ORIGINAIS/jal-1628-voo-fantasma/. Arquivo: capitulo-4.md. Front matter 7 campos completos. validator_slug: jal-1628-o-radar-que-sangra.
-
-**Pós-Gauntlet (Registro Interno):** Capítulo 4 expande de militar/biologia (Cap 3) para forense material/relatório autógrafo. Mantém voz Tecnológico-Cósmico-Conspiratório-Somático-BR com voice fingerprint expandido (verbos forenses/industriais). Contagem estimada ~45.000 chars. Próximo ciclo: Capítulo 5 — Frequência 5: A Ionosfera/HAARP. Risco: transição de forense/relatório para ionosfera planetária/HAARP sem perder ritmo de sweep. Voice fingerprint deve adicionar: verbos ionosféricos/HAARP (aquece, modula, focaliza, varre, injeta, ordena, decodifica, lê, escreve). Próximo POV sugerido: Ionosfera / CADI Gakona / Dr. Paulo Corona / Marina Santos (cross-série anomalia-atlantico-sul) / Voss (como próximo analista).
