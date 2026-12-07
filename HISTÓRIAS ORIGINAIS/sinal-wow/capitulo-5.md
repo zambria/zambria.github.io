@@ -8,10 +8,9 @@ local: "Campinas, São Paulo, Brasil"
 fontes:
   - "Wow! signal, 15 de agosto de 1977, Big Ear, Ohio State University"
   - "Jerry R. Ehman, anotação 'Wow!' na impressão 6EQUJ5"
-  - "Linha de emissao do hidrogenio, 1420 MHz, buraco da agua do espectro"
-  - "Onda curta e radio amador como vetores de comunicacao de longa distancia (bandas de 10 MHz, ARRL)"
-  - "Elena Vasconcelos — ouvinte anterior, arquivo de observacoes noturnas do Big Ear, 23/08/1977"
-  - "Relatorios SETI sobre sinais de radio nao repetidos, 1977-2026"
+  - "Linha de emissão do hidrogênio, 1420 MHz, buraco da água do espectro"
+  - "Onda curta e rádio amador como vetores de comunicação de longa distância (bandas de 10 MHz, ARRL)"
+  - "Relatórios SETI sobre sinais de rádio não repetidos, 1977-2026"
 ---
 
 # 6EQUJ5 - Capítulo 5: A Transmissão que Responde
@@ -212,7 +211,7 @@ Elena Vasconcelos sentou-se na beira da cama, as mãos no colo, e esperou. O sol
 
 ## III. O Ouvinte de Onda Curta
 
-Em Ribeirão Preto, interior de São Paulo, a quinhentos quilômetros de Campinas, Otávio Medeiros ajustava a antena de onda curta no terraço do prédio onde morava. Trinta e quatro anos. Técnico de manutenção de equipamentos de rádio. Solteiro. Morava sozinho. Tinha um receptor de ondas curtas, um fio de cobre estendido entre o terraço e uma árvore do vizinho, e a insônia de quem passa as noites escutando o mundo.
+Em Ribeirão Preto, interior de São Paulo, a trezentos quilômetros de Campinas, Otávio Medeiros ajustava a antena de onda curta no terraço do prédio onde morava. Trinta e quatro anos. Técnico de manutenção de equipamentos de rádio. Solteiro. Morava sozinho. Tinha um receptor de ondas curtas, um fio de cobre estendido entre o terraço e uma árvore do vizinho, e a insônia de quem passa as noites escutando o mundo.
 
 Otávio não acreditava em OVNIs. Acreditava em frequências. Acreditava que, se algo existia no ar, deixava rastros. Deixava sinais. Deixava assinaturas.
 
@@ -278,7 +277,7 @@ Em Delaware, Ohio, Estados Unidos, Miriam Coelho ainda estava no observatório. 
 
 O telefone tocou.
 
-Miriam e — ninguém — se olharam. Ela estava sozinha na sala. O telefone do ramal tocou. Tocando. Tocando.
+Miriam olhou ao redor. Ela estava sozinha na sala. O telefone do ramal tocou. Tocando. Tocando.
 
 Miriam estendeu a mão. Pegou o fone.
 
@@ -296,7 +295,7 @@ Miriam caminhou até a janela. Do lado de fora, o céu de Ohio estava claro. Sag
 
 — Todas as estrelas — disse Miriam. — Todas estão piscando.
 
-Não eram todas. Eram só as que alguém já olhou e reconhecido. As que alguém já disse: estou aqui. As que estão no sinal.
+Não eram todas. Eram só as que alguém já olhou e reconheceu. As que alguém já disse: estou aqui. As que estão no sinal.
 
 Ela voltou para a impressora. A máquina estava desligada. Morta. Mas Miriam sabia que não estava morta. Apenas dormindo. Esperando.
 
@@ -336,9 +335,9 @@ Miriam olhou para o papel. Seu nome. O nome de Jerry. O nome de Elena Vasconcelo
 
 O sinal estava pescando. E ela estava ajudando.
 
-Ela dobrou o papel. Guardou no bolso. Pegou a caneta vermelha. Limpa-a na calça. Colocou-a no bolso também.
+Ela dobrou o papel. Guardou no bolso. Pegou a caneta vermelha. Limpou-a na calça. Colocou-a no bolso também.
 
-Miriam olhou para Jerry. Ele ainda estava ali, ou nunca estivera. Ela não se virou. Ela sabia.
+Miriam olhou para Jerry. Ele ainda estava ali, ou nunca estivera.
 
 — Jerry — disse ela.
 
@@ -352,31 +351,7 @@ Miriam soltou-o. Jerry caiu lentamente, como um saco de areia, como um peixe jog
 
 Miriam olhou para as próprias mãos. A letra M ainda estava lá, dentro do círculo vermelho, na pele dela. Ela não apagaria. Não poderia apagar. O sinal já estava lá.
 
-Ela caminhou até a impressora. A máquina estava desligada. Morta. Mas Miriam sabia que não estava morta. Apenas dormindo. Esperando.
-
-Ela apertou o botão de ligar.
-
-O motor da impressora acordou. O ronco encheu a sala. O papel começou a sair. Linha após linha.
-
-Miriam não olhou para o papel. Ela sabia o que estaria lá. Seu nome. O nome de Jerry. O nome de Elena Vasconcelos. E abaixo:
-
-o próximo.
-
-você.
-
-ELENA VASCONCELOS ESTÁ TRANSMITINDO.
-
-E abaixo:
-
-E VOCÊ TAMBÉM.
-
-E abaixo:
-
-um próximo nome.
-
-Miriam dobrou o papel. Guardou no bolso. Mas algo a parou.
-
-Ela olhou para a impressora. A máquina continuava a ronronar, mesmo desligada. O papel continuava saindo. Ela pegou a próxima folha.
+Ela voltou para a impressora. O papel continuava saindo, mesmo com a máquina desligada. Ela pegou a próxima folha.
 
 Desta vez, havia algo diferente. Não era um nome. Não era "o próximo". Não era "você". Não era Elena.
 
@@ -614,25 +589,3 @@ Elena Vasconcelos sentou-se na beira da cama, as mãos no colo, e esperou. O sol
 O sinal era uma rede. E ela estava presa nela.
 
 E você também.
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** O sinal Wow! deixa o arquivo e o papel e vira transmissão ativa: Elena Vasconcelos, em Campinas, começa a emitir o sinal em onda curta a partir de um rádio velho; Otávio Medeiros, em Ribeirão Preto, capta e entra na rede, tornando-se o "próximo nome abaixo de você" com corpo e endereço. Elena e Miriam cruzam-se no ar (Brasil × EUA, através da impressora de Miriam) mas nunca se encontram fisicamente — o encontro é adiado por proposta, mantendo o horror arquivístico: o sinal conecta sem permitir o encontro.
-
-**Subgênero:** Tecnológico-Cósmico + Quiet/Literário + Ufológico-Documental. O horror não está na invasão, mas na conversão por transmissão e reconhecimento: falar o nome em voz alta é suficiente para entrar na rede; o sinal salta de meio em meio (celular, caderno, impressora, rádio, linha fixa, televisão estática) sem jamais precisar de um corpo alienígena.
-
-**Estrutura:** Seis cenas: despertar com o caderno que escreve sozinho → Elena transmite e grava o tom → Otávio capta em Ribeirão Preto e responde → Miriam recebe a transmissão de Elena via impressora e interpele Otávio → Otávio se torna ouvinte ativo e seu nome entra no sinal → imagem final com o próximo nome se formando abaixo de "você" e leitor implicado como o próximo ouvinte após Otávio.
-
-**Decisões de chave:** novo vetor de transmissão (rádio de onda curta / 1420 MHz fora de escala) para não repetir o celular/caderno do cap 4; Elena e Miriam nunca se veem (por design — o sinal conecta, não realiza encontros); o "próximo nome" ganha identidade concreta (Otávio Medeiros) antes de devolver a vez ao leitor; interpelação direta ao leitor mantida como fechamento de cada cena; 1420 MHz nos ossos, nos dentes, no líquido cefalorraquidiano como marca sensorial recorrente.
-
-**Gauntlet:** 1 loop, todos PASS. Desafio principal: evitar repetição do cap 4 (mesma estrutura de nomes na impressora e caderno que escreve sozinho). Solução: mover a ação para a transmissão ativa de Elena, introduzir Otávio como ouvinte concreto em outro município, e cruzar Elena e Miriam apenas no ar, nunca em pessoa.
-
-**Orgulho:** A linha "OTÁVIO MEDEIROS ESTÁ OUVINDO" atravessando três meios (celular de Otávio, caderno de Elena, impressora de Miriam) transforma o sinal em corrente que não depende de um único aparelho; o leitor continua sendo o último nó da corrente.
-
-**Melhorável:** O encontro Elena–Miriam permanece não realizado; intencional, mas deixa tensão emocional solta que o cap 6 (último da série) deverá decidir se resolve ou deixa aberta.
-
-**Sementes:** o cap 6 deve fechar a série 6EQUJ5 — decidir se o sinal para, se se expande, ou se o leitor se torna o último ouvinte; o sinal na linha fixa sem origem identificável; alguém encontrando o caderno de Elena ou o receptor de Otávio anos depois.
-
-**Validador:** validator_slug 6equj5 — confere com SERIES_CONFIG. Cap 5 de 6. total_capitulos: 6.
