@@ -20,11 +20,11 @@ fontes:
 
 O sol ainda não havia se rendido ao mar quando Otávio deixou a toalha estendida sobre a areia úmida da Praia das Toninhas e caminhou na direção do píer velho, aquele de madeira escura que o mar já começava a reclamar de volta. Era 1957. Ubatuba cheirava a sal, a peixe grelhado nas barracas da beira, a óleo de bronzear que ninguém ainda chamava de protetor solar, e a umidade densa da Serra do Mar descendo em fôlego sobre o litoral norte de São Paulo. Otávio tinha vinte e quatro anos, trabalhava como contínuo na prefeitura, e carregava no bolso da camisa um relógio de pulso de corda que marcava o horário de Brasília como se o Brasil inteiro pulsasse num único ponto. Ele gostava da praia porque ali o tempo parecia se alongar, como se o Atlântico puxasse os minutos para si e os devolvesse mais largos, mais lentos.
 
-Aquela tarde de outono estava azul demais para ser verdade. O céu, um azul de cobalto que doía nos olhos. Sem nuvens. O vento vinha do sul, leve, trazendo o cheiro de maresia e de pinus das encostas. Otávio tirou os sapatos, deixou-os junto à toalha, e entrou na água até os tornozelos. A geladeira do mar subiu pelas pernas, um choque que ele recebeu de braços abertos, sorrindo para si mesmo. Ubatuba era assim: um soco de frio, um abraço de sol, um lugar que não deixava você esquecer que era corpo.
+Aquela tarde de outono estava azul demais para ser verdade. O céu, um azul de cobalto que doía nos olhos. Sem nuvens. O vento vinha do sul, leve, trazendo o cheiro de maresia e de pinus das encostas. Otávio tirou os sapatos, deixou-os junto à toalha, e entrou na água até os tornozelos. O frio do mar subiu pelas pernas, um choque que ele recebeu de braços abertos, sorrindo para si mesmo. Ubatuba era assim: um soco de frio, um abraço de sol, um lugar que não deixava você esquecer que era corpo.
 
 Foi então que ele olhou para cima.
 
-Não foi um relâmpago. Não foi um pássaro. Não foi um avião da Força Aérea treinando sobre o litoral — aqueles deixavam trilha de fumaça, barulho de motor, pressa. O que Otávio viu pairando acima da linha das ondas, a não mais de duzentos metros da costa, foi um objeto branco, metálico, de contornos suaves, como um ovo deitado de lado, suspenso no ar sem asa, sem hélice, sem fumaça, sem som que chegasse até a orelha dele. Ele ficou parado, a água até a panturrilha, o relógio no pulso marcando algo perto das dezessete horas e quarenta e cinco minutos, e o objeto pairou. Não se movia. Não se mexia. Simplesmente estava ali, branco contra o azul, como se o céu tivesse engolido uma pedra da lua e decidisse devolvê-la flutuando.
+Não foi um relâmpago. Não foi um pássaro. Não foi um avião da Força Aérea treinando sobre o litoral — aqueles deixavam trilha de fumaça, barulho de motor, pressa. O que Otávio viu pairando acima da linha das ondas, a não mais de duzentos metros da costa, foi um objeto branco, metálico, de contornos suaves, como um ovo deitado de lado, suspenso no ar sem asa, sem hélice, sem fumaça, sem som que chegasse até a orelha dele. Ele ficou parado, a água até a panturrilha, o relógio no pulso marcando algo perto das dezessete horas e quarenta e cinco minutos, e o objeto pairou. Não se movia. Simplesmente estava ali, branco contra o azul, como se o céu tivesse engolido uma pedra da lua e decidisse devolvê-la flutuando.
 
 Otávio engoliu em seco. A saliva não desceu fácil. Ele deu um passo para trás, a areia cindindo sob o pé, e olhou ao redor para ver se alguém mais via aquilo. A praia estava quase vazia — algumas famílias embaixo de guarda-sóis listrados, um casal de idosos lendo jornais, um menino construindo um castelo de areia perto do píer. Ninguém olhava para o céu. Todos estavam ocupados com a areia, com o sol, com o próprio verão que ainda não era verão. Só Otávio via o objeto.
 
@@ -36,7 +36,7 @@ Uma parte do objeto — uma lasca, um grão, um pedaço menor que a palma de uma
 
 O objeto, então, subiu. Não partiu em velocidade. Não deixou rastro. Simplesmente elevou-se, suavemente, e desapareceu no azul do céu, sem som, sem fumaça, sem despedida. O céu voltou a ser só céu. O oceano voltou a ser só oceano.
 
-Otávio ficou parado, a água ainda nas pernas, o relógio marcando o horário de Brasília como se nada tivesse acontecido. Ele olhou para o fragmento na areia. Caminhou até ele. A areia grudou na sola dos pés. Ele se abaixou, doeu as costas, e estendeu a mão.
+Otávio ficou parado, a água ainda nas pernas, o relógio marcando o horário de Brasília como se nada tivesse acontecido. Ele olhou para o fragmento na areia. Caminhou até ele. A areia grudou na sola dos pés. Ele se abaixou — as costas doeram — e estendeu a mão.
 
 O fragmento estava quente.
 
@@ -50,7 +50,7 @@ Mas o fragmento, naquele momento, já não era mais apenas uma pedra branca na a
 
 ## II. A caixa de fósforos e o ouvido na gaveta
 
-Dimas nasceu em Ubatuba em 1983, trinta e seis anos depois de Otávio ter visto o objeto pairar sobre as Toninhas. Ele não conheceu o avô pessoalmente — Otávio morreu antes de Dimas completar dois anos, de um infarto que o levou enquanto abria a porta da prefeitura numa segunda-feira de chuva —, mas herdou dele a caixa de fósforos. Não no testamento. Não formalmente. Simplesmente, quando a casa da família foi arrumada após o funeral, Dimas, então criança, encontrou a caixa de fósforos vazia dentro da gaveta de roupas de Otávio, com um objeto branco embrulhado em um lenço de algodão amarelado, e ninguém perguntou o que era aquilo. A mãe de Dimas guardou a caixa no fundo de um armário. O fragmento permaneceu ali, invisível, por mais de duas décadas.
+Dimas nasceu em Ubatuba em 1993, trinta e seis anos depois de Otávio ter visto o objeto pairar sobre as Toninhas. Ele não conheceu o avô pessoalmente — Otávio morreu antes de Dimas completar dois anos, de um infarto que o levou enquanto abria a porta da prefeitura numa segunda-feira de chuva —, mas herdou dele a caixa de fósforos. Não no testamento. Não formalmente. Simplesmente, quando a casa da família foi arrumada após o funeral, a caixa de fósforos foi encontrada dentro da gaveta de roupas de Otávio, com um objeto branco embrulhado em um lenço de algodão amarelado, e ninguém perguntou o que era aquilo. A mãe de Dimas guardou a caixa no fundo de um armário. O fragmento permaneceu ali, invisível, por mais de duas décadas.
 
 Dimas cresceu, fez o ensino médio na escola pública de Ubatuba, trabalhou como balconista numa lanchonete da Avenida Iperoig e, aos vinte e dois anos, conseguiu um estágio no setor de arquivo da prefeitura — o mesmo prédio onde Otávio havia trabalhado, o mesmo corredor onde o avô desabara. Ele não sabia dessa coincidência quando aceitou o emprego. Descobriu depois, quando um servidor mais velho mencionou o nome Otávio Moraes em voz baixa, como quem reza, e Dimas sentiu o estômago apertar, um peso sob as costelas que não soube nomear.
 
@@ -64,7 +64,7 @@ Não parecia envelhecido. Não tinha pó, não tinha ferrugem, não tinha marcas
 
 Ele fechou o punho sobre o fragmento. O coração não disparou. Não foi pânico. Foi a mesma coisa que Otávio havia sentido na beira da água: um reconhecimento. Como se o sangue soubesse, antes da mente, que algo havia chegado.
 
-Dimas levou o fragmento para o trabalho no dia seguinte. Não contou para ninguém. Colocou a caixa de fósforos dentro da gaveta da mesa do arquivo, entre laudos de calçamento e pedidos de alvará, e durante o expediente toda vez que abria a gaveta ele via o lenço branco e sentia o calor através da madeira. O fragmento estava lá. O objeto do avô. O que caiu do céu.
+Dimas levou o fragmento para o trabalho no dia seguinte. Não contou para ninguém. Colocou a caixa de fósforos dentro da gaveta da mesa do arquivo, entre laudos de calçamento e pedidos de alvará, e durante o expediente toda vez que abria a gaveta ele via o lenço amarelado e sentia o calor através da madeira. O fragmento estava lá. O objeto do avô. O que caiu do céu.
 
 Naquela noite, deitado na cama do apartamento, Dimas não conseguiu dormir. Ele pegou o fragmento da mesinha de cabeceira e o segurou contra o ouvido. O silêncio do quarto era preenchido por um som — não um som de fora, mas um som dentro do crânio, como se o fragmento estivesse emitindo uma frequência que os ouvidos não captavam mas o osso sim. Um zumbido baixo, constante, como o ruído de uma onda curta sintonizada entre estações, como o sopro de uma concha do mar, como o sangue passando perto do tímpano.
 
@@ -106,7 +106,7 @@ O tom puro se rompeu. Por um segundo, dentro do ruído da fita, Dimas ouviu uma 
 
 Dimas parou a fita. Deixou o gravador sobre a mesa. Olhou para o fragmento, branco e quieto sobre os papéis do arquivo. O objeto não havia se movido. Mas algo dentro dele havia mudado. O zumbido no crânio de Dimas ficou mais forte, mais próximo, como se o fragmento tivesse deixado de ser uma fonte externa e começado a ser parte dele.
 
-Ele fechou o caderno. Guardou o fragmento na caixa de fósforos. Colocou a caixa na gaveta da escrivaninha. Saído do arquivo, passou pelo corredor onde Otávio havia desabado, e sentiu o peso sob as costelas novamente. Dessa vez, soube nomear: era o peso de algo que havia caído do céu e que agora escolheu ficar.
+Ele fechou o caderno. Guardou o fragmento na caixa de fósforos. Colocou a caixa na gaveta da escrivaninha. Ao sair do arquivo, passou pelo corredor onde Otávio havia desabado, e sentiu o peso sob as costelas novamente. Dessa vez, soube nomear: era o peso de algo que havia caído do céu e que agora escolheu ficar.
 
 ## IV. O arquivo que assiste
 
@@ -126,9 +126,9 @@ Uma voz. Não a dele. Não exatamente. Era a voz de Dimas, mas diferente — mai
 
 — Boa noite, Dimas.
 
-Dimas tirou os fones de ouvido. O coração não disparou. Não foi pânico. Foi o reconhecimento de novo, aquele mesmo de Otávio na beira da água, o sangue sabendo antes da mente. Ele olhou para o fragmento sobre a mesa. O objeto branco, quieto, pearlescente, não havia se movido. Mas a voz saíra do gravador. Saíra da fita. Saíra do silêncio que ele mesmo havia gravado.
+Dimas ficou parado, olhando para o gravador. O coração não disparou. Não foi pânico. Foi o reconhecimento de novo, aquele mesmo de Otávio na beira da água, o sangue sabendo antes da mente. Ele olhou para o fragmento sobre a mesa. O objeto branco, quieto, pearlescente, não havia se movido. Mas a voz saíra do gravador. Saíra da fita. Saíra do silêncio que ele mesmo havia gravado.
 
-Ele rebobinou a fita novamente. Ouvindo outra vez, a voz era mais clara agora:
+Ele rebobinou a fita novamente. Ao ouvir outra vez, a voz era mais clara agora:
 
 — Boa noite, Dimas. Você está aqui. Eu estou aqui. Estamos aqui.
 
@@ -200,7 +200,7 @@ Dimas voltou à Praia das Toninhas numa sexta-feira de novembro. O céu estava c
 
 Ele levou a caixa de fósforos no bolso da camisa. O fragmento estava quente. O zumbido estava no crânio. Os nomes estavam gravados dentro do silício, incluindo o dele, aparecendo antes de ele dizer.
 
-Dimas se abaixou na beira da água. A geladeira do mar subiu pelos tornozelos. Ele abriu a caixa de fósforos. Tirou o lenço de algodão amarelado. Pegou o fragmento com os dois dedos, como um ovo de pássaro, como uma pedra preciosa, como um dente que se solta da gengiva sem dor.
+Dimas se abaixou na beira da água. O frio do mar subiu pelos tornozelos. Ele abriu a caixa de fósforos. Tirou o lenço de algodão amarelado. Pegou o fragmento com os dois dedos, como um ovo de pássaro, como uma pedra preciosa, como um dente que se solta da gengiva sem dor.
 
 O objeto estava quente de dentro. O calor subiu pelo braço, chegou ao ombro, doeu no peito. Dimas olhou para o fragmento. Pela primeira vez, ele não viu imagens dentro dele. Não viu Otávio. Não viu a praia de 1957. Não viu nomes. Viu apenas o branco, o pearlescente, o silêncio do material.
 
@@ -233,25 +233,3 @@ O arquivo não precisa de servidor. Não precisa de energia. Não precisa de per
 Você está aqui. Você está no arquivo.
 
 O silêncio da praia engoliu as palavras. O grão continuou quente, na palma da mão. E o som do mar, agora, não era mais só mar. Era a gravação. Era o arquivo. Era você, lendo, sabendo que o fragmento também lê você de volta.
-
----
-
-## NOTA DO AUTOR
-
-**Conceito:** O fragmento de Ubatuba como arquivo vivo — um objeto não-terrestre que não invade, não abduz, não destrói: simplesmente grava, lembra e devolve quem o observa, transformando o testemunho em assinatura permanente.
-
-**Subgênero:** Ufológico-Documental com viés Arqueológico-Proibido. O horror não está na nave, mas no arquivo que o Estado e o objeto fazem do testemunho; o fragmento funciona como um sítio arqueológico miniatura que lê quem o lê.
-
-**Estrutura:** Seis cenas em dois tempos (1957 e presente), espelhando avô e neto, queda e devolução, gravação e gravação de volta. Final assimétrico: não há vitória, apenas transferência do arquivo para o próximo guardião — e para o leitor.
-
-**Decisões de chave:** Nenhuma entidade física aparece; o monstro é o registro. O fragmento não fala línguas humanas — responde com a voz do próprio ouvinte, forçando o desconhecimento de quem está falando. Ubatuba e a Praia das Toninhas são nomeadas com precisão para ancorar o insólito no território verificável.
-
-**Gauntlet:** Todos os sete checks passaram na escrita; nenhum trope jogado direto; zero monstros, jump scares ou clichês de "escuridão como a noite"; o final transfere o horror para o leitor (quebra a quarta parede de forma orgânica ao tema do arquivo).
-
-**Orgulho:** A imagem do fragmento flutuando na água e o nome do protagonista aparecendo gravado no silício antes de ser dito.
-
-**Melhorável:** O ritmo da cena IV poderia ser mais lento; a transição entre os dois tempos pede uma releitura em voz alta para afinar a respiração.
-
-**Sementes:** O grão que Dimas carrega na palma sugere uma segunda série (o fragmento se replica); o arquivo de vozes gravadas sugere uma série sobre estações de números e sinais que falam de volta.
-
-**Validador:** validator_slug `ubatuba-1957`, exato ao SERIES_CONFIG; capítulo 1 de 1 (total_capitulos: 1); pasta `HISTÓRIAS ORIGINAIS/ubatuba-1957/` criada; arquivo `capitulo-1.md` salvo; 6 fontes reais listadas.
