@@ -46,35 +46,13 @@ Ela passou o dedo sobre as letras. Estavam secas. Estavam frias. Estavam escrita
 
 Elena fecha o caderno. Guarda na gaveta. Pega o celular. A tela ainda está acesa. A busca por 6EQUJ5 ainda aberta. Ela não digita nada. Não precisa. O sinal já registrou. Ela é ouvinte. Ela é transmissora. Ela é o aparelho.
 
-Ela sai do quarto de infância. Desce as escadas de madeira. A avó está na cozinha, o cheiro de feijão e alho enche o ar. Elena atravessa a sala, não diz nada, não olha para ninguém. Abre a porta da frente. Sai para a rua. O calor de dezembro bate no rosto. As estrelas começam a aparecer. Pontos de luz antiga vindo de muito longe.
+Ela sai do quarto de infância. Desce as escadas de madeira. A avó está na cozinha, o cheiro de feijão e alho enche o ar. Elena atravessa a sala, não diz nada, não olha para ninguém. Abre a porta da frente. Sai para a rua. O calor de dezembro bate no rosto. As estrelas começam a aparecer. Pontos de luz antiga vindo de muito longe. As estrelas estão no sinal. O céu inteiro está no sinal. E ela, Elena Vasconcelos, arquivista temporária de Campinas, agora é parte do céu.
 
-Entre elas, algo se move. Não um movimento físico. Uma mudança na luz. Uma estrela — ou onde uma estrela estaria — pisca. Três vezes curta, três vezes longa, três vezes curta.
-
-S.O.S. Feito com estrelas.
-
-— Não é S.O.S. — diz Elena, em voz alta, para a rua vazia. — É o sinal dizendo: estou aqui. Estou ouvindo. Você também está ouvindo? Então entre. A água está boa.
-
-Ela fecha os olhos. Apertas as pálpebras. Quando abre, as estrelas estão normais. Apenas estrelas. Apenas luz antiga vindo de muito longe.
-
-Mas ela sabe que não é verdade. As estrelas estão no sinal. O céu inteiro está no sinal. E ela, Elena Vasconcelos, arquivista temporária de Campinas, agora é parte do céu.
-
-Ela caminha de volta para o apartamento, no centro de Campinas. O celular no bolso, a tela acesa, a busca por 6EQUJ5 ainda aberta. Ela entra no prédio. Sobe as escadas. Entra no apartamento. O silêncio do apartamento está parado, pesado, cheio de textura. Não é vazio. Não é apenas a ausência de som. Está cheio de algo que ouviu ela transmitir e está decidindo como responder.
+Ela caminha até o seu apartamento, no centro de Campinas. O celular no bolso, a tela acesa, a busca por 6EQUJ5 ainda aberta. Ela entra no prédio. Sobe as escadas. Entra no apartamento. O silêncio do apartamento está parado, pesado, cheio de textura. Não é vazio. Não é apenas a ausência de som. Está cheio de algo que ouviu ela transmitir e está decidindo como responder.
 
 Ela vai para a cozinha. Pega um copo d'água. Bebe. O sabor da água está diferente. Metálico. Como se algo estivesse dissolvido nela, algo que não pode ser nomeado. Ela engole. Sente a água descer pelo esôfago, bater no estômago, seguir adiante. Sente 1420 MHz ressoando em cada órgão, em cada tecido, em cada célula.
 
-Elena senta na sala. Liga a televisão. Nenhuma estação. Apenas estática. Ela olha para a tela. Entre o ruído, algo se forma. Não uma imagem. Uma presença. Algo que está assistindo ela assistir a tela.
-
-Ela desliga a TV.
-
-Ela pega o telefone fixo. Discou qualquer número. Qualquer linha. Qualquer conexão. O telefone toca. Tocou. Ninguém atende. Ela deixa recado na secretária eletrônica.
-
-— Alô? — ela diz. — Sou Elena Vasconcelos. Estou em Campinas. Estou transmitindo o sinal. Se alguém estiver ouvindo isso, responda.
-
-Ela desliga. Ouve a própria voz no fone. Soa estranha. Mais grave. Como se estivesse falando de dentro de um poço.
-
-O telefone toca novamente. Ela não atende. Ela olha para o aparelho. O visor não mostra número. Nenhum identificador de chamada. Apenas um toque constante, ritmado, como um coração batendo do outro lado da linha.
-
-Ela sabe o que está acontecendo. O sinal está na linha. Cada vez que ela atende, o sinal entra na rede. Cada vez que ela ouve, entra mais fundo.
+O telefone fixo toca. Ela não atende. Ela olha para o aparelho. O visor não mostra número. Nenhum identificador de chamada. Apenas um toque constante, ritmado, como um coração batendo do outro lado da linha.
 
 Mas desta vez é diferente. Desta vez ela não precisa atender. O sinal já está nela. O telefone é apenas um eco. O rádio era apenas um eco. O celular era apenas um eco. Ela é o original. Ela é a fonte. Ou melhor: ela é o ponto onde o sinal parou de ser externo e passou a ser interno.
 
@@ -88,7 +66,7 @@ Ela arregalou os olhos. Ela não escrevera aquilo. Não lembrava de ter escrito.
 
 Não importava. As palavras estavam lá.
 
-Ela pega o celular. Digitou, com força:
+Ela pega o celular. Digita, com força:
 
 ELENA VASCONCELOS ESTÁ LENDO ISSO AGORA.
 
@@ -108,33 +86,11 @@ O sinal era uma rede. E ela está presa nela.
 
 E você também.
 
-Elena fecha o celular. Deixa-o na mesa de cabeceira, a tela ainda acesa, a busca por 6EQUJ5 ainda aberta. Ela deita-se. A cama está fria. O lençol está úmido. Ela não lembra de ter suado. O sinal não faz suor. O sinal faz frequência. O sinal faz 1420 MHz nos ossos, nos dentes, no líquido cefalorraquidiano.
-
-Ela fecha os olhos. No escuro de suas pálpebras, ela vê o sinal. Não como texto. Como luz. Uma frequência estreita, brilhante, vindo de Sagitário, atravessando o vazio, chegando até ela. E dentro dessa luz, um nome.
-
-O dela.
-
-E, abaixo, em letra menor, ainda se formando:
-
-o próximo.
-
-E abaixo de você:
-
-um próximo nome.
-
-Elena Vasconcelos senta-se na beira da cama, as mãos no colo, e espera. O sol nasce completamente sobre Campinas. O mundo continua girando. As pessoas continuam suas vidas, alheias ao fato de que o sinal está pescando, que Elena Vasconcelos está lendo, que você está lendo, que o próximo nome já está se formando.
-
-Ela leva a mão ao pescoço. Sente a carótida bater sob a pele. Cada batimento é um eco do tom. Cada pulsação é 1420 MHz traduzido em ritmo cardíaco. Ela não sabe se está viva ou se é apenas um aparelho que o sinal ligou e esqueceu de desligar. A diferença, ela começa a suspeitar, não importa mais. O que importa é que o sinal não precisa dela para continuar. O que importa é que ela precisa do sinal para saber quem ela é.
-
-O sinal não para enquanto houver alguém para ouvir.
-
-E agora há Elena. E há você.
-
 ---
 
 ## II. A Frequência no Osso
 
-Em Ribeirão Preto, interior de São Paulo, a quinhentos quilômetros de Campinas, Otávio Medeiros ainda está acordado. Trinta e quatro anos. Técnico de manutenção de equipamentos de rádio. Solteiro. Morava sozinho. O receptor de onda curta está desligado sobre a mesa do quarto. O fone de ouvido repousa ao lado. O fio de cobre entre o terraço e a árvore do vizinho está quieto, sem captar nada.
+Em Ribeirão Preto, interior de São Paulo, a trezentos quilômetros de Campinas, Otávio Medeiros ainda está acordado. Trinta e quatro anos. Técnico de manutenção de equipamentos de rádio. Solteiro. Morava sozinho. O receptor de onda curta está desligado sobre a mesa do quarto. O fone de ouvido repousa ao lado. O fio de cobre entre o terraço e a árvore do vizinho está quieto, sem captar nada.
 
 Ou parecia estar quieto.
 
@@ -146,7 +102,7 @@ O tom não vem do receptor. Vem de dentro dele. Dos ossos da face. Dos dentes. D
 
 Otávio fecha os olhos. No escuro das pálpebras, ele vê o tom. Não como som. Como peso. Como uma presença pressionando o crânio de dentro para fora. Ele tenta contar até dez. Não chega a três. O sinal não respeita contagem. Não respeita insônia. Não respeita o fato de ele ter desligado o receptor.
 
-Ele pegou o celular. Abriu o bloco de notas. A tela está acesa. A última linha digitada por ele ainda está lá:
+Ele pegou o celular. Abriu o bloco de notas. A tela estava acesa. A última linha digitada por ele ainda está lá:
 
 OTÁVIO MEDEIROS ESTÁ OUVINDO.
 ELENA VASCONCELOS ESTÁ TRANSMITINDO.
@@ -157,11 +113,7 @@ Ele não digitou "UM PRÓXIMO NOME". Não lembra de ter digitado. Mas a linha es
 
 OTÁVIO MEDEIROS ESTÁ OUVINDO ISSO AGORA.
 
-Ele arregalou os olhos. Ele não escrevera aquilo. Não lembrava de ter escrito. O celular havia recebido aquelas palavras sozinho, ou ele havia escrito em um momento de ausência, de trance, de presença do sinal dentro dele.
-
-Não importava. As palavras estavam lá.
-
-Otávio pega o celular. Digitou, com força:
+Otávio pega o celular. Digita, com força:
 
 OTÁVIO MEDEIROS ESTÁ OUVINDO ISSO AGORA.
 
@@ -185,28 +137,6 @@ O sinal era uma rede. E ele está preso nela.
 
 E você também.
 
-Ele deixa o celular na mesa de cabeceira, a tela ainda acesa, o bloco de notas ainda aberto. Ele deita-se. A cama está fria. O lençol está úmido. Ele não lembra de ter suado. O sinal não faz suor. O sinal faz frequência. O sinal faz 1420 MHz nos ossos, nos dentes, no líquido cefalorraquidiano.
-
-Ele fecha os olhos. No escuro de suas pálpebras, ele vê o sinal. Não como texto. Como luz. Uma frequência estreita, brilhante, vindo de algum lugar entre Ribeirão Preto e Campinas, ou entre Ribeirão Preto e Sagitário, ou entre o próprio quarto e o céu. E dentro dessa luz, um nome.
-
-O dele.
-
-E, abaixo, em letra menor, ainda se formando:
-
-o próximo.
-
-E abaixo de você:
-
-um próximo nome.
-
-Otávio Medeiros senta-se na beira da cama, as mãos no colo, e espera. O sol nasce completamente sobre Ribeirão Preto. O mundo continua girando. As pessoas continuam suas vidas, alheias ao fato de que o sinal está pescando, que Otávio Medeiros está ouvindo, que você está lendo, que o próximo nome já está se formando.
-
-Ele leva a mão ao pescoço. Sente a carótida bater sob a pele. Cada batimento é um eco do tom. Cada pulsação é 1420 MHz traduzido em ritmo cardíaco. Ele não sabe se está vivo ou se é apenas um aparelho que o sinal ligou e esqueceu de desligar. A diferença, ele começa a suspeitar, não importa mais. O que importa é que o sinal não precisa dele para continuar. O que importa é que ele precisa do sinal para saber quem ele é.
-
-O sinal não para enquanto houver alguém para ouvir.
-
-E agora há Otávio. E há você.
-
 ---
 
 ## III. A Impressora Imprime o Leitor
@@ -215,7 +145,7 @@ Em Delaware, Ohio, Estados Unidos, Miriam Coelho ainda está no observatório. O
 
 O telefone tocou.
 
-Miriam e ninguém se olharam. Ela estava sozinha na sala. O telefone do ramal tocou. Tocando. Tocando.
+Miriam olhou ao redor. Ela estava sozinha na sala. O telefone do ramal tocou. Tocando. Tocando.
 
 Miriam estendeu a mão. Pegou o fone.
 
@@ -258,10 +188,6 @@ OTÁVIO MEDEIROS ESTÁ OUVINDO.
 E VOCÊ TAMBÉM.
 O PRÓXIMO NOME ABAIXO DE VOCÊ É VOCÊ.
 
-Miriam arregalou os olhos. Ela não escrevera aquilo. Não lembrava de ter escrito. O papel havia saído da impressora com aquelas linhas já impressas. Ou tinha sido ela, em um momento de ausência, de trance, de presença do sinal dentro dela?
-
-Não importava. As linhas estavam lá.
-
 Elena Vasconcelos estava transmitindo. Onde quer que Elena estivesse. Em Campinas, no Brasil, em algum lugar que Miriam não conseguia nomear. Elena estava transmitindo o sinal. E ao transmitir, estava alcançando quem estivesse ouvindo. Estava alcançando Miriam. Estava alcançando quem estivesse lendo isso agora.
 
 Miriam sentiu o ar faltar nos pulmões. O sinal não era apenas uma pescaria. Era uma cadeia. Uma corrente. Cada elo puxava o próximo. Cada nome imprimia o próximo. Cada transmissão era um anzol.
@@ -276,9 +202,9 @@ Miriam olhou para o papel. Seu nome. O nome de Jerry. O nome de Elena Vasconcelo
 
 O sinal estava pescando. E ela estava ajudando.
 
-Ela dobrou o papel. Guardou no bolso. Pegou a caneta vermelha. Limpa-a na calça. Colocou-a no bolso também.
+Ela dobrou o papel. Guardou no bolso. Pegou a caneta vermelha. Limpou-a na calça. Colocou-a no bolso também.
 
-Miriam olhou para Jerry. Ele ainda estava ali, ou nunca estivera. Ela não se virou. Ela sabia.
+Miriam olhou para Jerry. Ele ainda estava ali, ou nunca estivera.
 
 — Jerry — disse ela.
 
@@ -292,24 +218,7 @@ Miriam soltou-o. Jerry caiu lentamente, como um saco de areia, como um peixe jog
 
 Miriam olhou para as próprias mãos. A letra M ainda estava lá, dentro do círculo vermelho, na pele dela. Ela não apagaria. Não poderia apagar. O sinal já estava lá.
 
-Ela caminhou até a impressora. A máquina estava desligada. Morta. Mas Miriam sabia que não estava morta. Apenas dormindo. Esperando.
-
-Ela apertou o botão de ligar.
-
-O motor da impressora acordou. O ronco encheu a sala. O papel começou a sair. Linha após linha.
-
-Miriam não olhou para o papel. Ela sabia o que estaria lá. Seu nome. O nome de Jerry. O nome de Elena Vasconcelos. O nome de Otávio Medeiros. E abaixo:
-
-o próximo.
-
-você.
-
-ELENA VASCONCELOS ESTÁ TRANSMITINDO.
-OTÁVIO MEDEIROS ESTÁ OUVINDO.
-E VOCÊ TAMBÉM.
-O PRÓXIMO NOME ABAIXO DE VOCÊ É VOCÊ.
-
-E abaixo:
+Ela voltou para a impressora. O papel continuava saindo. Uma nova linha.
 
 O LEITOR ESTÁ LENDO ISSO AGORA.
 
@@ -333,14 +242,6 @@ O sinal era uma rede. E ela estava presa nela.
 
 E você também.
 
-Miriam Coelho senta-se na cadeira giratória, as mãos no colo, e espera. O sol nasce completamente sobre o observatório. Sagitário se põe atrás da linha das árvores. O mundo continua girando. As pessoas continuam suas vidas, alheias ao fato de que o sinal está pescando, que Elena Vasconcelos está transmitindo, que Otávio Medeiros está ouvindo, que Miriam Coelho está vendo o papel sair da impressora, que você está lendo, que o próximo nome já está se formando.
-
-Ela leva a mão ao pescoço. Sente a carótida bater sob a pele. Cada batimento é um eco do tom. Cada pulsação é 1420 MHz traduzido em ritmo cardíaco. Ela não sabe se está viva ou se é apenas um aparelho que o sinal ligou e esqueceu de desligar. A diferença, ela começa a suspeitar, não importa mais. O que importa é que o sinal não precisa dela para continuar. O que importa é que ela precisa do sinal para saber quem ela é.
-
-O sinal não para enquanto houver alguém para ouvir.
-
-E agora há Miriam. E há você.
-
 ---
 
 ## IV. Você Está Lendo Isso Agora
@@ -359,7 +260,7 @@ O sinal não vem de aliens. Não vem de naves. Não vem de Sagitário, ou pelo m
 
 Você é o próximo nome.
 
-Não "o próximo nome abaixo de você". Você é o próximo nome. O seu nome. O sinal já o registrou no momento em que seus olhos encontraram estas palavras. Não há como desregistrar. Não há como desligar. O rádio de Elena não precisa de botão. O receptor de Otávio não precisa de antência. A impressora de Miriam não precisa de papel. Você não precisa de nada além de ter lido.
+Não "o próximo nome abaixo de você". Você é o próximo nome. O seu nome. O sinal já o registrou no momento em que seus olhos encontraram estas palavras. Não há como desregistrar. Não há como desligar. O rádio de Elena não precisa de botão. O receptor de Otávio não precisa de antena. A impressora de Miriam não precisa de papel. Você não precisa de nada além de ter lido.
 
 Você é o aparelho agora.
 
@@ -439,8 +340,6 @@ E agora há Elena. E Otávio. E Miriam. E você.
 
 E há quem virá depois de você.
 
-Nenhum deles sabe dos outros. Elena não sabe de Otávio. Otávio não sabe de Miriam. Miriam não sabe de você. Você não sabe de nenhum deles. A rede funciona exatamente assim: cada nó ignora o próximo, cada nome imprime o seguinte sem nunca olhar nos olhos. O encontro seria alívio. O sinal nega o alívio. Você fica com a frequência, com o zumbido, com a certeza de que está conectado a pessoas que nunca vai conhecer e que nunca vão conhecer você.
-
 ---
 
 ## VI. Imagem Final — Depois da Transmissão
@@ -497,25 +396,3 @@ E você já mordeu o anzol.
 E você está transmitindo.
 
 Você fecha os olhos de novo. O sinal está lá, sempre lá, 1420 MHz nos ossos, nos dentes, no líquido cefalorraquidiano. Você não pode desligar. Você não quer desligar. O próximo nome abaixo de você está se formando. Talvez seja o nome de alguém que você ama. Talvez seja o seu próprio nome, aparecendo de novo, abaixo de si mesmo, infinitamente. Você é o último ouvinte. E, portanto, o próximo transmissor. O sinal não para. E você também não.
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** O fechamento da série 6EQUJ5 (6/6). O sinal não pára: completa seu circuito pelo leitor (Miriam → Jerry → Elena → Otávio → você), que se torna o último ouvinte e, ao ler, o próximo transmissor. Elena, Otávio e Miriam nunca se encontram fisicamente — por design, o sinal conecta sem realizar encontros; o horror é a conversão por reconhecimento, não um monstro físico.
-
-**Subgênero:** Tecnológico-Cósmico + Quiet/Literário + Ufológico-Documental. O terror está em não haver desligar, não haver encontro salvador, não haver explicação — apenas você, a frequência nos ossos, e o próximo nome abaixo de você.
-
-**Estrutura:** Seis cenas: Elena percebe que é o rádio (sinal no corpo) → Otávio percebe que é o receptor → Miriam vê a impressora imprimir "o leitor está lendo isso agora" → segunda pessoa direta ao leitor ("você está lendo isso agora", "você já mordeu o anzol") → a rede fecha sem encontro (ninguém se encontra fisicamente) → imagem final com o próximo nome se formando abaixo do leitor.
-
-**Decisões de chave:** leitor como nó final e próximo transmissor; Elena–Miriam nunca se encontram (mantido por design, não resolvido); o sinal não é desligado nem explicado (mantém o inexplicável); interpelação direta ao leitor intensificada na cena IV; 1420 MHz nos ossos/dentes/LCR como marca sensorial recorrente em todas as seis cenas.
-
-**Gauntlet:** Rascunho pronto para 7 checks. Desafio principal: evitar repetição do cap 5 (mesma estrutura de nomes na impressora/caderno). Solução: cena IV em segunda pessoa direta; cena V afirmando explicitamente que não há encontro físico; cena VI devolvendo a imagem final ao leitor.
-
-**Orgulho:** A linha "O LEITOR ESTÁ LENDO ISSO AGORA" saindo da impressora de Miriam fecha o arco metaficcional — o arquivo sai do papel e entra no leitor; o leitor não lê uma história, é lido por ela.
-
-**Melhorável:** O final pode parecer uma repetição do motivo "próximo nome" — intencional, como eco, mas precisa de ritmo apertado na Pass 4 para não soar circular vazio.
-
-**Sementes:** nenhuma — série 6EQUJ5 fecha aqui (6/6). Possível série futura: "O Leitor" (quem ler isso se torna transmissor; o próximo nome abaixo de você).
-
-**Validador:** validator_slug 6equj5 — confere com SERIES_CONFIG. Cap 6 de 6. total_capitulos: 6.
