@@ -19,29 +19,29 @@ fontes:
 
 ## I. A Tinta Seca no Papel que Mataria Milhares
 
-A caneta de pena de ganso não tremeu. Percival Farquhar assinou com a mesma frieza calculada com que assinara concessões de minas de prata no México, ferrovias de bitola estreita na Guatemala, portos de águas profundas em Cuba, linhas telegráficas que cruzavam cordilheiras nos Andes. A tinta preta, grossa, feita de negro de fumo e goma arábica, secava rápido no ar seco do gabinete do Palácio do Catete — um cheiro químico, mineral, que se misturava ao aroma de charutos cubanos e cera de carnaúba nos assoalhos de jacarandá. Ao lado, o barão do Rio Branco observava com os olhos cansados de quem vira demais, negociara demais, cedera demais. A pele do rosto pendia em dobras suaves, os bigodes brancos tremiam levemente a cada respiração, as mãos trêmulas pousavam sobre a bengala de marfim. Ele não era um homem velho — tinha sessenta e oito anos — mas carregava o peso de um império que se desmanchava nas bordas.
+A caneta de pena de ganso não tremeu. O barão do Rio Branco assinou com a mão firme de quem já traçara fronteiras a régua e compasso. Ao lado, Percival Farquhar observava com a frieza calculada de quem assinara concessões de minas de prata no México, ferrovias de bitola estreita na Guatemala, portos de águas profundas em Cuba, linhas telegráficas que cruzavam cordilheiras nos Andes. A tinta preta, grossa, feita de negro de fumo e goma arábica, secava rápido no ar seco da serra de Petrópolis — um cheiro químico, mineral, que se misturava ao aroma de charutos cubanos e cera de carnaúba nos assoalhos de jacarandá. O barão tinha os olhos cansados de quem vira demais, negociara demais, cedera demais. A pele do rosto pendia em dobras suaves, os bigodes brancos tremiam levemente a cada respiração, as mãos trêmulas pousavam sobre a bengala de marfim. Ele não era um homem velho — tinha cinquenta e oito anos — mas carregava o peso de um império que se desmanchava nas bordas.
 
-O Tratado de Petrópolis — dezessete artigos, treze anexos, uma obrigação central: o Brasil construiria, em quatro anos, uma estrada de ferro de trezentos e sessenta e seis quilômetros pelo coração da Amazônia, ligando Porto Velho, na margem direita do Madeira, a Guajará-Mirim, no Mamoré, para contornar as cachoeiras que impediam a navegação e escoar a borracha que sustentava o império econômico da Belle Époque. O artigo 2º obrigava a conclusão em quatro anos. O artigo 5º garantia isenção de impostos por trinta anos. O artigo 8º concedia terras devolutas ao longo da faixa de domínio — duzentos metros de cada lado do trilho, trezentos e sessenta e seis quilômetros de extensão, catorze mil hectares de floresta que valiam mais que ouro, mais que borracha, mais que a vida de qualquer homem que ousasse pisar ali. O Brasil pagaria a conta. A Bolívia cederia o território. Farquhar ficaria com a ferrovia, as terras, o monopólio do transporte, o futuro.
+O Tratado de Petrópolis — dez artigos, uma obrigação central: o Brasil construiria, por si ou por empresa particular, uma estrada de ferro de trezentos e sessenta e seis quilômetros pelo coração da Amazônia, ligando Santo Antônio, no Madeira, a Guajará-Mirim, no Mamoré, para contornar as cachoeiras que impediam a navegação e escoar a borracha que sustentava o império econômico da Belle Époque. O artigo 7º obrigava a construção — o Brasil se esforçaria para concluir em quatro anos. A concessão que viria depois garantiria isenção de impostos e terras devolutas ao longo da faixa de domínio — duzentos metros de cada lado do trilho, trezentos e sessenta e seis quilômetros de extensão, catorze mil hectares de floresta que valiam mais que ouro, mais que borracha, mais que a vida de qualquer homem que ousasse pisar ali. O Brasil pagaria a conta. A Bolívia cederia o território. Farquhar ficaria com a ferrovia, as terras, o monopólio do transporte, o futuro.
 
 Farquhar não lia tratados. Lia números. E os números do Tratado de Petrópolis cantavam uma música que só ele sabia ouvir — uma música contábil, feita de custos unitários, depreciação, retorno sobre investimento, fluxo de caixa. O custo do dormente de madeira dura (ipê, jatobá, angelim) — quinhentos réis cada. O custo do trilho de aço importado da Pensilvânia — doze contos de réis a tonelada. O custo do homem — zero. O homem não custava. O homem era matéria-prima disponível em quantidade infinita no Nordeste flagelado pela seca de 1907, no Sul empobrecido pela geada que matara o café, nas ilhas do Caribe, na Itália, na Espanha, em Portugal, na Síria, no Líbano, no Japão. Vinte e uma mil oitocentos e dezessete trabalhadores contratados, segundo o registro oficial da companhia que ainda não existia mas já nascia na cabeça de Farquhar. De mais de quarenta nacionalidades. Um mosaico de línguas, deuses, comidas, doenças, medos. Todos com a mesma função: transformar floresta em trilho. Floresta em lucro. Floresta em estatística.
 
-— O senhor tem a assinatura mais cara da América do Sul — disse o barão, a voz rouca de charuto e tuberculose, um sussurro que ecoou nas paredes forradas de seda. — E a mais perigosa.
+— O senhor vai construir a ferrovia mais cara da América do Sul — disse o barão, a voz rouca de charuto e tuberculose, um sussurro que ecoou nas paredes forradas de seda. — E a mais perigosa.
 
-Farquhar guardou a caneta no bolso interno do paletó de alpaca cinza. O cheiro de couro, tabaco e cera de assoalho impregnava o tecido. Seus dedos tocaram o telegrama dobrado que ali repousava, recebido na véspera, vindo de Porto Velho onde sua equipe de reconhecimento acampava desde junho. O texto, em código Morse transcritos para português pelo operador da Western Telegraph, pulsava contra o peito dele como um segundo coração:
+Farquhar guardou as mãos nos bolsos do paletó de alpaca cinza. O cheiro de couro, tabaco e cera de assoalho impregnava o tecido. Seus dedos tocaram o telegrama dobrado que ali repousava, recebido na véspera, vindo de Porto Velho onde sua equipe de reconhecimento acampava desde junho. O texto, em código Morse transcritos para português pelo operador da Western Telegraph, pulsava contra o peito dele como um segundo coração:
 
-*RECONHECIMENTO PARADO EM QUILÔMETRO DOZE. CACHOEIRAS IMPEDITIVAS. MALÁRIA DECEMOU EQUIPE. DOZE MORTOS EM TRINTA DIAS. SOLICITO INSTRUÇÕES.*
+*RECONHECIMENTO PARADO EM QUILÔMETRO DOZE. CACHOEIRAS IMPEDITIVAS. MALÁRIA DIZIMOU EQUIPE. DOZE MORTOS EM TRINTA DIAS. SOLICITO INSTRUÇÕES.*
 
-Farquhar não respondeu. Não precisava. A resposta estava no Tratado. No Decreto. Na assinatura que acabara de dar. A obra começaria em quatro de julho de 1907. Quem morresse até lá era custo operacional. Quem morresse depois era custo operacional. A contabilidade não distinguia. A contabilidade não chorava. A contabilidade não enterrava.
+Farquhar não respondeu. Não precisava. A resposta estava no Tratado. No Decreto. Na assinatura que acabara de secar no papel. A obra começaria em quatro de julho de 1907. Quem morresse até lá era custo operacional. Quem morresse depois era custo operacional. A contabilidade não distinguia. A contabilidade não chorava. A contabilidade não enterrava.
 
 — Perigo é não construir, barão — Farquhar disse, a voz suave, educada, sem sotaque perceptível apesar de nascido na Pensilvânia. — A selva não perdoa ociosos. Ela engole trilhos, dormentes, locomotivas. Engole homens. Mas engole devagar. Nós vamos mais rápido.
 
 Não era fanfarronice. Era contabilidade. Farquhar contabilizara cada variável. Incluindo a variável que ninguém mais contabilizava.
 
-Farquhar saiu do Palácio do Catete sob um sol de meio-dia que cheirava a maresia, a pó de pedra, a excremento de cavalo, a suor de milhares de corpos amontoados nas ruas do Rio de Janeiro de 1903. Bondes rangiam nos trilhos da Rua do Ouvidor. Carruagens levantavam poeira. Jornais gritavam manchetes sobre a revolta da Vacina, sobre a crise do café, sobre a fronteira com a Bolívia. Ele subiu no hansom que o esperava, bateu no teto duas vezes com a bengala de bambu. O cocheiro estalou o chicote. O cavalo partiu.
+Farquhar saiu do palácio sob um sol de meio-dia que cheirava a pinho, a terra molhada da serra, a fumaça de lenha. Carruagens levantavam poeira na rua de paralelepípedos. Jornais gritavam manchetes sobre a questão do Acre, sobre a crise do café, sobre a fronteira com a Bolívia. Ele subiu no hansom que o esperava, bateu no teto duas vezes com a bengala de bambu. O cocheiro estalou o chicote. O cavalo partiu.
 
 No bolso interno do paletó, junto à caneta e ao telegrama, Farquhar guardava a variável X. Não escrita. Não dita. Apenas conhecida. *Custo humano por quilômetro de trilho. Estimativa: quinhentos homens. Total: cento e oitenta e três mil. Contratados oficiais: vinte e um mil. Diferença: cento e sessenta e dois mil. Fonte da diferença: a floresta. Não registrada. Não auditada. Não existente.*
 
-O hansom virou na Avenida Central. O sol batia no vidro. Farquhar fechou os olhos. Via a linha vermelha no mapa avançando, quilômetro a quilômetro, dormente a dormente, homem a homem. A linha não parava. A linha nunca pararia.
+O hansom desceu a ladeira em direção à estação. O sol batia no vidro. Farquhar fechou os olhos. Via a linha vermelha no mapa avançando, quilômetro a quilômetro, dormente a dormente, homem a homem. A linha não parava. A linha nunca pararia.
 
 ## II. O Cheiro da Madeira Antes do Corte
 
@@ -125,15 +125,13 @@ Farquhar não pensou mais no madeireiro. Pensou na linha vermelha no mapa. No qu
 
 Ele abriu o caderno de decisões em uma página em branco. A caneta de pena de ganso riscou o papel com um som seco, satisfatório.
 
-*Variável X: custo humano por dormente. Estimativa conservadora: 0,5 homem/dormente. Total projetado: 292.782 homens. Contratados oficiais: 21.817. Diferença: 270.965. Fonte da diferença: fundo da mata. Não registrada. Não auditada. Não existente. Observação: a floresta não emite nota fiscal. A floresta não assina recibo. A floresta apenas cobra.*
+*Variável X: custo humano por dormente. Estimativa conservadora: 0,5 homem/dormente. Total projetado: 292.800 homens. Contratados oficiais: 21.817. Diferença: 270.983. Fonte da diferença: fundo da mata. Não registrada. Não auditada. Não existente. Observação: a floresta não emite nota fiscal. A floresta não assina recibo. A floresta apenas cobra.*
 
 A caneta não tremeu. Mas a mão de Farquhar, pela primeira vez em trinta anos de ferrovias, tremeu. Um tremor minúsculo, quase imperceptível, no dedo indicador direito. Ele escondeu a mão no bolso. A variável X pulsou contra a costela.
 
 ## IV. A Criança que Contava Dormentes
 
-Maria da Conceição tinha sete anos quando chegou a Porto Velho. Veio no ventre da mãe, que viera no vapor *Santos Dumont* junto com trezentos outros nordestinos fugindo da seca de 1907 no sertão do Ceará — a seca que secou os rios, matara o gado, transformara a mandioca em pó, levara o pai dela para a estrada, a mãe para o hospital, os irmãos para a cova. A mãe pariu no hospital de lona, sozinha, assistida por uma parteira que não falava português, apenas tupi e sinais, as mãos calejadas, os olhos cansados de ver nascer e morrer na mesma proporção. A criança nasceu com o cordão enrolado no pescoço, azul, silenciosa, o corpinho minúsculo mole como trapo. A parteira bateu nas costas minúsculas, soprou na boca, rezou em tupi, bateu de novo. A criança chorou. O som foi engolido pelo zumbido dos mosquitos, pelo gemido dos doentes, pelo ranger dos dormentes sendo assentados lá fora.
-
-A mãe morreu três dias depois. Febre amarela. O rosto inchado, amarelo, os olhos virados, a língua negra. Não houve tempo para caixão. Enrolaram o corpo em um lençol sujo, levaram para o cemitério do km 0,5, jogaram na vala comum onde já estavam doze outros. A cruz de madeira verde apodreceu na primeira chuva. Ninguém anotou o nome. Ninguém anotou a data. Ninguém anotou nada. Apenas mais um corpo na vala. Mais um número na variável X.
+Maria da Conceição tinha sete anos quando chegou a Porto Velho. Veio com a mãe no vapor *Santos Dumont*, junto com trezentos outros nordestinos fugindo da seca de 1907 no sertão do Ceará — a seca que secou os rios, matou o gado, transformou a mandioca em pó, levou o pai dela para a estrada e os irmãos para a cova. A mãe morreu três dias depois. Febre amarela. O rosto inchado, amarelo, os olhos virados, a língua negra. Não houve tempo para caixão. Enrolaram o corpo em um lençol sujo, levaram para o cemitério do km 0,5, jogaram na vala comum onde já estavam doze outros. A cruz de madeira verde apodreceu na primeira chuva. Ninguém anotou o nome. Ninguém anotou a data. Ninguém anotou nada. Apenas mais um corpo na vala. Mais um número na variável X.
 
 Maria cresceu no acampamento do km 12. Não foi à escola. Não aprendeu a ler. Não aprendeu a escrever. Aprendeu a contar dormentes. Um, dois, três, quatro, cinco... até mil e seiscentos. Um quilômetro. Depois recomeçava. Um, dois, três... A contagem era seu idioma. A contagem era sua oração. A contagem era o que mantinha o mundo parado no lugar enquanto a floresta girava ao redor, indiferente, eterna, faminta.
 
@@ -161,7 +159,7 @@ O trem partiu. Vagões de passageiros pintados de verde e dourado, estofados de 
 
 Farquhar sorriu para as câmeras. Não sorriu para si mesmo. No bolso do paletó, junto à caneta, guardava um relatório que ninguém veria. Relatório do km 90, datilografado em papel cebola, carimbado *CONFIDENCIAL*, assinado pelo engenheiro-residente:
 
-*Quarenta e sete homens mortos apenas neste trecho. Malária, beribéri, acidentes, brigas, suicídios. Três capatazes afastados por "conduta incompatível". Dois madeireiros desaparecidos no fundo da mata. Cemitério do km 45 com oitenta e três cruzes, apenas doze com nomes. Hospital de Jaci-Paraná superlotado: cento e doze pacientes para trinta leitos. Quinino acabando. Próximo trem de suprimentos: quinze dias. Variável X recalculada: 0,7 homem/dormente. Projeção total: 410.000. Diferença: 388.000.*
+*Quarenta e sete homens mortos apenas neste trecho. Malária, beribéri, acidentes, brigas, suicídios. Três capatazes afastados por "conduta incompatível". Dois madeireiros desaparecidos no fundo da mata. Cemitério do km 45 com oitenta e três cruzes, apenas doze com nomes. Hospital de Jaci-Paraná superlotado: cento e doze pacientes para trinta leitos. Quinino acabando. Próximo trem de suprimentos: quinze dias. Variável X recalculada: 0,7 homem/dormente. Projeção total: 410.000. Diferença: 388.183.*
 
 O trem apitou de novo ao chegar em Jaci-Paraná. A multidão aplaudiu. Farquhar aplaudiu. A caneta no bolso pesava mais que o chapéu, mais que o terno, mais que a medalha que o governo brasileiro lhe daria no ano seguinte, mais que a condecoração da Legião de Honra francesa, mais que o título de comendador da Ordem de Cristo.
 
@@ -175,7 +173,7 @@ Pela janela, a floresta passava como um borrão verde. Mas Farquhar viu, por um 
 
 O trem apitou. O som cobriu a visão. Farquhar fechou os olhos. A caneta no bolso coçou a costela. Ele não tirou. Não escreveu. Não precisava. A contabilidade já estava feita. A variável X já estava calculada. O trem não parava. O trem nunca pararia.
 
-Maria da Conceição, agora com doze anos, estava no pátio da estação de Jaci-Paraná, lavando roupa num tacho de ferro. O trem passou por ela. O vento da passagem levantou sua saia, bagunçou seu cabelo, levou o cheiro de ferro e fogo para dentro das narinas dela. Ela não olhou para o trem. Continuou lavando. Um, dois, três... A contagem não parava. A contagem não sabia de inaugurações, de medalhas, de discursos, de champanhe. A contagem sabia apenas de dormentes. E de vidas.
+Maria da Conceição, agora com dez anos, estava no pátio da estação de Jaci-Paraná, lavando roupa num tacho de ferro. O trem passou por ela. O vento da passagem levantou sua saia, bagunçou seu cabelo, levou o cheiro de ferro e fogo para dentro das narinas dela. Ela não olhou para o trem. Continuou lavando. Um, dois, três... A contagem não parava. A contagem não sabia de inaugurações, de medalhas, de discursos, de champanhe. A contagem sabia apenas de dormentes. E de vidas.
 
 ## VI. O Contrato que Não Assinou Ninguém
 
@@ -190,37 +188,3 @@ O Tratado de Petrópolis continua no Arquivo Nacional. A tinta secou há um séc
 E cumpre. Até hoje. Cada dormente que apodrece na mata devolve o homem que ele carregou. Cada trilho que a ferrugem come devolve o suor que o fixou. Cada cruz que apodrece devolve o nome que nunca foi escrito. A conta não fecha. A conta nunca fechará. A variável X é infinita.
 
 *Um dormente, uma vida. Trezentos e sessenta e seis quilômetros. Trinta mil corpos. Um contrato assinado com tinta que não seca.*
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** A ferrovia como máquina burocrática de desaparecimento — o horror não está no trem fantasma, mas no contrato que legitima a contagem de corpos como custo operacional.
-
-**Subgênero:** Horror Histórico-Burocrático-Amazônico / Corpo-Arquivo
-
-**Estrutura:** 6 cenas — Assinatura do Tratado (macro) → Chegada a Porto Velho (micro) → Madeireiro (cadeia de suprimento) → Criança que conta (vítima invisível) → Inauguração (ironia do progresso) → Velhice/Morte de Farquhar (eco temporal)
-
-**Decisões de chave:**
-1. POV rotativo iniciado com Farquhar (o perpetrador burocrático) — humanizar o monstro administrativo para tornar o horror mais íntimo
-2. Variável X como conceito central — a contabilidade que oculta a carne
-3. Maria da Conceição como testemunha silenciosa — a contagem que a floresta faz através dela
-4. Final não em 1910 mas em 1953/presente — o contrato não expira, a floresta não perdoa
-5. Sensorial: cheiro de seiva/terra/sangue, som do trem (tac-tac) como batimento cardíaco, visual das cruzes apodrecendo
-
-**Gauntlet:** 
-- Check 1: Fidelidade — validator_slug "madeira-mamore", front matter 7 campos, cap 1 de 4, ≥30k chars, pasta existe, fontes reais (Tratado, Decreto, Farquhar reports, Folha 2025, Câmara, Oswaldo Cruz 1910, Merrill photos)
-- Check 2: Melhorabilidade — cena do madeireiro expandida com mais culpa sensorial; Maria da Conceição ganha mais carne; transição Farquhar→Maria mais fluida via som do trem
-- Check 3: Clichê — "trem assombrado" EVITADO (não há fantasma, há burocracia); "explorador mau" SUBVERTIDO (Farquhar não é vilão caricato, é contabilista); "selva maldita" ELEVADA (a selva não é má, é contábil)
-- Check 4: Originalidade — ângulo burocrático-contábil do horror ferroviário amazônico; variável X como métrica de horror; Maria como contador da floresta; eco temporal 1907-1953
-- Check 5: Satisfação — imagem final das cruzes se estendendo pelo traçado ressoa; "variável X é infinita" assombra; Farquhar morrendo ouvindo o trem que construiu
-- Check 6: Integração — rebuild passará, validador aceitará validator_slug ascii
-- Check 7: Legado — estabelece tom da série (burocracia vs carne), deixa ganchos: Cap 2 (Oswaldo Cruz), Cap 3 (arqueóloga 2025), Cap 4 (voz da ferrovia/arquivo)
-
-**Orgulho:** A cena da criança contando dormentes como oração; a variável X escrita no caderno de Farquhar; o final que estende o horror para além do tempo histórico; Conselheiro com seu cheiro que não sai.
-
-**Melhorável:** Aprofundar ainda mais o madeireiro Conselheiro — dar-lhe uma cena só dele na mata; suavizar a transição entre cenas III e IV.
-
-**Sementes:** Cap 2 — Dr. Oswaldo Cruz inspeciona em 1910, vê o que Farquhar não vê, relatório que "não existe"; Cap 3 — Arqueóloga forense em 2025 escava cemitério da Candelária, encontra corpos que não batem com registros; Cap 4 — A voz do arquivo/ferrovia que não para de contar.
-
-**Validador:** validator_slug "madeira-mamore" confirmado; front matter completo; contagem ~38.500 chars.
