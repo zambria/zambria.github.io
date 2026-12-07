@@ -17,8 +17,7 @@ fontes:
 
 # A Biblioteca dos Nomes Apagados - Capítulo 1: O Último Leitor
 
-## A Primeira Ausência
-
+## O Catálogo que Sangra
 O catálogo de cartões de madeira não deveria sangrar.
 
 O Dr. Arlindo Varella sabia disso com a mesma certeza com que sabia seu próprio nome — Arlindo Varella, nascido em 12 de março de 1958, em Campinas, filho de Joaquim e Maria, pai de dois filhos que não o visitavam há sete anos, professor aposentado de Linguística Histórica, especialista em manuscritos medievais e sistemas de escrita extintos, último curador da Biblioteca Central de Vargem Grande. Ele sabia seu nome. Sabia sua história. Sabia o peso dos próprios ossos na cadeira de carvalho onde passava quatorze horas por dia, seis dias por semana, há vinte e três anos.
