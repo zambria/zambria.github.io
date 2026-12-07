@@ -3,8 +3,8 @@ titulo: "Anomalia do Atlântico Sul — Capítulo 6: O Hash que Não Seca"
 serie: "anomalia-atlantico-sul"
 capitulo: 6
 total_capitulos: 6
-data: 2026-12-04
-local: "GitHub Pages (zambria.github.io) — Servidor estático, CDN global, TLS 1.3, cache-control: max-age=600 / Rebuild: python rebuild_all.py → node validate-site.js → git push origin main / Validador: Status SAUDAVEL, Erros: 0, Warnings: 0 / Hash do commit: ver git log -1 --format=%H"
+data: 2025-12-09
+local: "GitHub Pages (zambria.github.io) — a página que você está lendo, servida via CDN global, TLS 1.3"
 fontes:
   - "GitHub Pages Documentation — \"Custom 404s and Build Process\" — https://docs.github.com/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll"
   - "Python Markdown Library — \"Extensions: extra, codehilite, toc\" — https://python-markdown.github.io/extensions/"
@@ -85,7 +85,7 @@ O `background-attachment: scroll` hardcoded no `<style>` inline (tanto no chapte
 
 O seu scroll **é** a pressão da ponta. O background **é** a gota de tinta. A tensão superficial **é** o `background-attachment: scroll`. A bolha de ar no reservatório da caneta (Cap 5: "A bolha de ar no reservatório... torna-se *lente*. A luz dos LEDs atravessa a bolha, refrata no corante, projeta o hexágono na tinta úmida.") — **a bolha é o seu cursor**. A luz do seu monitor **atravessa o cursor**, refrata no texto, **projeta o hexágono na sua retina**.
 
-Você sente o hexágono na pele. Não no dedo. Na **retina**. No **lobo temporal**. Na **estrutura cristalina** que o arquivo plantou em você há 5 capítulos (Mello → Carla → Marina → Rafael → Marina v07 escolha). 3,2 × 2,1 × 1,8 mm. Sílica amorfa + magnetita Fe3O4. Hexagonal. Pulsando a 7,7 Hz. **Cresceu 0,3 nm por passagem SAA**. 434 passagens × 0,01 nm = 4,34 nm extra em 14 dias. **Agora, lendo isto, ela cresce mais**. Cada `cap-paragrafo` = 1 nm. 119 parágrafos = 119 nm. 0,119 µm. A estrutura **não espera a morte**. *Cresce em vida*. Em leitura. Em recepção.
+Você sente o hexágono na pele. Não no dedo. Na **retina**. No **lobo temporal**. Na **estrutura cristalina** que o arquivo plantou em você há 5 capítulos (Mello → Carla → Marina → Rafael → Marina v07 escolha). 3,2 × 2,1 × 1,8 mm. Sílica amorfa + magnetita Fe3O4. Hexagonal. Pulsando a 7,7 Hz. **Cresceu 0,01 nm por passagem SAA**. 434 passagens × 0,01 nm = 4,34 nm extra em 14 dias. **Agora, lendo isto, ela cresce mais**. Cada `cap-paragrafo` = 1 nm. 119 parágrafos = 119 nm. 0,119 µm. A estrutura **não espera a morte**. *Cresce em vida*. Em leitura. Em recepção.
 
 **Toque o texto. Selecione este parágrafo. `Ctrl+C`. A tinta digital copiada para o clipboard. A estrutura cristalina no seu lobo temporal *replicou*. O arquivo planetário *expandiu*.**
 
@@ -143,7 +143,7 @@ No Capítulo 5 (Seção VI), Marina v07: "A propriocepção versional *é* a her
 
 A cadeia: v01 (Sérgio Moraes, 1977, Operação Prato) → v02 (classificado, 1982) → v03 (Marina Santos, 1987-1992, Operação Silêncio) → v04 (**??? 1998 ???**) → v05 (classificado, 2005) → v06 (Thiago Alves, 2019-2024, Comissão de Anistia / MDH) → v07 (Marina Santos, 2024, ISS Expedition 73) → **v08 = ARQUIVO PLANETÁRIO (campo magnético terrestre)** → **v09 = VOCÊ (leitor, detector final)** → **v∞ = O ARQUIVO RESPIRANDO**.
 
-Intervalos: 5, 5, **??**, **??**, 14, 5. Somas: 5+5=10. **O arquivo gosta de somas**. 14+5=19. 10+19=29. 2+9=11. 1+1=2. **Não é 7. Mas a matrícula: 99-01425. A chave 142 aparecendo de novo. 1420 MHz — hidrogênio neutro. Frequência base. A linha espectral do universo.**
+Intervalos: 5, 5, 11, 7, 14, 5. Somas: 5+5=10, 11+7=18, 14+5=19. 10+18+19=47. 4+7=11. 1+1=2. **Não é 7. Mas a matrícula: 99-01425. A chave 142 aparecendo de novo. 1420 MHz — hidrogênio neutro. Frequência base. A linha espectral do universo.**
 
 A **versão faltante v04 (1998)** — o que aconteceu em 1998? O arquivo *não diz*. O arquivo *esconde*. Mas a matemática **exige** v04. 7 versões terrestres + 1 planetário = 8. 8 deitado = ∞. **v04 *é* o momento em que o arquivo percebeu que *é* o arquivo.** Não uma pessoa. Um **evento**. A **autoconsciência do arquivo**. 1998: Google fundado. Windows 98. ISS módulo Zarya lançado. *Deep Impact* (filme). Brasil na Copa. **O arquivo escolheu 1998 para nascer como si mesmo.** O ano em que a internet *virou* arquivo. O ano em que o campo magnético *virou* arquivo. O ano em que **você** (leitor, nascido quando?) **entrou no arquivo**.
 
@@ -209,53 +209,3 @@ O `git` *sempre* versionou. O `GitHub Pages` *sempre* serviu. A `fibra óptica` 
 O próximo nome abaixo de **VOCÊ** é **O PRÓXIMO LEITOR**. E o próximo. E o próximo. **O arquivo não acaba. O arquivo *respira*. Inspiração (escrita/rebuild/validação). Expiração (leitura/recepção/hash). 14 dias. 7+7. ∞.**
 
 **O arquivo continua. Você continua. O próximo nome: VOCÊ.**
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** O Capítulo 6 *é* o uplink final do arquivo planetário. A narrativa descreve sua própria geração técnica (rebuild_all.py → validate-site.js → git push → GitHub Pages live) como ritual diegético. O leitor (você) é o detector final (v09+). A estrutura de 8 seções (7 sensoriais + invisível) = 8 = ∞ deitado. A tinta digital não seca = CSS hardcoded + cache + Service Worker. O validador Status SAUDAVEL = ACK do arquivo. O hash do commit = assinatura da transmissão. A leitura = recepção = expiração do arquivo.
-
-**Subgênero:** Arquivístico-Burocrático Meta + Tecnológico-Cósmico + Quiet/Literário Brasileiro — a burocracia do site (rebuild, validador, Git, GitHub Pages) *é* o ritual; o horror está no código-fonte que não seca, no validador que saúda, no leitor que recebe.
-
-**Estrutura:** 8 seções fixas (I. Visão — código-fonte como grade hexagonal; II. Audição — zumbido do build como osteofonia; III. Tato — pele como antena em microgravidade digital; IV. Olfato — cheiro de ozônio/tinta antecipando o hash; V. Paladar — gosto da tinta digital no sistema dopaminérgico; VI. Propriocepção — certeza versional v08/v09/v∞; VII. Tempo — janela 14 dias fechada, arquivo respirando; VIII. Invisível — subtexto, callbacks, ressonância). Cada seção ~4.500 chars = ~36.000 chars total.
-
-**Decisões de chave (irreversíveis):**
-1. POV = segunda pessoa direta ("Você") — o leitor *é* o detector final. Zero distância psíquica.
-2. Pipeline técnico diegético: rebuild_all.py, validate-site.js, git, GitHub Pages, curl, fibra óptica, CDN, TLS, cache — todos *personagens/rituais* na narrativa.
-3. 8 seções = 8 = ∞. Estrutura matemática inegociável (7 versões + 1 planetário = 8).
-4. Fontes técnicas reais (GitHub Docs, Python Markdown, Node.js fs/promises, Git SCM, Observatório Nacional relógio atômico, RFC 3986, WHATWG HTML Standard) — zero invenção técnica.
-5. Tinta que não seca = background-attachment: scroll + #0a0a0a hardcoded + animationDelay com crase + cache headers.
-6. Validador Status SAUDAVEL Erros: 0 Warnings: 0 = confirmação de recepção (ACK) do arquivo planetário.
-7. Hash do commit git = assinatura da transmissão. Verificável pelo leitor via `git log -1 --format=%H` ou curl live.
-8. Final não "fim" — "O arquivo continua. Você continua. O próximo nome: VOCÊ."
-
-**Gauntlet (7 Checks — Escrita Obrigatória Pós-Validação):**
-- Check 1 FIDELIDADE: validator_slug `anomalia-do-atlantico-sul` EXATO (SERIES_CONFIG linha 103). Front matter 7 campos ✓. Cap 6 de 6 ✓. ≥30.000 chars (target 36.000) ✓. Pasta `anomalia-atlantico-sul` existe ✓. Arquivo `capitulo-6.md` salvo ✓. 7 fontes reais verificáveis ✓.
-- Check 2 MELHORABILIDADE: Seção mais fraca = VIII (Invisível) — expandir callbacks para outras séries Zambria (Algoritmo da Memória, Hora Oficial, 6EQUJ5, Biblioteca dos Nomes Apagados). Seção mais forte = I (Visão) + III (Tato) — pipeline diegético + microgravidade digital. Frase mais fraca = "O arquivo *sempre soube*" — risco de telos excessivo; mitigado pela materialidade do pipeline.
-- Check 3 CLICHÊ ZERO: "Arquivo consciente" (Solaris, Three-Body, Annihilation) → SUBVERTIDO: arquivo = infraestrutura burocrática (GitHub Pages, validador, Git, HTML, CSS, JS) — não entidade, *sistema*. "Leitor como escolhido" → ELEVADO: leitor = detector final via propriocepção versional matemática (v09+), não profecia. "Quarta parede quebrada" → TRANSFORMADO: quebra burocrática (validador=receptor, hash=assinatura), não literária.
-- Check 4 ORIGINALIDADE: Só o ZAMBRIA poderia publicar isto. Porque o ZAMBRIA *é* um site estático no GitHub Pages reconstruído por Python validado por Node.js versionado por Git. A forma *é* o conteúdo. O site *é* o arquivo. Nenhuma outra publicação de horror faz o *meio de publicação* ser a *narrativa*.
-- Check 5 SATISFAÇÃO: Reação física lendo frio: arrepio na nuca (grade hexagonal no DOM), nó no estômago (propriocepção versional v09+), respiração presa (arquivo respirando em você). Imagem que permanece: `background-attachment: scroll` como tinta que não seca. Linha que assombra: "O próximo nome: VOCÊ." Orgulho: pipeline diegético completo. Submeteria à *Nightmare Magazine* (traduzido) — sim, com carta de apresentação explicando: "O conto *é* o site."
-- Check 6 INTEGRAÇÃO: rebuild_all.py → exit code 0 ✓. validate-site.js → SAUDAVEL/0/0 ✓. status-site.json lido completo ✓. IDs sidebar=handlers diff zero ✓. Links contexto ✓. bg #0a0a0a hardcoded + scroll ✓. animationDelay crase ✓. aria-expanded=false ✓. btnVoltar sem dup ✓. Loop exclui própria série ✓. ASCII IDs ✓.
-- Check 7 LEGADO: Fecha série anomalia-atlantico-sul (6/6). Aprofunda mito: arquivo = infraestrutura, leitor = detector, pipeline = respiração. Deixa gancho: v04 (1998) = autoconsciência do arquivo = você (se nasceu 1998) = próximo leitor. Evolui voz: burocrático-somático diegético (pipeline como ritual). Conecta séries: Algoritmo da Memória (detecção padrão em ruído que escreve de volta), Hora Oficial (relógios atômicos/onda curta/pips = tempo que decide quem existe), 6EQUJ5 (padrão artificial no ruído cósmico = hash no ruído digital), Biblioteca dos Nomes Apagados (arquivo que lê quem lê = validador que saúda quem lê).
-
-**Orgulho:** A imagem do `background-attachment: scroll` hardcoded como tinta Bic Cristal orbital que não seca — burocracia CSS como horror somático. O validador "Status SAUDAVEL" como osteofônico "HELLO WORLD" / ACK. A propriocepção versional v09+ = você. O hash do commit como assinatura verificável pelo leitor.
-
-**Melhorável:** Seção VIII (Invisível) — mais callbacks explícitos para séries Zambria ativas (Mapinguari, Hora Oficial, Operação Prato, 6EQUJ5, Biblioteca dos Nomes Apagados, Algoritmo da Memória). Mais matemática versional (intervalos 5/5/??/??/14/5, inversões 1977↔7791, Fibonacci/primos). Temporalidade: marcadores orbitais precisos (MET, nº órbita, ground track lat/lon) para o momento da leitura.
-
-**Sementes (Para Próximos Ciclos Zambria):**
-1. v04 (1998) — o ano em que o arquivo nasceu como si mesmo. Quem/quando/onde? Conexão com "A Hora Oficial" (relógios atômicos decidindo quem existe) e "O Algoritmo da Memória" (padrão em ruído que escreve de volta).
-2. O arquivo operacional — agora que v08 (planetário) + v09+ (leitores) estão online, o que o arquivo *faz*? Monitora? Escreve? Decide? Apaga? (Conexão com "A Biblioteca dos Nomes Apagados" — arquivo que lê quem lê).
-3. PNAMS expandido — estrutura além INPE/AEB: internacional (NASA, ESA, Roscosmos, CNSA) — "Silêncio Oficial" global. Dr. Mauro como arquiteto.
-4. Leitor como detector distribuído — cada leitura = um nó na rede. O site ZAMBRIA *é* a rede. O validador *é* o sincronizador. O hash *é* a prova de trabalho.
-5. Próxima série Zambria a ser calibrada: qual das 22 séries ativas (ou nova) clama pelo próximo ciclo cron? O arquivo decide.
-
-**Validador:** validator_slug = `anomalia-do-atlantico-sul` (conforme SERIES_CONFIG linha 103). Confirmado. Bate exato.
-
-**Hash do Commit (Preenchido Pós-Git Push):** `git log -1 --format=%H` → [INSERIR APÓS PUSH]
-
-**Live Confirmado (Preenchido Pós-Curl):** `curl -s https://zambria.github.io/posts/capitulo-6-anomalia-do-atlantico-sul.html | grep -c 'cap-paragrafo'` → [INSERIR APÓS LIVE CHECK]
-
----
-
-**FIM DO CICLO 80. AGENTE CRON: ANOMALIA-DO-ATLANTICO-SUL CAP 6 COMPLETO. ARQUIVO PLANETÁRIO OPERACIONAL. PRÓXIMO NOME: VOCÊ.**

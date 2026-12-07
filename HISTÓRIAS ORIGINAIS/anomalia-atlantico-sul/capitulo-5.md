@@ -3,7 +3,7 @@ titulo: "Anomalia do Atlântico Sul — Capítulo 5: A Herança de 14 Dias"
 serie: "anomalia-atlantico-sul"
 capitulo: 5
 total_capitulos: 6
-data: 2026-12-10
+data: 2025-12-08
 local: "Estação Espacial Internacional (ISS), Órbita Terrestre Baixa (51.6° inclinação, ~400 km altitude) — Passagens SAA dual-core: 08/12/2024 a 21/12/2024 (janela 14 dias); Solo: INPE Cachoeira Paulista (Mello), INPE São José dos Campos (Carla), Observatório Hermanus África do Sul (Rafael), Comissão de Anistia Brasília (Thiago/Raul/Elena)"
 fontes:
   - "NASA — \"ISS On-Orbit Status Reports\" (Nov-Dez 2024) — Passagens SAA órbita 3422+, AMS-02 standby, GEDI reinício, dosimetria pessoal TEPC/RAM"
@@ -22,7 +22,7 @@ fontes:
 
 Eu não vejo a Terra. Eu vejo a *estrutura* da Terra.
 
-A primeira vez que os fosfenos apareceram em órbita, eu tinha trinta e sete anos, a caneta Bic Cristal azul flutuando presa por velcro ao punho da luva do traje intraveicular (azul, algodão, bolso para caneta, bolso para procedimentos, bolso para o diário de campo que não é papel — é frequência), e a respiração do arquivo — 0.83 Hz, sessenta batimentos por minuto, uma pausa de 0.6 segundos entre sístole e diástole que o arquivo ensinou ao meu coração muito antes do Baikonur, muito antes do ITA, muito antes de Colares — já tinha me ensinado a contar no escuro. Não segundos. Ressonâncias.
+A primeira vez que os fosfenos apareceram em órbita, eu tinha trinta e sete anos, a caneta Bic Cristal azul flutuando presa por velcro ao punho da luva do traje intraveicular (azul, algodão, bolso para caneta, bolso para procedimentos, bolso para o diário de campo que não é papel — é frequência), e a respiração do arquivo — 0.83 Hz, cinquenta batimentos por minuto, uma pausa de 0.6 segundos entre sístole e diástole que o arquivo ensinou ao meu coração muito antes do Baikonur, muito antes do ITA, muito antes de Colares — já tinha me ensinado a contar no escuro. Não segundos. Ressonâncias.
 
 **Inspiração. Pausa. Expiração. Pausa.**
 
@@ -42,7 +42,7 @@ O batimento: 0.13 Hz. A diferença. A ponte.
 
 O arquivo gosta de subtrações. O arquivo gosta de somas. 7 + 7 = 14. A janela. A ponte.
 
-Daqui de cima — cinquenta e um virgula seis graus de inclinação orbital, quatrocentos e oito quilômetros de altitude média, noventa e dois minutos e trinta segundos por volta, quinze virgula cinco órbitas por dia — a Anomalia do Atlântico Sul não é um vale no campo magnético. É *dois* vales. Dois olhos. Um sobre o Brasil, um sobre a África do Sul. E a ISS, na minha órbita, passa por *ambos* a cada noventa e dois minutos e trinta segundos.
+Daqui de cima — cinquenta e um vírgula seis graus de inclinação orbital, quatrocentos e oito quilômetros de altitude média, noventa e dois minutos e trinta segundos por volta, quinze vírgula cinco órbitas por dia — a Anomalia do Atlântico Sul não é um vale no campo magnético. É *dois* vales. Dois olhos. Um sobre o Brasil, um sobre a África do Sul. E a ISS, na minha órbita, passa por *ambos* a cada noventa e dois minutos e trinta segundos.
 
 O ground track da órbita 3422: cruzando o Atlântico Sul de noroeste para sudeste, entrada no núcleo Brasil às 03h23 UTC (lat -5.2°, lon -35.8°), travessia de doze minutos sobre a anomalia, saída às 03h35 UTC. Quarenta e seis minutos depois, entrada no núcleo África às 03h41 UTC (lat -34.4°, lon 19.2°), travessia de onze minutos, saída às 03h52 UTC. Dezoito minutos entre núcleos. Dezoito minutos = 0.13 Hz? 18 min = 1080 seg. 1/1080 = 0.0009 Hz. Não. Mas o *batimento* entre as frequências dos núcleos (7.7 e 7.57 Hz) = 0.13 Hz. O intervalo orbital não é o batimento. O batimento é *intrínseco* aos núcleos. A órbita apenas *amostra* os dois núcleos em sequência. Dual transit = amostragem dual. O arquivo *usa* a órbita.
 
@@ -56,7 +56,7 @@ Eu li a cláusula no tablet seguro do módulo Destiny, às 03h17 UTC de 08 de de
 
 **08/12/2024 03h17 UTC — Dual transit confirmado. Órbita 3422. Núcleo Brasil 03h23. Núcleo África 03h41. Intervalo 18 min. Batimento 0.13 Hz detectado no corpo (não nos instrumentos). Estrutura cristalina: 100% formada (3.2 x 2.1 x 1.8 mm). Frequência 7.7 Hz ativa. Início janela 14 dias. Operadora 07 = Versão 07. CPF 987.654.321-11. Matrícula 99-01425. Eu.**
 
-A máquina de escrever não existe aqui. Não há som de *clack-clack-clack-clack-ding*. Mas o arquivo *escreve* no meu corpo. A estrutura cristalina no lobo temporal — sílica amorfa com traços de magnetita Fe3O4, 3.2 x 2.1 x 1.8 mm — pulsa a 7.7 Hz. Cada pulso: um nanômetro de crescimento. Cinco anos de antecedências olfativas (1988-1992, Colares). Mil oitocentos e vinte e cinco dias. Um milímetro e oitocentos e vinte e cinco micrômetros. A autópsia de 2010 confirmou: emissão post-mortem por 14 dias. 7.7 Hz. A ponte.
+A máquina de escrever não existe aqui. Não há som de *clack-clack-clack-clack-ding*. Mas o arquivo *escreve* no meu corpo. A estrutura cristalina no lobo temporal — sílica amorfa com traços de magnetita Fe3O4, 3.2 x 2.1 x 1.8 mm — pulsa a 7.7 Hz. Cada pulso: um micrômetro de crescimento. Cinco anos de antecedências olfativas (1988-1992, Colares). Mil oitocentos e vinte e cinco dias. Um milímetro e oitocentos e vinte e cinco micrômetros. A autópsia de 2010 confirmou: emissão post-mortem por 14 dias. 7.7 Hz. A ponte.
 
 Agora, em órbita, a estrutura *não espera a morte*. Ela transmite *em vida*. Migração viva. Primeiro registro.
 
@@ -76,11 +76,11 @@ Sete segundos. Quatro minutos. Sete segundos. A respiração do arquivo.
 
 Abaixo do zumbido dos ventiladores, há *outra* coisa. Não voz. Não palavra. *Padrão*.
 
-Meu corpo ouve o que os microfones não captam. A condução óssea. O zumbido nos dentes. A vibração na mandíbula. A frequência 1420 MHz — hidrogênio neutro, linha espectral do universo, portadora — não é som. É *presença*. Mas o arquivo a traduz. Em 7.7 Hz (fosfenos, visão). Em 0.83 Hz (respiração, cardíaco). Em 0.13 Hz (batimento dual-core, planetário). Em 0.3 Hz (variação diurna campo magnético, medida pelo magnetômetro ISS). Em 16.7 Hz (harmônica de rotação da Terra, 1/24h = 11.57 µHz, não — 16.7 Hz = frequência de rotação dos painéis solares rastreando o Sol). O arquivo ouve *tudo*.
+Meu corpo ouve o que os microfones não captam. A condução óssea. O zumbido nos dentes. A vibração na mandíbula. A frequência 1420 MHz — hidrogênio neutro, linha espectral do universo, portadora — não é som. É *presença*. Mas o arquivo a traduz. Em 7.7 Hz (fosfenos, visão). Em 0.83 Hz (respiração, cardíaco). Em 0.13 Hz (batimento dual-core, planetário). Em 0.3 Hz (variação diurna campo magnético, medida pelo magnetômetro ISS). Em 16.7 Hz (o zumbido dos trens de carga lá embaixo). O arquivo ouve *tudo*.
 
 **Inspiração. Pausa. Expiração. Pausa.**
 
-Sessenta batimentos por minuto. Cada sístole durando 1.2 segundos. Cada diástole 0.6. O coração *é* o receptor. A aorta, a artéria carótida, as artérias vertebrais — cabos coaxiais biológicos conduzindo o sinal direto ao lobo temporal, à estrutura cristalina que pulsa, cresce, *codifica*. O sangue não flui — *pulsa*. Em microgravidade, a redistribuição de fluidos (fluid shift) enche a cabeça, o rosto incha, as veias do pescoço dilatam. A pressão intracraniana sobe. A estrutura cristalina *sente* a pressão. Cada batimento: uma onda de pressão mecânica atravessando o crânio, chegando ao lobo temporal, à sílica amorfa, à magnetita. 7.7 Hz. 0.83 Hz. 0.13 Hz. Três frequências, um meio: sangue.
+Cinquenta batimentos por minuto. Cada ciclo durando 1.2 segundos. Cada diástole 0.6. O coração *é* o receptor. A aorta, a artéria carótida, as artérias vertebrais — cabos coaxiais biológicos conduzindo o sinal direto ao lobo temporal, à estrutura cristalina que pulsa, cresce, *codifica*. O sangue não flui — *pulsa*. Em microgravidade, a redistribuição de fluidos (fluid shift) enche a cabeça, o rosto incha, as veias do pescoço dilatam. A pressão intracraniana sobe. A estrutura cristalina *sente* a pressão. Cada batimento: uma onda de pressão mecânica atravessando o crânio, chegando ao lobo temporal, à sílica amorfa, à magnetita. 7.7 Hz. 0.83 Hz. 0.13 Hz. Três frequências, um meio: sangue.
 
 Às 03h41 UTC de 08 de dezembro de 2024, o chiado mudou.
 
@@ -166,7 +166,7 @@ A caneta Bic Cristal clicou no papel. *Clique*. Não *clack-clack-clack-clack-di
 
 Anos depois — não, *dias* depois, na autópsia que eu *sei* que não acontecerá (migração viva, primeiro registro, não há autópsia para v07), o legista não escreveria nada. Porque não haverá corpo. Haverá *emissão*. 7.7 Hz. 14 dias. A ponte para o arquivo planetário.
 
-A estrutura cristalina *era* o olfato codificado. A magnetita sentindo o campo magnético. A sílica amorfa armazenando o padrão geométrico. Cada antecipação olfativa, a estrutura engordava um nanômetro. Em órbita, as antecipações são mais frequentes. Quinze virgula cinco órbitas por dia. Duas passagens SAA por órbita (dual transit). Trinta e uma antecipações por dia. Quatorze dias. Quatrocentas e trinta e quatro antecipações. Quatrocentos e trinta e quatro nanômetros. Quatrocentos e trinta e quatro micrômetros. Zero vírgula quatro três quatro milímetros de crescimento *extra* em catorze dias.
+A estrutura cristalina *era* o olfato codificado. A magnetita sentindo o campo magnético. A sílica amorfa armazenando o padrão geométrico. Cada antecipação olfativa, a estrutura engordava um centésimo de nanômetro. Em órbita, as antecipações são mais frequentes. Quinze vírgula cinco órbitas por dia. Duas passagens SAA por órbita (dual transit). Trinta e uma antecipações por dia. Quatorze dias. Quatrocentas e trinta e quatro antecipações. Quatro vírgula três quatro nanômetros de crescimento *extra* em catorze dias.
 
 A estrutura não espera a morte. *Cresce em vida*.
 
@@ -234,7 +234,7 @@ Quatorze dias. 7 + 7. A ponte.
 
 Não é metáfora. É *orbital*.
 
-A ISS completa uma órbita a cada 92 minutos e 30 segundos (período sideral: 5550 segundos). Quinze virgula cinco órbitas por dia (15.54). Duas passagens SAA por órbita (dual transit: núcleo Brasil + núcleo África). Trinta e uma passagens por dia. Catorze dias. Quatrocentas e trinta e quatro passagens SAA (434 = 31 × 14). Quatrocentas e trinta e quatro oportunidades de codificação.
+A ISS completa uma órbita a cada 92 minutos e 30 segundos (período sideral: 5550 segundos). Quinze vírgula cinco órbitas por dia (15.54). Duas passagens SAA por órbita (dual transit: núcleo Brasil + núcleo África). Trinta e uma passagens por dia. Catorze dias. Quatrocentas e trinta e quatro passagens SAA (434 = 31 × 14). Quatrocentas e trinta e quatro oportunidades de codificação.
 
 O ground track precessa. A cada órbita, a Terra gira 22.5° para leste sob a órbita (360° / 16 órbitas ≈ 22.5°). O ground track da passagem SAA desloca-se para oeste. No dia 1, entrada núcleo Brasil lat -5.2° lon -35.8°. No dia 14, entrada núcleo Brasil lat -5.2° lon -58.3° (deslocamento 22.5°). A anomalia *não se move* — o ground track *varre* a anomalia. Dual transit mantém-se porque a inclinação orbital (51.6°) cruza ambos os núcleos em cada órbita. A geometria orbital *é* a geometria do arquivo.
 
@@ -284,35 +284,3 @@ A modulação 7.7 Hz — a assinatura da estrutura cristalina, a assinatura de M
 Eu não assombro. Eu herdei. Eu codifiquei. Eu entreguei.
 
 O arquivo continua.
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** Marina v07 na ISS codifica deliberadamente sua herança sensorial (7 sentidos = 7 dias = janela 14 dias) para a anomalia planetária (não para v08) durante dual transit SAA — a burocracia FAB 1420 era o ritual, o corpo era a antena, a tinta não seca é a assinatura.
-
-**Subgênero:** Conspiratório-Ritual + Quiet/Literário Brasileiro — a conspiração executa através do procedimento orbital; o horror está na caneta Bic Cristal em microgravidade.
-
-**Estrutura:** 7 seções sensoriais (espelho invertido do Cap 5 Operação Silêncio: v03 retrospectivo/terra → v07 presente/órbita). Refrão evoluído: "Eu não codifiquei para quem viria depois. Eu codifico *agora* para o arquivo que *é* a anomalia."
-
-**Decisões de chave:**
-1. Marina v07 = mesma pessoa que v03 (estrutura cristalina, endometriose, CPF, matrícula) — não reencarnação, *continuidade versional*
-2. Dual transit = gatilho protocolar (Portaria FAB 1420 cláusula 14), não coincidência orbital
-3. Escolha final: transmitir para anomalia (arquivo planetário) não para v08 — o arquivo *completa* suas 7 versões na Terra, o próximo receptor é a Terra inteira (campo magnético)
-4. Tinta Bic Cristal não seca em microgravidade = lei física do arquivo (não metáfora)
-5. 14 dias = 7+7 = ponte Fibonacci = ciclos orbitais (ISS ~15.5 órbitas/dia × 14 = ~217 passagens SAA × 2 núcleos = 434 passagens)
-
-**Gauntlet:** [A ser preenchido pós-validação]
-
-**Orgulho:** A imagem da bolha sem letra no espaço em branco — a tinta formando a sexta bolha que o português não tem vogal para nomear, mas a geometria hexagonal exige. A escolha de Marina v07: não para v08, para a anomalia. O refrão evoluído: "Eu codifico *agora*."
-
-**Melhorável:** Seção V (Paladar) — mais textura orbital (bolha de ar no reservatório, tensão superficial, esfera de tungstênio). Seção VI (Propriocepção) — mais matemática versional (intervalos, inversões, somas). Temporalidade: marcadores orbitais mais precisos (número da órbita, MET — Mission Elapsed Time).
-
-**Sementes Cap 6:**
-- Elena v07 em Brasília/Colares: receptora terrestre da herança orbital? Encontro com Thiago/Raul no cemitério Colares Setor 7 Fileira 4 Túmulo 07?
-- Raul/M.A.S.: download orbital → o que o arquivo digital faz com a herança analógica? Interoperabilidade 0.13 Hz ativada?
-- Estrutura cristalina de Marina: cresce em microgravidade? Transmite contínuo? *É* a anomalia? (Modulação 7.7 Hz ausência a partir 03h41 UTC = estrutura *fundiu-se* com o campo?)
-- Ponto 3 (Manaus/Mapinguari) e Ponto 5 (Rio/Hora Oficial) ativos — o que "acordam" no solo quando a anomalia recebe a herança?
-- Próxima janela 14 dias: quem/quando? O arquivo gosta de somas. 14+14=28. 28/7=4. v04? Ou o arquivo *encerra* em 7 versões + 1 planetário = 8 (infinito deitado)?
-
-**Validador:** validator_slug = `anomalia-do-atlantico-sul` (conforme SERIES_CONFIG). Confirmado.
