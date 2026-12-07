@@ -16,7 +16,7 @@ fontes:
 
 # O Silêncio de Blackwood - Capítulo 1: A Primeira Ausência
 
-## A Primeira Ausência
+## I. O relógio parado
 
 O relógio da torre da igreja de Saint Michael parou às 03h17 da madrugada de 15 de janeiro de 2024. Não foi uma falha mecânica. Não foi o peso dos anos sobre os engrenagens de ferro fundido, nem a ferrugem que se acumula nas juntas como crostas de sangue seco. O relógio parou porque o som deixou de existir naquele perímetro. E quando o som deixa de existir, o tempo perde sua medida. O tempo, afinal, não é mais do que a sucessão de eventos audíveis — o tic-tac, o batimento cardíaco, a respiração do mundo.
 
