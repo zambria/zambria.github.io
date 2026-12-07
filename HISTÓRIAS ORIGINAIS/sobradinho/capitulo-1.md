@@ -6,7 +6,7 @@ total_capitulos: 1
 data: 2026-12-04
 local: "Leito exposto do lago de Sobradinho, antiga Remanso, rio São Francisco, norte da Bahia, Brasil"
 fontes:
-  - "CHESF — Companhia Hidroelétrica do São Francisco, barragem de Sobradinho, rio São Francisco, Bahia, inauguração 1977"
+  - "CHESF — Companhia Hidroelétrica do São Francisco, barragem de Sobradinho, rio São Francisco, Bahia, inauguração 1979"
   - "Inundação do reservatório de Sobradinho e deslocamento forçado de comunidades (Remanso, Juazeiro, norte da Bahia), décadas de 1960-1970"
   - "IBGE — municípios e áreas afetadas pela formação do lago de Sobradinho"
   - "Registros de templos e fundações emergindo no leito do reservatório durante secas prolongadas, Bahia"
@@ -19,21 +19,21 @@ fontes:
 
 O primeiro aviso não foi a água sumindo. Foi o cheiro. Um cheiro que não constava de nenhum laudo da CHESF, que nenhum boletim do ONS nomeou, que nenhum relatório de nível do reservatório lembrou de transcrever. O cheiro chegou à janela da cozinha de Dona Alzira — não a mesma Alzira de Varginha, esta outra Alzira, de Remanso, Bahia — na noite em que o lago de Sobradinho decidiu devolver o que havia engolido, e ela fechou a janela com a mão trêmula antes de entender por quê. O cheiro era de lama antiga, de peixe seco sob o sol, de concreto partido submerso por décadas, e por baixo de tudo um doce rançoso — mel queimado no fundo de uma panela deixada no fogo, o mesmo cheiro que o arquivo guarda quando abre uma pasta que não devia ser aberta. Dona Alzira não era hidróloga. Não lia relatório da CHESF. Não conhecia o nome de Sobradinho além de ser a barragem que afogou a cidade onde ela nasceu, onde criou os filhos, onde o marido trabalhou na usina antes do deslocamento. Ela apenas fechou a janela, e o cheiro ficou do lado de fora, como um hóspede que fora convidado sem que ela soubesse.
 
-Eu li isso num depoimento digitado, papel fininho de impressora matriz, trinta anos depois. O papel amarelou nas bordas. A tinta borrou em dois pontos. Não há assinatura no final. Só o nome: Alzira P., sem sobrenome completo, sem telefone, sem endereço além de "Remanso, Bahia, debaixo d'água." Eu sou o homem que reúne esses papéis. Não sou jornalista, não sou policial, não sou engenheiro. Sou arquivista. Meu trabalho é colocar ordem no que não tem ordem, e o caso Sobradinho é, acima de tudo, desordem empilhada em pastas de arquivo morto debaixo de quatro mil metros quadrados de água parada.
+Eu li isso num depoimento digitado, papel fininho de impressora matriz, trinta anos depois. O papel amarelou nas bordas. A tinta borrou em dois pontos. Não há assinatura no final. Só o nome: Alzira P., sem sobrenome completo, sem telefone, sem endereço além de "Remanso, Bahia, debaixo d'água." Eu sou o homem que reúne esses papéis. Não sou jornalista, não sou policial, não sou engenheiro. Sou arquivista. Meu trabalho é colocar ordem no que não tem ordem, e o caso Sobradinho é, acima de tudo, desordem empilhada em pastas de arquivo morto debaixo de quatro mil quilômetros quadrados de água parada.
 
 O cheiro que Alzira sentiu foi o primeiro aviso. O segundo veio quando a seca, aquela seca longa de 2026 que o noticiário tratou como número e não como tragédia, abaixou o nível do reservatório o suficiente para expor o que ninguém queria ver. O leito. O fundo. A cidade que não devia estar de volta.
 
-Fui até lá porque o arquivo me chamou. Não por carta, não por telefone. Pelo silêncio dos relatórios. Os relatórios da CHESF falam de vazão, de turbine, de nível máximo de operação, de fundo morto, mas não falam do que fica no fundo quando a água se vai. Não falam da igreja. Não falam do sino. Não falam dos ossos que a lama segura.
+Fui até lá porque o arquivo me chamou. Não por carta, não por telefone. Pelo silêncio dos relatórios. Os relatórios da CHESF falam de vazão, de turbina, de nível máximo de operação, de fundo morto, mas não falam do que fica no fundo quando a água se vai. Não falam da igreja. Não falam do sino. Não falam dos ossos que a lama segura.
 
 Cheguei ao leito exposto às seis da manhã, o sol ainda baixo, o calor já um peso sobre a nuca. O lago de Sobradinho, aquele espelho de água que o noticiário chama de um dos maiores reservatórios do hemisfério sul, estava encolhido, retraído, como um animal que estivesse morrendo de sede. Onde deveria haver quilômetros de água, havia lama. Lama preta, úmida, grudenta, cheirando a enxofre e a peixe e a algo que não tinha nome. Pegadas. Minhas pegadas afundavam até o tornozelo. Cada passo fazia um som de sucção, como se o leito quisesse me manter, como se a lama não quisesse devolver o pé depois de colocá-lo ali.
 
-Caminei. O horizonte era de lama em todas as direções, interrompido apenas por tocos de árvore que a seca deixou de pé, como dedos de um morto tentando sair da cova. O cheiro fortei. Não, não foi o vento. O cheiro ficou comigo, entrou nas roupas, nos cabelos, e quando voltei para o carro o cheiro estava no carro também, impregnado no estofado, como se o leito tivesse me marcado, como se eu tivesse levado um pedaço de Remanso comigo sem pedir permissão.
+Caminei. O horizonte era de lama em todas as direções, interrompido apenas por tocos de árvore que a seca deixou de pé, como dedos de um morto tentando sair da cova. O cheiro ficou mais forte. Não, não foi o vento. O cheiro ficou comigo, entrou nas roupas, nos cabelos, e quando voltei para o carro o cheiro estava no carro também, impregnado no estofado, como se o leito tivesse me marcado, como se eu tivesse levado um pedaço de Remanso comigo sem pedir permissão.
 
-Encontrei a primeira fundação por acaso. Ou talvez não por acaso. Uma laje de concreto, retângulo exato de quatro por três metros, emergindo da lama como uma laje de obeso sobre uma mesa de autópsia. Batai-a com a ponta do sapato. Oco. O som de pedra oca, de algo que não devia estar ali, de algo que a água protegia e a seca estava expondo. Joelhos na lama. Aconchego do úmido contra a calça. Dedos no concreto. Frio. Um frio que não era de temperatura, era de profundidade, era o frio de algo que esteve debaixo de água por quase cinquenta anos e ainda não terminou de secar.
+Encontrei a primeira fundação por acaso. Ou talvez não por acaso. Uma laje de concreto, retângulo exato de quatro por três metros, emergindo da lama como um corpo sobre uma mesa de autópsia. Bati nela com a ponta do sapato. Oco. O som de pedra oca, de algo que não devia estar ali, de algo que a água protegia e a seca estava expondo. Joelhos na lama. Aconchego do úmido contra a calça. Dedos no concreto. Frio. Um frio que não era de temperatura, era de profundidade, era o frio de algo que esteve debaixo de água por quase cinquenta anos e ainda não terminou de secar.
 
 ## II. A cidade que saiu do mapa
 
-Remanso não existe mais no mapa oficial. Não como existia. O que existe é o lago de Sobradinho, o reservatório, a barragem da CHESF, os números de vazão e turbine. O que não existe, no papel, é a rua onde Dona Alzira morava, a praça onde as crianças brincavam, a igreja onde o sino tocava às seis da manhã e às seis da tarde. O que não existe, no papel, é Remanso. Existe apenas a inundação, o deslocamento forçado, o reassentamento, o termo de doação de terras que ninguém leu direito antes de assinar.
+Remanso não existe mais no mapa oficial. Não como existia. O que existe é o lago de Sobradinho, o reservatório, a barragem da CHESF, os números de vazão e turbina. O que não existe, no papel, é a rua onde Dona Alzira morava, a praça onde as crianças brincavam, a igreja onde o sino tocava às seis da manhã e às seis da tarde. O que não existe, no papel, é Remanso. Existe apenas a inundação, o deslocamento forçado, o reassentamento, o termo de doação de terras que ninguém leu direito antes de assinar.
 
 Eu li os papéis. Li os termos de doação, os laudos de desapropriação, os planos de reassentamento da CHESF dos anos 1960 e 1970. Papéis fininhos, tinta borrada, carimbos que não dizem o nome de ninguém, apenas números de processo. Processo 1.442/67. Processo 890/71. Processo que não leva nome de pessoa, apenas número de lote, área em hectares, valor de indenização pago em cruzeiros, depois em novos cruzeiros, depois em cruzados, depois em reais que já não valiam o que valiam quando foram prometidos.
 
@@ -43,7 +43,7 @@ E o que o mapa não diz é que a água não levou tudo. A água levou as casas, 
 
 Fui até a laje. Joelhos na lama preta. Dedos no concreto frio. A laje era de uma casa, eu sabia. Ou de um comércio. Ou de algo que a comunidade construiu com as próprias mãos antes de ser removida. Limpei a lama com a palma da mão. O concreto estava úmido, escuro, marcado por algo que não era apenas umidade. Marcas de dedos. Não, não marcas de dedos. Marcas de algo que pressionou o concreto enquanto ainda estava úmido, antes de secar, antes de ser submerso, antes de cinquenta anos de água. Algo que deixou sua assinatura no leito de Remanso antes de a água cobrir tudo.
 
-Levei a mão ao rosto. Suor. Poeira. Lama que ressecara na pele. Fechei os olhos. Ocheiro de enxofre. Ocheiro de peixe seco. Ocheiro de algo que estava debaixo d'água e agora não está mais.
+Levei a mão ao rosto. Suor. Poeira. Lama que ressecara na pele. Fechei os olhos. O cheiro de enxofre. O cheiro de peixe seco. O cheiro de algo que estava debaixo d'água e agora não está mais.
 
 Quando abri os olhos, vi a segunda fundação. Mais distante, meio enterrada na lama, retângulo menor. E depois a terceira. E depois uma linha reta de pedra que podia ser uma rua, podia ser um muro, podia ser a base de algo que eu não conseguia nomear. A cidade não havia desaparecido. A cidade estava ali, debaixo da lama, esperando que a secasse o suficiente para que alguém visse, para que alguém tocasse, para que alguém lembrasse.
 
@@ -179,7 +179,7 @@ E eu entendi, finalmente, o que a seca estava revelando. Não era a igreja. Não
 
 A marca nas costas. O nome na parede. A voz debaixo d'água.
 
-A água de Sobradinho não acaba. A água de Sobradinho espera. A água de Sobradinho chama. E quem ouvir, quem tocar, quem ficar, quem deixar ser marcado, quem permitir que a água escreva nas costas o que o mapa apagou, aquele alguém — agora — é parte do reservatório. Aquela alguém — agora — é parte da igreja. Aquela alguém — agora — é o próximo nome.
+A água de Sobradinho não acaba. A água de Sobradinho espera. A água de Sobradinho chama. E quem ouvir, quem tocar, quem ficar, quem deixar ser marcado, quem permitir que a água escreva nas costas o que o mapa apagou, aquele alguém — agora — é parte do reservatório. Aquele alguém — agora — é parte da igreja. Aquele alguém — agora — é o próximo nome.
 
 E quando a próxima seca vier, quando o nível baixar novamente, quando a igreja emergir da lama novamente, alguém encontrará a marca. Alguém encontrará o nome. Alguém ouvirá a voz. E aquele alguém, ao ler este texto, ao chegar até aqui, ao permitir que as palavras de Sobradinho entrem nos ouvidos e nos ossos e nas costas, aquele alguém — agora — já está marcado também.
 
@@ -189,48 +189,16 @@ E a água está olhando de volta.
 
 ## VII. O que a água escreve no espelho
 
-Estava de volta em casa. Não, não estava de volta. Estava no quarto, na beira da cama, a marca entre as omoplatas ainda sensível debaixo da roupa limpa, o lençol cheirando não a sabão de coco mas a lama, a lama que eu trouxera de Sobradinho nas costas, nas roupas, nos cabelos, na pele. A cidade lá fora existia — as luzes, o trânsito, o som de uma buzina distante, o zumbido da geladeira — mas existia como se estivesse do outro lado de um vidro espesso, como se eu estivesse debaixo d'água olhando para cima, e o mundo de cima estivesse distorcido, abafado, lento, como se a água do reservatório tivesse subido pelo encanamento e estivesse agora nas paredes, no teto, no ar que eu respirava.
-
 Fui ao banheiro. Acendi a luz. O espelho embaçado, o vapor de um chuveiro que eu não me lembrava de ter tomado, ou talvez tivesse tomado, ou talvez o vapor viesse de outro lugar, de outro banheiro, de outra casa, de outra cidade submersa. Olhei para o meu rosto. Cansaço. Olheiras. A pele mais pálida que o normal, como a pele de algo que tivesse passado horas, dias, décadas fora d'água. E então, no espelho, algo apareceu.
 
 Não no vidro. Sobre o reflexo do meu rosto, sobreposto, uma palavra. Não, não uma palavra. Um nome. Meu nome, escrito no espelho com algo que não era dedo, não era hálito, não era condensação, algo que vinha de dentro do espelho, de dentro da água que o espelho guardava, de dentro de Sobradinho que agora estava no banheiro, na cidade, na minha casa, dentro de mim.
 
 Levei a mão ao vidro. Frio. O nome permaneceu sob o dedo. Não, eu imaginei. Ou não imaginei. O vapor sumiu. O nome sumiu. Ou ficou. Não sabia mais distinguir o que era marca e o que era espelho, o que era memória e o que era invasão, o que era Sobradinho e o que era eu.
 
-Voltei ao quarto. Sentei na beira da cama. A marca entre as omoplatas. Eu não podia ver minha própria costa, mas sabia que estava lá, sabia porque a igreja me dera, sabia porque a lama me emprestara, sabia porque a água me deixara como herança, como dívida, como assinatura. E sabia, agora, com uma certeza que não queria ter, que a marca não estava só nas minhas costas. A marca estava no espelho. A marca estava na água do copo que deixei na mesa de cabeceira — olhei, e a água tinha uma turbidez que não deveria ter, uma cor de leito exposto, um cheiro de enxofre que subiu quando aproximei o copo do nariz. A marca estava na chuva que começava a bater na janela, uma chuva que não estava na previsão, uma chuva que cheirava a concreto partido e a peixe seco, uma chuva que soava como se o reservatório estivesse se invertendo, como se o lago de Sobradinho estivesse subindo pelo céu para cair sobre a cidade, como se Sobradinho não fosse um ponto no mapa do interior da Bahia mas uma condição do ar, da chuva, da água que sai de qualquer torneira de qualquer cidade.
-
 Voltei à cama. Deitei. A marca entre as omoplatas pressionada contra o colchão firme, o frio do colchão que não era frio de temperatura, era frio de profundidade, era o frio de algo que tivesse estado debaixo de cinquenta anos de água e ainda não terminou de secar. Fechei os olhos. O nome no espelho. A voz debaixo d'água. O leito exposto. A igreja emergindo da lama. O sino ausente. O nome riscado na parede do fundo. Meus dedos no concreto frio.
 
 E então entendi, com uma clareza que não pedi e não quis, que a marca não era um fim. Era um começo. Era o primeiro nome de uma nova lista, era a primeira linha de um novo processo, era a primeira pegada de um novo deslocamento forçado, não de casas nem de terras, mas de pessoas, de corpos, de nomes. A água de Sobradinho me havia marcado não para me parar, mas para me incluir, para me adicionar ao arquivo que não fica em papel, que fica no corpo, que fica na pele, que fica no nome que alguém, em algum lugar, vai ler e reconhecer como seu próprio nome.
 
-E você. Você que lê isto. Você que chegou até aqui. Você que permitiu que as palavras de Sobradinho entrassem nos seus ouvidos, nos seus ossos, nas suas costas. Você também está marcado. Não porque eu disse, não porque quero assustar, não porque preciso de alguém para me acompanhar no escuro. Você está marcado porque a água lembra, e agora que você leu, a água sabe que você sabe, e a água vai chamar o seu nome também, debaixo d'água, distorcido, lento, como se estivesse a dez metros de profundidade, como se você estivesse ouvindo através da parede de um tanque, como se o leito de Sobradinho estivesse exposto dentro de você, esperando que você toque, esperando que você fique, esperando que você adicione o seu nome à parede, ao empilhamento, à sobreposição, à igreja que coleta nomes como um arquivo coleta papéis, como um reservatório coleta água, como a lama coleta ossos.
-
 Não olhe para o espelho agora. Não, olhe. Olhe e veja o que a água já escreveu ali, com algo que não é dedo, não é hálito, não é condensação. Olhe e veja o seu nome. Olhe e saiba que, assim como eu, assim como Dona Alzira, assim como todos que vieram antes e todos que virão depois, você também faz parte do reservatório. Você também faz parte da igreja. Você também é o próximo nome.
 
 E quando a próxima seca vier, quando o nível do reservatório baixar, quando o leito expor o que a água esconde, lembre-se: a marca já está nas suas costas. A água já tem o seu nome. E a água, agora, está olhando de volta. Está sempre olhando de volta.
-
----
-## NOTA DO AUTOR
-
-**Conceito:** A barragem de Sobradinho (rio São Francisco, norte da Bahia, inaugurada em 1977 pela CHESF) inundou cidades inteiras — entre elas o velho Remanso — deslocando setenta mil pessoas e substituindo o mapa por um reservatório. Este capítulo ficticiona o arquivo da inundação: o que a água conserva, o que a seca revela, o que o leito exposto devolve. O horror não vem de uma entidade, mas da memória submersa que chama pelo nome de quem olha.
-
-**Subgênero:** Fenomenológico-Íntimo / Quiet / Literatura Brasileira. O terror é doméstico e geográfico ao mesmo tempo: o leito do lago como pele, a igreja submersa como arquivo, a marca nas costas como assinatura. Sem monstro físico, sem salto de susto, sem nave espacial — apenas a água que lembra e que devolve.
-
-**Estrutura:** Seis cenas espelhando a progressão da invasão: a chegada ao leito exposto (I), a cidade apagada do mapa (II), o que a seca revela — igreja e nomes na parede (III), a voz debaixo d'água (IV), a marca gravada nas costas e a escolha de ficar (V), o nível que sobe e a marca que permanece, com o leitor implicado (VI). Cada cena fecha com o protagonista menos livre do que começou.
-
-**Decisões de chave:**
-- Zero adjetivos fáceis ("sinistro", "sombrio", "assustador"); emoção traduzida em sensação física (cheiro de enxofre e peixe seco, lama que suga o pé, concreto frio de cinquenta anos de água, frio de profundidade, marca nas costas).
-- O monstro não tem forma: é o reservatório, é a água, é a memória, é a marca. Opera por regras internas (a água lembra; o leito exposto devolve; quem ouve é marcado).
-- Sem "era tudo um sonho", sem criança assustadora, sem cientista louco, sem nave espacial. O terror permanece aberto e se autoreplica através da leitura — o leitor é o próximo nome.
-- O ciclo expande a série: Sobradinho não é um ponto no mapa, é um estado de quem o observa, e deixa ganchos para novas séries sobre outros corpos d'água brasileiros que guardam cidades submersas.
-
-**Orgulho:** A progressão da marca (pareda → ouvida → gravada nas costas → transferida ao leitor) e o fato de o prato/arquivo não ser mais institucional mas geográfico: o próprio lago como dossiê que se escreve no corpo.
-
-**Melhorável:** A transição entre a igreja e o carro (rádio em frequência inexistente) poderia ser mais abrupta. A cena V funciona como ponte, mas pede mais variação sensorial específica do fosforo submerso.
-
-**Sementes:** (1) O próximo visitante que encontrar a igreja emergindo na próxima seca e ler o nome do narrador na parede. (2) Outros reservatórios brasileiros com cidades submersas (Sobradinho como primeiro de uma série de lagos que lembram). (3) A marca que se transfere pela leitura — quem lê este capítulo é o próximo corpo.
-
-**Validador:** validator_slug = sobradinho (confere com SERIES_CONFIG). Capítulo 1 de 1 da série sobradinho; total_capitulos: 1 confere com chapters: 1. Fontes reais listadas (CHESF, inundação/deslocamento, IBGE, registros de templos emergentes, ONS/CHESF nível do reservatório).
-
----
-**Fim da história. A água lembra o seu nome.**
