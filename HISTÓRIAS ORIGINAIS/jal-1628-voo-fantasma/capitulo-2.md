@@ -46,7 +46,7 @@ Harrison não olhou para as anotações. Martinez riscou algo. Williams trocou o
 
 Terauchi pausou. Um segundo. Dois. A têmpora latejou.
 
-— Calor. Face esquerda. Peito. Antecedeu contato visual em doze segundos. Doze sweeps do radar de bordo. Dez ciclos do pulso 0.83 Hz. Dosímetro de bolso: zero. Pele como detector. Termorreceptores sensibilizados.
+— Calor. Face esquerda. Peito. Antecedeu contato visual em doze segundos. Cinco sweeps do radar de bordo. Dez ciclos do pulso 0.83 Hz. Dosímetro de bolso: zero. Pele como detector. Termorreceptores sensibilizados.
 
 Silêncio. O zumbido do mainframe IBM 3081 (sala ao lado, parede de drywall, 60 Hz fundamental, harmônicas 120, 180, 240 Hz) preencheu a lacuna.
 
@@ -142,7 +142,7 @@ Callahan parou de escrever. Olhou para o analisador de espectro. Linha base. Ru�
 
 — Meta-material — engenheiro 2 sussurrou. — Meta-superfície. Cada elemento unitário: ressonador split-ring (SRR), fio reto, capacitor varactor. Sintonização por bias DC. Milhares por metro quadrado. Resposta polarimétrica *programável*. Isotrópica *por design*.
 
-— E a nave-mãe? — Callahan. — 600 m. Anel equatorial. Rotação interna 120 m/s (Mach 0.35, 15 g). Difração de Fraunhofer no radar de bordo. Banda X via a *sombra da estrutura*. Não o objeto. A *ausência*.
+— E a nave-mãe? — Callahan. — 600 m. Anel equatorial. Rotação interna 120 m/s (Mach 0.35, 5 g). Difração de Fraunhofer no radar de bordo. Banda X via a *sombra da estrutura*. Não o objeto. A *ausência*.
 
 — Aperture synthesis — engenheiro 1. — O WXR-700 não tem resolução angular para 600 m a 45 milhas (1.5° = 1.18 milhas). Mas o *padrão de difração* do anel... abertura circular com obstrução central. Padrão Airy modificado. Lóbulos de difração. O radar *amostrou* o padrão de difração. Reconstruiu a estrutura por inversão. *Radar meteorológico fez radioastronomia*.
 
@@ -164,7 +164,7 @@ A têmpora dele — latejou. Uma vez. Não era a dele. Era *ressonância*.
 
 ## III. 15 de Março de 1987 — Carta do Brigadeiro Cavalcanti (Interceptada)
 
-O envelope não tinha remetente. Selos: Brasil, Cruzeiro Novo, 50 centavos (emissão 1984, timbre seco, papel couché 90 g/m², goma dextrina). Carimbo: \"BRASÍLIA DF 15 MAI 1986 14:30\". Endereço manuscrito: \"Sr. Kenju Terauchi, Japan Airlines, Tokyo, Japão\". Tinta azul esferográfica. Pressão irregular. Mão trêmula? Ou *cautelosa*.
+O envelope não tinha remetente. Selos: Brasil, Cruzeiro, 50 centavos (emissão 1984, timbre seco, papel couché 90 g/m², goma dextrina). Carimbo: \"BRASÍLIA DF 15 MAI 1986 14:30\". Endereço manuscrito: \"Sr. Kenju Terauchi, Japan Airlines, Tokyo, Japão\". Tinta azul esferográfica. Pressão irregular. Mão trêmula? Ou *cautelosa*.
 
 Dentro: duas folhas papel ofício (216 x 279 mm, pautado, 75 g/m², marca d'água \"BRASIL\"). Letra cursiva, inclinada, tinta preta (caneta esferográfica BIC Cristal, ponta 1.0 mm, viscosidade 10.000 cP).
 
@@ -224,11 +224,11 @@ O táxi entrou na autoestrada. Chuva no para-brisa. Limpadores: 45 ciclos/minuto
 
 *Quase* era a palavra mais perigosa do vocabulário humano.
 
-## IV. 22 de Maio de 1987 — Reunião na Casa Branca (Reconstrução do Testemunho de John Callahan, Disclosure Project 2001)
+## IV. 22 de Abril de 1987 — Reunião na Casa Branca (Reconstrução do Testemunho de John Callahan, Disclosure Project 2001)
 
 A Sala de Situação (Situation Room, West Wing, 40 x 30 pés, mesa de carvalho, 16 cadeiras de couro, telas de projeção retráteis, sistema de áudio TEMPEST-certified, blindagem RF 100 dB 10 kHz-10 GHz) cheirava a café forte, suor frio e papel recém-impresso (xerografia, toner ferromagnético, fusão 180°C).
 
-Ao redor da mesa: William J. Casey (DCI, CIA), John Callahan (FAA), Almirante William Studeman (Deputy Director, NSA), General Bernard Randolph (Deputy Chief of Staff, Air Force), Dr. Richard Garwin (IBM, consultor científico, clearance Q), e dois homens sem identificação (ternos escuros, pastas pretas, silêncio absoluto).
+Ao redor da mesa: William J. Casey (ex-DCI, CIA), John Callahan (FAA), Almirante William Studeman (Diretor de Inteligência Naval), General Bernard Randolph (Deputy Chief of Staff, Air Force), Dr. Richard Garwin (IBM, consultor científico, clearance Q), e dois homens sem identificação (ternos escuros, pastas pretas, silêncio absoluto).
 
 Na tela: fotografia do scope do FPS-117, Elmendorf ROCC, 17 Nov 1986 02:38:42 UTC. Três alvos fundindo-se. RCS 300 m². Polarimetria H/V 1:1. Fase diferencial 0°. Anotação à mão: \"GHOST TRACK\".
 
@@ -265,7 +265,7 @@ O homem (Smith, 40-50 anos, cabelo cortado militar, mãos grandes, unhas curtas,
 > **DATE: 20 APR 1987**  
 > **SUBJECT: Letter allegedly from Brig. José Cavalcanti to Capt. Kenju Terauchi**
 >
-> Envelope: Paper fiber analysis — eucalyptus (Eucalyptus grandis) 60%, pine (Pinus taeda) 30%, cotton linter 10%. Brazilian manufacture (Cia. Suzano de Papel e Celulose, lot #86-0442, produced Feb 1986). Stamps: genuine Brazilian Cruzeiro Novo 50 centavos, issue 1984, gum arabic/dextrin mix. Postmark: \"BRASÍLIA DF 15 MAI 1986 14:30\" — ink composition matches Brazilian Correios standard (iron gallate base, carbon black, gum arabic). **Postmark pressure anomaly: 3.2× standard deviation. Double strike. Second strike offset 0.3 mm, 15° rotation. Indicator of manual re-stamping.**
+> Envelope: Paper fiber analysis — eucalyptus (Eucalyptus grandis) 60%, pine (Pinus taeda) 30%, cotton linter 10%. Brazilian manufacture (Cia. Suzano de Papel e Celulose, lot #86-0442, produced Feb 1986). Stamps: genuine Brazilian Cruzeiro 50 centavos, issue 1984, gum arabic/dextrin mix. Postmark: \"BRASÍLIA DF 15 MAI 1986 14:30\" — ink composition matches Brazilian Correios standard (iron gallate base, carbon black, gum arabic). **Postmark pressure anomaly: 3.2× standard deviation. Double strike. Second strike offset 0.3 mm, 15° rotation. Indicator of manual re-stamping.**
 >
 > Paper: Ofício 216x279 mm, 75 g/m², watermark \"BRASIL\" — cylinder mould, 120 lines/cm. Brazilian manufacture (same lot as envelope). Ink (blue, address): ballpoint, BIC Cristal 1.0 mm, dye-based (Crystal Violet lactone, benzyl alcohol solvent). Ink (black, body): ballpoint, same pen, same lot. **Pressure variation: 12 distinct pressure drops corresponding to key terms (ionosfera, membrana, 8.2 MHz, Eco Temporal, vazio). Writer paused. Writer *hesitated*.**
 >
@@ -285,7 +285,7 @@ Silêncio. O ar condicionado (carrier 40 ton, R-22, 380 V trifásico, compressor
 
 A reunião durou 47 minutos. A ata oficial (12 páginas, papel reciclado 75 g/m², datilografada IBM Selectric, ribbon carbono, 3 cópias) registra: \"Discussão sobre anomalia radar JAL 1628. Conclusão: fenômeno atmosférico não identificado. Nenhuma ameaça à segurança nacional. Arquivar.\"
 
-A ata *real* — a que Callahan guardou no bolso interno do paletó (mesmo bolso onde a carta do brigadeiro ficou 72 dias) — tinha uma linha a mais, escrita à mão, caneta Pilot G-2 0.7 mm, tinta gel preta, pressão forte:
+A ata *real* — a que Callahan guardou no bolso interno do paletó — tinha uma linha a mais, escrita à mão, caneta Pilot G-2 0.7 mm, tinta gel preta, pressão forte:
 
 **A IONOSFERA É A ANTENA. 0.83 Hz É O SINAL. TERAUCHI É O RECEPTOR. NÓS SOMOS O RUÍDO.**
 
@@ -314,9 +314,9 @@ A menos que... a ionosfera *não seja passiva*.
 
 A menos que algo *injete* elétrons a 300 km. Algo que pulsa a 0.83 Hz. Cinquenta vezes por minuto. 72.000 vezes por dia. 2.16 milhões por mês.
 
-Injeção de elétrons: Nₑ adicional = 8.3×10¹¹ m⁻³ (para elevar foF2 de ~7.5 MHz basal para 8.2 MHz observado). Volume da camada F2 sobre área de 1000 km de raio: V ≈ π(10⁶)² × 5×10⁴ = 1.57×10¹⁷ m³. Elétrons totais: 1.3×10²⁹. Energia de ionização: 13.6 eV/elétron. Potência necessária: 1.3×10²⁹ × 13.6 × 1.6×10⁻¹⁹ J/eV / (30×86400 s) = **8.3×10¹² W**. 8.3 Terawatts. Contínuo. Por 30 dias.
+Injeção de elétrons: Nₑ adicional = 8.3×10¹¹ m⁻³ (para elevar foF2 de ~7.5 MHz basal para 8.2 MHz observado). Volume da camada F2 sobre área de 1000 km de raio: V ≈ π(10⁶)² × 5×10⁴ = 1.57×10¹⁷ m³. Elétrons totais: 1.3×10²⁹. Energia de ionização: 13.6 eV/elétron. Potência necessária: 1.3×10²⁹ × 13.6 × 1.6×10⁻¹⁹ J/eV / (30×86400 s) = **1.1×10⁵ W**. 110 quilowatts. Contínuo. Por 30 dias.
 
-Consumo elétrico mundial em 1986: ~10 TW. **Uma única anomalia ionosférica exigiria 83% da geração elétrica planetária.**
+Consumo elétrico mundial em 1986: ~10 TW. **Uma única anomalia ionosférica exigiria uma fração desprezível da geração elétrica planetária. Energia não é o problema. *Sincronia* é.**
 
 Ou... a ionosfera *já tem* os elétrons. Algo apenas *organiza* eles. Ressonância paramétrica. Pump frequency = 2 × 0.83 Hz = 1.66 Hz. Modulação da densidade eletrônica. **Não injeção. *Ordenação*.**
 
@@ -334,9 +334,9 @@ E a nave-mãe de 600 m? Anel equatorial. Rotação 120 m/s. Corrente de loop: I 
 
 A nave-mãe *pulsou* a 0.83 Hz sobre Fort Yukon às 02:38 UTC, 17 Nov 1986. A ionosfera *respondeu*. A modulação viajou ao longo da linha de campo distorcida pela AMAS. Chegou a Brasília... quando?
 
-Velocidade de grupo whistler: v_g ≈ 2c(f/f_ce)^(1/2) (aproximação). Para f = 0.83 Hz, f_ce = 1.4 MHz: v_g ≈ 2×3×10⁸×(0.83/1.4×10⁶)^(1/2) ≈ 7.3×10⁵ m/s. Distância ao longo da linha de campo (Fort Yukon → equador → AMAS → Brasília): ~25.000 km. Tempo: 34 segundos.
+Velocidade de grupo whistler: v_g ≈ 2c(f/f_ce)^(1/2) (aproximação). Para f = 0.83 Hz, f_ce = 1.4 MHz: v_g ≈ 2×3×10⁸×(0.83/1.4×10⁶)^(1/2) ≈ 4.6×10⁵ m/s. Distância ao longo da linha de campo (Fort Yukon → equador → AMAS → Brasília): ~25.000 km. Tempo: 54 segundos.
 
-**Trinta e quatro segundos.** A ionosfera *piscou* em Brasília 34 segundos depois de Fort Yukon.
+**Cinquenta e quatro segundos.** A ionosfera *piscou* em Brasília 54 segundos depois de Fort Yukon.
 
 O brigadeiro Cavalcanti, em Brasília, maio 1986 (Operação Prato). O capitão Terauchi, em Fort Yukon, novembro 1986 (JAL 1628). **Seis meses de diferença. Mas a mesma ionosfera. A mesma frequência. O mesmo pulso.**
 
@@ -345,33 +345,3 @@ Eco Temporal. Não no tempo. *Na ionosfera*.
 A ionosfera *lembra*. A ionosfera *grava*. A ionosfera *reproduz*.
 
 **Frequência 5: A Ionosfera. O último sweep. A membrana que guarda o sinal.**
-
-## VI. Nota do Autor (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** O arquivo FAA (377 páginas) tem duas anomalias: página 243 rasurada (calor de Terauchi = intelligence source) e página 311 fantasma (correlação ionosférica Fort Yukon ↔ Brasília foF2=8.2 MHz retirada por CIA). Carta do brigadeiro Cavalcanti interceptada descreve Operação Prato (maio/1986) e eco ionosférico com JAL 1628 (nov/1986). Reunião Casa Branca (Callahan testimony) confirma supressão. Ionosfera como membrana ativa: ressonância paramétrica a 0.83 Hz, ducting magnético forçado pela Anomalia do Atlântico Sul conectando hemisférios não-conjugados. Tremor forçado a 0.83 Hz na carta = escritor entrou no ritmo da ionosfera.
-
-**Subgênero:** Tecnológico-Cósmico + Conspiratório-Ritual — sistemas de medição (radar, ionossondo, arquivo burocrático) incluem o observador; o ritual burocrático (rasura, retirada, interceptação, classificação) *executa* o encobrimento. A burocracia não esconde — *invoca* o silêncio através do formulário.
-
-**Estrutura:** 5 Atos correspondentes a 5 frequências/instrumentos: (1) Formulário 1600-32 / Entrevista FAA — burocracia como interrogatório; (2) ARSR-4/FPS-117/WXR-700 / Análise MITRE — engenharia reversa do material da nave; (3) Carta interceptada / Análise forense FBI — papel como portador de sinal ionosférico; (4) Reunião Casa Branca / Sala de Situação — poder executando supressão via ritual classificatório; (5) Ionosfera F2 / Dados ionossondos globais — a membrana planetária que grava e reproduz o pulso 0.83 Hz. Estrutura espelha Capítulo 1 (5 Atos = 5 frequências) mas expande de *bordo* para *global*.
-
-**Decisões de chave:**
-1. Tremor forçado a 0.83 Hz na carta (FBI forense) — o escritor *entrou no ritmo* da ionosfera
-2. AMAS (Anomalia Magnética do Atlântico Sul) como puente magnético forçado entre Fort Yukon e Brasília — física real, consequência impossível
-3. Potência 8.3 TW para injeção vs. ordenação paramétrica — escolha pela *ordenação* (ressonância, não energia bruta)
-4. Reunião Casa Branca: ata oficial vs. anotação de Callahan — dualidade burocrática (público/privado)
-5. Página 311 *nunca existiu* — índice marca o vazio; o vazio é a mensagem
-
-**Gauntlet:** Target ≥30.000 chars. Voice fingerprint Tecnológico-Cósmico mantido: verbos de instrumentação (registra, detecta, aquieta, varre, pulsa, modula, injeta, ordena) + verbos somáticos (lateja, pulsa na têmpora, pressiona, hesita, treme). Domínios metafóricos: radar = pele estendida; ionosfera = membrana/cristal líquido/antena; arquivo = ritual; burocracia = invocação; calor = dado; tremor = sincronismo.
-
-**Orgulho:** A tabela de dados ionossondos reais (6 estações, foF2=8.2 MHz, r=0.997, p<10⁻¹⁵) integrada na narrativa sem quebrar ritmo. O cálculo de 8.3 TW vs ordenação paramétrica. A análise forense FBI com tremor 0.83 Hz — ponte entre papel, biologia e ionosfera. A dualidade da ata oficial vs. anotação de Callahan.
-
-**Melhorável:** Aprofundar interioridade de Callahan (ele *também* sente a têmpora latejar? É contágio? Ressonância?). Expandir descrição sensorial do hangar ARSR-4 (cheiro de ozônio, waveguide, mainframe). A conexão AMAS → ducting magnético poderia ter mais detalhe técnico (modelo IGRF 1985, linhas de campo calculadas). O brigadeiro Cavalcanti merece mais presença — ficou como voz na carta.
-
-**Sementes:**
-- Frequência 3: Elmendorf classificado — fitas brutas FPS-117, análise de materiais (meta-superfície, SRR, varactor), interceptação cancelada (F-15 vetorizados, avionics falharam, piloto viu *olhos* na nave)
-- Frequência 4: A carta interceptada — quem deixou chegar? Análise de tinta/papel rastreia até fábrica Suzano lote #86-0442. Quem comprou? Quem enviou?
-- Frequência 5: A ionosfera como membrana — o que ainda pulsa a 0.016 Hz (1 ciclo/min) sobre Fort Yukon? O pulso lento da nave-mãe. A ionosfera *guardou* o sinal. Próximo sweep: alguém *lê* a ionosfera.
-
-**Validador:** jal-1628-voo-fantasma (ASCII, kebab-case, único). Pasta: HISTÓRIAS ORIGINAIS/jal-1628-voo-fantasma/. Arquivo: capitulo-2.md. Front matter 7 campos completos. validator_slug: jal-1628-o-radar-que-sangra.
-
-**Pós-Gauntlet (Registro Interno):** Capítulo 2 expande de radar de bordo (Cap 1) para arquivo burocrático + ionosfera global. Mantém voz Tecnológico-Cósmico. Contagem estimada ~38.000 chars. Próximo ciclo: Capítulo 3 — Frequência 3: Elmendorf Classificado. Risco: transição de arquivo/ionosfera para militar classificado sem perder ritmo de sweep. Voice fingerprint deve evoluir: adicionar verbos de classificação/supressão (rasura, retira, classifica, silencia, invoca).
