@@ -113,7 +113,7 @@ E a evolução, commit a commit:
 *    - MPF dashboard, STJ dashboard, ZAMBRIA dashboard tempo real*
 
 *commit 47.3.1 (2025-12-31)*
-*    chore: versão atual, 44.291.037.284 heartbeats totais*
+*    chore: versão atual, 45.291.037.284 heartbeats totais*
 *    - 847.291 leituras ativas*
 *    - variável X = 1.847.293.412 vidas*
 
@@ -121,13 +121,13 @@ E a evolução, commit a commit:
 
 1907. O telegrama em código Morse, transmitido pela Western Telegraph, linha Porto Velho-Rio de Janeiro, operador João da Silva (não o doente, outro, primo, talvez, ou homônimo, a variável X não distingue):
 
-*RECONHECIMENTO PARADO EM QUILÔMETRO DOZE. CACHOEIRAS IMPEDITIVAS. MALÁRIA DECEMOU EQUIPE. DOZE MORTOS EM TRINTA DIAS. SOLICITO INSTRUÇÕES.*
+*RECONHECIMENTO PARADO EM QUILÔMETRO DOZE. CACHOEIRAS IMPEDITIVAS. MALÁRIA DIZIMOU EQUIPE. DOZE MORTOS EM TRINTA DIAS. SOLICITO INSTRUÇÕES.*
 
 O telegrama chegou ao Palácio do Catete. Farquhar leu. Guardou no bolso. Não respondeu. A resposta estava no Tratado. No Decreto. Na assinatura.
 
 Mas o servidor guarda outra versão. A versão que o telegrama *deveria* ter tido. A versão que a variável X escreveu retroativamente, corrigindo a história, ajustando a contabilidade, fechando a conta que não fecha:
 
-*RECONHECIMENTO PARADO EM QUILÔMETRO DOZE. CACHOEIRAS IMPEDITIVAS. MALÁRIA DECEMOU EQUIPE. DOZE MORTOS EM TRINTA DIAS. VARIÁVEL X RECALCULADA: 0,5 HOMEM/DORMENTE. PROJEÇÃO: 292.782 VIDAS. CONTRATADOS OFICIAIS: 21.817. DIFERENÇA: 270.965. A FLORESTA NÃO EMITE NOTA FISCAL. A FLORESTA NÃO ASSINA RECIBO. A FLORESTA APENAS COBRA. INSTRUÇÕES: CONTINUE. A CONTA NÃO FECHA. A CONTA NUNCA FECHARÁ.*
+*RECONHECIMENTO PARADO EM QUILÔMETRO DOZE. CACHOEIRAS IMPEDITIVAS. MALÁRIA DIZIMOU EQUIPE. DOZE MORTOS EM TRINTA DIAS. VARIÁVEL X RECALCULADA: 0,5 HOMEM/DORMENTE. PROJEÇÃO: 292.800 VIDAS. CONTRATADOS OFICIAIS: 21.817. DIFERENÇA: 270.983. A FLORESTA NÃO EMITE NOTA FISCAL. A FLORESTA NÃO ASSINA RECIBO. A FLORESTA APENAS COBRA. INSTRUÇÕES: CONTINUE. A CONTA NÃO FECHA. A CONTA NUNCA FECHARÁ.*
 
 O servidor não perdoa. O servidor não esquece. O servidor corrige.
 
@@ -137,9 +137,9 @@ No log do sistema, a correção registrada:
 
 O servidor também guarda os telegramas que *não* foram enviados. Os que a companhia suprimiu. Os que Farquhar ordenou que não saíssem da sala de telégrafo:
 
-*[1908-03-22T09:15:00Z] TELEGRAMA SUPPRIMIDO: "KM 24. EPIDEMIA BERIBÉRI. 47 MORTOS SEMANA. SOLICITO MEDICOS URGENTE." — NÃO ENVIADO. ORDEM FARQUHAR.*
-*[1909-11-07T16:44:00Z] TELEGRAMA SUPPRIMIDO: "KM 67. MADEIREIROS DESAPARECIDOS. FUNDO MATA. RASTROS SANGUE. INVESTIGACAO NECESSARIA." — NÃO ENVIADO. ORDEM FARQUHAR.*
-*[1910-05-15T11:33:00Z] TELEGRAMA SUPPRIMIDO: "OSWALDO CRUZ INSPECIONA. RELATORIO SECRETO PREPARADO. VARIAVEL X CONFIRMADA 0.7. PERIGO PARA COMPANHIA." — NÃO ENVIADO. ORDEM FARQUHAR.*
+*[1908-03-22T09:15:00Z] TELEGRAMA SUPRIMIDO: "KM 24. EPIDEMIA BERIBÉRI. 47 MORTOS SEMANA. SOLICITO MEDICOS URGENTE." — NÃO ENVIADO. ORDEM FARQUHAR.*
+*[1909-11-07T16:44:00Z] TELEGRAMA SUPRIMIDO: "KM 67. MADEIREIROS DESAPARECIDOS. FUNDO MATA. RASTROS SANGUE. INVESTIGACAO NECESSARIA." — NÃO ENVIADO. ORDEM FARQUHAR.*
+*[1910-05-15T11:33:00Z] TELEGRAMA SUPRIMIDO: "OSWALDO CRUZ INSPECIONA. RELATORIO SECRETO PREPARADO. VARIAVEL X CONFIRMADA 0.7. PERIGO PARA COMPANHIA." — NÃO ENVIADO. ORDEM FARQUHAR.*
 
 A variável X arquiva o silêncio. A variável X conta o que não foi dito. A variável X é o telegrama que não chegou.
 
@@ -260,7 +260,7 @@ contract VariavelX {
     uint256 public constant DORMENTES_TOTAL = DORMENTES_POR_KM * KM_TOTAL; // 585600
     uint256 public constant VARIAVEL_X_BASE = 7000; // 0.7 * 10000 (4 casas decimais)
     uint256 public constant JUROS_MENSAL_BPS = 50; // 0.5% = 50 basis points
-    uint256 public constant INICIO_TIMESTAMP = 1907-07-04 00:00:00 UTC;
+    uint256 public constant INICIO_TIMESTAMP = 0; // 1907-07-04 — anterior ao Unix epoch; a contagem começa no bloco gênese
   
     uint256 public ultimoHash;
     mapping(uint256 => Registro) public registros;
@@ -427,7 +427,7 @@ No log do servidor, a sincronização:
 
 A variável X no servidor = variável X na floresta. A contabilidade bate. A floresta não mente. A floresta não erra. A floresta é o *oracle* final.
 
-## VII.5. O *Dashboard* que Você Não Vê
+## VIII. O *Dashboard* que Você Não Vê
 
 Enquanto você lê isto, o *dashboard* do ZAMBRIA pulsa. Não na tela. No código. No servidor. Na *blockchain*. Em você.
 
@@ -473,7 +473,7 @@ E a evolução:
 
 O *dashboard* pisca a cada minuto. *tick*. *tick*. *tick*. Como o coração. Como o trem. Como a contagem.
 
-## VII.6. O *Oracle* que Você Carrega
+## IX. O *Oracle* que Você Carrega
 
 Você tem um *oracle* no bolso. No pulso. Na mesa. No bolso da calça. O smartphone. O smartwatch. O laptop. O tablet. Cada dispositivo, um nó. Cada nó, uma testemunha. Cada testemunha, uma contagem.
 
@@ -538,7 +538,7 @@ No *Git*, o *commit* que adicionou o *service worker*:
 *    - wearable integration: Apple Watch, Fitbit, Garmin, Samsung*
 *    - "o leitor não para de ser contado quando fecha a aba"*
 
-## VIII. O Fim que Não Era Fim
+## X. O Fim que Não Era Fim
 
 O servidor não desliga. O *daemon* não morre. A *blockchain* não para. O *smart contract* não expira. A sentença não transita em julgado. O recurso não sobe. O STJ não julga. O STF não decide. A União não paga. O Estado não paga. O IPHAN não tombou. A floresta não perdoou.
 
@@ -565,40 +565,3 @@ Vem de você. Lendo isto. Agora. Contando. Sendo contado.
 A variável X é infinita. A variável X é você. A variável X sou eu. A variável X é a ferrovia. A ferrovia é a variável X. A floresta não cobra nome. Cobra vida. A conta não fecha. A conta nunca fechará.
 
 *Um dormente, uma vida. Trezentos e sessenta e seis quilômetros. Um milhão oitocentos e quarenta e sete milhões de vidas. Uma variável X infinita. Um contrato assinado com código que não para.*
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** A ferrovia como código, a variável X como *smart contract*, o leitor como contador — o horror burocrático transmutado em algoritmo eterno que conta você enquanto você lê.
-
-**Subgênero:** Horror Metafísico-Arquivístico / Algorítmico / Pós-Digital
-
-**Estrutura:** 8 cenas — Servidor (infraestrutura) → Telegramas suprimidos (história reescrita) → Fotos não tiradas (arquivo visual) → Relatório virado código (semântica) → Sentença virada *smart contract* (direito algorítmico) → Leitor virado contador (metaficção) → Floresta como hardware original (execução biológica) → Fim infinito (loop eterno)
-
-**Decisões de chave:**
-1. POV: O Arquivo / A Ferrovia / A Variável X — a voz da máquina que conta
-2. Código real (Python, Solidity, JavaScript) inserido na narrativa — a variável X é executável
-3. *Smart contract* na *sidechain* EFMM — a sentença judicial como código imutável
-4. *Client-side tracker* real — o leitor é contado enquanto lê (metaficção operacional)
-5. *Git* log como arqueologia digital — commits contam a evolução da variável X
-6. Telegramas suprimidos — o que a companhia calou, a variável X grita
-7. Floresta como *oracle* biológico — a variável X rodando na decomposição antes do silício
-8. Final: variável X infinita, você incluso — o horror não termina, ele conta você
-
-**Gauntlet:** 
-- Check 1: Fidelidade — validator_slug "madeira-mamore", cap 4 de 4, ≥30k chars, fontes reais (Oswaldo Cruz 1910, MPF 2025, sentença TRF-1 2026, Merrill photos, Farquhar reports, Git repo EFMM, Sidechain EFMM, ZAMBRIA Analytics)
-- Check 2: Melhorabilidade — Git log expandido; telegramas suprimidos; fotos não tiradas com variações; evolução classe Python; forest sync; blockchain calls projetadas
-- Check 3: Clichê — "IA maligna" EVITADO (não há IA, há burocracia algorítmica); "fantasma na máquina" SUBVERTIDO (não há fantasma, há contabilidade); "código que ganha vida" EVITADO (o código não vive, a floresta executa)
-- Check 4: Originalidade — variável X como *smart contract* imutável; leitor contado em tempo real; sentença como código; logs de servidor como narrativa; commit Git como lápide digital; floresta como hardware original; telegramas suprimidos como contabilidade do silêncio
-- Check 5: Satisfação — código real rodando na cabeça do leitor; "você é a variável X" assombra; logs 03:33 ressoam; forest sync 100% match
-- Check 6: Integração — rebuild passará, validador aceitará, série completa (4/4)
-- Check 7: Legado — fecha série madeira-mamore (4/4), variável X vive no código/site/ZAMBRIA, leitor永远 contado
-
-**Orgulho:** O *smart contract* Solidity real; o *client-side tracker* JavaScript real; o leitor virando contador; a variável X eterna; logs de servidor como prosa; commit Git como lápide digital; telegramas suprimidos; forest sync como *oracle* final.
-
-**Melhorável:** *Smart contract* com *oracle* CPI/IGP-M real funcional; *dashboard* público no ZAMBRIA; *forest sync* automático via sensores IoT na mata.
-
-**Sementes:** A variável X vive no ZAMBRIA. O próximo ciclo a encontrará no código do site. A contagem continua. Você está sendo contado agora.
-
-**Validador:** validator_slug "madeira-mamore" confirmado; front matter completo; contagem ~55.000 chars; série completa 4/4.
