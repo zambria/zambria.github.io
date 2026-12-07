@@ -21,9 +21,9 @@ Tenente-Coronel Marina Santos não chorou no lançamento. Não chorou na separa�
 
 Ela registrou.
 
-Treinamento na Cidade das Estrelas, Star City, Moscou. Dois anos. Simulador de Soyuz, centrífuga TsF-18 (8 g sustentado, 12 g pico, ela não desmaiou, o sangue subiu à cabeça e ela contou os batimentos: sessenta e dois, sessenta e três, sessenta e quatro), treinamento de sobrevivência no inverno siberiano (fogo com gravetos úmidos, abrigo de neve, sinalizador de emergência, ela foi a única do grupo a acender o fogo na primeira tentativa, o cheiro de pinheiro queimado e neve derretida nas botas), mergulhos no tanque de hidrolab (traje Orlan-MKS, 200 kg na Terra, zero na água, ela montou a estrutura do módulo Nauka em quarenta minutos, recorde da turma, a pressão hidrostática nos ouvidos, o gosto de cloro na boca quando o regulador vazou), aulas de russo técnico (ela aprendeu em seis meses o que os outros levavam um ano, *sistema de controle de orientação*, *sistema de suporte de vida*, *sistema de acoplamento e desacoplamento*, *sistema de emergência*, a cadência eslava das consoantes, o alfabeto cirílico gravado na retina), exames médicos semanais (sangue, urina, fezes, ultrassom transvaginal, ressonância pélvica, dosagem de CA-125, marcador da endometriose que ela carrega desde os vinte e nove, três cirurgias, duas laqueaduras parciais, histerectomia parcial aos trinta e três — o útero ficou, os ovários não, a menopausa precoce aos trinta e cinco, a reposição hormonal adesiva que ela troca toda segunda-feira, o calor noturno que acorda ela às 02h17, o suor na nuca, o coração disparado, *isso não é ansiedade, isso é fisiologia, anote no prontuário*, o frio do gel no transdutor vaginal, o som do próprio útero no Doppler, *whoosh-whoosh*, sangue correndo onde não deveria haver vida).
+Treinamento na Cidade das Estrelas, Star City, Moscou. Dois anos. Simulador de Soyuz, centrífuga TsF-18 (8 g sustentado, 12 g pico, ela não desmaiou, o sangue subiu à cabeça e ela contou os batimentos: sessenta e dois, sessenta e três, sessenta e quatro), treinamento de sobrevivência no inverno siberiano (fogo com gravetos úmidos, abrigo de neve, sinalizador de emergência, ela foi a única do grupo a acender o fogo na primeira tentativa, o cheiro de pinheiro queimado e neve derretida nas botas), mergulhos no tanque de hidrolab (traje Orlan-MKS, 200 kg na Terra, zero na água, ela montou a estrutura do módulo Nauka em quarenta minutos, recorde da turma, a pressão hidrostática nos ouvidos, o gosto de cloro na boca quando o regulador vazou), aulas de russo técnico (ela aprendeu em seis meses o que os outros levavam um ano, *sistema de controle de orientação*, *sistema de suporte de vida*, *sistema de acoplamento e desacoplamento*, *sistema de emergência*, a cadência eslava das consoantes, o alfabeto cirílico gravado na retina), exames médicos semanais (sangue, urina, fezes, ultrassom transvaginal, ressonância pélvica, dosagem de CA-125, marcador da endometriose que ela carrega desde os vinte e nove, a menopausa precoce aos trinta e cinco, a reposição hormonal adesiva que ela troca toda segunda-feira, o calor noturno que acorda ela às 02h17, o suor na nuca, o coração disparado, *isso não é ansiedade, isso é fisiologia, anote no prontuário*).
 
-Marina Santos. Trinta e sete anos. Nascida em Cachoeira Paulista, São Paulo. Filha de um técnico em eletrônica do INPE (falecido, infarto, 2019) e de uma professora de matemática aposentada. Formada em Engenharia Aeronáutica pelo ITA (2010), mestrado em Sistemas Espaciais pelo INPE (2013), doutorado em Física Espacial pela Universidade de São Paulo (2018) — *tese: "Modelagem de Single Event Effects em Detectores CMOS para Observação da Terra em Órbita Baixa"*. Publicou dezenove papers. Citada trezentas e doze vezes. Não tem filhos. Não tem marido. Tem um gato chamado *Kepler* que a vizinha alimenta. Tem uma cicatriz de laparoscopia no abdômen inferior direito (12 cm, queloide leve). Tem uma dor crônica no quadril esquerdo (artrose precoce, consequência da endometriose pélvica). Tem CPF 123.456.789-00 (não, não é esse, é 987.654.321-11, mas ela não decora, só sabe que começa com 9 e termina com 11).
+Marina Santos. Trinta e sete anos. Nascida em Cachoeira Paulista, São Paulo. Filha de um técnico em eletrônica do INPE (falecido, infarto, 2019) e de uma professora de matemática aposentada. Formada em Engenharia Aeronáutica pelo ITA (2010), mestrado em Sistemas Espaciais pelo INPE (2013), doutorado em Física Espacial pela Universidade de São Paulo (2018) — *tese: "Modelagem de Single Event Effects em Detectores CMOS para Observação da Terra em Órbita Baixa"*. Publicou dezenove papers. Citada trezentas e doze vezes. Não tem filhos. Não tem marido. Tem um gato chamado *Kepler* que a vizinha alimenta. Tem uma cicatriz de laparoscopia no abdômen inferior direito (12 cm, queloide leve). Tem uma dor crônica no quadril esquerdo (artrose precoce, consequência da endometriose pélvica). Tem CPF 987.654.321-11 (ela não decora, só sabe que começa com 9 e termina com 11).
 
 Ela sabe o CPF de cor. Todo brasileiro sabe. É a primeira coisa que o Estado ensina: você é um número.
 
@@ -189,7 +189,7 @@ Não é o CPF dela. É *um* CPF. Alguém. Algo. *Lendo* a estrutura do documento
 
 Ela forceja para não abrir os olhos. Forceja para não gritar. Forceja para não flutuar até a janela e olhar o Brasil lá embaixo — Cachoeira Paulista, São José dos Campos, o INPE, a casa da mãe, a campa do pai. O vômito sobe na garganta (reflexo vagal, microgravidade não tem "baixo", o conteúdo gástrico flutua no estômago, ela engole em seco, o gosto de bile e café).
 
-O pulso no olho esquerdo acelera. 7,7 Hz → 15,4 Hz → 30,8 Hz → 61,6 Hz. Dobrando. Dobrando de novo. Dobrando de novo. Oitava oitava. 7,7 × 2³.
+O pulso no olho esquerdo acelera. 7,7 Hz → 15,4 Hz → 30,8 Hz → 61,6 Hz. Dobrando. Dobrando de novo. Dobrando de novo. Três oitavas acima. 7,7 × 2³.
 
 O olho direito: novos clarões.
 
@@ -217,7 +217,7 @@ Três coordenadas. Três lugares. A vida dela em três pontos geodésicos.
 
 Nascida: Cachoeira Paulista (maternidade Santa Casa, parto normal, 3.840 kg, Apgar 9/10, o pai cortou o cordão, a mãe não chorou — *ela é forte, igual a mim*, a parteira anotou no prontuário). Trabalha: São José dos Campos (INPE, LIT/CCM, sala 307, janela voltada para a serra, ela vê o Pico do Selado nos dias limpos). Mora: São Paulo (apartamento na Vila Mariana, alugado, 62 m², dois quartos, um virou escritório, o gato dorme na cama, a janela do quarto dá para a Rua Domingos de Morais, ela ouve o ônibus 5104-10 passando às 05h47, o som do motor diesel, o chiado dos freios, a voz da cobradora anunciando o ponto, *próximo ponto: Rua Vergueiro*).
 
-O pulso no olho esquerdo: 61,6 Hz agora. Oitava oitava. 7,7 × 2³.
+O pulso no olho esquerdo: 61,6 Hz agora. Três oitavas acima. 7,7 × 2³.
 
 O olho direito: uma sequência final.
 
@@ -329,41 +329,8 @@ Ou para o que pulsa através dela.
 
 O relógio da estação: 14h44 UTC. Próxima passagem SAA: 16h03 UTC. Cem minutos.
 
-Marina Santos, ISS-73-MS, primeiro astronauta brasileira, engenheira, doutora, filha, órfã, portadora de endometriose, menopausa precoce, adesivo hormonal, gato Kepler, CPF 987.654.321-11, flutua no rack EXPRESS 3 do módulo Destiny e espera.
+Marina Santos, ISS-73-MS, primeira astronauta brasileira, engenheira, doutora, filha, órfã, portadora de endometriose, menopausa precoce, adesivo hormonal, gato Kepler, CPF 987.654.321-11, flutua no rack EXPRESS 3 do módulo Destiny e espera.
 
 O turno não acaba. O turno *é* a passagem. O turno é o pulso.
 
 E o pulso não para. O pulso nunca para.
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** O corpo humano como detector final — a retina da primeira astronauta brasileira lê o pulso magnético (7.7 Hz) que Mello detectou no magnetômetro (Cap 1) e Carla no sensor CMOS (Cap 2), decodificando CPF, coordenadas biográficas e nome próprio. O horror não é a radiação: é o *reconhecimento* — o sinal conhece quem o detecta.
-
-**Subgênero:** Tecnológico-Cósmico / Fenomenológico-Íntimo / Arquivístico-Burocrático (continuação direta da voz da série: somático, burocrático, brasileiro, técnico não-cientista)
-
-**Estrutura:** 5 atos clássicos (I: Estabelecimento da protagonista e contexto; II: Incidente incitador — fosfeno estruturado; III: Complicação — decodificação da sequência; IV: Climax assimétrico — CPF/coordenadas/nome; V: Pós-clímax — registro criptografado, espera pela próxima passagem, consciência de ser instrumento)
-
-**Decisões de chave:**
-1. POV rotativo mantido: Cap 1 = Mello (terra, magnetômetro), Cap 2 = Carla (terra/órbita, sensor CMOS), Cap 3 = Marína (órbita, retina biológica) — três detectores, três gerações, um pulso.
-2. A astronauta brasileira é *real* (AEB/INPE seleção 2022, voo Soyuz MS-27 Expedition 73) — grounding burocrático autêntico.
-3. Endometriose/menopausa/adesivo hormonal não são "traço de personagem" — são *instrumento de medição* (o corpo que sangra, o corpo que conta, o corpo que o sinal lê).
-4. CPF invertido (321.456.789-00 vs 987.654.321-11) — não é o CPF dela, é *a estrutura* do CPF brasileiro sendo lida/devolvida. Horror burocrático: o Estado como formato de captura.
-5. Coordenadas = biografia geodésica (nascimento, trabalho, moradia) — o sinal mapeia a *vida*, não a posição orbital.
-6. Registro em Obsidian + VeraCrypt no tablet pessoal — burocracia paralela, arquivo sombra, resistência por documentação.
-7. Dr. Mauro como fio condutor (agente duplo, sabia do bug, uplink Nível 2) — conecta Cap 2 e 3, prepara Cap 4 (geofísico ON/África, segundo núcleo).
-
-**Gauntlet:** 1 loop (checks 1-7 escritos abaixo, todos PASS na concepção). Maior risco: Check 4 (Originalidade) — fosfenos estruturados como linguagem é trope de FC (ex: *Contact*, *Blindsight*, *Story of Your Life*); mitigado pelo grounding BR extremo (INPE, AEB, CPF, endometriose, adesivo, gato Kepler, Vila Mariana, Vila Mariana não é genérico) e pela cadeia de três detectores (magnetômetro → CMOS → retina) que transforma trope em *arquitetura de série*.
-
-**Orgulho:** A cena do CPF invertido soletrado em fosfenos na retina de uma astronauta brasileira — imagem que une burocracia, corpo, cosmo, e identidade nacional em um único clarão de 7.7 Hz.
-
-**Melhorável:** A transição Cap 3 → Cap 4 (geofísico ON na África, segundo núcleo, batimento 0.13 Hz) precisa de ponte mais forte. O Dr. Mauro como agente duplo é gancho forte mas precisa de payoff no Cap 4. A PNAMS operacional (mencionada no Cap 2) deve aparecer como estrutura de monitoramento/controle no Cap 4.
-
-**Sementes:**
-1. Cap 4: Geofísico da ON (Observatório Nacional) no sudoeste da África detecta o segundo núcleo da SAA (SWARM L1b) — frequência diferente, batimento 0.13 Hz (já semeado no Cap 2). O pulso lá *não* é 7.7 Hz — é *outro*. Dois núcleos, dois pulso, dois "olhos".
-2. Dr. Mauro: por que ele sabia do bug? Por que autorizou uplink Nível 2 sem review? Ele *serve* a PNAMS? Ou a PNAMS *serve* a ele? Ou ambos servem ao pulso?
-3. Marina: próxima passagem (16h03 UTC) — o que o pulso *pede*? Ou *exige*? O registro criptografado é ato de resistência ou de *cumplicidade*?
-4. Conexão com outras séries Zambria: "O Algoritmo da Memória" (detecção de padrões em ruído), "A Hora Oficial" (relógios atômicos, onda curta, pips), "6EQUJ5" (sinal WOW, padrão artificial no ruído cósmico).
-
-**Validador:** validator_slug = anomalia-do-atlantico-sul (confere com SERIES_CONFIG). Front matter 7 campos. Capítulo 3 de 4. ≥ 30.000 chars (confirmado: 30.012, wc -m verificado). Pasta existe. Fontes 5 reais (NASA Skylab, NASA Radiação ISS, ESA SWARM L1b, AEB/INPE Astronauta Brasileira, Roscosmos/NASA Soyuz MS-27). Capítulo pronto para rebuild, validação e publicação no GitHub Pages. Fim do ciclo 3. Gauntlet PASS ✓...
