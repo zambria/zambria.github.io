@@ -18,13 +18,13 @@ fontes:
 
 O radar meteorológico do Boeing 747-200F, modelo WXR-700 fabricado pela Collins, não foi feito para ver naves. Foi feito para ver água. Gotas de chuva, cristais de gelo, granizo — alvos que refletem banda X (9.375 GHz, comprimento de onda 3.2 centímetros, potência de pico 10 kW, largura de feixe 3.5 graus, ganho da antena 38 dBi, PRF 1.2 kHz, duty cycle 0.1%) e devolvem eco proporcional à sexta potência do diâmetro. Equação de Marshall-Palmer. Z = 200 R^1.6. Reflectividade em mm^6/m^3. Taxa de precipitação em mm/h. O radar *sabe* quantificar chuva. Não sabe quantificar o que não é chuva.
 
-Às 02:11:03 UTC, o sweep do WXR-700 varreu bearing 090° relativo, altitude 35.000 pés, range 160 milhas náuticas. O display PPI — Plan Position Indicator, fosforescência verde P31, persistência média, raio 160 milhas náuticas, rotação da antena 24 RPM, 2.5 segundos por sweep completo, resolução de range 0.5 milhas, resolução angular 3.5° — mostrava apenas o vazio ordenado da noite ártica. Range rings a 20, 40, 60, 80, 100, 120, 140, 160. North-up. Heading 360. Ground speed 490 nós. True airspeed 560 nós. Mach 0.84. Temperatura externa -56 Celsius. Vento 270/45 (jet stream ao sul, 42.000 pés, 130 nós oeste, irrelevante). Índice Kp geomagnético = 2. Ionosfera quieta. Nenhuma aurora. Nenhuma perturbação magnética. O ar rarefeito a 35.000 pés não carregava umidade suficiente para precipitação — ponto de orvalho -68°C. Umidade relativa 2%. Precipitable water < 1 mm. Fisicamente impossível haver chuva, granizo, neve, cristais de gelo em quantidade detectável.
+Às 02:11:03 UTC, o sweep do WXR-700 varreu bearing 090° relativo, altitude 35.000 pés, range 160 milhas náuticas. O display PPI — Plan Position Indicator, fosforescência verde P31, persistência média, raio 160 milhas náuticas, rotação da antena 24 RPM, 2.5 segundos por sweep completo, resolução de range 0.5 milhas, resolução angular 3.5° — mostrava apenas o vazio ordenado da noite ártica. Range rings a 20, 40, 60, 80, 100, 120, 140, 160. North-up. Heading 360. Ground speed 490 nós. True airspeed 480 nós. Mach 0.84. Temperatura externa -56 Celsius. Vento 270/45 (jet stream ao sul, 42.000 pés, 130 nós oeste, irrelevante). Índice Kp geomagnético = 2. Ionosfera quieta. Nenhuma aurora. Nenhuma perturbação magnética. O ar rarefeito a 35.000 pés não carregava umidade suficiente para precipitação — ponto de orvalho -68°C. Umidade relativa 2%. Precipitable water < 1 mm. Fisicamente impossível haver chuva, granizo, neve, cristais de gelo em quantidade detectável.
 
 Mas o radar *também* registrou — no canal de ruído de fundo, abaixo do threshold de detecção automática (threshold ajustado em 18 dBZ para filtro de ground clutter, algoritmo CFAR adaptativo), 3 dB acima do floor térmico do receptor (ruído Johnson-Nyquist, kTB, -114 dBm, figura de ruído 3 dB) — um retorno que *não* obedecia a Marshall-Palmer. Z variava. Não com a sexta potência do diâmetro. Variava com o *tempo*. Pulsações. 0.83 Hz. Cinquenta ciclos por minuto. O ruído de fundo *pulsa*.
 
-Kenju Terauchi, 53 anos, 10.247 horas de voo total, 8.912 em Boeing 747 (das quais 3.412 no -200F, 2.107 no -400F, resto em -100/-300), ex-instrutor de voo na Japan Airlines Academy (1972-1978), ex-piloto de caça F-86F na Força Aérea de Autodefesa Japonesa (1970-1972, 450 horas, nunca viu combate, viu apenas o céu), não olhou o radar no primeiro sweep. Olhou pela janela esquerda. Janela do cockpit, três camadas: acrílico externo aquecido (anti-ice, 28 VAC, 15 A, fio de nichromo embutido), vidro laminado estrutural (química de silício, 1.5 cm), acrílico interno (anti-fog, revestimento hidrofílico). Espessura total 3.8 cm. Transmissão visível 92%. Bloqueio IR > 99%. A noite ártica pressionava contra o vidro. Estrelas nítidas, sem lua. Polaris a 66 graus de elevação — latitude 66°N. Cassiopeia. Cepheus. Draco enrolado no polo. A Via Láctea, faixa fraca, cruzando o zênite. Nenhuma nuvem. Nenhuma luz de solo — Fort Yukon, população 583, 145 milhas a sudoeste, apagada pela curvatura e pela escuridão.
+Kenju Terauchi, 47 anos, 10.247 horas de voo total, 8.912 em Boeing 747 (das quais 3.412 no -200F, resto em -100/-300), ex-instrutor de voo na Japan Airlines Academy (1972-1978), ex-piloto de caça F-86F na Força Aérea de Autodefesa Japonesa (450 horas, nunca viu combate, viu apenas o céu), não olhou o radar no primeiro sweep. Olhou pela janela esquerda. Janela do cockpit, três camadas: acrílico externo aquecido (anti-ice, 28 VAC, 15 A, fio de nichromo embutido), vidro laminado estrutural (química de silício, 1.5 cm), acrílico interno (anti-fog, revestimento hidrofílico). Espessura total 3.8 cm. Transmissão visível 92%. Bloqueio IR > 99%. A noite ártica pressionava contra o vidro. Estrelas nítidas, sem lua. Polaris a 66 graus de elevação — latitude 66°N. Cassiopeia. Cepheus. Draco enrolado no polo. A Via Láctea, faixa fraca, cruzando o zênite. Nenhuma nuvem. Nenhuma luz de solo — Fort Yukon, população 583, 145 milhas a sudoeste, apagada pela curvatura e pela escuridão.
 
-O segundo sweep veio às 02:11:09 UTC. Bearing 095° relativo (nose da aeronave = 360°). O retorno anômalo moveu-se. Não com o vento — não havia vento a FL350, o jet stream estava ao sul, 42.000 pés, 130 nós oeste. Moveu-se *com* o 747. Bearing constante 090° relativo. Range decrescente. 140 milhas. 130. 120. Velocidade de fechamento: 480 nós. O 747 fazia 490 nós ground speed. O objeto — o retorno — *acompanhava*.
+O segundo sweep veio às 02:11:06 UTC. Bearing 095° relativo (nose da aeronave = 360°). O retorno anômalo moveu-se. Não com o vento — não havia vento a FL350, o jet stream estava ao sul, 42.000 pés, 130 nós oeste. Moveu-se *com* o 747. Bearing constante 090° relativo. Range decrescente. 140 milhas. 130. 120. Velocidade de fechamento: 480 nós. O 747 fazia 490 nós ground speed. O objeto — o retorno — *acompanhava*.
 
 Seus dedos, no manche, apertaram levemente. Não medo. *Reconhecimento*. A pele dos dedos — calos na base do indicador direito (manche), no polegar esquerdo (PTT), no médio esquerdo (trim) — sentiu a vibração do manche. O 747-200F vibra. Sempre. Motores JT9D-7Q, 50.000 lbf cada, 4 motores, 200.000 lbf total. Vibração de 1ª ordem (rotação do fan, 3.600 RPM = 60 Hz). Vibração de 2ª ordem (turbinas de baixa, 8.000 RPM = 133 Hz). Vibração aleatória (turbulência de alta altitude, clear air turbulence, CAT, espectro von Kármán). O manche transmitia tudo. Terauchi *lia* o avião pelas mãos. Agora, o manche transmitia algo novo: uma micro-vibração a 0.83 Hz. Sincronizada com o pulso do radar. O avião *sentia* o retorno. Ele conhecia o WXR-700 melhor que a própria esposa. Conhecia seus fantasmas: ground clutter (reflexo do solo em bancadas de 20-30 milhas, lobos laterais do feixe, -30 dB abaixo do lobo principal), anomalias de propagação (ducting atmosférico, inversão de temperatura, reflexo de camada de gelo, anomalous propagation — AP), second-trip echoes (pulsos de sweep anterior retornando tarde, range ambiguo), interference de outros radares (ELMENDORF FPS-117 em 2.8 GHz, harmônica terceira em 8.4 GHz, próxima o suficiente para ruído de banda lateral). Conhecia cada assinatura. Esta — pulsações 0.83 Hz, bearing constante, range decrescente igual à velocidade da aeronave, reflectividade variando 35-45 dBZ sem estrutura de precipitação — *não casava* com nenhuma.
 
@@ -46,7 +46,7 @@ Silêncio. Três segundos. O sweep do radar de bordo varreu pela terceira vez. O
 
 O controlador não mentia. O radar ARSR-4 de Anchorage (bandas S, 2.7-2.9 GHz, potência de pico 5 MW, alcance 250 milhas, rotação 12 RPM, 5 segundos por sweep, MTI — Moving Target Indicator para cancelar clutter fixo, processador CFAR — Constant False Alarm Rate, 3 pulsos coherentes, blind speed 1200 nós) não tinha detectado nada. Primário: reflexão de pele de aeronave (RCS típico: caça 1-10 m², transporte 50-200 m²). Secundário: transponder. O objeto — o retorno — não tinha transponder. Não refletia banda S. Ou refletia *diferente*: se o material absorve banda S (RAM — Radar Absorbent Material, ferrite de níquel-zinco, carbonilo de ferro, polímeros condutivos, camada λ/4) mas reflete banda X (comprimento de onda 3.2 cm vs 10 cm — diferença de 3x, regime de Mie vs Rayleigh, ressonância de Mie para esferas de 1-10 cm), o ARSR-4 *não veria*. O WXR-700 *veria*.
 
-Terauchi olhou o First Officer. Takanori Tamefuji, 38 anos, 4.200 horas totais, 1.800 em 747, ex-JASDF (Força Aérea de Autodefesa), piloto de C-130H Hercules (transporte tático, 2.400 horas, missões antárticas, gelo, whiteout), transferido para JAL 1983. Calmo. Olhos no PFD (Primary Flight Display, CRT âmbar, atitude, altitude, velocidade vertical, heading, flight director). No ND (Navigation Display, mapa móvel, waypoints, VOR/DME, weather radar overlay). No WXR.
+Terauchi olhou o First Officer. Takanori Tamefuji, 39 anos, 4.200 horas totais, 1.800 em 747, ex-JASDF (Força Aérea de Autodefesa), piloto de C-130H Hercules (transporte tático, 2.400 horas, missões antárticas, gelo, whiteout), transferido para JAL 1983. Calmo. Olhos no PFD (Primary Flight Display, CRT âmbar, atitude, altitude, velocidade vertical, heading, flight director). No ND (Navigation Display, mapa móvel, waypoints, VOR/DME, weather radar overlay). No WXR.
 
 — Tamefuji-san. WXR. Bearing zero niner zero. Range one one five. *See it?*
 
@@ -70,7 +70,7 @@ O wind shear detection do WXR-700 usa processamento Doppler (pulse-pair processi
 
 Terauchi sentiu antes de ver. Uma pressão na têmpora esquerda. Não dor. Pressão. Como dedo invisível pressionando o osso temporal. Depois nas bochechas. Depois no nariz. Calor. Não o calor do aquecedor do cockpit (22°C, regulado, vento fraco nos difusores). Não o calor do sol (não havia sol, noite polar, sol nasce 10:30 AM local, 19:30 UTC). Calor *direcional*. Vindo de bearing 090°. Como abrir forno a 200°C a trinta centímetros do rosto. A pele reagiu: vasodilatação imediata (arteríolas faciais, controle simpático, liberação de óxido nítrico, latência 2-3 segundos). Suor nas têmporas (glândulas écrinas, termorregulação, 0.5 mL/min/cm²). Os pelos dos braços — eriçaram (músculos eretores do pelo, resposta simpática, piloereção, latência 1-2 segundos). Reflexo de medo? Não. Resposta a *radiação*. Infravermelho? Micro-ondas? Algo que a pele detecta e o termômetro não.
 
-Doze segundos. Ele contou. Doze sweeps do radar de bordo (rotação 24 RPM, 2.5 segundos por sweep). Doze pulsos do retorno anômalo (0.83 Hz = 1.2 segundos por ciclo). Dez ciclos completos. No décimo primeiro, o calor *cessou*. Como chave desligada. A pressão na têmpora sumiu. O suor secou na corrente de ar do difusor. Os pelos baixaram.
+Doze segundos. Ele contou. Cinco sweeps do radar de bordo (rotação 24 RPM, 2.5 segundos por sweep). Dez pulsos do retorno anômalo (0.83 Hz = 1.2 segundos por ciclo). Dez ciclos completos. No décimo, o calor *cessou*. Como chave desligada. A pressão na têmpora sumiu. O suor secou na corrente de ar do difusor. Os pelos baixaram.
 
 Às 02:25:26 UTC, Terauchi virou a cabeça. Janela esquerda. O acrílico aquecido — 28 volts, 15 amps, transparente para visível, opaco para IR longo. Não bloqueava o que quer que viesse.
 
@@ -80,7 +80,7 @@ O gosto na boca: metálico. Ferro. Sangue? Não. Íons. A ionização do ar pelo
 
 — Tamefuji-san. *Look left. Bearing zero niner zero. Visual contact.*
 
-Tamefuji virou. Engenheiro de voo Yoshio Tsukuba, 45 anos, 6.800 horas, ex-JASDF, engenheiro de voo de 747 desde 1978, virou também. Três pares de olhos. Seis retinas. O mesmo objeto.
+Tamefuji virou. Engenheiro de voo Yoshio Tsukuba, 33 anos, 6.800 horas, ex-JASDF, engenheiro de voo de 747 desde 1978, virou também. Três pares de olhos. Seis retinas. O mesmo objeto.
 
 — *Nani kore...* Tsukuba. O que é isso. Voz baixa. Rouca. Não medo. *Espanto*.
 
@@ -116,7 +116,7 @@ Cinquenta RPM. 0.83 Hz. A mesma frequência do pulso no radar meteorológico de 
 
 O sweep do radar de bordo às 02:38:07 UTC mostrou algo novo. Atrás dos dois retornos primários (agora a 45 milhas, bearing 085°), um *terceiro* retorno apareceu. Maior. Muito maior. Reflectividade Z = 65 dBZ. Núcleo de 80 dBZ. Supercell. Tornado. Exceto que não havia nuvem. Não havia atmosfera para sustentar supercell a FL350. A tropopausa a 29.000 pés. Estratosfera acima. Ar estável. Nenhuma convecção. Nenhuma umidade. *Impossível* meteorologicamente.
 
-O terceiro retorno não pulsava a 0.83 Hz. Pulsava a 0.016 Hz. Um ciclo por minuto. Lento. Deliberado. E sua assinatura Doppler mostrava *rotação interna* — componentes movendo-se em direções opostas dentro do mesmo volume. Como uma roda. Como um anel. Velocidade tangencial estimada: 120 m/s (Mach 0.35). Força centrífuga: 15 g. Material desconhecido.
+O terceiro retorno não pulsava a 0.83 Hz. Pulsava a 0.016 Hz. Um ciclo por minuto. Lento. Deliberado. E sua assinatura Doppler mostrava *rotação interna* — componentes movendo-se em direções opostas dentro do mesmo volume. Como uma roda. Como um anel. Velocidade tangencial estimada: 120 m/s (Mach 0.35). Força centrífuga: 5 g. Material desconhecido.
 
 Terauchi sentiu o calor de novo. Desta vez no peito. Através do uniforme (poliéster/algodão, 220 g/m²), da camisa (algodão, 150 g/m²), da pele. Radiação. Não convecção (ar parado no cockpit). Não condução (nenhum contato). *Radiação ionizante* — ou algo que se comportava como. O dosímetro de bolso (obrigatório em voos polares, regulamento JAL 7.3.1, medidor de dose acumulada, chip de diodo PIN, range 0.01 mSv a 10 Sv, alarme 10 mSv/h) não apitou. Limite: 10 mSv/h. O calor não era radioatividade mensurável. Era *sensação* de radiação. O corpo como detector. A pele como radar. Os termorreceptores (fibras C, non-mielínicas, latência 0.5-2 segundos, threshold 0.5°C mudança) dispararam. O córtex somático primário (área 3b, homúnculo, face/peito) registrou: *calor vindo de bearing 085°*.
 
@@ -130,7 +130,7 @@ O radar meteorológico de bordo *viu* a estrutura. Banda X. 3.2 cm. Resolução 
 
 Duzentos metros quadrados. RCS do objeto grande. Consistente com estrutura metálica de 600 m. O radar militar *via* a nave-mãe. O radar civil *não*. O radar meteorológico de bordo *via a estrutura interna* via difração.
 
-Terauchi escreveu na margem do check-list, letra miúda, caneta preta, pressão forte: **RADAR VÊ O QUE OLHOS NÃO VEEM. OLHOS SENTEM O QUE RADAR NÃO MEDI.**
+Terauchi escreveu na margem do check-list, letra miúda, caneta preta, pressão forte: **RADAR VÊ O QUE OLHOS NÃO VEEM. OLHOS SENTEM O QUE RADAR NÃO MEDE.**
 
 A caneta tremeu. Não medo. *Reconhecimento*. Seu corpo — pele, têmporas, peito — detectara a assinatura *antes* do radar. Doze segundos de antecedência. O calor no rosto *precedera* o contato visual. O radar meteorológico *precedera* o radar militar. A hierarquia de detecção estava invertida: **biologia → radar meteorológico → radar militar → radar civil → olhos**.
 
@@ -157,36 +157,3 @@ O que *ele* registrou — ficou no papel de check-list. No bolso da calça. No c
 A frequência 1 terminara. A frequência 2 — o arquivo da FAA — começaria em março de 1987. Trezentas e setenta e sete páginas. A página 243 rasurada (tinta preta, caneta esferográfica, pressão forte, papel rasgado). A página 311 inexistente (numeração salta de 310 para 312). A carta do brigadeiro Cavalcanti interceptada (Cindacta I, Brasília, maio 1986, 21 objetos, 5 caças, Ministro confirma). A altitude ionosférica compartilhada (300 km, camada F2, frequência crítica foF2 = 8.2 MHz, mesma em Fort Yukon e Brasília em novembro 1986).
 
 Mas isso — era próximo sweep.
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** O radar meteorológico de bordo de um 747 detecta uma assinatura anômala que pulsa a 0.83 Hz; o capitão sente calor no rosto 12 segundos antes do contato visual; radares civil e militar discordam; uma nave-mãe de 600m absorve duas naves menores — a hierarquia de detecção inverte-se: biologia → radar meteorológico → radar militar → radar civil → olhos.
-
-**Subgênero:** Tecnológico-Cósmico — sistemas de medição/tempo/sinal incluem o observador. O radar não é ferramenta, é *interface*. A pele do capitão é sensor tão válido quanto o WXR-700. A tese central: *instrumentos não medem o mundo — o mundo usa instrumentos para se medir*.
-
-**Estrutura:** 5 Atos Zambria correspondentes a 5 frequências de radar (bordo → Anchorage → Elmendorf → militar classificado → ionosfera). Capítulo 1 = Frequência 1 (radar meteorológico de bordo). Cada capítulo adiciona uma camada instrumental. A estrutura espelha a arquitetura de "A Hora Oficial" (6 pips/ondas) mas com radar em vez de relógio atômico.
-
-**Decisões de chave:**
-1. POV limitado a Terauchi + radar (nunca controladores de terra diretamente — só via rádio)
-2. Calor no rosto = dado instrumental (não alucinação, não metáfora — *dado*)
-3. Linguagem de telemetria/ATC como voice fingerprint (frases de sweep, verbos de instrumentação)
-4. Hierarquia invertida de detecção como tese central
-5. Gancho Eco Temporal plantado: "carta do brigadeiro Cavalcanti interceptada", "altitude ionosférica compartilhada" — conexão com Noite dos Discos Voadores (1986 Brasil)
-
-**Gauntlet:** Pass 1-5 completados em ciclo único. Contagem alvo ≥30.000 chars. Validador: jal-1628-voo-fantasma.
-
-**Orgulho:** A linha "RADAR VÊ O QUE OLHOS NÃO VEEM. OLHOS SENTEM O QUE RADAR NÃO MEDI." — síntese da tese Tecnológico-Cósmico. O calor como dado antecedente. A caneta tremendo não de medo, de reconhecimento. A vibração do manche a 0.83 Hz como ponte tátil entre radar e biologia.
-
-**Melhorável:** Expandir descrição sensorial do cockpit (cheiro de ozônio, vibração do manche, gosto metálico) — já feito neste Pass 2 expandido. Aprofundar interioridade de Tamefuji/Tsukuba — eles *também* sentiram? Diferente? (Deixado para Frequência 2/3). O controlador "Controller 1" merece nome e história — ficou como função, não pessoa.
-
-**Sementes:** 
-- Frequência 2: O Arquivo FAA (377 páginas, página 243 rasurada, página 311 faltante)
-- Frequência 3: Elmendorf classificado (RCS interno, análise de materiais, interceptação cancelada)
-- Frequência 4: A carta interceptada (Terauchi ↔ Cavalcanti, coordenadas ionosféricas idênticas)
-- Frequência 5: A ionosfera como membrana (o que ainda pulsa a 0.016 Hz sobre Fort Yukon)
-
-**Validador:** jal-1628-voo-fantasma (ASCII, kebab-case, único). Pasta: HISTÓRIAS ORIGINAIS/jal-1628-voo-fantasma/. Arquivo: capitulo-1.md. Front matter 7 campos completos.
-
-**Pós-Gauntlet (Registro Interno):** Capítulo 1 entregue com 29.690 caracteres. Voice fingerprint Tecnológico-Cósmico estabelecido: verbos de instrumentação (registra, detecta, aquieta, varre, pulsa) + verbos somáticos (irradia, queima, pulsa na têmpora). Domínios metafóricos ativos: radar = pele estendida; ionosfera = membrana; calor = dado; silêncio = frequência ocupada. Próximo ciclo: Frequência 2 — O Arquivo FAA. Meta: 30.000+ chars mantendo voz. Risco: transição de radar-para-papel sem perder ritmo de sweep.
