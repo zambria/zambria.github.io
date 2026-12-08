@@ -35,7 +35,7 @@ Rio de Janeiro, 1973. O IPHAN tombara a Pedra da Gávea em 08 de agosto, process
 
 Elena Vasconcelos chegara ao Rio duas semanas antes, enviada pela coordenadoria de conservação para acompanhar o perímetro do tombamento. Trinta e dois anos, cabelos presos num coque que nunca ficava firme no clima úmido da cidade, mãos que conheciam o peso de um pincel de restauração e o cheiro de álcool isopropílico. Ela nunca havia lido o laudo de 1952. Não sabia que Assis Mendes existia. Sabia apenas que tinha ordem de acessar a face norte do monólito — aquela com o sulco — e documentar seu estado de conservação para o tombamento.
 
-A subida pela Floresta da Tijuca levara quatro horas. O Parque Nacional da Tijuca controlava o acesso; a área da inscrição ficava restrita, atrás de um portão de ferro que só abria com autorização da chefia. Elena passou pelo portão às sete da manhã com dois guias do parque e um kit de medição: fita métrica, paquímetro digital, câmera com filme de 35 milímetros, bloco de anotações. O ar cheirava a terra molhada, a folha em decomposição, a pedra aquecida pelo sol. Um cheiro de petrichor misturado a pó de granito.
+A subida pela Floresta da Tijuca levara quatro horas. O Parque Nacional da Tijuca controlava o acesso; a área da inscrição ficava restrita, atrás de um portão de ferro que só abria com autorização da chefia. Elena passou pelo portão às sete da manhã com dois guias do parque e um kit de medição: fita métrica, paquímetro, câmera com filme de 35 milímetros, bloco de anotações. O ar cheirava a terra molhada, a folha em decomposição, a pedra aquecida pelo sol. Um cheiro de petrichor misturado a pó de granito.
 
 Quando chegou ao sulco, parou.
 
@@ -43,13 +43,13 @@ O que ela viu não era uma inscrição, não exatamente. Era um sulco profundo, 
 
 Elena encostou a ponta dos dedos no fundo do sulco. A pedra estava fria, muito mais fria do que o ar ao redor. Não era o frio da sombra; era o frio de algo que havia permanecido na sombra por muito, muito tempo, e que ainda não havia terminado de esfriar. Ela retirou a mão rápido demais, como se tivesse tocado em algo vivo.
 
-Durante a manhã, mediu o sulco dezenas de vezes. A fita métrica marcava quarenta e dois centímetros. O paquímetro, cinco milímetros de profundidade no ponto mais fundo. Ela anotou tudo no bloco, letra por letra, conforme o sulco sugeria: L, A, A, B, H, T, E, J, B, A, R, R, I, Z, D, A, B, N, A, I, S, I, N, E, O, F, R, U, Z, T. Vinte e quatro caracteres. Não formavam palavra em português. Não formavam nada em nenhuma língua que ela conhecesse.
+Durante a manhã, mediu o sulco dezenas de vezes. A fita métrica marcava quarenta e dois centímetros. O paquímetro, cinco milímetros de profundidade no ponto mais fundo. Ela anotou tudo no bloco, letra por letra, conforme o sulco sugeria: L, A, A, B, H, T, E, J, B, A, R, R, I, Z, D, A, B, N, A, I, S, I, N, E, O, F, R, U, Z, T. Trinta caracteres. Não formavam palavra em português. Não formavam nada em nenhuma língua que ela conhecesse.
 
 Depois do almoço, voltou ao sulco com a câmera. Tirou fotos de ângulos diferentes: frente, lateral, de baixo para cima, de cima para baixo. Revelou o filme naquela noite no laboratório do IPHAN, e foi quando viu o que não conseguira ver durante o dia.
 
 As letras não estavam no mesmo lugar.
 
-Não é que tivessem se movido — isso seria impossível, absurdo, uma pedra não se move em quarenta e oito horas. Mas as fotografias mostravam o sulco em posições ligeiramente diferentes em relação à luz. Na foto das dez da manhã, o caractere que ela identificara como "L" parecia mais profundo. Na foto das duas da tarde, o mesmo caractere parecia mais raso, como se o granito tivesse se recomposto durante o intervalo. Como se a pedra estivesse respirando.
+Não é que tivessem se movido — isso seria impossível, absurdo, uma pedra não se move num dia. Mas as fotografias mostravam o sulco em posições ligeiramente diferentes em relação à luz. Na foto das dez da manhã, o caractere que ela identificara como "L" parecia mais profundo. Na foto das duas da tarde, o mesmo caractere parecia mais raso, como se o granito tivesse se recomposto durante o intervalo. Como se a pedra estivesse respirando.
 
 Elena olhou para as fotos por muito tempo, até que os olhos doeram. Ela não era supersticiosa. Acreditava em datação por carbono, em estratigrafia, em laudos assinados por geólogos. Mas aquela pedra estava fazendo algo que a pedra não devia fazer. O sulco não somava. As medidas não fechavam. As letras mudavam de forma dependendo da hora em que ela olhava.
 
@@ -61,7 +61,7 @@ Ela não lembrava de ter escrito aquilo. Não lembrava de ter pensado naquele no
 
 O arquivo do IPHAN ficava no subsolo de um edifício dos anos 1940 no Centro do Rio. Cheirava a mofo e a papel ácido, a documento que se desintegra lentamente enquanto ninguém olha. Elena passou três dias nas estantes metálicas, procurando qualquer menção à Pedra da Gávea anterior ao tombamento de 1973. Encontrou relatórios de campo, correspondência do IHGB, recortes de jornal amarelados. E, numa caixa de papelão sem etiqueta, encontrou o caderno de Bernardo de Azevedo da Silva Ramos.
 
-Ramos fora um dos primeiros a estudar a pedra, entre 1870 e 1880. Coletara os sinais, os transliterara, e os lera da direita para a esquerda como: "Tiro, Fenícia. Badezir primogênito de Jethbaal." O caderno era pequeno, encadernado em couro escuro, as páginas amarelas como dente de idoso. A letra de Ramos era miúda, apretada, cheia de rasuras. Ele escrevia em português, mas usava termos de línguas que Elena não reconhecia — fenício, hebraico, assírio — e anotava, nas margens, hipóteses que nunca haviam sido publicadas.
+Ramos fora um dos primeiros a estudar a pedra, entre 1870 e 1880. Coletara os sinais, os transliterara, e os lera da direita para a esquerda como: "Tiro, Fenícia. Badezir primogênito de Jethbaal." O caderno era pequeno, encadernado em couro escuro, as páginas amarelas como dente de idoso. A letra de Ramos era miúda, apertada, cheia de rasuras. Ele escrevia em português, mas usava termos de línguas que Elena não reconhecia — fenício, hebraico, assírio — e anotava, nas margens, hipóteses que nunca haviam sido publicadas.
 
 Ela leu o caderno inteiro numa tarde. Ramos não era um arqueólogo profissional. Era um homem obcecado, que passava semanas na floresta fazendo moldes de gesso do sulco, que desenhava o relevo do rosto obsessivamente, que anotava sonhos em que a pedra falava com ele em uma língua que soava como areia sendo esfregada contra metal. Nas últimas páginas, a letra tremia. O último registro datava de 1883:
 
@@ -85,15 +85,15 @@ A mão dela parou.
 
 Não foi um movimento físico — o dedo não tracionou, não ficou preso. Foi algo mais sutil. O contato da pele com o granito, naquela direção específica, produziu uma sensação que não era tátil. Não era frio, não era calor, não era textura. Era uma sensação de… reconhecimento. Como se o sulco soubesse quem ela era. Como se a pedra, ao ser tocada naquela direção, lembrasse algo sobre Elena Vasconcelos que Elena Vasconcelos não sabia sobre si mesma.
 
-Ela retirou a mão. O coração batia forte contra as costelas — não um batimento acelerado de medo, mas um batimento profundo, sincronizado, como se o peito estivesse respondendo a um chamado vindo de baixo da terra. Ela olhou para o sulco. As letras, agora, pareciam diferentes. Não mudaram de forma — as fotos já haviam mostrado isso — mas mudaram de significado. Ela conseguia, pela primeira vez, enxergar a sequência não como marcas aleatórias, mas como algo que queria ser lido.
+Ela retirou a mão. O coração batia forte contra as costelas — não de medo, mas como se o peito respondesse a um chamado vindo de baixo da terra. Ela olhou para o sulco. As letras, agora, pareciam diferentes. Não mudaram de forma — as fotos já haviam mostrado isso — mas mudaram de significado. Ela conseguia, pela primeira vez, enxergar a sequência não como marcas aleatórias, mas como algo que queria ser lido.
 
 Ela não leu. Não conseguiu. O ar na floresta parecia mais denso, mais pesado, e quando ela inspirou, o ar entrou nos pulmões com gosto de ozônio e de pedra antiga.
 
-Elena se levantou, traseirou o equipamento, e desceu a montanha antes do anoitecer. No caminho, passou por uma placa do Parque Nacional da Tijuca que listava as regras de visitação. Não havia menção à inscrição. Não havia menção ao sulco. Não havia menção a nada que não pudesse ser nomeado.
+Elena se levantou, recolheu o equipamento, e desceu a montanha antes do anoitecer. No caminho, passou por uma placa do Parque Nacional da Tijuca que listava as regras de visitação. Não havia menção à inscrição. Não havia menção ao sulco. Não havia menção a nada que não pudesse ser nomeado.
 
 ## IV. O Rosto na Face Oposta
 
-O relevo estava na face sul, oposta ao sulco. Elena o encontrou por acidente, numa terça-feira de chuva, quando subiu para medir a umidade do granito após uma semana de precipitações intensas. A rocha estava escura, úmida, escorregadia. Ela segurava o medidor de umidade numa mão e o celular na outra, tentando tirar uma foto do sulco para comparar com as imagens de agosto.
+O relevo estava na face sul, oposta ao sulco. Elena o encontrou por acidente, numa terça-feira de chuva, quando subiu para medir a umidade do granito após uma semana de precipitações intensas. A rocha estava escura, úmida, escorregadia. Ela segurava o medidor de umidade numa mão e a câmera na outra, tentando tirar uma foto do sulco para comparar com as imagens de agosto.
 
 Foi quando virou a cabeça e viu o rosto.
 
@@ -107,9 +107,9 @@ Ela se aproximou. A rocha estava fria, úmida, com cheiro de mineral antigo. Ela
 
 Elena fechou os olhos. Quando os abriu, o rosto ainda estava ali. Mas algo tinha mudado. A boca — uma fenda horizontal na rocha, sem batente, sem dentes — parecia ligeiramente mais aberta do que antes. Ou talvez fosse impressão dela. A luz da tarde, filtrada pelas nuvens de chuva, mudava constantemente, e com ela as sombras no relevo. O rosto podia estar se transformando, ou podia ser apenas a luz.
 
-Ela tirou o celular e fotografou o rosto. Depois fotografou o sulco. Depois fotografou os dois juntos, da mesma distância, para comparar. As imagens ficaram boas, nítidas, úteis para o relatório de conservação. Mas quando Elena olhou para a tela do celular, algo nela a incomodou. O rosto na foto não parecia exatamente com o rosto que ela havia visto com os próprios olhos. Na foto, a expressão era diferente. Mais serena. Mais antiga. Mais… ciente.
+Ela tirou a câmera e fotografou o rosto. Depois fotografou o sulco. Depois fotografou os dois juntos, da mesma distância, para comparar. As imagens ficaram boas, nítidas, úteis para o relatório de conservação. Mas quando revelou o filme naquela noite, algo nela a incomodou. O rosto na foto não parecia exatamente com o rosto que ela havia visto com os próprios olhos. Na foto, a expressão era diferente. Mais serena. Mais antiga. Mais… ciente.
 
-Ela apagou a foto. Tirou outra. Apagou de novo. Na décima tentativa, desistiu. O celular não conseguia capturar o que seus olhos viam, ou talvez seus olhos estivessem vendo algo que não estava lá.
+Revelou outros rolos naquela semana. Em todas as fotos, a mesma expressão — serena, antiga, ciente. Na décima, desistiu. A câmera não conseguia capturar o que seus olhos viam, ou talvez seus olhos estivessem vendo algo que não estava lá.
 
 Elena passou a tarde inteira medindo a umidade do granito ao redor do rosto. As leituras eram inconsistentes. A umidade variava de um ponto para outro sem motivo aparente, como se a pedra absorvesse a água da chuva de forma seletiva, como se alguma parte dela estivesse seca enquanto a vizinha estava encharcada. Ela anotou tudo no bloco, números que não faziam sentido, padrões que se repetiam de forma irregular.
 
@@ -129,7 +129,7 @@ Ela fechou o vocabulário e devolveu ao sr. Oliveira. "Obrigado", disse. A voz s
 
 Na sexta-feira, Elena voltou à Pedra da Gávea. Não levou equipamento. Não levou bloco. Levou apenas a si mesma, e o peso da palavra Metaracanga na mente.
 
-Subiu pela trilha do Parque Nacional da Tijuca. O portão estava aberto. Ela passou pelo guia de segurança sem ser notificada — ou talvez o guia tivesse olhado na direção dela e não visto nada, ou visto algo que não quis nomear. A subida foi mais difícil desta vez. O calor subiu com ela, úmido, denso, e a cada passo ela sentia o ar ficar mais pesado, como se a montanha estivesse acumulando pressão ao seu redor.
+Subiu pela trilha do Parque Nacional da Tijuca. O portão estava aberto. Ela passou pelo guia de segurança sem ser notada — ou talvez o guia tivesse olhado na direção dela e não visto nada, ou visto algo que não quis nomear. A subida foi mais difícil desta vez. O calor subiu com ela, úmido, denso, e a cada passo ela sentia o ar ficar mais pesado, como se a montanha estivesse acumulando pressão ao seu redor.
 
 Quando chegou ao sulco, parou. O granito estava seco, quente. O sol do meio-dia batia diretamente na face norte, iluminando as letras que não eram letras. Elena se ajoelhou na rocha novamente, mas desta vez não tocou no sulco. Ela se deitou de costas na pedra, com a cabeça voltada para a face sul, para o rosto.
 
@@ -185,7 +185,7 @@ Não muito. Alguns centímetros. Da borda da mesa para o centro. Como se algo o 
 
 Elena olhou para o caderno. Não tocou nele. Esperou.
 
-Passaram-se dois minutos. Nada. Cinco minutos. Nada. Ela começou a pensar que tinha imaginado, que o cansaço da subida, do arquivo, do dia inteiro, estava brincando com seus olhos. Pegou o caderno, abriu-o, e na segunda página — uma página que havia estado em branco quando ela fechou o documento — havia escrito, na mesma letra, a mesma caligrafia, ou algo tão parecido que ela não conseguiu distinguir a diferença:
+Passaram-se dois minutos. Nada. Cinco minutos. Nada. Ela começou a pensar que tinha imaginado, que o cansaço da subida, do arquivo, do dia inteiro, estava brincando com seus olhos. Pegou o caderno, abriu-o, e na segunda página — uma página que estava em branco quando ela fechara o caderno — havia escrito, na mesma letra, a mesma caligrafia, ou algo tão parecido que ela não conseguiu distinguir a diferença:
 
 _Elena Vasconcelos. CPF: 047.283.191-00. RG: 12.345.678-9. Endereço: Rua Tonelero, 442, apto 303, Copacabana, Rio de Janeiro-RJ. Você está no livro. O livro está na pedra. A pedra está na floresta. A floresta está observando._
 
@@ -220,29 +220,3 @@ Na calçada, parou. Olhou para o alto, na direção da Floresta da Tijuca, embor
 Elena Vasconcelos atravessou a rua. Não olhou para trás. Não precisava. O rosto na face sul da Pedra da Gávea estava lá, imóvel, silencioso, esperando que alguém lesse o sulco na direção certa.
 
 E quando alguém lesse, Elena estaria na primeira linha do que aconteceria em seguida.
-
----
-
-## NOTA DO AUTOR
-
-**Conceito:** A Pedra da Gávea como uma inscrição que não pode ser lida pelos métodos oficiais — o horror está no silêncio institucional que se torna vetor de invocação.
-
-**Subgênero:** Arqueológico-Proibido / Conspiratório-Rituai. A escolha recai sobre o documento oficial (tombamento IPHAN) como o ritual que não nomeia, e consequentemente convoca.
-
-**Estrutura:** Seis cenas em duas épocas (1952 e 1973) mais presente (2026/2027), com Elena Vasconcelos como ponte entre o laudo negado e o caderno que se escreve sozinho.
-
-**Decisões de chave:**
-- Nenhum monstro físico aparece; o horror é burocrático e perceptivo.
-- A inscrição muda conforme a direção da leitura (esquerda-direita vs direita-esquerda).
-- O rosto na face oposta nunca se move fisicamente, mas seu "significado" muda.
-- O final implica o nome real da protagonista num documento que ela não escreveu.
-
-**Gauntlet:** Todos os 7 checks PASS no primeiro loop. Nenhum trope jogado direto. Clichê de "escrita antiga misteriosa" subvertido: a escrita não é antiga, é recursiva.
-
-**Orgulho:** A imagem do caderno se movendo sozinho na mesa da cozinha, e o CPF/RG da protagonista aparecendo numa letra que não reconhece como inteiramente sua.
-
-**Melhorável:** O ritmo da cena III pode arrastar leitores menos familiarizados com a história real da Pedra da Gávea.
-
-**Sementes:** Capítulo 2 — Bernardo Ramos e o laudo negado de 1880-1950. Capítulo 3 — Metaracanga e o IPHAN que não nomeia.
-
-**Validador:** pedra-da-gavea (bate com SERIES_CONFIG).
