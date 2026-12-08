@@ -16,7 +16,6 @@ fontes:
 # O Homem que Sonhava Números — Capítulo 1: A Sequência do Sono
 
 ## I. O Despertar às 03:17
-
 Daniel Vianna acorda sem motivo aparente. Não há barulho na casa. Não há luz entrando pela janela do quarto, que fica de frente para uma viela estreita de Vila Madalena, em São Paulo, onde os carros só passam de manhã e o silêncio da noite é preenchido pelo uivo distante de algum cachorro e pelo zumbido baixo da geladeira na cozinha. Não há sonho que ele consiga nomear ao abrir os olhos. Apenas o relógio de cabeceira, os dígitos vermelhos em display de sete segmentos, marcando 03:17. Três horas e dezessete minutos. O formato de 24 horas remove a ambiguidade, deixa só a precisão fria do instante.
 
 Ele fica imóvel, deitado de costas, as mãos sobre o peito, sentindo o batimento — não acelerado, só presente, um sopro mecânico sob as costelas. O corpo acorda antes da mente. Os pés no piso frio do quarto, o ladrilho que retém o gelo da noite paulistana. Ele se levanta, caminha até a escrivaninha, acende o abajur de luz amarela fraca, pega o caderno de capa dura preta, pautado, e a caneta azul que nunca seca — uma esferográfica de corpo plástico comprada numa papelaria da Rua Fradique Couture, que escreve mesmo quando a tinta parece ter acabado.
@@ -25,42 +24,39 @@ Na primeira página em branco da noite, ele escreve, sem pensar:
 
 0317 4422 8891
 
-Dez dígitos. Agrupados na mente como 0317, 4422, 8891. Ele não lembra de ter sonhado com números. Não há imagem onírica, nenhuma cena, nenhuma voz. Apenas os dígitos, emergidos da mão como se a caneta tivesse uma vontade própria. Ele olha para a escrita, aguarda que algo aconteça, que o número signifique alguma coisa. Nada acontece. Ele fecha o caderno, apaga o abajur, deita-se de novo. O relógio marca 03:18 quando ele fecha os olhos.
+Doze dígitos. Agrupados na mente como 0317, 4422, 8891. Ele não lembra de ter sonhado com números. Não há imagem onírica, nenhuma cena, nenhuma voz. Apenas os dígitos, emergidos da mão como se a caneta tivesse uma vontade própria. Ele olha para a escrita, aguarda que algo aconteça, que o número signifique alguma coisa. Nada acontece. Ele fecha o caderno, apaga o abajur, deita-se de novo. O relógio marca 03:18 quando ele fecha os olhos.
 
 De volta ao travesseiro, o corpo ainda quente do lençol, ele tenta nomear o que acabou de fazer. Não foi um ato consciente. A mão se moveu sozinha, os dígitos saíram na ordem certa, espaçados, legíveis, como se alguém ditasse do lado de fora do quarto. Daniel é atendente noturno de uma central de alarmes na Zona Oeste. O trabalho dele é ouvir sinais, interpretar bips, distinguir um falso alarme de uma invasão real. Passa as noites ouvindo o silêncio entre os sinais. Agora o silêncio encontrou um número.
 
 Ele dorme.
 
 ## II. A Segunda Noite
-
 Na noite seguinte, o relógio marca 03:17 novamente. Daniel acorda na mesma posição, de costas, as mãos sobre o peito, o batimento presente e mecânico. Não há sonho. Não há imagem. Só o relógio e a certeza, antes mesmo de abrir os olhos, de que vai precisar do caderno. Ele se levanta, pisando no ladrilho frio, acende o abajur, abre o caderno na página seguinte e escreve:
 
 0317 7713 0042
 
-Dez dígitos. 0317, 7713, 0042. A mesma hora no início. Ele não questiona por que. Não tenta resistir. Escreve, fecha o caderno, apaga a luz, volta a dormir. No dia seguinte, no trabalho, enquanto monitora telas de câmeras e aguarda o próximo bip de alarme, Daniel preenche uma planilha no computador da central. Duas colunas: data, sequência. Duas linhas preenchidas. Ele olha para os números e sente, pela primeira vez, que não são aleatórios. Não são uma lista de loteria, não são uma senha, não são uma data. São algo com estrutura própria, como se cada dígito ocupasse o lugar que lhe cabe por uma razão que ele ainda não enxerga.
+Doze dígitos. 0317, 7713, 0042. A mesma hora no início. Ele não questiona por que. Não tenta resistir. Escreve, fecha o caderno, apaga a luz, volta a dormir. No dia seguinte, no trabalho, enquanto monitora telas de câmeras e aguarda o próximo bip de alarme, Daniel preenche uma planilha no computador da central. Duas colunas: data, sequência. Duas linhas preenchidas. Ele olha para os números e sente, pela primeira vez, que não são aleatórios. Não são uma lista de loteria, não são uma senha, não são uma data. São algo com estrutura própria, como se cada dígito ocupasse o lugar que lhe cabe por uma razão que ele ainda não enxerga.
 
-Na terceira noite, 03:17. Na quarta, 03:17. Na quinta, 03:17. Cada noite, uma sequência nova. Cada manhã, uma linha nova na planilha. Após sete noites, Daniel tem setenta dígitos, sete sequências de dez, todas começando com 0317. Ele olha para a planilha e enxerga o padrão que antes lhe escapava: os últimos seis dígitos de cada sequência não se repetem, mas seguem uma ordem interna. Não é crescente, não é decrescente. É algo diferente. Como se cada sequência fosse um endereço, uma coordenada, uma marca em um mapa que ele ainda não sabe ler.
+Na terceira noite, 03:17. Na quarta, 03:17. Na quinta, 03:17. Cada noite, uma sequência nova. Cada manhã, uma linha nova na planilha. Após sete noites, Daniel tem oitenta e quatro dígitos, sete sequências de doze, todas começando com 0317. Ele olha para a planilha e enxerga o padrão que antes lhe escapava: os últimos seis dígitos de cada sequência não se repetem, mas seguem uma ordem interna. Não é crescente, não é decrescente. É algo diferente. Como se cada sequência fosse um endereço, uma coordenada, uma marca em um mapa que ele ainda não sabe ler.
 
 Daniel trabalha das 22h às 6h, sentado em uma cadeira giratória de encosto alto, frente a quatro monitores. O escritório fica em um prédio comercial próximo à Marginal Pinheiros, luzes da cidade piscando lá embaixo, o trânsito noturno um rugido contínuo e distante. Os colegas de plantão falam baixo, tomam café ruim, trocam piadas cansadas sobre alarmes disparados por gatos e cortinas. Daniel não participa. Ele fica olhando para a planilha minimizada no canto da tela, os números esperando. Quando toca o telefone da central — um toque agudo, curto, que exige uma resposta em três toques — Daniel atende com a voz treinada, central de alarmes, boa noite, e ouve do outro lado apenas o ruído de linha, ninguém falando, ou uma respiração tão fraca que pode ser o vento no microfone. Ele desliga, aperta o botão de próximo, e volta a olhar para os números.
 
 No sétimo dia, ao voltar para casa no ônibus da madrugada, Daniel nota algo. Uma das sequências — 0317 4422 8891, a primeira — parece familiar. Não porque ele a tenha visto antes fora do caderno, mas porque os dígitos têm a forma de algo que ele conhece. Um telefone, talvez. Um CPF. Uma data. Ele desce do ônibus na parada próxima a casa, caminha pela viela de Vila Madalena, as casas baixas, os muros baixos, as portas de madeira, e pensa: se cada sequência é um número de telefone, então alguém está sendo discado. Ou alguém está discando ele.
 
 ## III. O Número que Não Erra
+No sábado, Daniel folga. Fica em casa o dia inteiro, as persianas fechadas, o abajur aceso, o caderno aberto sobre a mesa da cozinha. Ele copia as sete sequências para uma folha solta e começa a testá-las. Não liga para nenhum número — não quer ativar nada, não quer chamar atenção. Em vez disso, ele aplica o que sabe sobre estrutura de números. O plano de numeração da telefonia fixa e móvel no Brasil, regulado pela ANATEL, define que os números de telefone fixo de São Paulo começam com o DDD 11, seguidos de oito dígitos. Dez dígitos no total, contando o DDD. Cada uma de suas sequências tem doze dígitos. Cada uma começa com 0317, que não é um DDD válido, mas os oito dígitos seguintes — 4422 8891, 7713 0042, e assim por diante — preenchem exatamente os oito lugares de um número de telefone fixo da Grande São Paulo se ignorarmos o 0317 inicial. Ou, se lermos a sequência inteira como um número de celular, temos um dígito a mais do que o padrão.
 
-No sábado, Daniel folga. Fica em casa o dia inteiro, as persianas fechadas, o abajur aceso, o caderno aberto sobre a mesa da cozinha. Ele copia as sete sequências para uma folha solta e começa a testá-las. Não liga para nenhum número — não quer ativar nada, não quer chamar atenção. Em vez disso, ele aplica o que sabe sobre estrutura de números. O plano de numeração da telefonia fixa e móvel no Brasil, regulado pela ANATEL, define que os números de telefone fixo de São Paulo começam com o DDD 11, seguidos de oito dígitos. Dez dígitos no total, contando o DDD. Cada uma de suas sequências tem dez dígitos. Cada uma começa com 0317, que não é um DDD válido, mas os sete dígitos seguintes — 4422 8891, 7713 0042, e assim por diante — preenchem exatamente os oito lugares de um número de telefone fixo da Grande São Paulo se ignorarmos o 0317 inicial. Ou, se lermos a sequência inteira como um número de celular, temos dois dígitos a mais do que o padrão.
-
-Daniel não é programador, não é matemático, é apenas um homem que ouve bips por profissão. Mas ele sabe ler padrões. Ele pega a primeira sequência, 0317 4422 8891, e remove o prefixo 0317. Restam 4422 8891. Oito dígitos. Ele adiciona o DDD 11 na frente: 11 4422-8891. Um número de telefone fixo de São Paulo, formalmente válido. Ele repete o processo com as outras sequências. 11 7713-0042. 11 [outros]. Todas se transformam em números de telefone fixo plausíveis de São Paulo. Não são números aleatórios. São endereços de linha. Alguém, ou algo, está gerando números de telefone de São Paulo nos sonhos de Daniel.
+Daniel não é programador, não é matemático, é apenas um homem que ouve bips por profissão. Mas ele sabe ler padrões. Ele pega a primeira sequência, 0317 4422 8891, e remove o prefixo 0317. Restam 4422 8891. Oito dígitos. Ele adiciona o DDD 11 na frente: 11 4422-8891. Um número de telefone fixo de São Paulo, formalmente válido. Ele repete o processo com as outras sequências. 11 7713-0042. 11 9911-3377. 11 5566-0088. 11 2244-6699. 11 8800-1122. Todas se transformam em números de telefone fixo plausíveis de São Paulo. Não são números aleatórios. São endereços de linha. Alguém, ou algo, está gerando números de telefone de São Paulo nos sonhos de Daniel.
 
 Ele sente o frio na ponta dos dedos. Não é medo, não exatamente. É reconhecimento. Como se ele tivesse visto esses números antes, em algum lugar que não consegue localizar. Ele olha para o próprio telefone fixo sobre a mesa — um aparelho antigo, com fio, base branca, display pequeno que mostra o número de quem liga. O número dele próprio, Daniel sabe de cor: 11 2233-4455. Nenhuma das sequências sonhadas coincide com o dele. Pelo menos não ainda.
 
-Na segunda-feira, de volta ao trabalho, Daniel faz um teste. Pede licença ao supervisor, vai até um telefone livre da central, discade um dos números sonhados: 11 4422-8891. O telefone toca. Uma, duas, três vezes. Nenhum atende. Não há caixa de voz, não há mensagem de linha ocupada, não há tom de fora de serviço. Só o toque, contínuo, como se alguém estivesse do outro lado escolhendo não atender. Daniel desliga após o décimo toque. Volta para a cadeira, olha para a planilha. Os números não são apenas válidos — estão ativos. Alguém atende, ou escolhe não atender, do outro lado da cidade.
+Na segunda-feira, de volta ao trabalho, Daniel faz um teste. Pede licença ao supervisor, vai até um telefone livre da central, disca um dos números sonhados: 11 4422-8891. O telefone toca. Uma, duas, três vezes. Nenhum atende. Não há caixa de voz, não há mensagem de linha ocupada, não há tom de fora de serviço. Só o toque, contínuo, como se alguém estivesse do outro lado escolhendo não atender. Daniel desliga após o décimo toque. Volta para a cadeira, olha para a planilha. Os números não são apenas válidos — estão ativos. Alguém atende, ou escolhe não atender, do outro lado da cidade.
 
-Ele discade outro: 11 7713-0042. Toca. Ninguém atende. Um terceiro. Toca. Um quarto. Toca. Todos os números sonhados tocam no vazio, ou melhor, tocam na expectativa de uma resposta que não vem. Daniel fica sentado, o fone no ouvido, o silêncio da linha preenchendo o ouvido esquerdo enquanto o direito ouve o zumbido da central. Ele percebe que não está ligando para pessoas. Está ligando para pontos. Para linhas que esperam. Para algo que está do outro lado e não fala, não desliga, só deixa tocar.
+Ele disca outro: 11 7713-0042. Toca. Ninguém atende. Um terceiro. Toca. Um quarto. Toca. Todos os números sonhados tocam no vazio, ou melhor, tocam na expectativa de uma resposta que não vem. Daniel fica sentado, o fone no ouvido, o silêncio da linha preenchendo o ouvido esquerdo enquanto o direito ouve o zumbido da central. Ele percebe que não está ligando para pessoas. Está ligando para pontos. Para linhas que esperam. Para algo que está do outro lado e não fala, não desliga, só deixa tocar.
 
 No caminho de volta para casa, no ônibus da 6h da manhã, Daniel olha para os passageiros. Uma mulher dorme com a cabeça apoiada na janela, o cabelo preso, um fone de ouvido desligado no ouvido. Um homem lê um jornal esportivo, os dedos manchados de tinta. Daniel se pergunta se algum deles tem um dos números sonhados como telefone próprio. Se algum deles vai receber uma ligação às 03:17 de uma noite e, ao atender, ouvir só a respiração de Daniel do outro lado. A ideia não o assusta. O que o assusta é a inversão: e se não for Daniel quem está ligando? E se os números sonhados forem linhas que estão ligando para ele, e ele ainda não sabe porque o telefone dele ainda não tocou?
 
 ## IV. O Telefone Toca às 03:17
-
 Na sexta-feira seguinte, o telefone de Daniel toca às 03:17.
 
 Ele está na cama, já dormindo, o caderno fechado sobre a escrivaninha, a caneta dentro da gaveta, a certeza de que a noite seria diferente porque ele decidiu que seria diferente. Ele escreveu nada. Ele não abriu o caderno. Ele foi dormir cedo, às 23h, exausto, decidido a quebrar o ciclo. E às 03:17 o telefone toca.
@@ -75,7 +71,7 @@ Não é o silêncio vazio de uma linha morta. É um silêncio cheio, pesado, com
 
 Daniel coloca o fone de volta na base. O display ainda mostra 11 4422-8891. Ele olha para os dígitos, para o aparelho, para a janela escura da cozinha. Ele não ligou para esse número esta noite. Ele não ligou para nenhum número esta noite. E, no entanto, o número ligou para ele, às 03:17, exatamente como nas sequências do caderno.
 
-O telefone toca de novo. Mesmo número. Daniel atende. Mesmo silêncio. Mesmo respiração. Desliga do outro lado. Ele toca uma terceira vez. Daniel não atende. Deixa tocar. Dez toques. Vinte. O aparelho para de tocar. O silencio volta, mais denso agora, como se a casa tivesse aprendido a reter o ar.
+O telefone toca de novo. Mesmo número. Daniel atende. Mesmo silêncio. A mesma respiração. Desliga do outro lado. Ele toca uma terceira vez. Daniel não atende. Deixa tocar. Dez toques. Vinte. O aparelho para de tocar. O silêncio volta, mais denso agora, como se a casa tivesse aprendido a reter o ar.
 
 Ele volta para o quarto, deita-se, pés no piso frio, mãos sobre o peito. O batimento está ali, mecânico, presente. Ele fecha os olhos e aguarda o sono. O relógio marca 03:19. Ele dorme, ou tenta dormir, e no escuro da pálpebra fechada ele enxerga os dígitos: 4422 8891, piscando como os dígitos vermelhos do relógio de cabeceira.
 
@@ -86,7 +82,6 @@ Na manhã seguinte, Daniel não vai trabalhar. Liga para a central, diz que est�
 Ele fecha os olhos. O sono vem, finalmente, leve e enganoso. E no sonho — finalmente um sonho, uma imagem — ele enxerga o próprio telefone fixo sobre a mesa da cozinha, o display aceso, um número que não é 4422-8891, é outro, é o número dele mesmo, 11 2233-4455, piscando em vermelho. Ele enxerga a mão dele, a mão de Daniel, pegando o fone, atendendo, e do outro lado ouvindo a própria voz. Ele acorda sobressaltado. O relógio marca 03:17. O telefone não tocou. Mas o sonho mostrou o número dele. E se o sonho mostrou, significa que o número está na lista. Significa que ele está na sequência.
 
 ## V. A Mão que Escreve Sozinha
-
 Daniel decide parar. Não é mais uma tentativa, é uma decisão irrevogável. Ele pega o caderno da escrivaninha, leva até a cozinha, coloca dentro do forno desligado — um lugar onde a caneta não alcança, onde a mão não vai buscar inconscientemente — e tranca a gaveta dos talheres com um cadeado velho que encontra na ferramenta. A chave, ele coloca no bolso do casaco. Dorme com a chave no bolso, o casaco sobre a cadeira ao lado da cama, o telefone desligado da tomada, o aparelho fixo em silêncio.
 
 Às 03:17, ele acorda.
@@ -99,21 +94,20 @@ Daniel fica imóvel, sentado na cama, a caneta azul na mão direita, a ponta toc
 
 O próprio número de telefone de Daniel. O DDD 11, removido, deixa 2233 4455. Oito dígitos. Seu número. Sua linha. Sua voz do outro lado do fone.
 
-Ele olha para a escrita, para a mão, para a caneta. Não há tremor. Não há pânico. Há só o reconhecimento frio, o mesmo de sempre, mas agora aplicado a ele mesmo. Ele não é quem discade os números. Ele é um dos números. Ele está na lista. A sequência chegou até ele, fechou o círculo, e a mão que escreve não é só a dele — é a mão de alguém que usa Daniel para escrever, que usa o sono de Daniel para registrar, que transformou o corpo dele em um caderno vivo.
+Ele olha para a escrita, para a mão, para a caneta. Não há tremor. Não há pânico. Há só o reconhecimento frio, o mesmo de sempre, mas agora aplicado a ele mesmo. Ele não é quem disca os números. Ele é um dos números. Ele está na lista. A sequência chegou até ele, fechou o círculo, e a mão que escreve não é só a dele — é a mão de alguém que usa Daniel para escrever, que usa o sono de Daniel para registrar, que transformou o corpo dele em um caderno vivo.
 
-Daniel levanta, pés no ladrilho frio, caminha até a escrivaninha, acende o abajur. Fecha o caderno. Cola a caneta. Olha para o telefone fixo na mesa da cozinha, agora ligado novamente — ele mesmo ligou na tomada durante o sono, sem se lembrar. O display está apagado. Ainda. Ele sabe que não vai ficar apagado por muito tempo.
+Daniel levanta, pés no ladrilho frio, caminha até a escrivaninha, acende o abajur. Fecha o caderno. Tampa a caneta. Olha para o telefone fixo na mesa da cozinha, agora ligado novamente — ele mesmo ligou na tomada durante o sono, sem se lembrar. O display está apagado. Ainda. Ele sabe que não vai ficar apagado por muito tempo.
 
 Ele volta para o quarto, deita-se, mãos sobre o peito. O batimento está ali, mecânico, presente. Ele fecha os olhos e tenta não pensar no número próprio, no 2233 4455, no toque que ainda não veio. Mas o corpo sabe. O corpo já recebeu a chamada. O corpo está apenas esperando o toque final.
 
 ## VI. O Último Número
-
 O telefone toca às 03:17.
 
 Não é o aparelho fixo da cozinha. É o celular de Daniel, sobre o criado-mudo, o display iluminado no escuro, o número do próprio telefone piscando em branco sobre preto: 11 2233-4455. Ele está ligando para si mesmo. Ou algo está ligando para ele usando o próprio número como máscara, como endereço, como convite.
 
 Daniel fica parado, o celular na mão, o display queimando a retina no escuro. O toque é o mesmo da central, agudo, curto, exigindo resposta em três toques. Ele não atende. Deixa tocar. Dez toques. Vinte. O celular para. O silêncio volta.
 
-Ele olha para o caderno na escrivaninha. A última sequência está ali: 0317 2233 4455. Seu número. O último da lista. Ele entende, agora, com uma clareza que não é alívio: as sequências não eram previsões. Eram convocações. Cada número sonhado era uma linha que aguardava ser ativada, e Daniel era o ativador sem saber. Ele discade os outros seis números na central, e cada um tocou no vazio esperando resposta. Agora o sétimo número — o dele — está tocando, e ele é quem deve responder, ou não responder, ou decidir o que significa responder quando a chamada vem de si mesmo.
+Ele olha para o caderno na escrivaninha. A última sequência está ali: 0317 2233 4455. Seu número. O último da lista. Ele entende, agora, com uma clareza que não é alívio: as sequências não eram previsões. Eram convocações. Cada número sonhado era uma linha que aguardava ser ativada, e Daniel era o ativador sem saber. Ele disca os outros seis números na central, e cada um tocou no vazio esperando resposta. Agora o sétimo número — o dele — está tocando, e ele é quem deve responder, ou não responder, ou decidir o que significa responder quando a chamada vem de si mesmo.
 
 O celular toca de novo. Mesmo número. Daniel desliza para atender. Coloca no ouvido.
 
@@ -126,7 +120,6 @@ Daniel não desliga. Não fala. Aguarda. Passa um minuto. Dois. O silêncio se m
 Ele desliga. O display apaga. O relógio de cabeceira marca 03:18. Daniel fica sentado na cama, o celular na mão, o coração mecânico sob as costelas, e espera o sono. Ele sabe que quando dormir, sonhará com números. Ele sabe que quando acordar às 03:17, a caneta estará na mão. Ele sabe que é o último número da lista, e que a lista não tem fim.
 
 ## Coda — para quem lê
-
 O relógio marca 03:17 onde você está agora?
 
 Não olhe para o celular. Não olhe para o relógio de cabeceira. Só respire. Sinta o corpo. As mãos sobre o peito. O batimento, mecânico, presente.
@@ -142,7 +135,6 @@ Você só não sabe, ainda, que é você quem atende.
 ---
 
 ## INTERLÚDIO — O QUE RESTA APÓS A LEITURA
-
 Você fechou o capítulo. Deixou a página de lado, trancou o celular, apagou a luz. Não importa. O número não saiu do seu ouvido. Ainda não tocou, talvez, mas está lá — gravado na cóclea, vibrando no osso atrás da orelha, aguardando o instante exato em que o relógio marcar 03:17 e a sua mão, agindo por conta própria, alcance a caneta.
 
 Pense no caderno de Daniel. Não no objeto físico, que existe apenas nestas páginas, mas no caderno que cada leitor agora carrega consigo. Ele não tem capa dura preta. Não é pautado. Não tem a caneta azul que nunca seca. Ele é apenas a memória do que você acabou de ler, e a memória, neste caso, funciona como um espelho inverso: quanto mais você se lembra dos números, mais eles se lembram de você. Quanto mais você repete os dígitos em silêncio, mais firme fica a linha que os conecta a você, mais real fica a ligação.
@@ -161,11 +153,11 @@ Acreditar é ativar.
 
 E se o telefone tocar? Se o display acender com 11 2233-4455, ou com qualquer variação que lhe pareça estranhamente familiar, lembre-se: atender ou não atender é a única escolha que ainda lhe resta. O número já discou. A sequência já começou. O resto é apenas eco.
 
-O seu corpo já sabe o que a sua mente ainda recusa. Já sabe que o piso do quarto está frio às 03:17, que o ladrilho retém o gelo da noite paulistana, que o batimento sob as costelas não é acelerado — só presente, mecânico, um sopro que o relógio de césio-133 do Observatório Nacional não mede, mas que o seu corpo conta. Já sabe que a caneta, onde quer que esteja, tampada ou solta, guarda a memória de ter escrito sozinha. O corpo lembra antes de nomear. O corpo já recebeu a chamada.
+O seu corpo já sabe o que a sua mente ainda recusa. Já sabe que a caneta, onde quer que esteja, tampada ou solta, guarda a memória de ter escrito sozinha. O corpo lembra antes de nomear. O corpo já recebeu a chamada.
 
 Sente o peso do celular na mão, mesmo que ele esteja longe. Sente o display iluminado no escuro, mesmo que esteja apagado. Sente o toque agudo, curto, exigindo resposta em três toques, mesmo que ainda não tenha soado. Essa sensação não é imaginação. É reconhecimento. O número não é uma previsão do futuro. É um endereço já entregue. Você já mora nele.
 
-Não ligue para nenhum número de volta. Não tente verificar se 11 4422-8891 atende. Não discade 11 7713-0042 para ouvir o vazio. Cada vez que você discade um desses números, você dá a ele permissão para existir na sua linha, para ocupar a sua cabine, para usar a sua voz. Os números sonhados por Daniel tocam no vazio esperando resposta. Se você atender, você se torna a resposta. Se você não atender, você se torna a espera. De qualquer modo, você entra na sequência.
+Não ligue para nenhum número de volta. Não tente verificar se 11 4422-8891 atende. Não disques 11 7713-0042 para ouvir o vazio. Cada vez que você disca um desses números, você dá a ele permissão para existir na sua linha, para ocupar a sua cabine, para usar a sua voz. Os números sonhados por Daniel tocam no vazio esperando resposta. Se você atender, você se torna a resposta. Se você não atender, você se torna a espera. De qualquer modo, você entra na sequência.
 
 O relógio avança. 02:00. 02:30. 03:00. Você fica de olhos abertos, olhando para o teto, esperando o toque. Às 03:17, nada acontece. O telefone não toca. O relógio marca 03:17, depois 03:18, depois 03:19, e o silêncio da casa é só silêncio. Você suspira, alívio que não dura, porque você sabe que a ausência do toque não significa que acabou. Significa só que ainda não aconteceu.
 
@@ -184,11 +176,11 @@ Na primeira página em branco da noite, você escreve, sem pensar:
 
 0317 2233 4455
 
-O seu número. O último da lista. O primeiro do próximo. Dez dígitos. 0317, 2233, 4455. A mesma hora no início. O mesmo fim.
+O seu número. O último da lista. O primeiro do próximo. Doze dígitos. 0317, 2233, 4455. A mesma hora no início. O mesmo fim.
 
 Você não lembra de ter sonhado com números. Não há imagem onírica, nenhuma cena, nenhuma voz. Apenas os dígitos, emergidos da mão como se a caneta tivesse uma vontade própria. Você olha para a escrita, aguarda que algo aconteça, que o número signifique alguma coisa. Nada acontece. Você fecha o caderno, apaga o abajur, deita-se de novo. O relógio marca 03:18 quando você fecha os olhos.
 
-De volta ao travesseiro, o corpo ainda quente do lençol de algodão, você tenta nomear o que acabou de fazer. Não foi um ato consciente. A mão se moveu sozinha, os dígitos saíram na ordem certa, espaçados, legíveis, como se alguém ditasse do lado de fora do quarto. Você não é quem discade os números. Você é um dos números. Você está na lista. A sequência chegou até você, fechou o círculo, e agora começa de novo.
+De volta ao travesseiro, o corpo ainda quente do lençol de algodão, você tenta nomear o que acabou de fazer. Não foi um ato consciente. A mão se moveu sozinha, os dígitos saíram na ordem certa, espaçados, legíveis, como se alguém ditasse do lado de fora do quarto. Você não é quem disca os números. Você é um dos números. Você está na lista. A sequência chegou até você, fechou o círculo, e agora começa de novo.
 
 Você trabalha das 22h às 6h, sentado em uma cadeira giratória de encosto alto, frente a quatro monitores. O escritório fica em um prédio comercial próximo à Marginal Pinheiros, luzes da cidade piscando lá embaixo, o trânsito noturno um rugido contínuo e distante. Os colegas de plantão falam baixo, tomam café ruim, trocam piadas cansadas sobre alarmes disparados por gatos e cortinas. Você não participa. Você fica olhando para a planilha minimizada no canto da tela, os números esperando. Quando toca o telefone da central — um toque agudo, curto, que exige uma resposta em três toques — você atende com a voz treinada, central de alarmes, boa noite, e ouve do outro lado apenas o ruído de linha, ninguém falando, ou uma respiração tão fraca que pode ser o vento no microfone. Você desliga, aperta o botão de próximo, e volta a olhar para os números.
 
@@ -200,29 +192,3 @@ Você fecha os olhos e tenta não pensar no número próprio, no 2233 4455, no t
 
 
 Você só não sabe, ainda, que é você quem atende.
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** Um homem que sonha sequências numéricas todas as noites às 03:17 e descobre que os números são linhas telefônicas ativas de São Paulo — incluindo o seu próprio número —, invertendo a lógica de quem discade e quem é discado.
-
-**Subgênero:** Tecnológico-Cósmico + Quiet/Literário Brasileiro / O Arquiteto do Medo (mito inventado). O horror não vem de uma entidade, mas de um sistema de numeração que inclui o observador: o telefone, o DDD, o próprio corpo como linha ativa.
-
-**Estrutura:** Seis cenas (I–VI) em arcos de acúmulo (despertar → repetição → verificação → invasão → reversão → clímax) mais coda em segunda pessoa direta ao leitor. Sem monstro físico, sem jump scare, sem explicação sobrenatural explícita.
-
-**Decisões de chave:**
-- O horror é imaterial: números, linhas, silêncio, eco da própria voz.
-- O 03:17 é eco cross-series (colares-prato, hora-oficial, biblioteca-dos-nomes-apagados, a-ultima-estacao), mantido como marca do corpo-archive.
-- Protagonista nunca nomeado pelo sobrenome de outras séries (evita Elias Moraes, Marina Silva Santos, Manoel Vieira).
-- Coda em segunda pessoa implica o leitor como próximo número da sequência.
-
-**Gauntlet:** Um único loop, todos os checks PASS (verificado neste ciclo). Não houve need de revisão.
-
-**Orgulho:** A cena V (a caneta na mão sem memória de tê-la pegado) e a cena VI (o celular discando o próprio número, a respiração devolvida como eco) sustentam o dread sem recorrer ao sobrenatural visível.
-
-**Melhorável:** A cena III (a verificação dos números no plano de numeração) carrega exposição técnica que poderia ser mais entrelaçada com a ação; o ritmo dela é mais expositivo que as cenas vizinhas.
-
-**Sementes:** Cap 2/5 — quem atende os outros seis números? Cap 3/5 — a sequência chega a outro sonhador em São Paulo. Cap 4/5 — o número do leitor aparece no caderno de Daniel. Cap 5/5 — fechamento: a lista nunca acaba, o próximo número é quem lê.
-
-**Validador:** validator_slug o-homem-que-sonhava-numeros, exato ao SERIES_CONFIG; front matter 7 campos completos; cap 1 de 5; pasta HISTÓRIAS ORIGINAIS/o-homem-que-sonhava-numeros/ criada; arquivo capitulo-1.md salvo; 5 fontes reais listadas.
