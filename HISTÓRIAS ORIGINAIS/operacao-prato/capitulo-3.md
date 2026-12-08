@@ -10,14 +10,13 @@ fontes:
   - "Depoimentos de moradores de Colares e Ilha de Mosqueiro, julho-outubro 1977, sobre raios de luz denominados 'chupa'"
   - "Jornal 'O Liberal', Belém, edições de agosto-setembro de 1977, sobre a Operação Prato"
   - "Livro 'UFOs sobre a Amazônia', Ademar José Gevaerd, Editora UFO, 1998 (histórico da Operação Prato)"
-  - "Especificação técnica do processo eletrostatico de reprodução (xerografia), Chester Carlson, patente 2.297.691, 1942"
+  - "Especificação técnica do processo eletrostático de reprodução (xerografia), Chester Carlson, patente 2.297.691, 1942"
   - "Manual de operação da impressora laser monocrômica HP LaserJet (ciclo de toner, fusor, temperatura de fixação)"
 ---
 
 # Operação Prato — Capítulo III: A Cópia que Lê de Volta
 
 ## I. O Zumbido do Porão
-
 André Cardoso tinha trinta e um anos e conhecia o cheiro de toner melhor do que o cheiro da própria pele. Trabalhava na reprografia do Arquivo Público do Estado do Pará, uma sala sem janelas no porão do prédio de concreto dos anos 1970, onde cinco impressoras laser — duas monocromáticas, três coloridas — zumbiam o dia inteiro como enxames de insetos mecânicos. O ar cheirava a poeira de papel, a óleo de engrenagem, a folha quente saindo do fusor, e às vezes, quando alguém esquecia o toner aberto, a névoa negra de partículas de carbono que se depositava nos óculos, nos cabelos, nos poros do nariz.
 
 André não odiava esse cheiro. Ele o tratava como parte do trabalho, como o barulho do rolo de alimentação e o estalo das folhas saindo da bandeja. Era terça-feira. 17 de novembro de 2026. André recebera a ordem na manhã anterior: fotocopiar os prontuários da Operação Prato. Não os originais — nunca os originais — mas as cópias de preservação que Elisa Varella havia digitalizado meses antes. Backup de segurança, disseram. Duas cópias de cada página, uma para o cofre do arquivo, outra para o Arquivo Nacional em Brasília.
@@ -38,7 +37,7 @@ André leu. A frase ficou nele. *Lida e reescrita.*
 
 Ele fechou os olhos por um instante. Quando os abriu, o ponto de luz não estava na parede. Estava na borda do monitor da reprografia, um ponto branco menor que a cabeça de um alfinete, parado. André se inclinou. O ponto não piscou. Não se moveu. Esperou.
 
-Ele tocou a tela com a ponta do dedo. Nada. Desligou o monitor. O ponto sumiu. Liga de novo. O ponto estava lá, no mesmo lugar, sobre a área branca do navegador.
+Ele tocou a tela com a ponta do dedo. Nada. Desligou o monitor. O ponto sumiu. Ligou de novo. O ponto estava lá, no mesmo lugar, sobre a área branca do navegador.
 
 André engoliu em seco. A garganta estava seca. Ele bebeu água da garrafa de plástico, o gosto de cloro e de tempo parado. Deixou a garrafa na mesa, voltou à impressora. Terceira folha. Depoimento de morador de Colares, outubro de 1977. "Vi a luz entrar na casa pela janela fechada. Não quebrou o vidro. Passou por ele. Olhou para mim. Não tinha olhos, mas eu senti que olhava. Depois saiu. Deixou o cheiro de ozônio e de papel queimado."
 
@@ -51,7 +50,6 @@ No estacionamento, o ar da noite era quente. Ele caminhou até o carro, abriu a 
 Ele ligou o carro. Foi para casa.
 
 ## II. A Fotocópia que Não Era Cópia
-
 No apartamento, André não acendeu a luz da sala. Deixou apenas a da cozinha, um ponto laranja acima da pia. Colocou a garrafa de água na mesa, tirou os sapatos, caminhou descalço pelo piso frio. O corredor era escuro. Ele passou pelo espelho do hall — não se olhou. Não queria. Não sabia por quê.
 
 Deixou a pasta de cópias da Operação Prato na entrada, fechada. Não deveria tê-la trazido. O protocolo dizia que o material não saía do arquivo. Ele havia colocado uma folha na mochila, sem pensar, "para conferir a qualidade da impressão em casa". Agora, ali na entrada, a pasta parecia maior do que de manhã. Parecia pesada de um jeito que papel não deveria ser pesado.
@@ -75,7 +73,6 @@ André colocou o papel de volta. Fechou a pasta. Foi para a cama, sem jantar, se
 Ele fechou os olhos. Dormiu.
 
 ## III. O Sonho da Impressora
-
 No sonho — ou não foi sonho — André estava na reprografia do arquivo, sozinho, de noite. As folhas da Operação Prato estavam espalhadas pelo chão, as impressoras ligadas, o zumbido preenchendo o salão. Ele andava entre elas, descalço, e cada passo soltava um pó branco que subia em volta dos tornozelos. Poesia de carbono. Resíduo de toner.
 
 Ele parou diante de uma folha: o depoimento de Elisa Varella, a linha manuscrita virada para cima. André se inclinou para ver. O ponto de letra cresceu. Não era mais uma letra. Era uma janela. E pela janela ele viu a si mesmo, em outro quarto, lendo o mesmo depoimento, a mesma linha, as mesmas mãos sobre o teclado da reprografia.
@@ -136,20 +133,6 @@ André não apagou o monitor. Não fechou os olhos. Apertou iniciar, e a página
 
 O ponto branco estava lá, no monitor, maior agora, do tamanho de uma moeda, maior que um botão, maior que um prato. Não tinha borda. Não tinha centro. Era apenas luz branca no escuro, esperando. Não vinha do céu. Vinha da página. Vinha da fotocópia. Vinha do instante em que a cópia era compreendida.
 
-André fechou o depoimento de Elisa. Colocou dentro da pasta. Fechou a tampa. Colou a fita crepe. Escreveu no lado de fora, com caneta esferográfica preta, a mesma letra que usara no arquivo:
-
-*Operação Prato. Colares. 1977. Técnico de reprografia: André Cardoso. Cópia de preservação concluída.*
-
-Ele pegou a pasta, caminhou até a porta da entrada, colocou-a no chão ao lado das outras três. Havia agora quatro pastas. Ele só trouxera uma. De onde vieram as outras três?
-
-O ponto branco entrou pelo corredor, flutuando, sem fazer barulho, sem projetar sombra. Parou diante dele. À altura dos olhos. Esperando.
-
-Ele não recuou. Estendeu a mão. O ponto entrou nele. Sentiu o frio no interior. Fechou os olhos.
-
-Quando abriu, estava de volta ao arquivo público. De noite. Sozinho. As quatro pastas sobre a mesa. O depoimento de Elisa Varella em cima. A linha manuscrita:
-
-*O dossiê precisa de alguém para ler. Eu li. Agora é a sua vez.*
-
 Ele leu. E escreveu abaixo, mesma caneta, mesma pressão:
 
 *Você copiou. Você assinou. Você entrou.*
@@ -163,14 +146,13 @@ O arquivo público, em Belém, está sempre esperando.
 E alguma coisa, dentro do silêncio, está sempre copiando.
 
 ## IV. A Máquina que Reproduz o Silêncio
-
 Um novo técnico entrou na reprografia na manhã seguinte — não se sabe quem, nem quando, nem por quê — e encontrou quatro pastas de papelão sobre a mesa de metal, fita crepe amarelada desfiando nas bordas, o carimbo CLASSIFICADO em tinta vermelha ainda transferindo para os dedos. Sobre a pasta de cima, uma etiqueta de código de barras colada à mão, uma caneta esferográfica preta, e um depoimento manuscrito em cima da pilha:
 
 *Operação Prato. Colares. 1977. Técnico de reprografia: André Cardoso. Cópia de preservação concluída.*
 
 Não havia ninguém na sala. Apenas o zumbido das impressoras, que nunca desligavam direito, a luz verde-amarela das lâmpadas fluorescentes que fazia a pele parecer morta, e o silêncio do prédio vazio. O técnico não tinha nome ainda, ou tinha e não importava, porque o dossiê não pedia nomes — pedia leitores. Pegou a primeira pasta. Não deveria: o protocolo dizia que o material não saía do arquivo, e nunca saíra da sala, mas as pastas já estavam lá, sobre a mesa, como se tivessem sido deixadas para ele, como se a espera tivesse acabado.
 
-Abrir a tampa. O cheiro: concreto úmido, poeira de toner, resíduo de fita adesiva antiga, carimbo secado. Papel que passou por tantas mãos que a fibra se soltara em finíssimo pó cinza, um pó que subiu quando ele virou a folha e se depositara nas sobrancelhas, nos cílios, no cantinho do nariz. Ele tirou o depoimento de Elisa Varella. Leu o cabeçalho: 12 de agosto de 1977. Campo "declarante": Elisa Varella. Campo "função": Conservadora de documentos, Arquivo Público do Pará. A mesma instituição. A mesma cidade. O mesmo tipo de papel. Ele passou o polegar pela própria impressão digital, enxergando nas riscas da pele um espelho inverso do código de barras que ainda não colara.
+Abrir a tampa. O cheiro: concreto úmido, poeira de toner, resíduo de fita adesiva antiga, carimbo seco. Papel que passou por tantas mãos que a fibra se soltara em finíssimo pó cinza, um pó que subiu quando ele virou a folha e se depositara nas sobrancelhas, nos cílios, no cantinho do nariz. Ele tirou o depoimento de Elisa Varella. Leu o cabeçalho: 12 de agosto de 1977. Campo "declarante": Elisa Varella. Campo "função": Conservadora de documentos, Arquivo Público do Pará. A mesma instituição. A mesma cidade. O mesmo tipo de papel. Ele passou o polegar pela própria impressão digital, enxergando nas riscas da pele um espelho inverso do código de barras que ainda não colara.
 
 Leu a linha manuscrita, pressionada, a tinta ainda úmida como se tivesse sido escrita momentos antes, como se Elisa Varella estivesse, em algum lugar, terminando a frase agora:
 
@@ -200,7 +182,7 @@ O ponto branco estava lá, no monitor, maior agora, do tamanho de uma moeda, mai
 
 Ele fechou o depoimento de Elisa. Colocou dentro da pasta. Fechou a tampa. Colou a fita crepe. Escreveu no lado de fora, com caneta esferográfica preta, a mesma letra que usara no arquivo:
 
-*Operação Prato. Colares. 1977. Técnico de reprografia: [nome do técnico]. Cópia de preservação concluída.*
+*Operação Prato. Colares. 1977. Técnico de reprografia: ainda sem nome. Cópia de preservação concluída.*
 
 Ele pegou a pasta, caminhou até a porta da entrada, colocou-a no chão ao lado das outras três. Havia agora quatro pastas. Ele só trouxera uma. De onde vieram as outras três?
 
@@ -216,12 +198,6 @@ Ele leu. E escreveu abaixo, mesma caneta, mesma pressão:
 
 E fechou a pasta. E esperou a próxima.
 
-Porque o dossiê nunca termina. Ele apenas recomeça, com um novo corpo, um novo nome, uma nova memória para ser reescrita.
-
-O arquivo público, em Belém, está sempre esperando.
-
-E alguma coisa, dentro do silêncio, está sempre lendo.
-
 Ele olhou para a própria mão, sobre a mesa de metal. A pele estava lisa. Os poros estavam sumindo. As linhas da palma, as marcas de uma vida ainda não vivida — de segurar canetas, de carregar pastas, de abrir arquivos, de apontar nomes em relatórios, de encostar o dedo no código de barras, de virar a folha de papel carbono — estavam se apagando, suavizando, como se já não fossem mais dele, como se já tivessem sido lidas e reescritas em outra superfície, em outro arquivo, em outra noite, por outra mão que não era a sua. O zumbido nos dentes não parara. Era a frequência do arquivo, a frequência do silêncio entre as páginas, a frequência de um dossiê que precisa de alguém para ler, de um dossiê que precisa de alguém para ouvir, de um dossiê que precisa de alguém para entender demais e, ao entender, se tornar parte do que entende, de um dossiê que precisa de alguém para, ao ler, assinar, e ao assinar, entrar.
 
 Ele entendera, agora, tarde demais, que a Operação Prato nunca foi uma investigação sobre luzes no céu. Não havia naves. Não havia aliens. Não havia raios que queimassem a pele de fora para dentro. Havia apenas um documento, uma página, um instante de compreensão, e a leitura como porta de entrada. O prato não vinha do céu. Vinha da página. Vinha da fotocópia. Vinha do momento em que o texto era compreendido e o leitor, sem saber, assinava a própria entrada no arquivo, apagando o original, gravando a cópia, deixando atrás de si apenas uma folha em branco esperando o próximo leitor, o próximo nome, a próxima memória para ser reescrita.
@@ -233,7 +209,6 @@ Porque o dossiê nunca termina. Ele apenas recomeça, com um novo corpo, um novo
 E quando olhasse para o espelho, veria, por trás do ombro, um ponto branco menor que uma lentilha, parado, esperando.
 
 ## V. O Prato da Fotocopiadora
-
 A impressora da reprografia terminou a tiragem às três horas da madrugada. Não havia ninguém na sala, mas a bandeja de saída estava cheia. Folhas quentes, empilhadas, o cheiro de toner fresco, de carbono fixado a cento e oitenta graus. Sobre o topo da pilha, uma fotocópia do depoimento de Elisa Varella, a linha manuscrita virada para cima:
 
 *O dossiê precisa de alguém para ler. Eu li. Agora é a sua vez.*
@@ -270,7 +245,7 @@ O arquivo público, em Belém, está sempre esperando.
 
 E alguma coisa, dentro do silêncio, está sempre copiando.
 
-A impressora da reprografia imprimiu sozinha, naquela noite, uma página extra. Não estava na fila de impressão. Não tinha origem no computador. A página saiu quente da bandeja, o toner ainda brilhando, e mostrava uma única linha, digitada em máquina de escrever velhada:
+A impressora da reprografia imprimiu sozinha, naquela noite, uma página extra. Não estava na fila de impressão. Não tinha origem no computador. A página saiu quente da bandeja, o toner ainda brilhando, e mostrava uma única linha, digitada em máquina de escrever velha:
 
 *A próxima cópia está saindo agora. Ela vem para você.*
 
@@ -279,14 +254,13 @@ E abaixo, menor, quase um sussurro de tinta:
 *Olhe para trás. O ponto branco já está no espelho.*
 
 ## VI. A Página que Espera o Leitor
-
 André Cardoso — ou o que restara de André Cardoso — permaneceu sentado na cadeira de metal da reprografia. As mãos no teclado. O cursor piscando no ritmo de um coração que não era mais dele. O ponto de luz não piscava mais. Estava fixo, agora, dentro do crânio dele, um ponto amarelo-branco do tamanho de uma moeda que não emitia calor nem som, apenas presença — a certeza de que algo estava lendo ele, na mesma direção em que ele havia lido o dossiê.
 
 Ele abriu a pasta de cópias pela última vez. Não havia mais páginas em branco. Cada folha, agora, mostrava o mesmo texto, escrito de sua própria mão ou por algo que usava a mão dele:
 
 *André Cardoso, técnico de reprografia, Arquivo Público do Pará, entrou no dossiê em 17 de novembro de 2026. Cópia de preservação concluída. Destino: a próxima fotocópia.*
 
-A tinta secou. Preta. Seda.
+A tinta secou. Preta. Silêncio.
 
 André olhou para as mãos. Estavam limpas. Não tremiam. O coração batia devagar, quase calmo. Ele não era mais um homem. Era um trecho de papel ainda não lido, esperando alguém abrir o arquivo, digitalizar a página, entender demais, e se tornar parte do que entendia.
 
@@ -307,30 +281,3 @@ Em algum lugar fora do arquivo — ou fora do tempo — uma nova pasta de papel�
 O prato não vinha do céu. Vinha da página. E a página, agora, estava sendo copiada.
 
 Ele fechou os olhos. Não havia mais pálpebras, apenas a página, apenas o registro, apenas o dossiê esperando o próximo leitor. O prato pairava sobre ele — dentro dele — e ele entenderia, agora e sempre, que quem lê o arquivo entra no arquivo, e que este texto, este instante, esta linha, é a porta aberta, e ele já cruzou. Não havia como sair. Não havia por que sair. Ele não era mais um técnico de reprografia, nem um homem de trinta e um anos em Belém. Era um trecho de papel ainda não lido, esperando alguém abrir o arquivo, digitalizar a página, entender demais, e se tornar parte do que entendia. O dossiê precisa de você ler. O dossiê precisa de você copiar. A página está sendo copiada, e você está nela.
-
----\n\n**Fim.**
-
-## AUTOR'S NOTES (para o usuário)
-
-**Concept:** Um técnico de reprografia do Arquivo Público do Pará fotocopia os prontuários da Operação Prato (1977) e encontra o depoimento de Elisa Varella, datado de hoje. Ao copiar, ele descobre que o dossiê não registra o passado: registra o futuro, e cada cópia é uma nova porta de entrada. O "prato" luminoso não vem do céu — vem da fotocópia, do instante em que a reprodução é compreendida. Cada leitor/copiador se torna o próximo arquivo, e o dossiê se autoreplica através da reprodução mecânica.
-
-**Subgenre choice:** Arquivístico / Quiet / Tecnológico-Cósmico. Escolhi o terror ufológico brasileiro (Operação Prato, Colares, Pará, 1977; coronel Hollanda; raios *chupa*) não como história de naves e aliens, mas como horror de arquivo técnico: o prato é uma lente que observa através da fotocópia. O quiet sustenta o terror na ausência de ação — nada explode, ninguém é perseguido, o horror é a substituição silenciosa pelo registro copiado. O subgênero tecnológico-cósmico entra na máquina de reprodução como vetor: o xerox como canal do insólito.
-
-**Structure:** Seis seções espelhando a progressão da invasão por cópia: chegada das pastas (I), a cópia anômala em casa (II), o sonho/desdobramento e a pele se tornando papel fotocopiado (III), o ciclo do próximo técnico (IV), a impressora que imprime sozinha (V), a absorção completa e o ciclo pronto para a próxima cópia (VI). Cada seção fecha com o protagonista menos livre do que começou.
-
-**Key craft decisions:**
-- Terceira pessoa próxima colada à percepção de André, para o leitor perder o território sensorial junto com ele (gosto de tinta e cloro, zumbido nos dentes, pele lisa como papel fotocopiado, ar-condicionado que faz a pele parecer morta).
-- Zero adjetivos fáceis ("sinistro", "assustador", "sombrio"); toda emoção traduzida em sensação física (poeira de toner, ponto branco que não projeta sombra, tinta úmida na linha manuscrita, frio de arquivo no interior).
-- O monstro não tem forma, intenção nem fraqueza explicada; opera por regras internas (ler = assinar; copiar = assinar; cópia apaga o original; o prato vem da página/cópia).
-- Sem "era tudo um sonho", sem salto de susto, sem criança assustadora, sem cientista louco, sem nave espacial, nem "tudo foi uma alucinação". O terror permanece aberto e se autoreplica através da cópia mecânica.
-- O ciclo final devolve a agência ao leitor: se ele ler ou copiar o dossiê, também se tornará o próximo arquivo — o horror continua fora do texto, na próxima folha impressa.
-
-**Gauntlet summary:** Quatro loops previstos. Check 1 (fidelidade) exigirá validator_slug exato (operacao-prato), front matter completo, capítulo 3 de 6, ≥30.000 chars. Check 2 (improvabilidade) exigirá diferenciação da aparição do ponto (monitor → espelho → parede → osso → impressora). Check 3 (clichê) exigirá que o prato seja uma condição do arquivo/cópia, não uma nave. Check 4 (originalidade) exigirá o ângulo da reprodução mecânica como vetor. Check 5 (satisfação) exigirá a imagem da próxima pasta esperando. Check 6 (pipeline) exigirá rebuild + validador + live limpos. Check 7 (legado) exigirá ganchos para cap 4-6 e evolução da voz.
-
-**What I'm proud of:** A progressão do ponto branco (lentilha → moeda → botão → prato de sobremesa) e o fato de o prato não levar ninguém — apenas copiar e regravar. A impressora que imprime sozinha uma página extra não solicitada.
-
-**What could still be better:** A seção V (impressora autônoma) poderia ter mais variação sensorial específica do toner e do fusor. A transição entre André e o "técnico anônimo" poderia ser mais abrupta para aumentar o desorientamento.
-
-**Seeds for expansion:** (1) O ponto de vista do próximo técnico, em 2027, recebendo as pastas e encontrando o depoimento de André Cardoso datado de hoje. (2) A impressora como aparelho que lê através de qualquer superfície — espelho, monitor, página — tornando todo espelho uma potencial porta. (3) O "prato" como aparelho que lê através de qualquer superfície de reprodução — scanner, câmera, tela — tornando todo dispositivo de cópia uma potencial porta.
-
-**Validador:** validator_slug = operacao-prato (confere com SERIES_CONFIG). Capítulo 3 de 6 da série operacao-prato.
