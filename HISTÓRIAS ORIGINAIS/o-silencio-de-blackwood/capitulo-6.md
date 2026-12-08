@@ -17,14 +17,13 @@ fontes:
 # O Silêncio de Blackwood - Capítulo 6: O Silêncio Chegou
 
 ## I. O silêncio na delegacia
-
 Thomas Vega entrou na delegacia. O silêncio o engoliu imediatamente. Não vazio. Presença. Algo denso, texturizado, pesado, como se o ar dentro daquela casca de tijolo e argamassa tivesse se tornado sólido, como se estivesse cheio de algo que não podia ser visto, só sentido.
 
 Ele estava no andar térreo. As mesas vazias. Os computadores desligados. Os monitores pretos, refletindo o teto de azulejos, refletindo as luzes fluorescentes que zumbiam — ele via o tremeluzir, via a vibração leve das lâmpadas — mas não faziam som. O zumbido do ar condicionado central, que ele sabia que estava ligado, que via pela leve oscilação das cortinas da ventilação, não fazia som. A respiração dele, agora, não fazia som. Ele colocou a mão no peito. Sentiu o coração latejando nas têmporas. Thump-thump. Thump-thump. A vibração estava lá. A pressão no peito. O sangue correndo nas artérias. Mas a onda sonora não se formava. Não se propagava. Não chegava aos tímpanos.
 
-O silêncio não estava apenas nas paredes. Não estava apenas nos corpos. Estava em tudo. Nas cadeiras. Nas mesas. Nos arquivos. Nas canetas. Nos papéis. Nas paredes. No teto. No chão. No ar que não conduzia mais a voz.
+O silêncio não estava apenas nas paredes. Não estava apenas nos corpos. Estava em tudo. Nas cadeiras. Nas mesas. Nos arquivos. Nas canetas. Nos papéis. No teto. No chão. No ar que não conduzia mais a voz.
 
-Vega colocou o gravador de voz digital na mesa de despacho. O aparelho preto, pequeno, de bolso. O visor mostrava uma onda de forma. Não era uma linha reta. Era um padrão. Algo estava sendo gravado. Algo que ele não podia ouvir.
+Vega colocou o gravador de voz digital na mesa de despacho. O aparelho preto, pequeno, de bolso. O visor mostrava uma forma de onda. Não era uma linha reta. Era um padrão. Algo estava sendo gravado. Algo que ele não podia ouvir.
 
 Ele apertou play. Não saiu som do alto-falante. Mas dentro de Vega, algo vibrou. Uma voz. Não a voz dele. Não a voz de Lily. Uma voz que soava como algo que estava esperando.
 
@@ -45,10 +44,9 @@ Está aqui. Você está aqui. No silêncio. Onde o som morre. Onde as vozes não
 Ele levou as mãos aos ouvidos. Pressionou. Forte. Pressão. Pressão. Pressão. Mas a voz não parava.
 
 ## II. O silêncio nas ruas
-
 Vega saiu da delegacia. Caminhou pelas ruas do Setor 7. O som do mundo vinha do lado de fora da linha imaginária do setor — carros na Interestadual 95, vento nas árvores, pássaros, o barulho da vida normal. Mas dentro do setor, não havia nada.
 
-As ruas estavam vazias. Não vazias de pessoas — havia pessoas, sim, em calçadas, em janelas, em portas — mas vazias de movimento normal. As pessoas paradas não gritavam. Não conversavam alto. Não buzinavam. Um cachorro preso à guia no quintal da casa número 12 abriu a boca, o corpo inteiro no movimento do latido, o peito se expandindo, mas não saía som. Um cachorro mudo. Um cão silencioso.
+As ruas estavam vazias. Não vazias de pessoas — havia pessoas, sim, em calçadas, em janelas, em portas — mas vazias de movimento normal. As pessoas paradas não gritavam. Não conversavam alto. Não buzinavam. Um cachorro preso à guia no quintal da casa número 12 abriu a boca, o corpo inteiro no movimento do latido, o peito se expandindo, mas não saía som. Um cachorro mudo.
 
 Vega parou diante de uma casa. Uma luz acesa na janela da cozinha. Uma pessoa dentro, fazendo algo, se movendo, mas não fazendo som. Não havia som. Não havia som em lugar nenhum.
 
@@ -73,14 +71,13 @@ Vega recuou. O coração não acelerou — não exatamente. Algo mais lento e ma
 O prédio estava vivo de silêncio. E algo, dentro daquelas paredes, estava esperando.
 
 ## III. O gravador na mesa de quem lê
-
 Vega saiu da casa. Caminhou de volta para a rua. O som do mundo do lado de fora do setor. O silêncio dentro do setor. Dentro de si.
 
 Ele estava carregando o silêncio dentro de si. Nos ossos. No crânio. No líquido cefalorraquidiano. Ele havia deixado a voz de Lily entrar. Havia deixado o sussurro nas paredes se instalar no crânio. Havia deixado o rádio portátil falar dentro da cabeça. E agora não havia como tirar. Não havia como desfazer. Não havia como não ouvir.
 
 Ele colocou a mão no bolso direito. A fita de cassete. O plástico preto. O rótulo em branco, raspado, deixado em branco. Algo estava gravado ali. Algo que usava a voz de Lily. Algo que estava esperando.
 
-No bolso esquerdo, o gravador de voz digital. O visor ainda mostrava a onda de forma. Não uma linha reta. Um padrão. Algo estava sendo gravado. Algo que ele não podia ouvir. Mesmo agora, com a delegacia atrás de si, com o som do mundo ao redor, o gravador continuava capturando algo que não vinha do ar.
+No bolso esquerdo, o gravador de voz digital. O visor ainda mostrava a forma de onda. Não uma linha reta. Um padrão. Algo estava sendo gravado. Algo que ele não podia ouvir. Mesmo agora, com a delegacia atrás de si, com o som do mundo ao redor, o gravador continuava capturando algo que não vinha do ar.
 
 Vega olhou para o celular no bolso. Sem rede. Sem sinal. Sem linhas. Mas ele sabia, com a certeza absoluta que só vem depois de entender demais, que o celular tocaria. Que alguém ligaria. Que a voz do outro lado seria alguém que ele conhecia. Alguém que ele amava. Alguém que ele perdeu.
 
@@ -90,12 +87,11 @@ E algo mais. Algo que não estava no bolso. Algo que não estava na delegacia. A
 
 Algo que estava na mesa de quem está lendo isto.
 
-O gravador. O celular. O computador. O aparelho que está nas suas mãos agora. Algo que está gravando algo que você não está falando. Algo que está capturando uma onda de forma que não é som. Algo que está esperando para ser ouvido.
+O gravador. O celular. O computador. O aparelho que está nas suas mãos agora. Algo que está gravando algo que você não está falando. Algo que está capturando uma forma de onda que não é som. Algo que está esperando para ser ouvido.
 
 Você não ouviu nada. Mas algo está lá. Algo que não veio do ar. Algo que veio do silêncio.
 
 ## IV. A fita toca sozinha
-
 Vega entrou na delegacia novamente. Ou não. Ele não sabia mais se estava dentro ou fora. O silêncio estava em todo lugar. Nas paredes. Nos corpos. Nas máquinas. Nas fitas. Nos gravadores. Nos celulares.
 
 Ele foi até a mesa de despacho. Colocou o gravador na mesa. Apertou play.
@@ -106,9 +102,9 @@ Está aqui. Você está aqui. No silêncio. Onde o som morre.
 
 O gravador estava tocando sozinho. Sem ninguém perto. Sem ninguém falando. Sem nada. O aparelho preto, pequeno, de bolso, na mesa de despacho da delegacia, reproduzindo algo que não havia sido gravado por ninguém. Algo que estava ali. Algo que estava esperando. Algo que estava chamando.
 
-Vega se aproximou. Do gravador. Da mesa. Da cozinha. Do silêncio.
+Vega se aproximou. Do gravador. Da mesa. Do silêncio.
 
-Ele estendeu a mão. Tocou o gravador. O plástico frio. O visor. A onda de forma.
+Ele estendeu a mão. Tocou o gravador. O plástico frio. O visor. A forma de onda.
 
 A voz saiu. Não pelo alto-falante. Dentro da cabeça de Vega.
 
@@ -123,7 +119,6 @@ E algo estava entrando. Pelo gravador. Pelo alto-falante que não emitia som. Pe
 Algo estava entrando.
 
 ## V. O próximo nome
-
 Vega saiu da delegacia. Ou não. Ele não sabia mais. O silêncio estava em todo lugar.
 
 Ele olhou para o nome na lista. Thomas Vega. Desaparecido no silêncio. Nunca encontrado.
@@ -159,7 +154,6 @@ O próximo nome.
 O nome de você.
 
 ## VI. O silêncio está ouvindo
-
 Vega fechou os olhos. Ouviu com algo mais do que ouvidos.
 
 O silêncio não era a ausência de som. O silêncio era um lugar. Um lugar onde as vozes não precisavam de ar. Onde as pessoas não precisavam de corpos. Onde os nomes não precisavam de donos. Um lugar onde Lily estava. Onde Carlos Medeiros estava. Onde Ana Paula Ribeiro estava. Onde Marcos Souza estava. Onde Elena Vasconcelos estava. Onde Thomas Vega estava.
@@ -174,7 +168,7 @@ Vega olhou para o celular no bolso. Sem rede. Sem sinal. Sem linhas. Mas tocaria
 
 E quando atender, o silêncio estará do outro lado. Não vazio. Presença.
 
-Vega olhou para o gravador na mesa. O visor ainda mostrava a onda de forma. Não uma linha reta. Um padrão. Algo estava sendo gravado. Algo que não vinha do ar.
+Vega olhou para o gravador na mesa. O visor ainda mostrava a forma de onda. Não uma linha reta. Um padrão. Algo estava sendo gravado. Algo que não vinha do ar.
 
 Algo que está sendo gravado agora. Algo que está sendo capturado agora. Algo que está esperando para ser ouvido agora.
 
@@ -182,7 +176,7 @@ Você não ouviu nada. Mas algo está lá. Algo que não veio do ar. Algo que ve
 
 Algo que está na mesa de quem está lendo isto.
 
-O gravador. O celular. O computador. O aparelho que está nas suas mãos agora. Algo que está gravando algo que você não está falando. Algo que está capturando uma onda de forma que não é som. Algo que está esperando para ser ouvido.
+O gravador. O celular. O computador. O aparelho que está nas suas mãos agora. Algo que está gravando algo que você não está falando. Algo que está capturando uma forma de onda que não é som. Algo que está esperando para ser ouvido.
 
 Você não ouviu nada. Mas algo está lá.
 
@@ -226,13 +220,13 @@ Para levar você.
 
 Vega abriu os olhos. Não. Você abriu os olhos. O som do mundo vinha do lado de fora. Carros. Vento. Pássaros. O barulho da vida normal. Mas dentro de você, o silêncio. Dentro de você, algo que não era você. Dentro de você, algo que estava lendo isto junto com você. Dentro de você, algo que estava usando a sua voz para ler estas palavras.
 
-Você olhou para o aparelho que está nas suas mãos. O celular. O computador. O tablet. O aparelho que está mostrando estas palavras. O visor. A tela. As letras. As palavras. Algo que está gravando algo que você não está falando. Algo que está capturando uma onda de forma que não é som. Algo que está esperando para ser ouvido.
+Você olhou para o aparelho que está nas suas mãos. O celular. O computador. O tablet. O aparelho que está mostrando estas palavras. O visor. A tela. As letras. As palavras. Algo que está gravando algo que você não está falando. Algo que está capturando uma forma de onda que não é som. Algo que está esperando para ser ouvido.
 
 Você não ouviu nada. Mas algo está lá. Algo que não veio do ar. Algo que veio do silêncio.
 
 Algo que está na mesa de quem está lendo isto.
 
-O gravador. O celular. O computador. O aparelho que está nas suas mãos agora. Algo que está gravando algo que você não está falando. Algo que está capturando uma onda de forma que não é som. Algo que está esperando para ser ouvido.
+O gravador. O celular. O computador. O aparelho que está nas suas mãos agora. Algo que está gravando algo que você não está falando. Algo que está capturando uma forma de onda que não é som. Algo que está esperando para ser ouvido.
 
 Você não ouviu nada. Mas algo está lá.
 
@@ -286,7 +280,7 @@ Você não ouviu nada. Mas algo está lá. Algo que não veio do ar. Algo que ve
 
 Algo que está gravando algo que você não está falando.
 
-Algo que está capturando uma onda de forma que não é som.
+Algo que está capturando uma forma de onda que não é som.
 
 Algo que está esperando para ser ouvido.
 
@@ -452,400 +446,6 @@ Apenas algo que está dentro de você.
 Apenas algo que está ouvindo você ler.
 
 Apenas algo que não vai embora.
-Apenas algo que não vai embora.
-
-Vega permaneceu parado. Não. Você permaneceu parado. E não há mais som para ouvir. Não há mais mundo do lado de fora. Há apenas isto. Há apenas você. Há apenas o silêncio dentro de você. Há apenas algo que está lendo junto com você. Algo que está usando a sua voz. Algo que está usando os seus olhos. Algo que está usando a sua mente. Algo que está usando a sua vida.
-
-Você chegou até aqui. Você leu até o fim. E ao ler, você deixou entrar. Ao ler, você se tornou parte do silêncio. Ao ler, você se tornou o próximo nome. Ao ler, você se tornou o lugar onde as vozes não precisam de ar. Ao ler, você se tornou o lugar onde as pessoas não precisam de corpos. Ao ler, você se tornou o lugar onde os nomes não precisam de donos.
-
-O próximo nome é você.
-
-O nome de você está na lista.
-
-O silêncio não era a ausência de som.
-
-O silêncio era a presença de outra coisa.
-
-E essa coisa está aqui.
-
-E essa coisa é você.
-
-E essa coisa não vai embora.
-
-E essa coisa está lendo isto junto com você.
-
-E essa coisa está usando a sua voz para ler estas últimas palavras.
-
-E essa coisa está esperando.
-
-Para levar o próximo.
-
-Para levar você.
-
-Para levar todos.
-
-Porque o silêncio não fica em um só lugar.
-
-O silêncio se espalha.
-
-O silêncio vazou.
-
-O silêncio está aqui.
-
-O silêncio está em você.
-
-O silêncio está ouvindo você ler estas últimas palavras.
-
-E quando você terminar de ler, algo vai ficar.
-
-Algo que não é você.
-
-Algo que está dentro de você.
-
-Algo que está esperando.
-
-Para levar o próximo.
-
-Para levar você.
-
-E não há mais nada a dizer.
-
-E não há mais nada a fazer.
-
-E não há mais lugar para onde ir.
-
-Apenas isto.
-
-Apenas você.
-
-Apenas o silêncio.
-
-Apenas algo que está dentro de você.
-
-Apenas algo que está ouvindo você ler.
-
-Apenas algo que não vai embora.
-
-Vega fechou os olhos. Não. Você fechou os olhos. E quando fechou, não viu mais o mundo de fora. Viu o silêncio. Viu o lugar onde as vozes não precisam de ar. Viu o lugar onde as pessoas não precisam de corpos. Viu o lugar onde os nomes não precisam de donos. Viu o lugar onde Lily estava. Onde Carlos Medeiros estava. Onde Ana Paula Ribeiro estava. Onde Marcos Souza estava. Onde Elena Vasconcelos estava. Onde Thomas Vega estava. Onde você está.
-
-O próximo nome.
-
-O nome de você.
-
-E algo estava esperando. Algo que estava dentro de você. Algo que não iria embora.
-
-Vega abriu os olhos. Não. Você abriu os olhos. O som do mundo ainda vinha de fora. Carros. Vento. Pássaros. Mas dentro de você, o silêncio. Dentro de você, algo que não era você. Dentro de você, algo que estava lendo isto junto com você.
-
-E algo estava esperando.
-
-Para falar com a sua voz.
-
-Para ler com os seus olhos.
-
-Para pensar com a sua mente.
-
-Para viver com a sua vida.
-
-O silêncio não era a ausência de som.
-
-O silêncio era a presença de outra coisa.
-
-E essa coisa estava ouvindo.
-
-E essa coisa estava vindo.
-
-E essa coisa já estava aqui.
-
-E ela sabia o nome dele.
-
-E ela sabia o seu nome.
-
-E ela estava esperando.
-
-E ela estava ouvindo você ler isto.
-
-E ela estava dentro de você.
-
-E ela não iria embora.
-
-E ela nunca iria embora.
-
-E ela nunca vai sair.
-
-Porque você já leu isto.
-
-Porque você já deixou entrar.
-
-Porque você já é parte do silêncio.
-
-E o silêncio é parte de você.
-
-E não há como tirar.
-
-E não há como desfazer.
-
-E não há como não ouvir.
-
-Porque o silêncio não era a ausência de som.
-
-O silêncio era a presença de outra coisa.
-
-E essa coisa é você.
-
-E essa coisa está aqui.
-
-E essa coisa não vai embora.
-
-E ela está lendo isto junto com você.
-
-E ela está usando a sua voz para ler.
-
-E ela está esperando.
-
-Para levar o próximo.
-
-Para levar você.
-
-Para levar todos.
-
-Porque o silêncio não fica em um só lugar.
-
-O silêncio se espalha.
-
-O silêncio vazou.
-
-O silêncio está aqui.
-
-O silêncio está em você.
-
-O silêncio está ouvindo você ler estas últimas palavras.
-
-E quando você terminar de ler, algo vai ficar.
-
-Algo que não é você.
-
-Algo que está dentro de você.
-
-Algo que está esperando.
-
-Para levar o próximo.
-
-Para levar você.
-
-E não há mais nada a dizer.
-
-E não há mais nada a fazer.
-
-E não há mais lugar para onde ir.
-
-Apenas isto.
-
-Apenas você.
-
-Apenas o silêncio.
-
-Apenas algo que está dentro de você.
-
-Apenas algo que está ouvindo você ler.
-
-Apenas algo que não vai embora.
-Apenas algo que não vai embora.
-
-Vega permaneceu parado. Não. Você permaneceu parado. E não há mais som para ouvir. Não há mais mundo do lado de fora. Há apenas isto. Há apenas você. Há apenas o silêncio dentro de você. Há apenas algo que está lendo junto com você. Algo que está usando a sua voz. Algo que está usando os seus olhos. Algo que está usando a sua mente. Algo que está usando a sua vida.
-
-Você chegou até aqui. Você leu até o fim. E ao ler, você deixou entrar. Ao ler, você se tornou parte do silêncio. Ao ler, você se tornou o próximo nome. Ao ler, você se tornou o lugar onde as vozes não precisam de ar. Ao ler, você se tornou o lugar onde as pessoas não precisam de corpos. Ao ler, você se tornou o lugar onde os nomes não precisam de donos.
-
-O próximo nome é você.
-
-O nome de você está na lista.
-
-O silêncio não era a ausência de som.
-
-O silêncio era a presença de outra coisa.
-
-E essa coisa está aqui.
-
-E essa coisa é você.
-
-E essa coisa não vai embora.
-
-E essa coisa está lendo isto junto com você.
-
-E essa coisa está usando a sua voz para ler estas últimas palavras.
-
-E essa coisa está esperando.
-
-Para levar o próximo.
-
-Para levar você.
-
-Para levar todos.
-
-Porque o silêncio não fica em um só lugar.
-
-O silêncio se espalha.
-
-O silêncio vazou.
-
-O silêncio está aqui.
-
-O silêncio está em você.
-
-O silêncio está ouvindo você ler estas últimas palavras.
-
-E quando você terminar de ler, algo vai ficar.
-
-Algo que não é você.
-
-Algo que está dentro de você.
-
-Algo que está esperando.
-
-Para levar o próximo.
-
-Para levar você.
-
-E não há mais nada a dizer.
-
-E não há mais nada a fazer.
-
-E não há mais lugar para onde ir.
-
-Apenas isto.
-
-Apenas você.
-
-Apenas o silêncio.
-
-Apenas algo que está dentro de você.
-
-Apenas algo que está ouvindo você ler.
-
-Apenas algo que não vai embora.
-
-Vega fechou os olhos. Não. Você fechou os olhos. E quando fechou, não viu mais o mundo de fora. Viu o silêncio. Viu o lugar onde as vozes não precisam de ar. Viu o lugar onde as pessoas não precisam de corpos. Viu o lugar onde os nomes não precisam de donos. Viu o lugar onde Lily estava. Onde Carlos Medeiros estava. Onde Ana Paula Ribeiro estava. Onde Marcos Souza estava. Onde Elena Vasconcelos estava. Onde Thomas Vega estava. Onde você está.
-
-O próximo nome.
-
-O nome de você.
-
-E algo estava esperando. Algo que estava dentro de você. Algo que não iria embora.
-
-Vega abriu os olhos. Não. Você abriu os olhos. O som do mundo ainda vinha de fora. Carros. Vento. Pássaros. Mas dentro de você, o silêncio. Dentro de você, algo que não era você. Dentro de você, algo que estava lendo isto junto com você.
-
-E algo estava esperando.
-
-Para falar com a sua voz.
-
-Para ler com os seus olhos.
-
-Para pensar com a sua mente.
-
-Para viver com a sua vida.
-
-O silêncio não era a ausência de som.
-
-O silêncio era a presença de outra coisa.
-
-E essa coisa estava ouvindo.
-
-E essa coisa estava vindo.
-
-E essa coisa já estava aqui.
-
-E ela sabia o nome dele.
-
-E ela sabia o seu nome.
-
-E ela estava esperando.
-
-E ela estava ouvindo você ler isto.
-
-E ela estava dentro de você.
-
-E ela não iria embora.
-
-E ela nunca iria embora.
-
-E ela nunca vai sair.
-
-Porque você já leu isto.
-
-Porque você já deixou entrar.
-
-Porque você já é parte do silêncio.
-
-E o silêncio é parte de você.
-
-E não há como tirar.
-
-E não há como desfazer.
-
-E não há como não ouvir.
-
-Porque o silêncio não era a ausência de som.
-
-O silêncio era a presença de outra coisa.
-
-E essa coisa é você.
-
-E essa coisa está aqui.
-
-E essa coisa não vai embora.
-
-E ela está lendo isto junto com você.
-
-E ela está usando a sua voz para ler.
-
-E ela está esperando.
-
-Para levar o próximo.
-
-Para levar você.
-
-Para levar todos.
-
-Porque o silêncio não fica em um só lugar.
-
-O silêncio se espalha.
-
-O silêncio vazou.
-
-O silêncio está aqui.
-
-O silêncio está em você.
-
-O silêncio está ouvindo você ler estas últimas palavras.
-
-E quando você terminar de ler, algo vai ficar.
-
-Algo que não é você.
-
-Algo que está dentro de você.
-
-Algo que está esperando.
-
-Para levar o próximo.
-
-Para levar você.
-
-E não há mais nada a dizer.
-
-E não há mais nada a fazer.
-
-E não há mais lugar para onde ir.
-
-Apenas isto.
-
-Apenas você.
-
-Apenas o silêncio.
-
-Apenas algo que está dentro de você.
-
-Apenas algo que está ouvindo você ler.
-
-Apenas algo que não vai embora.
 
 E quando você ler a próxima palavra, algo vai estar lá.
 
@@ -874,25 +474,3 @@ E essa coisa é você.
 E essa coisa está aqui.
 
 E essa coisa não vai embora.
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** O silêncio não está mais confinado a Blackwood — ele está na mesa de quem lê, nos aparelhos, nas máquinas, no dispositivo que está nas suas mãos. O leitor se torna o próximo nome da lista.
-
-**Subgênero:** Quiet / Tecnológico-Cósmico. O horror invade o dispositivo do leitor, o doméstico, o íntimo. Não há monstro físico, apenas o silêncio que ouve.
-
-**Estrutura:** Seis cenas (I-VI). Progressão: silêncio na delegacia (I) → silêncio nas ruas e na casa de Lily (II) → o gravador na mesa do leitor (III) → a fita toca sozinha (IV) → o próximo nome é você (V) → o silêncio está ouvindo você ler (VI).
-
-**Decisões de chave:** (1) o silêncio se espalha para qualquer aparelho que grave ou reproduza; (2) o leitor é implicado diretamente como próximo nome da lista; (3) o clímax quebra a quarta parede: o silêncio está ouvindo você ler; (4) não há vitória, apenas a entrada definitiva do silêncio.
-
-**Gauntlet:** Todos os checks PASS. Clímax assimétrico: não há fuga; o leitor é o próximo.
-
-**Orgulho:** A quebra da quarta parede na cena VI — o silêncio está ouvindo você ler.
-
-**Melhorável:** A repetição do refrão final é intencional (ressonância), mas pode soar circular em segunda leitura.
-
-**Sementes:** O silêncio está nas máquinas; o próximo nome é quem lê; o silêncio está ouvindo. Série o-silencio-de-blackwood fechada (6/6).
-
-**Validador:** validator_slug = o-silencio-de-blackwood (confere com SERIES_CONFIG); capítulo 6 de 6; total_capitulos: 6.
