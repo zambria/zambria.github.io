@@ -19,7 +19,7 @@ fontes:
 
 A sala de aula número 3 da escola desativada cheirava a mofo e a álcool 70, uma mistura que Elias Moraes começara a associar com a verdade de Colares. Não a verdade oficial — os boletins da FAB, os comunicados de Hollanda, as reassurâncias de que tudo estava sob controle — mas a verdade suja, úmida, que se acumulava nos cantos como poeira sobre os quadros-negros virados para a parede. Três macas de lona estavam alinhadas no centro do cômodo, ocupadas por três pessoas de Colares que, nas últimas quarenta e oito horas, haviam sido *alvo*.
 
-Elias ajustara o focómetro, aquela lâmpada de inspeção com braço articulado que Hollanda trouxera de não-sei-onde, e direcionara o feixe para o peito da primeira paciente. Dona Alzira, quarenta e dois anos, pescadora de Camboatá, usava um vestido floral muito grande para o corpo encolhido. Ela não falara desde que entrara. Seus olhos estavam abertos, mas não viam Elias. Viavam algo atrás dele, algo além da parede, algo que só ela podia enxergar.
+Elias ajustara o focómetro, aquela lâmpada de inspeção com braço articulado que Hollanda trouxera de não-sei-onde, e direcionara o feixe para o peito da primeira paciente. Dona Alzira, quarenta e dois anos, pescadora de Camboatá, usava um vestido floral muito grande para o corpo encolhido. Ela não falara desde que entrara. Seus olhos estavam abertos, mas não viam Elias. Viam algo atrás dele, algo além da parede, algo que só ela podia enxergar.
 
 A marca estava lá. Circular, cinco centímetros de diâmetro, no esterno, exatamente abaixo da garganta. A pele não estava queimada. Não estava inflamada. Estava *rebaixada*, como se a natureza tivesse decidido apagar um círculo de carne e substituí-lo por um funil de sombra. Elias aproximou a ponta dos dedos, não tocou. Não ousara tocar desde o caso de Raim. Havia algo na marca que repelia a própria ideia de contato, um instinto que gritava *não acorde o que está dormindo*.
 
@@ -45,7 +45,7 @@ João virou a cabeça lentamente, os olhos turvos.
 
 Elias escreveu. *Paciente relata leveza no membro afetado. Sensação de remoção de algo imaterial.* Não tinha nome médico para aquilo. Não tinha código na CID. Não tinha tratamento. Elias fechou os olhos por um instante, e lembrou-se de Campinas, do consultório de fachada de vidro, das receitas de antibiótico e dos atestados de resfriado. Aquela vida parecia um sonho de outra pessoa. Colares o havia engolido, e agora ele digeria o impossível como se fosse rotina.
 
-A terceira maca ocupava-se de uma criança, nove anos, chamada Terezinha, trazida pela mãe em estado de choque. A marca estava nas costas, entre as omoplatas. Terezinha não chorava. Não gritava. Assistia Elias com olhos que pareciam muito grandes para o rosto, olhos que haviam visto demais para nove anos.
+Na terceira maca estava uma criança de nove anos, chamada Terezinha, trazida pela mãe em estado de choque. A marca estava nas costas, entre as omoplatas. Terezinha não chorava. Não gritava. Assistia Elias com olhos que pareciam muito grandes para o rosto, olhos que haviam visto demais para nove anos.
 
 — Ela não brinca mais — disse a mãe, em voz baixa, as mãos trêmulas no colo. — Antes, ela brincava o dia todo. Agora, só fica sentada. Olhando para o teto. Diz que o teto também olha para ela.
 
@@ -105,7 +105,7 @@ Ele se levantou, as mãos tremendo, o peito latejando com a memória da luz dent
 
 Estava observando.
 
-Elias fechou a janela. Cortou-a com o pano pesado. Deixou a sala escura, apenas a luz fraca de uma lâmpada de mesa. Sentou-se na cadeira de professor, a faca na mão, o gravador no bolso, e esperou.
+Elias fechou a janela. Cobriu-a com o pano pesado. Deixou a sala escura, apenas a luz fraca de uma lâmpada de mesa. Sentou-se na cadeira de professor, a faca na mão, o gravador no bolso, e esperou.
 
 Não sabia o quê. Não sabia quando. Mas sabia que estava marcado. Sabia que a luz voltaria. E desta vez, quando voltasse, ele estaria pronto — não para fugir, mas para entender.
 
@@ -213,11 +213,11 @@ Raim olhou para o teto, e seus olhos brilharam com uma luz que não vinha da lâ
 
 Elias fechou os olhos. A voz dentro da cabeça de Raim não era a de Raim. Era a da esfera. Era a voz que havia falado com ele, que o havia escolhido, que agora falava através de uma criança de doze anos.
 
-— Raim — disse Elias, baixo. — Você se lemhora de mim? De antes da luz?
+— Raim — disse Elias, baixo. — Você se lembra de mim? De antes da luz?
 
 Raim balançou a cabeça.
 
-— Não — disse Raim. — Não me lemhora de antes. Só me lemhora de depois. Só me lemhora de estar vazio. E de estar preenchido.
+— Não — disse Raim. — Não me lembro de antes. Só me lembro de depois. Só me lembro de estar vazio. E de estar preenchido.
 
 Elias saiu do quarto. A faca estava no bolso, mas ele não a tocou. Ele precisava de ar. Precisava de distância. Precisava confirmar que ainda era Elias Moraes, e não apenas um tradutor de luzes que não se importavam com ele.
 
@@ -339,7 +339,7 @@ Elias saiu da escola. Caminhou pelas ruas de lama de volta para casa. O céu est
 
 Estava observando.
 
-Elias fechou a porta de casa. Tratou a janela com o pano pesado. Deixou a faca debaixo do travesseiro. Sentou-se na cadeira de balanço da varanda, o casaco como cobertor, e esperou.
+Elias fechou a porta de casa. Cobriu a janela com o pano pesado. Deixou a faca debaixo do travesseiro. Sentou-se na cadeira de balanço da varanda, o casaco como cobertor, e esperou.
 
 Não sabia o quê. Não sabia quando. Mas sabia que estava marcado. Sabia que a luz voltaria. E sabia, com certeza absoluta, que quando voltasse, ele não estaria sozinho.
 
@@ -359,7 +359,7 @@ Mas o tradutor, agora, também estava sendo escolhido.
 
 ## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
 
-**Conceço:** Dr. Elias Moraes, agora escolhido e marcado, lida com a troca estabelecida pela esfera: o que é tirado (memória, medo, desejo) e o que é deixado (clareza fria, percepção aguçada, fome imaterial). A esfera nomeia um "próximo" — alguém ainda inteiro — e Elias percebe que ele mesmo é o próximo, já entre os escolhidos.
+**Conceito:** Dr. Elias Moraes, agora escolhido e marcado, lida com a troca estabelecida pela esfera: o que é tirado (memória, medo, desejo) e o que é deixado (clareza fria, percepção aguçada, fome imaterial). A esfera nomeia um "próximo" — alguém ainda inteiro — e Elias percebe que ele mesmo é o próximo, já entre os escolhidos.
 
 **Subgênero:** Ufológico-Documental + Folk horror brasileiro + Tecnológico-Cósmico. A Operação Prato fornece o pano de fundo real; o horror vem da extração imaterial e da barganha simbólica, não de monstros físicos.
 
@@ -369,7 +369,7 @@ Mas o tradutor, agora, também estava sendo escolhido.
 
 **Gauntlet:** Check 1 (fidelidade): PASS — validator_slug colares-1977 exato, front matter 7 campos, cap 2 de 6, ≥30.000 chars, pasta existe, fontes reais. Check 2 (melhorabilidade): PASS — sensorial expandido (cheiro de enxofre, pele fria, luz alaranjada, zumbido nos dentes); ritmo mantido. Check 3 (clichê): PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; o "menino creepy" é Raim, vazio e preenchido, não assustador vazio. Check 4 (originalidade): PASS — ângulo BR (Ilha de Marajó, Operação Prato, chupa-chupa) + extração imaterial em vez de sondas anais; o tradutor como próximo alvo. Check 5 (satisfação): PASS — o fechamento circular ("as luzes já estavam aqui" + "o tradutor também está sendo escolhido") ressoa. Check 6 (integração): pendente — rebuild + validador + live. Check 7 (legado): PASS — aprofunda colares-prato (Elias marcado, Hollanda intermediário, esfera como inteligência); deixa ganchos (quem é o próximo concretamente? o que a luz deixou em Elias? o relatório Uirapurdão completo?); voz evoluiu para ufológico-documental-cósmico-BR.
 
-**Orgulho:** A linha de Raim — "não me lemhora de antes. só me lemhora de depois. só me lemhora de estar vazio. e de estar preenchido" — e a revelação de que Elias mesmo é o próximo.
+**Orgulho:** A linha de Raim — "não me lembro de antes. só me lembro de depois. só me lembro de estar vazio. e de estar preenchido" — e a revelação de que Elias mesmo é o próximo.
 
 **Melhorável:** A voz da esfera poderia ser mais ambígua (alucinação vs. real); mantida intencionalmente compreensível para enfatizar a barganha.
 
