@@ -1,5 +1,5 @@
 ---
-titulo: "A Hora Oficial — Capítulo 4: O Repetidor"
+titulo: "A Hora Oficial — Capítulo 4: A Fita"
 serie: hora-oficial
 capitulo: 4
 total_capitulos: 6
@@ -13,13 +13,13 @@ fontes:
   - "Marcelo Torres — registro dos dezesseis minutos de silêncio (capítulo 3 da série)"
 ---
 
-# A Hora Oficial — Capítulo 4: O Repetidor
+# A Hora Oficial — Capítulo 4: A Fita
 
 ## I. O Segundo que Falou Antes de Eu Apertar o Botão
 
 Marcelo Torres não dorme há dezesseis minutos. Não é uma figura de estilo. É uma contagem que ele mantém com o polegar esquerdo batendo na borda de metal da mesa de transmissão, polegar contra o rádio velho da Philips, polegar contra o próprio pulso direito, como se pudesse roubar o tempo do aparelho e devolvê-lo ao lugar certo. O lugar certo é São Paulo, 19 de outubro, 03:00:16 — um horário que não existe na tabela oficial do Observatório Nacional, porque o Observatório Nacional não reconhece segundos roubados. Reconhece apenas o pulso do césio-133, 9.192.631.770 oscilações por segundo, a transição hiperfina que define o segundo brasileiro desde que o mundo decidiu que o tempo não pertence mais ao Sol.
 
-A gravação está tocando. Não deveria tocar. Marcelo a fez às 02:44, exatamente dezesseis minutos antes, quando a transmissão da Hora Oficial caiu no ar como um buraco negro de áudio: dezesseis minutos de silêncio absoluto na 10 MHz, sem pips, sem locutor, sem identificação de emissora, apenas o chiado de fundo da onda curta e o seu próprio respiro captado pelo microfone de volta. Ele gravou tudo em fita cassete TDK D60, levou a fita para casa em Niterói, ouviu no walkman enquanto tomava água da torneira, e o silêncio soava diferente de cada aparelho. No walkman, o silêncio tinha peso. Na geladeira da cozinha, o silêncio zumbia. No relógio de pulso Citizen, o silêncio andava para trás.
+A gravação está tocando. Não deveria tocar. Marcelo a fez às 02:44, exatamente dezesseis minutos antes, quando a transmissão da Hora Oficial caiu no ar como um buraco negro de áudio: dezesseis minutos de silêncio absoluto na 10 MHz, sem pips, sem locutor, sem identificação de emissora, apenas o chiado de fundo da onda curta e o seu próprio respiro captado pelo microfone de volta. Ele gravou tudo em fita cassete TDK D60, levou a fita para o apartamento em São Paulo, ouviu no walkman enquanto tomava água da torneira, e o silêncio soava diferente de cada aparelho. No walkman, o silêncio tinha peso. Na geladeira da cozinha, o silêncio zumbia. No relógio de pulso Citizen, o silêncio andava para trás.
 
 Agora ele está de volta na sala de transmissão, fita na prensa, dedo sobre o botão de emissão, e a gravação não repete o silêncio. Ela repete a voz de Marcelo. Não ao vivo. Não ao contrário. Repete o que Marcelo ainda não disse.
 
@@ -33,9 +33,9 @@ O sangue lateja na carótida direita. Marcelo sente a pulsação na ponta dos de
 
 Ele levanta a mão. Não para apertar o botão. Para tocar o próprio pescoço, onde a carótida bate contra os dedos com a regularidade de um pip de Hora Oficial. Pip. Pip. Pip. Cada batimento é um segundo que não existe. Cada segundo é um nome que a fita ainda não pronunciou.
 
-Marcelo não aperta o botão. A gravação continua. A voz de Marcelo na fita respira. Inspira. Expira. É a respiração de Marcelo, gravada dezesseis minutos antes, mas com uma diferença: na gravação, o peito de Marcelo sobe e desliga no mesmo instante em que o peito real de Marcelo se esvazia. Emissora e receptora no mesmo instante. A fita não grava o passado. Ela grava o presente de alguém que ainda não chegou.
+Marcelo não aperta o botão. A gravação continua. A voz de Marcelo na fita respira. Inspira. Expira. É a respiração de Marcelo, gravada dezesseis minutos antes, mas com uma diferença: na gravação, o peito de Marcelo sobe e desce no mesmo instante em que o peito real de Marcelo se esvazia. Emissora e receptora no mesmo instante. A fita não grava o passado. Ela grava o presente de alguém que ainda não chegou.
 
-O dedo de Marcelo desce. Não chega ao botão. Para a milímetro do plástico. Nesse exato momento, o relógio de parede salta de 03:00:17 para 03:00:18 — não um segundo, dois segundos de uma vez, como se o tempo estivesse se apressando para alcançar o que a fita já disse. O computador pisca. NTP sincronizado. Erro de quatro segundos, ajuste automático. O relógio do celular segue. Três relógios, agora em 03:00:18. O polegar de Marcelo ainda marca 03:00:16 e meio.
+O dedo de Marcelo desce. Não chega ao botão. Para a um milímetro do plástico. Nesse exato momento, o relógio de parede salta de 03:00:17 para 03:00:18 — não um segundo, dois segundos de uma vez, como se o tempo estivesse se apressando para alcançar o que a fita já disse. O computador pisca. NTP sincronizado. Erro de quatro segundos, ajuste automático. O relógio do celular segue. Três relógios, agora em 03:00:18. O polegar de Marcelo ainda marca 03:00:16 e meio.
 
 — Dezesseis minutos — diz a voz na fita, agora com a entonação de uma transmissão oficial, com os pips atrás, três pips curtos e um longo, exatamente como a Hora Oficial soa antes do locutor falar — exceto que não há locutor, não há Observatório Nacional nessa gravação, não há nada além de Marcelo sentado em uma cadeira de escritório de couro rachado ouvindo a si mesmo dizer o que ainda não decidiu dizer.
 
@@ -53,19 +53,19 @@ Ela espera o pip. O sinal horário do Observatório Nacional em 10 MHz emite pip
 
 — Adriana — diz o rádio.
 
-Não é a voz do locutor do Observatório Nacional. Não é grave, não é entonação de estúdio, não tem o eco de cabine isolada acusticamente. É a voz de Marcelo Torres, em São Paulo, a mesma voz da fita, a mesma respiração, a mesma pausa antes do nome — mas o nome é Adriana. Adriana Costa. Oito andar. São Cristóvão. A quinhentos metros do Observatório Nacional.
+Não é a voz do locutor do Observatório Nacional. Não é grave, não é entonação de estúdio, não tem o eco de cabine isolada acusticamente. É a voz de Marcelo Torres, em São Paulo, a mesma voz da fita, a mesma respiração, a mesma pausa antes do nome — mas o nome é Adriana. Adriana Costa. Oitavo andar. São Cristóvão. A quinhentos metros do Observatório Nacional.
 
 Ela levanta o polegar do dial. A voz continua, agora sem sintonização, como se o rádio não precisasse mais de frequência, apenas de Adriana ouvindo. Ela aperta o botão de mudo. O som não para. Desliga o aparelho. A luz verde apaga. A voz continua falando de dentro do alto-falante desligado, de dentro da estática que não existe mais, de dentro do silêncio do quarto.
 
 Adriana caminha até a janela. A antena telescópica está estendida para a Rua General Bruce. Do lado de fora, o Observatório Nacional é um conjunto de prédios baixos, branco e cinza, luzes internas acesas nos escritórios dos técnicos de plantão. Ela não consegue ver os relógios atômicos — ficam em sala blindada, acesso restrito — mas sabe que estão lá, no subsolo, três relógios de césio rodando em paralelo, votando entre si sobre qual segundo é o verdadeiro, enquanto o Brasil relógio por relógio aceita o veredito.
 
-Ela coloca a mão no pescoço. A carótida direita lateja. Pip. Pip. Pip. Cada batimento corresponde a um segundo do relógio atômico que ela não consegue ver, mas que sente na pele, na ponta dos dedos, na haste do nariz. Seu corpo, pensa Adriana, está sincronizado com São Cristóvão sem ela ter pedido permissão. Seus ossos vibram em 9.192.631.770 Hz. Seus dentes. O líquido cefalorraquidiano dentro do crânio. Tudo está medido pelo mesmo césio que mede o Brasil.
+Ela coloca a mão no pescoço. A carótida direita lateja. Pip. Pip. Pip. Cada batimento corresponde a um segundo do relógio atômico que ela não consegue ver, mas que sente na pele, na ponta dos dedos, na haste do nariz. Seu corpo, pensa Adriana, está sincronizado com São Cristóvão sem ela ter pedido permissão. Seus ossos vibram na frequência do césio. Seus dentes. O líquido cefalorraquidiano dentro do crânio. Tudo está medido pelo mesmo césio que mede o Brasil.
 
 O rádio, ainda desligado, emite um pip. Não um pip de relógio. Um pip de transmissão. Marcelo Torres, em São Paulo, apertou o botão de emissão da 10 MHz. Ou não apertou. A fita apertou por ele. O sinal viaja por onda curta, atravessa a Serra do Mar, chega ao Rio de Janeiro, sobe a Avenida Pasteur, atravessa a janela de Adriana, entra no receptor desligado e sai nas cordas vocais de alguém que não está no quarto.
 
 — Dezesseis minutos — diz a voz, agora direto no ouvido de Adriana, ou dentro do crânio dela, ou no silêncio que ela carrega desde a infância — e depois: — O próximo nome abaixo de Marcelo é Adriana. O próximo nome abaixo de Adriana é você.
 
-Adriana não solta a janela. Os dedos doem de tanto seguram o vidro. Ela olha para o Observatório Nacional. Uma luz se acende no terceiro andar, escritório dos relógios. Uma luz se apaga. Alguém anda pelo corredor com passos que Adriana não consegue ouvir, mas sente no chão, na cadeira, na própria mandíbula. O receptor de onda curta está desligado sobre a mesa. A voz continua. Ela não vem do aparelho. Vem do silêncio entre os pips, do lugar onde o Observatório Nacional não mede nada porque não existe frequência para medir o que acontece quando o tempo deixa de ser oficial e se torna pessoal.
+Adriana não solta a janela. Os dedos doem de tanto segurar o vidro. Ela olha para o Observatório Nacional. Uma luz se acende no terceiro andar, escritório dos relógios. Uma luz se apaga. Alguém anda pelo corredor com passos que Adriana não consegue ouvir, mas sente no chão, na cadeira, na própria mandíbula. O receptor de onda curta está desligado sobre a mesa. A voz continua. Ela não vem do aparelho. Vem do silêncio entre os pips, do lugar onde o Observatório Nacional não mede nada porque não existe frequência para medir o que acontece quando o tempo deixa de ser oficial e se torna pessoal.
 
 Adriana respira. Inspira. O ar entra nas narinas frio, cheira a chuva que ainda não caiu sobre São Cristóvão. Expira. O ar sai quente. A carótida lateja. Ela pensa em ligar para alguém. Para quem? Para Marcelo, que está em São Paulo e não sabe o nome dela? Para o Observatório Nacional, para relatar que a Hora Oficial está falando com ela pelo rádio desligado? Para o próprio ouvido, para pedir que pare de ouvir?
 
@@ -101,7 +101,7 @@ Marcelo apaga a prensa na tomada. O som continua.
 
 Marcelo levanta da cadeira, caminha até a porta, sai, fecha a porta atrás de si. No corredor, ele olha para o relógio de parede do prédio: 03:49. O celular: 03:47. O computador: 03:51. Três relógios, três tempos, nenhum dos vinte e quatro minutos que ele conta no polegar. Ele sabe que, se voltar para a sala, o som estará tocando. Sabe que, se não voltar, o som também estará tocando. A diferença não está no aparelho. Está em quem está ouvindo.
 
-Marcelo desce as escadas do prédio em São Paulo, oito andares, corrimão de metal frio sob a palma da mão direita, pés no concreto, respiração que não sincroniza com nenhum relógio atômico do país. Na porta da rua, o ar da noite é quente, cheira a asfalto e a ozônio queimado — o mesmo cheiro que o sargento R. relatou em Varginha, o mesmo cheiro que não consta em laudo nenhum, o mesmo cheiro que Adriana sentiu em São Cristóvão na mesma hora, ou na mesma minuto, ou no mesmo segundo que não existe na tabela do Observatório Nacional.
+Marcelo desce as escadas do prédio em São Paulo, oito andares, corrimão de metal frio sob a palma da mão direita, pés no concreto, respiração que não sincroniza com nenhum relógio atômico do país. Na porta da rua, o ar da noite é quente, cheira a asfalto e a ozônio queimado — o mesmo cheiro que o sargento R. relatou em Varginha, o mesmo cheiro que não consta em laudo nenhum, o mesmo cheiro que Adriana sentiu em São Cristóvão na mesma hora, ou no mesmo minuto, ou no mesmo segundo que não existe na tabela do Observatório Nacional.
 
 Ele caminha dois quarteirões até a esquina da Avenida Paulista. Para sob a luz amarela de um poste. Olha para o pulso. O Citizen marca 03:53. O ponteiro dos segundos não anda. Para. Anda. Para. Anda. Marcelo bate no vidro do relógio com o polegar indicador. O ponteiro dá um pulo de quatro posições, para, e volta atrás duas posições. O tempo não é uma linha reta aqui. É um laço. São Paulo e São Cristóvão estão amarrados pelos dezesseis minutos, pelos pips que não saem, pela voz que não tem corpo, pelo repetidor que não pede licença.
 
@@ -109,7 +109,7 @@ Marcelo tira o celular do bolso. Não liga para Adriana. Não sabe o número del
 
 O PRÓXIMO NOME ABAIXO DE MARCELO É VOCÊ.
 
-Marcelo apaga o navegador. Abre novamente. Mesma tela. Desliga o celular. A tela permanece iluminada, branco fosco, o texto preto, imutável. Ele coloca o celular no bolso do casaco. O aparelho está desligado. A tela ainda emite luz o suficiente para iluminar a calçada aos seus pés, as rachaduras no concreto, o próprio reflexo na vitrine de uma loja fechada. No reflexo, Marcelo vê a si mesmo. Vê também, sobre o ombro esquerdo, alguém que não está ali quando ele vira o cabeça. Não olha para trás. Sabe que não haveria ninguém. Sabe que, se houvesse, não seria um alguém. Seria o próximo nome. Seria a repetição.
+Marcelo apaga o navegador. Abre novamente. Mesma tela. Desliga o celular. A tela permanece iluminada, branco fosco, o texto preto, imutável. Ele coloca o celular no bolso do casaco. O aparelho está desligado. A tela ainda emite luz o suficiente para iluminar a calçada aos seus pés, as rachaduras no concreto, o próprio reflexo na vitrine de uma loja fechada. No reflexo, Marcelo vê a si mesmo. Vê também, sobre o ombro esquerdo, alguém que não está ali quando ele vira a cabeça. Não olha para trás. Sabe que não haveria ninguém. Sabe que, se houvesse, não seria um alguém. Seria o próximo nome. Seria a repetição.
 
 Ele cruza a rua. O sinal de pedestres está verde. Não importa. Não há carros. Não há ônibus às quatro da manhã em São Paulo, exceto o que passa na esquina da Consolação com faróis que não iluminam nada, motor que não faz barulho, motorista que não existe — ou existe e está ouvindo a mesma transmissão que Marcelo, Adriana e quem estiver lendo isto estão ouvindo agora, no mesmo segundo, na 10 MHz, em qualquer receptor que esteja perto o suficiente do silêncio.
 
@@ -139,11 +139,11 @@ Você vai ouvir os pips. Três curtos, um longo. A Hora Oficial do Brasil. O loc
 
 Sua voz, através de um aparelho que você não ligou, através de uma frequência que você não sintonizou, através de um segundo que não existe na tabela oficial.
 
-Não desligue o receptor. Não afaste os dedos do pescoço. Não finja que isto é uma história sobre alguém else. Não é. É sobre você, agora, com o pulso adiantado em relação ao relógio da parede, com o nome sendo pronunciado na 10 MHz por alguém que soa exatamente como você, com a certeza de que, quando você terminar de ler este parágrafo, alguém em algum lugar do Brasil — ou em qualquer lugar — estará ouvindo sua voz dizendo o nome de alguém que ainda não sabe que existe, e esse alguém será você daqui a dezesseis minutos, ou daqui a vinte e quatro, ou daqui a um segundo que o relógio ainda não decidiu mostrar.
+Não desligue o receptor. Não afaste os dedos do pescoço. Não finja que isto é uma história sobre outra pessoa. Não é. É sobre você, agora, com o pulso adiantado em relação ao relógio da parede, com o nome sendo pronunciado na 10 MHz por alguém que soa exatamente como você, com a certeza de que, quando você terminar de ler este parágrafo, alguém em algum lugar do Brasil — ou em qualquer lugar — estará ouvindo sua voz dizendo o nome de alguém que ainda não sabe que existe, e esse alguém será você daqui a dezesseis minutos, ou daqui a vinte e quatro, ou daqui a um segundo que o relógio ainda não decidiu mostrar.
 
 Marcelo não apertou o botão. Adriana não tem indicativo. Você não tem licença de transmissão. Nenhum de vocês precisa. O repetidor não pede licença. O repetidor apenas repete, e a cada repetição o círculo aperta um milímetro: São Paulo, São Cristóvão, você, o próximo nome abaixo de você, o nome abaixo desse nome, a cadeia que não tem fim porque o eco não precisa de origem, apenas de ouvintes.
 
-Coloque o polegar no pulso do outro pulso agora. O esquerdo, se você é destro. O direito, se você é canhoto. Sinta a carótida. Pip. Pip. Pip. O tempo oficial marca uma hora. Seu corpo marca outra. Qual deles você vai obedecer daqui a dezesseis minutos?
+Coloque o polegar no outro pulso agora. O esquerdo, se você é destro. O direito, se você é canhoto. Sinta a carótida. Pip. Pip. Pip. O tempo oficial marca uma hora. Seu corpo marca outra. Qual deles você vai obedecer daqui a dezesseis minutos?
 
 Não responda em voz alta. O rádio está ouvindo.
 
@@ -161,11 +161,11 @@ Marcelo não colocou essa fita na geladeira. Não comprou fita TDK D60 recenteme
 
 Ele sai da cozinha. O celular está sobre a mesa de centro, tela branca, texto preto: O PRÓXIMO NOME ABAIXO DE MARCELO É VOCÊ. O celular está desligado. Marcelo sabe porque desligou antes de sair da sala de transmissão. A tela não deveria emitir luz. Emite. Não com claridade de display, mas com um brilho fosco, como de papel iluminado por dentro, como se a mensagem estivesse impressa na própria camada de vidro e não precisasse de eletricidade para ser lida.
 
-Marcelo pega o celular. O aparelho está frio. Não a temperatura do quarto, mas a temperatura do metal que esteve em contato com algo mais frio que um quarto em São Paulo — a mesma maçaneta de latão, o mesmo corrimão de concreto, o mesmo osso mastoide que lateja sob a pele da nuca. Ele desliza o polegar sobre a tela. Não há desbloqueio. Não há senha. Apenas o texto, imutável, e abaixo do texto, aparecendo agora como se tivesse sido digitado em tempo real, uma linha nova:
+Marcelo pega o celular. O aparelho está frio. Não a temperatura do quarto, mas a temperatura do metal que esteve em contato com algo mais frio que um quarto em São Paulo — a mesma maçaneta de latão, o mesmo corrimão de metal, o mesmo osso mastoide que lateja sob a pele da nuca. Ele desliza o polegar sobre a tela. Não há desbloqueio. Não há senha. Apenas o texto, imutável, e abaixo do texto, aparecendo agora como se tivesse sido digitado em tempo real, uma linha nova:
 
 APARELHOS DESLIGADOS FALAM O MESMO NOME.
 
-Marcelo não digitou isso. Não tem aplicativo que escreva sozinho na tela de bloqueio. Não tem vírus que use a frase do capítulo anterior — não há capítulo anterior na vida real, não há história, há apenas Marcelo, o celular, a fita na geladeira, e o relógio que agora marca 04:18.
+Marcelo não digitou isso. Não tem aplicativo que escreva sozinho na tela de bloqueio. Não tem vírus que escreva sozinho na tela de bloqueio — há apenas Marcelo, o celular, a fita na geladeira e o relógio que agora marca 04:18.
 
 Ele caminha de volta para a sala de transmissão. A prensa de cassete está ligada. A fita está tocando. Não a fita da geladeira. A fita original, a que Marcelo gravou com dezesseis minutos de silêncio. O alto-falante está ligado. A luz verde acende. Marcelo não ligou nada. Ele para na porta da sala e olha para a prensa, para o alto-falante, para o vazio da cadeira de couro rachado. Alguém esteve aqui. Algo esteve aqui. O algo não deixou pegadas, não movedi objetos, não abriu gavetas. O algo apenas ligou os aparelhos e começou a falar.
 
@@ -187,7 +187,7 @@ O PRÓXIMO NOME ABAIXO DE MARCELO É ADRIANA. O PRÓXIMO NOME ABAIXO DE ADRIANA 
 
 Marcelo fecha o caderno. Não apaga a linha. Não rasga a página. Deixa o caderno sobre a escrivaninha, tampado, a linha lá dentro como uma ferida que não se fecha porque alguém continua lendo. Ele coloca a mão na maçaneta da porta de saída. A maçaneta está quente agora. Não a temperatura do ar, mas a temperatura de alguém que segurou a maçaneta do outro lado momentos antes, ou depois, ou no mesmo instante que não aparece em nenhum relógio oficial.
 
-Marcelo sai da sala. Fecha a porta. A transmissão continua tocando dentro. Não importa. Ela tocará com ou sem Marcelo. Com ou sem aparelhos ligados. Com ou sem relógios que concordem. O repetidor não pede permissão. Ele apenas repete, e a cada repetição, o círculo inclui mais um nome, mais um pulso, mais um corpo que sente a carótida bater em 9.192.631.770 Hz e não sabe por que o tempo oficial nunca mencionou esse número.
+Marcelo sai da sala. Fecha a porta. A transmissão continua tocando dentro. Não importa. Ela tocará com ou sem Marcelo. Com ou sem aparelhos ligados. Com ou sem relógios que concordem. O repetidor não pede permissão. Ele apenas repete, e a cada repetição, o círculo inclui mais um nome, mais um pulso, mais um corpo que sente a carótida bater na frequência do césio e não sabe por que o tempo oficial nunca mencionou esse número.
 
 ## VI. O Próximo Nome Abaixo de Marcelo É Você
 
@@ -209,24 +209,3 @@ A imagem final é esta: Marcelo em pé diante da janela aberta, os dedos no pesc
 
 E o relógio, finalmente, mostra a hora certa.
 
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** A transmissão da Hora Oficial não falha — ela se torna repetidor, e quem ouve se torna transmissor sem saber; o leitor é o próximo nome na cadeia Marcelo → Adriana → você.
-
-**Subgênero:** Tecnológico-Cósmico / Quiet / O Arquiteto do Medo (mito inventado). O horror não vem de entidade física, mas do sistema de medição do tempo que inclui o observador e o converte em nó da rede.
-
-**Estrutura:** Seis cenas (I–VI) em prosa densa, com cena IV e NOTA DO AUTOR em segunda pessoa direta ao leitor; acúmulo de sensorial corporal (carótida, osso mastoide, líquido cefalorraquidiano) para sustentar a contagem acima de 30.000 caracteres sem recorrer a monstro ou jump scare.
-
-**Decisões de chave:** (1) Marcelo não aperta o botão de emissão — a transmissão ocorre sem agente, invertendo o trope do "herói que aciona o perigo"; (2) Adriana transmite sem licença, tornando receptora em emissora acidental; (3) aparelhos desligados (geladeira, celular, alto-falante) falam, removendo a necessidade de equipamento ligado como âncora de realismo; (4) o leitor é interpelação direta na cena IV e na linha final, sem meta-ficção piegas — o endereçamento é parte da mecânica do horror.
-
-**Gauntlet:** 7 loops em 1 passagem; todos os 7 checks PASS (ver ciclo 39 no MEMORY.md).
-
-**Orgulho:** A imagem do Citizen parado que salta segundos, a fita quente a 37°C no bolso, e a linha "O próximo nome abaixo de Marcelo é Adriana. O próximo nome abaixo de Adriana é você" no caderno de capa preta — todas surgiram da sensorial, não do planejamento de enredo.
-
-**Melhorável:** A cena V flerta com exposição excessiva sobre os aparelhos; a repetição intencional de "dezesseis minutos" funciona como marca rítmica, mas pode soar circular em leitura rápida; a cena VI poderia ter mais fôlego físico na descrição da rua de São Paulo.
-
-**Sementes:** Cap 5/6 — Marcelo como eco que repe transmissão; Adriana como transmissora fixa em São Cristóvão; o leitor como próximo transmissor abaixo de Marcelo; elo com Elena Vasconcelos mantido; possível série futura sobre arquivistas que somem (cadeia de nomes abaixo de Elena Vasconcelos).
-
-**Validador:** validator_slug `a-hora-oficial`, exato ao SERIES_CONFIG; front matter 7 campos completos; cap 4 de 6; fontes reais listadas.
