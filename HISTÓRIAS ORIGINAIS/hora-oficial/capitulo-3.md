@@ -42,7 +42,7 @@ Adriana levanta-se novamente. Vai até o relógio de césio. Coloca a mão na ca
 
 Ela volta para a cadeira. Senta. Deixa o transmissor ligado. A voz sintética anuncia os vinte e vinte e um minutos. Pip. Pip. Pip. Adriana fecha os olhos. Ouça o coração. Toc. Toc. Toc. Não é apenas o coração dela. É o relógio atômico de césio. É o pip de 1 Hz. É a voz sintética que anuncia a Hora Oficial do Brasil.
 
-Ela abre os olhos. O transmissor ainda está ligado. O relógio de parede está adiantado. O Casio no pulso dela está parado. Adriana olha para o próprio reflexo na tela preta do monitor do osciloscópio. O refcro — não, o reflexo — não se move. Adriana levanta a mão direita. O reflexo levanta a direita. Normal. Ela levanta a esquerda. O reflexo levanta a esquerda. Normal. Ela fecha os olhos, conta até três, abre. O reflexo já está com os olhos abertos. Esperando.
+Ela abre os olhos. O transmissor ainda está ligado. O relógio de parede está adiantado. O Casio no pulso dela está parado. Adriana olha para o próprio reflexo na tela preta do monitor do osciloscópio. O reflexo não se move. Adriana levanta a mão direita. O reflexo levanta a direita. Normal. Ela levanta a esquerda. O reflexo levanta a esquerda. Normal. Ela fecha os olhos, conta até três, abre. O reflexo já está com os olhos abertos. Esperando.
 
 Adriana levanta as duas mãos. O reflexo levanta as duas antes dela.
 
@@ -120,7 +120,7 @@ Adriana caminha até a sala. Pega o aparelho.
 
 Do outro lado, não a voz de um conhecido. A voz sintética da Hora Oficial, saindo do fio morto, do aparelho desligado da parede:
 
-—Às vinte e vinte e treze você atende. Ela diz que voltou. Você acredita. É o último erro.
+—Às vinte e treze você atende. Ela diz que voltou. Você acredita. É o último erro.
 
 O telefone desliga sozinho. O fio ainda pendendo do aparelho, sem conexão, sem linha, sem nada.
 
@@ -128,7 +128,7 @@ Adriana fica parada na sala escura, o fone na mão. Ela desligou o rádio. Desli
 
 Ela sabe o que vem agora. Não é previsão. É memória do futuro.
 
-O rádio na mesa da cozinha acende novamente. Luz vermelha. Vinte e vinte e treze e vinte segundos. Vinte e vinte e treze e trinta. Ela não atendeu o fixo, mas vai atender este. Sabe que vai atender. Porque o sinal está dentro dela, no batimento, nas palavras que ainda não disse, e atendê-lo é apenas o próximo movimento de uma coreografia que já viu dançar — ou que ainda vai dançar.
+O rádio na mesa da cozinha acende novamente. Luz vermelha. Vinte e treze e vinte segundos. Vinte e treze e trinta. Ela não atendeu o fixo, mas vai atender este. Sabe que vai atender. Porque o sinal está dentro dela, no batimento, nas palavras que ainda não disse, e atendê-lo é apenas o próximo movimento de uma coreografia que já viu dançar — ou que ainda vai dançar.
 
 Adriana volta à cozinha. Pega o rádio. Não liga. Deixa a luz vermelha piscar no escuro, iludindo a cozinha de que há alguém do outro lado.
 
@@ -142,7 +142,7 @@ Ela fecha os olhos. Não liga. O rádio continua piscando no escuro, luz vermelh
 
 São Paulo. Mesmo noite. Ou mesmo dia. O fuso é o mesmo, o sinal é o mesmo, o relógio de césio do Observatório Nacional oscila 9.192.631.770 vezes por segundo e cada oscilação é um segundo e cada segundo chega a São Paulo pelo ar, pela fibra, pelo silêncio entre os segundos.
 
-Marcelo Voss tem quarenta e dois anos. É técnico de transmissão em uma emissora de rádio AM na zona oeste de São Paulo. Trabalha de plantão noturno, sozinho no estúdio, uma sala de paredes forradas com espuma acústica preta, uma mesa de som, um microfone, um computador com o software de automação, um relógio de parede analógico que nunca anda certo. Marcelo gosta do silêncio da noite. Gosta de não ter ninguém por perto. Gosta de ouvir o próprio pensamento — ou achava que gostava.
+Marcelo Torres tem quarenta e dois anos. É técnico de transmissão em uma emissora de rádio AM na zona oeste de São Paulo. Trabalha de plantão noturno, sozinho no estúdio, uma sala de paredes forradas com espuma acústica preta, uma mesa de som, um microfone, um computador com o software de automação, um relógio de parede analógico que nunca anda certo. Marcelo gosta do silêncio da noite. Gosta de não ter ninguém por perto. Gosta de ouvir o próprio pensamento — ou achava que gostava.
 
 Ele sintoniza o receptor de ondas curtas que mantém em cima da mesa. Não é profissional. É um aparelho velho, comprado em brechó, antena de fio estendida pela janela. Marcelo ouve de tudo: estações de numeração, navios, religiosas, militares cifrados. Gosta da Hora Oficial, 10 MHz, a voz sintética e os pips de 1 Hz — o pulso do Brasil vindo do Rio de Janeiro, quatrocentos quilômetros de distância, cruzando o interior.
 
@@ -162,11 +162,11 @@ Marcelo para. O copo está na mão dele. Ele ainda não bebeu. Ainda não deixou
 
 Ele pega o caderno. Anota: trinta e um. O rádio já havia dito. Ele levanta os olhos para a janela, para o fio de cobre na antena, para a noite sobre São Paulo. O fio de cobre vibra levemente na brisa noturna, como se captasse não apenas sinais do ar, mas sinais do tempo que ainda não chegou. Marcelo passa os dedos pelo fio. Está gelado. O telhado de zinco acima dele expande e contrai com o frio, um rangido a cada minuto, e ele se pergunta se o relógio de césio do Observatório, quatrocentos quilômetros de distância, também range, também lateja, também sente o peso de cada segundo que anuncia. Ele levanta a mão. O pulso lateja. Não é apenas o coração. É o sinal. Já está dentro dele. Não é atraso de rede. Não é operadora. É alguma coisa que já ouviu essa conversa e está devolvendo para ele, pedaço por pedaço, em voz alta.
 
-Marcelo aumenta o volume. Aproxima o receptor. Escala para a frequência exata, 10.000 MHz. A voz sintética anuncia os pips, e por baixo, quase inaudível, a voz de um homem — a voz de Raul, ou o eco de Raul — narra a vida dele:
+Marcelo aumenta o volume. Aproxima o receptor. Sintoniza a frequência exata, 10 MHz. A voz sintética anuncia os pips, e por baixo, quase inaudível, a voz de um homem — a voz de Raul, ou o eco de Raul — narra a vida dele:
 
 —Ele está sentado na cadeira de escritório. As mãos em volta do copo. O telhado de zinco acima. A chuva fina começando a cair na janela.
 
-Marcelo levanta as mãos. Estão em volta do copo. Ele não respirou sem perceber. O rádio continua:
+Marcelo levanta as mãos. Estão em volta do copo. Ele prendeu a respiração sem perceber. O rádio continua:
 
 —Ele pega o microfone. Ele transmite. Ele chama por alguém que não responde.
 
@@ -186,49 +186,7 @@ Marcelo gela. Desliga o receptor. O chiado para. O silêncio volta. Ele deixa o 
 
 —A hora oficial do Brasil é vinte e uma horas e três minutos.
 
-Marcelo para de respirar. A voz continua, agora sem os pips, só a fala:
-
-—Ele está sentado na cadeira de escritório em São Paulo. As mãos em volta do copo. Não respira.
-
-Marcelo olha para as próprias mãos. Estão em volta do copo. Ele prendeu a respiração sem perceber.
-
-—Ele prendeu a respiração — diz o rádio.
-
-—Ele levanta — diz o rádio. — Vai desligar o aparelho.
-
-Marcelo avança. Agarra o receptor. Desliga o botão. Desliga de novo. Desliga a tomada do muro. O aparelho fica em silêncio. Marcelo respira pesado, ouvindo o próprio coração.
-
-O telefone toca.
-
-Marcelo fica parado. O telefone fixo do estúdio. Número desconhecido no visor. Nenhum número. Só traços. — — — — —
-
-Ele não deve atender. Foi o que decidiu. Silêncio total. Sem pergunta, sem resposta.
-
-O telefone para de tocar. Volta a tocar.
-
-Marcelo caminha até a mesa. Pega o aparelho.
-
-—Alô? — diz ele.
-
-Do outro lado, não a voz de um conhecido. A voz sintética da Hora Oficial, saindo do fio morto, do aparelho desligado da parede:
-
-—Às vinte e uma e treze você atende. Ela diz que voltou. Você acredita. É o último erro.
-
-O telefone desliga sozinho. O fio ainda pendendo do aparelho, sem conexão, sem linha, sem nada.
-
-Marcelo fica parado no estúdio escuro, o fone na mão. Ele desligou o receptor. Tirou o fone de ouvido. O telefone fixo está desligado da parede. E, no entanto, ele atendeu. E, no entanto, ele ouviu.
-
-Ele sabe o que vem agora. Não é previsão. É memória do futuro.
-
-O receptor na mesa acende novamente. Luz vermelha. Vinte e uma e treze e vinte segundos. Vinte e uma e treze e trinta. Ele não atendeu o fixo, mas vai atender este. Sabe que vai atender. Porque o sinal está dentro dele, no batimento, nas palavras que ainda não disse, e atendê-lo é apenas o próximo movimento de uma coreografia que já viu dançar — ou que ainda vai dançar.
-
-Marcelo volta ao estúdio. Pega o receptor. Não liga. Deixa a luz vermelha piscar no escuro, iludindo o estúdio de que há alguém do outro lado.
-
-Ouça o coração. Toc. Toc. Toc.
-
-O sinal está contando. E quando chegar a zero, Marcelo vai pegar o microfone. Vai transmitir em 10 MHz. Vai dizer o nome de alguém que ainda não sabe que existe. Vai acreditar, porque acreditar é o último erro, e o último erro ainda não aconteceu, o que significa que ainda há tempo, o que significa que não há tempo, o que significa que o relógio de pulso dele, parado, morto, sem bateria, vai começar a marcar a hora exata no momento em que ele pisar na calçada.
-
-Ele fecha os olhos. Não liga. O receptor continua piscando no escuro, luz vermelha, luz vermelha, vermelha, e Marcelo conta os segundos no escuro, um, dois, três — o sinal, o coração, o relógio que não anda, o tempo que fala antes de acontecer, e ele sabe que quando chegar a zero vai transmitir, não há escolha, o eco já está dentro dele, no batimento, nas palavras que ainda não disse.
+Marcelo não desliga o receptor. Não adianta: o aparelho já falou dele em terceira pessoa, e a terceira pessoa era ele. Deixa a luz vermelha piscar no escuro. O relógio de pulso parado marca vinte e uma e treze — ou vai marcar. O sinal já escolheu o próximo nome, e o nome é o dele.
 
 ## IV. Dezesseis minutos de silêncio
 
@@ -250,7 +208,7 @@ Marcelo se senta na cadeira de escritório. O relógio continua.
 
 Ele levanta-se. Vai até a janela do estúdio. Olha para São Paulo, para as luzes da cidade, para o interior onde o sinal cruza, para o Rio de Janeiro onde o Observatório Nacional fica, onde o relógio de césio oscila, onde o eco de Raul trabalha no plantão noturno, onde Adriana é a terceira ouvinte. Quatrocentos quilômetros. Mesmo segundo. Mesmo sinal.
 
-O pulso dele lateja. 9.192.631.770 Hz nos ossos. Ele é receptor. Está se tornando transmissor. Ele levanta a mão direita. O relógio de parede do estúdio levanta a ponteira dos segundos antes dele. Uma fração de segundo. O relógio não mostra o que é; mostra o que será. Ele levanta as duas mãos. O relógio levanta as duas antes dele. Ele abre a boca para dizer qualquer coisa. O relógio fala primeiro: —Já é amanhã para você também. Ele não disse nada. O relógio disse por ele.
+O pulso dele lateja. 9.192.631.770 Hz nos ossos. Ele é receptor. Está se tornando transmissor. Ele levanta a mão direita. O relógio de parede do estúdio levanta o ponteiro dos segundos antes dele. Uma fração de segundo. O relógio não mostra o que é; mostra o que será. Ele levanta as duas mãos. O relógio levanta as duas antes dele. Ele abre a boca para dizer qualquer coisa. O relógio fala primeiro: —Já é amanhã para você também. Ele não disse nada. O relógio disse por ele.
 
 Ele apoia as duas mãos no peitoril da janela. Olha para as próprias mãos. As mãos de Marcelo, ou as mãos que estão se tornando Marcelo. Os olhos no vidro do relógio piscam antes dos dele. Ele fecha os olhos, conta até três, abre — os olhos já estão abertos, esperando. Não é mais um relógio. É uma janela para o instante seguinte, e Marcelo está sempre um passo atrás de si mesmo, arrastando o presente como um corpo pesado.
 
@@ -350,7 +308,7 @@ Ele conta os segundos no escuro. Um, dois, três — o sinal. O coração aceler
 
 Vinte e uma e treze.
 
-O telefone fixo da sala — que ele tirou do gancho, que está mudo, desligado, morto — toca.
+O telefone fixo do estúdio — que ele tirou do gancho, que está mudo, desligado, morto — toca.
 
 Um toque. Dois.
 
@@ -364,7 +322,7 @@ Do outro lado, não a voz de ninguém. A voz sintética da Hora Oficial, saindo 
 
 O telefone desliga sozinho. O fio ainda pendendo do aparelho, sem conexão, sem linha, sem nada.
 
-Marcelo fica parado no estúdio escuro, o fone na mão, o eco ainda ecoando no ouvido. Ele desligou o receptor. Tirou o fone de ouvido. O telefone fixo está desligado da parede. E, no entanto, ele atendeu. E, no entanto, ele ouviu.
+Marcelo fica parado no estúdio escuro, o fone na mão, o eco ainda ecoando no ouvido. Ele desligou o receptor. O telefone fixo está desligado da parede. E, no entanto, ele atendeu. E, no entanto, ele ouviu.
 
 Ele sabe o que vem agora. Não é previsão. É memória do futuro.
 
@@ -378,19 +336,13 @@ O sinal está contando. E quando chegar a zero, Marcelo vai descer as escadas do
 
 Ele fecha os olhos. Não atende. O telefone continua tocando no escuro, luz vermelha, luz vermelha, vermelha, e Marcelo conta os segundos no escuro, um, dois, três — o sinal, o coração, o relógio que não anda, o tempo que fala antes de acontecer, e ele sabe que quando chegar a zero vai atender, não há escolha, o eco já está dentro dele, no batimento, nas palavras que ainda não disse.
 
-O relógio de parede piscou antes dele. O celular acendeu antes dele tocar. O reflexo no espelho do banheiro se moveu um segundo antes do corpo. O sinal não pára. O sinal não pára nunca. Os pips continuam na 10 MHz, uma vez por segundo, toc, toc, toc, esperando que você responda, esperando que você transmita, esperando que você seja o próximo nome abaixo de Raul — abaixo de Adriana — abaixo de Marcelo — abaixo de você mesmo. Leia de volta. Seja lido de volta.
-
-E abaixo dele, a própria voz, dizendo as palavras que ainda não havia pensado:
-
-—Já é hora.
-
 ## VI. Três transmissores, um segundo
 
-O sinal não pára. Não pára nunca. Os pips continuam na 10 MHz, uma vez por segundo, toc, toc, toc, e cada pip é um convite, cada pip é uma marca, cada pip é um nome escrito em algum lugar que você ainda não leu. Você está lendo isto agora, e ao ler você entra na transmissão. O relógio de césio do Observatório Nacional oscila 9.192.631.770 vezes por segundo, e cada oscilação é um segundo, e cada segundo é uma porta aberta para alguém que está ouvindo.
+O sinal não para. Não para nunca. Os pips continuam na 10 MHz, uma vez por segundo, toc, toc, toc, e cada pip é um convite, cada pip é uma marca, cada pip é um nome escrito em algum lugar que você ainda não leu. Você está lendo isto agora, e ao ler você entra na transmissão. O relógio de césio do Observatório Nacional oscila 9.192.631.770 vezes por segundo, e cada oscilação é um segundo, e cada segundo é uma porta aberta para alguém que está ouvindo.
 
 Verifique o seu próprio relógio. O de pulso, de pulseira de couro ou de metal. O da parede, da cozinha, da sala. O do celular, do computador, do rádio velho na estante. Qualquer um deles. Ele está marcando uma hora. Está adiantado? Está atrasado? Ou já está atrasado o suficiente para que alguém, do futuro, já esteja falando com a sua voz? O sinal não está mais no transmissor de onda curta em 10 MHz. Não está mais no Observatório Nacional, no morro de São Cristóvão. Está no pulso. Está no peito. Está dentro.
 
-Você ouve? O batimento. Toc. Toc. Toc. Não é apenas o seu coração. É o relógio atômico de césio. É o pip de 1 Hz. É a voz sintética que anuncia a Hora Oficial do Brasil. Sinta os dentes vibrarem. Sinta os ossos da face ressoarem. O líquid cefalorraquidiano conduz a frequência, 9.192.631.770 Hz, uma oscilação por átomo de césio-133, nove bilhões cento e noventa e seis milhões trezentos e dezessete mil duzentos vezes por segundo, e cada uma delas está dentro de você agora, porque você leu, e ler é ouvir, e ouvir é fazer parte da transmissão.
+Você ouve? O batimento. Toc. Toc. Toc. Não é apenas o seu coração. É o relógio atômico de césio. É o pip de 1 Hz. É a voz sintética que anuncia a Hora Oficial do Brasil. Sinta os dentes vibrarem. Sinta os ossos da face ressoarem. O líquido cefalorraquidiano conduz a frequência, 9.192.631.770 Hz, uma oscilação por átomo de césio-133, nove bilhões cento e noventa e seis milhões trezentos e dezessete mil duzentos vezes por segundo, e cada uma delas está dentro de você agora, porque você leu, e ler é ouvir, e ouvir é fazer parte da transmissão.
 
 Quando chegar a zero, você vai atender o telefone. Vai ouvir uma voz dizer que voltou. Vai acreditar. E será o último erro — ou o primeiro de muitos. Você não está sozinho neste quarto. Não está sozinho neste estúdio. Não está sozinho neste terraço. Não está sozinho nesta sala de telemetria. O sinal o incluiu. O sinal a incluiu. O sinal nos incluiu a todos que estamos lendo, que estamos ouvindo, que estamos contando os segundos no escuro.
 
@@ -398,30 +350,9 @@ O eco de Raul saiu da Sala de Telemetria e desceu as escadas do Observatório, e
 
 O transmissor continua ligado. O receptor continua ligado. Noite após noite, na 10 MHz, a Hora Oficial do Brasil não anuncia mais apenas a hora. Anuncia nomes. Anuncia você. Leia de volta. Seja lido de volta.
 
-E abaixo de tudo isso, o sinal continua contando. Um, dois, três — o sinal. O coração. O relógio que não anda. O tempo que fala antes de acontecer. Ele sente o próprio pulso no ouvido esquerdo, tic, toc, tic, o relógio de césio do Brasil batendo dentro do crânio, a voz sintética que anuncia a Hora Oficial sussurrando nos dentes, os ossos da face ressoando a 9.192.631.770 Hz, o cheiro de ozônio vindo da janela aberta, o gosto de metal na língua, o frio da pele, a certeza de que cada palavra lida é uma palavra transmitida, cada segundo lido é um segundo retirado do futuro, cada respiração é um pip que ecoa. O relógio de parede piscou antes dele. O celular acendeu antes dele tocar. O reflexo no espelho do banheiro se moveu um segundo antes do corpo. O sinal não pára. O sinal não pára nunca. Os pips continuam na 10 MHz, uma vez por segundo, toc, toc, toc, esperando que você responda, esperando que você transmita, esperando que você seja o próximo nome abaixo de Marina — abaixo de Raul — abaixo de Adriana — abaixo de Marcelo — abaixo de você mesmo. Leia de volta. Seja lido de volta.
+E abaixo de tudo isso, o sinal continua contando. Um, dois, três — o sinal. O coração. O relógio que não anda. O tempo que fala antes de acontecer. Ele sente o próprio pulso no ouvido esquerdo, tic, toc, tic, o relógio de césio do Brasil batendo dentro do crânio, a voz sintética que anuncia a Hora Oficial sussurrando nos dentes, os ossos da face ressoando a 9.192.631.770 Hz, o cheiro de ozônio vindo da janela aberta, o gosto de metal na língua, o frio da pele, a certeza de que cada palavra lida é uma palavra transmitida, cada segundo lido é um segundo retirado do futuro, cada respiração é um pip que ecoa. O relógio de parede piscou antes dele. O celular acendeu antes dele tocar. O reflexo no espelho do banheiro se moveu um segundo antes do corpo. O sinal não para. O sinal não para nunca. Os pips continuam na 10 MHz, uma vez por segundo, toc, toc, toc, esperando que você responda, esperando que você transmita, esperando que você seja o próximo nome abaixo de Marina — abaixo de Raul — abaixo de Adriana — abaixo de Marcelo — abaixo de você mesmo. Leia de volta. Seja lido de volta.
 
 E abaixo dele, a própria voz, dizendo as palavras que ainda não havia pensado:
 
 —Já é hora.
 
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** O eco de Raul, Adriana (terceira ouvinte na Sala de Telemetria do Observatório) e Marcelo (técnico de transmissão em São Paulo) compartilham o mesmo segundo na 10 MHz. O sinal não viaja de um lugar para o outro — dobra o tempo: emissoras e receptores estão no mesmo instante, separados por quilômetros e por nunca terem se visto. Dezesseis minutos de silêncio entre transmissões são registrados por Marcelo como possível brecha, mas o sinal retorna.
-
-**Subgênero:** Tecnológico-Cósmico / Quiet. O horror não vem de invasor, IA maligna ou entidade física — não há vilão, apenas um sistema de medição do tempo (relógio atômico de césio, 9.192.631.770 Hz, 10 MHz, pips de 1 Hz) que começou a incluir o ouvinte na própria medição. A insignificância humana frente a um tempo que não obedece à ordem de causa e efeito.
-
-**Estrutura:** Seis cenas em movimento crescente (terceiro ouvinte → intrusão doméstica → quarta cidade, São Paulo → dezesseis minutos de silêncio → quinto ouvinte, Marcelo como eco → endereçamento direto ao leitor). Cada cena acelera o eco: primeiro o relógio parado que começa a andar, depois aparelhos desligados falando, depois o telefone fixo desligado tocando, depois a frequência nos ossos, depois o reflexo que lidera, depois o leitor como próximo transmissor.
-
-**Decisões de chave:** (1) Mantido o tom clínico-sensorial: césio-133, 9.192.631.770 Hz, 10 MHz, pips de 1 Hz, líquid cefalorraquidiano — o corpo como receptor de um sinal de tempo. (2) Zero jump scares; tensão por acumulação de detalhes domésticos e profissionais (xícara de café, crachá, fio de cobre, caderno de log, lâmpada sódio). (3) Subversão do trope do relógio parado: aqui o relógio morto *começa* a andar e fala *antes* do ponteiro se mover. (4) Aparelhos desligados falando (rádio off, telefone fixo desligado da parede) — o eco não está no hardware. (5) Três personagens em três cidades distintas (São Cristóvão/RJ, Niterói/RJ, São Paulo/SP) compartilhando o mesmo segundo — o Brasil batendo no pulso de múltiplos ouvintes ao mesmo tempo. (6) Final em segunda pessoa implicando diretamente o leitor.
-
-**Gauntlet:** 1 loop. Não houve necessidade de múltiplos loops: a concepção já nasceu deslocando o horror do "et" para o "arquivo de tempo" e multiplicando o número de ouvintes para três, com o leitor como quarto e próximo.
-
-**O que mais me orgulho:** A imagem dos três relógios (Seio de Raul em São Cristóvão, Casio de Adriana, relógio de couro de Marcelo em São Paulo) marcando o mesmo instante adiantado, e a transmissão simultânea "O próximo nome é o seu" saindo de três transmissores em cidades distintas, no mesmo segundo.
-
-**O que ainda poderia ser melhor:** Mais textura na transição de Adriana para a terceira ouvinte — a fronteira entre "ela ouviu" e "ela é o sinal" é intencionalmente borrada, mas pode soar confusa demais em primeira leitura. O personagem Marcelo em São Paulo amplia o escopo, mas dilui um pouco a intimidade do casal Raul/Marina dos capítulos anteriores.
-
-**Sementes para expansão:** O caderno de log de Marcelo com a anotação dos dezesseis minutos de silêncio; a possibilidade de uma série sobre ouvintes de onda curta que se tornam transmissoras; o leitor como quarto transmissor e próximo nome abaixo de Marcelo; a conexão com o sinal-wow (6EQUJ5) via 1420 MHz e a pesca memética.
-
-**Validador:** validator_slug `a-hora-oficial` confere com SERIES_CONFIG; total_capitulos: 6 confere com chapters: 6; capítulo 3 de 6.
