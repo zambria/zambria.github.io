@@ -21,9 +21,9 @@ fontes:
 
 Raul saiu do apartamento da quadra 204 sul às sete horas e dezessete minutos da manhã. O despertador não tinha tocado. O corpo dele simplesmente decidiu que era hora de ir. Ele desceu as escadas de concreto do prédio velho, atravessou o térreo sem cruzar o olhar do porteiro — o porteiro nunca olhava — e pegou o ônibus da linha 112 em direção ao Plano Piloto. O motor ronronava numa frequência baixa que Raul sentia no esterno antes de ouvir. Sentou num banco de plástico azul perto da janela, de onde via a rua de Brasília: um fluxo lento de cinza e branco, carros desenhados com régua, avenidas largas demais para a quantidade de veículos que carregavam, um planejamento que ignorava o passo humano.
 
-No terminal, mudou para o sentido Asa Sul. O segundo ônibus quase vazio. Raul sentou atrás do motorista, de onde via o para-brisa. Pela janela, viu um cachorro vira-lata atravessar a W3 Sul em passos cautelosos, parando na faixa de pedestres, olhando para os dois lados como se entendesse a regra do semáforo. O cachorro olhou diretamente para o ônibus. Para a janela de Raul. Raul prendeu a respiração. O cachorro cruzou a avenida e desapareceu atrás de um ônibus branco de turismo.
+No terminal, mudou para o sentido Asa Sul. O segundo ônibus quase vazio. Raul sentou atrás do motorista, de onde via o para-brisa.
 
-Desceu na parada mais próxima da quadra 304 sul. Caminhou os quinhentos metros até o prédio de concreto aparente, cheiro constante de mofo de elevador e alho de cozinha vindo do apartamento do terceiro andar. Subiu as escadas de concreto, dois degraus de cada vez, ofegando levemente. O porta-elevador do quarto andar estava trincado. Na porta do apartamento 402, Raul procurou as chaves no bolso da mochila. Elas não estavam lá. Nunca estiveram. Ele não tinha chave do apartamento 402. Nunca tinha ido ao apartamento 402. E no entanto, sabia o número. Sabia que o apartamento 402 existia. Sabia que M. A. S. — Marcos Antônio Silva, CPF terminado em 0142 — tinha morado ali, ou morava ainda, ou nunca tinha existido ali mas o algoritmo achava que sim.
+Desceu na parada mais próxima da quadra 304 sul. Caminhou os quinhentos metros até o prédio de concreto aparente, cheiro constante de mofo de elevador e alho de cozinha vindo do apartamento do terceiro andar. Subiu as escadas de concreto, dois degraus de cada vez, ofegando levemente. A porta do elevador do quarto andar estava trincada. Na porta do apartamento 402, Raul procurou as chaves no bolso da mochila. Elas não estavam lá. Nunca estiveram. Ele não tinha chave do apartamento 402. Nunca tinha ido ao apartamento 402. E no entanto, sabia o número. Sabia que o apartamento 402 existia. Sabia que M. A. S. — Marcos Antônio Silva, CPF terminado em 0142 — tinha morado ali, ou morava ainda, ou nunca tinha existido ali mas o algoritmo achava que sim.
 
 Raul bateu. Nada. Bateu de novo. Nada. Encostou o ouvido na porta. Não ouvia nada. Nenhum passo, nenhuma respiração, nenhum latido. Apenas o silêncio do corredor, que não era ausência de som, mas presença de algo que Raul não conseguia nomear. Ele deu a volta pela lateral do prédio. Havia uma escada de incêndio enferrujada, um acesso de serviço, uma porta metálica entreaberta. Raul entrou. Subiu mais um lance. Chegou ao quarto andar pela porta de serviço. O corredor de serviço era mais estreito, mais escuro, cheirando a graxa e a papelão velho. No final, uma porta de madeira. O número 402, riscado na tinta, quase apagado.
 
@@ -137,16 +137,6 @@ Raul colocou a fita de volta na pasta. Fechou a pasta. Colocou-a na estante, ao 
 
 Raul desligou a televisão. A tela ficou escura. O quarto ficou escuro. A luz do corredor, vinda de debaixo da porta, projetava uma faixa de luz no chão. Raul ficou sentado no sofá, no escuro, segurando a fita cassete, esperando. O relógio de pulso marcava dezenove horas e dezessete minutos. Dezessete. O mesmo número de sempre.
 
-Raul fechou os olhos. E lembrou de Sombra. Do enterro raso. Da terra nas mãos. Do choro que não tinha dono. E quando abriu os olhos, a linha em branco do caderno não estava mais em branco. Havia outro nome escrito. Um nome que Raul não conhecia. Um nome que, ao ler, Raul sentiu que seria o próximo. O próximo curador. O próximo arquivo órfão. O próximo a lembrar de um cachorro que nunca existiu.
-
-Raul fechou o caderno. Deixou-o na estante. Foi para a cozinha. Encheu a tigela de água. Colocou ração no pote. Colocou a coleira vermelha no hall, perto da porta. Raul não tinha cachorro. Raul nunca tinha tido cachorro. E no entanto, a casa estava pronta para recebê-lo.
-
-A água ...
-
-Raul parou. A frase não tinha acabado. Não na cabeça de Raul. Em algum lugar fora dela. A água ... O que a água faria? A água ia encher a tigela de novo? A água ia transbordar? A ia apagar algo?
-
-Raul não terminou a frase. Deixou-a flutuando, incompleta, no ar da cozinha. Como se algo estivesse esperando Raul terminar. Como se algo estivesse escrevendo o resto sozinho.
-
 ## V. Erro 409 no Próprio Nome
 
 No dia seguinte, Raul acordou às seis e dezessete da manhã outra vez. O despertador não tinha tocado. O corpo dele simplesmente estava acordado. Ele foi ao banheiro. Escovou os dentes. O espelho embaçou. Quando limpou com a toalha, o rosto refletido não era exatamente o dele. Os olhos estavam mais abertos. Mais tristes. Como se alguém estivesse chorando por dentro dele.
@@ -155,9 +145,7 @@ Raul voltou ao quarto. Vestiu a roupa. Colocou o crachá. Raul V. Mendes. O clip
 
 Raul saiu do apartamento. Trancou a porta. Desceu as escadas. Caminhou pelas quadras da Asa Sul na direção do Setor de Autarquias Sul. O sol nascia atrás dos edifícios cinza e branco de Brasília, projetando sombras curtas e precisas. Raul sentia o cheiro de cachorro molhado nas roupas. Sentia o luto na garganta. Sentia o vazio na tarde de ontem, entre as duas e as três, um recorte cirúrgico, uma borda limpa onde o dia devia estar e não estava.
 
-Raul chegou ao Setor de Autarquias Sul às oito horas e dezessete minutos. Subiu as quatro lances de escada. O elevador estava em manutenção. O porteiro não olhou para ele. Raul entrou na sala 802. Sentou na cadeira. O sistema já estava carregado. O pedido 8442-917 estava na fila, como *em revisão crítica*, responsável: Raul V. Mendes. Raul clicou no pedido. M. A. S. CPF terminado em 0142. Solicitação: eliminação de todos os dados relacionados a "o dia em que o cachorro morreu". Erro 409. Conflito. O recurso já existe.
-
-Ao lado, o pedido 9012-338: eliminação de todos os dados relacionados a "o apartamento 402 da quadra 304 sul". Solicitante: Raul V. Mendes. Erro 409. Conflito. O recurso já existe.
+Raul chegou ao Setor de Autarquias Sul às oito horas e dezessete minutos. Subiu os quatro lances de escada. O elevador estava em manutenção. O porteiro não olhou para ele. Raul entrou na sala 802. Sentou na cadeira. O sistema já estava carregado. O pedido 8442-917 estava na fila, como *em revisão crítica*, responsável: Raul V. Mendes. Raul clicou no pedido. M. A. S. CPF terminado em 0142. Solicitação: eliminação de todos os dados relacionados a "o dia em que o cachorro morreu". Erro 409. Conflito. O recurso já existe.
 
 E agora, abaixo, um terceiro pedido. Pedido 9012-340: eliminação de todos os dados relacionados a "Raul V. Mendes". Solicitante: Raul V. Mendes. Data: agora. Hora: agora.
 
@@ -279,30 +267,3 @@ E você era o próximo nome abaixo de Raul.
 
 E o próximo nome abaixo de você era ...
 
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** A cadeia de arquivos órfãos se expande: M. A. S. (primeiro) → Raul (segundo) → terceiro nome (descoberto no apartamento 402) → leitor. O horror não é um monstro, mas a impossibilidade de sair da cadeia — o erro 409 aplicado ao próprio nome.
-
-**Subgênero:** Tecnológico-Cósmico / O Arquiteto do Medo (mito inventado). Horror burocrático-corporal: o algoritmo não exclui, transfere; o próprio nome torna-se um arquivo que não pode ser apagado.
-
-**Estrutura:** Seis cenas (I–VI) em primeira pessoa, arco de investigação (endereço → apartamento → terceiro nome) → conclusão em cadeia (leitor como próximo vetor) + cena em segunda pessoa implícita no fechamento.
-
-**Decisões de chave:**
-- O cachorro Sombra nunca aparece em cena plena, apenas na estática da TV e na memória transferida de Raul.
-- O apartamento 402 (quadra 304 sul, Asa Sul, Brasília) é um espaço físico real que o algoritmo inventou para Raul.
-- O número dezessete mantém-se como marca rítmica (hora de sair, hora de chegar, erro 409).
-- Elena como elo recorrente, não como vilã, mas como mantenedora da cadeia.
-- Voz clínica + anatômica + arquivística, híbrida, sem palavras proibidas do voice-fingerprint.
-- Leitor implicado como próximo nome no fechamento direto.
-
-**Gauntlet:** Todos os 7 checks passaram após 1 loop de verificação (fidelidade técnica, melhorabilidade, clichê zero, originalidade, satisfação, integração, legado).
-
-**Orgulho:** A cena III (o nome do terceiro preenchendo sozinho a linha em branco do caderno) e o fechamento que coloca o leitor como próximo arquivo órfão.
-
-**Melhorável:** A cena IV (Elena na parede sem porta) funciona mais como revelação do que como ação; poderia ter mais tensão física. A repetição da água no final é intencional (marca do corpo-archive), mas risco de soar circular.
-
-**Sementes:** Cap 4/4 — o leitor como arquivo final, o algoritmo expandindo para além de Brasília, a fita cassete como vetor analógico que infecta qualquer aparelho, o porteiro ou o vizinho como próximo curador após o leitor.
-
-**Validador:** validator_slug `o-algoritmo-da-memoria` confere com SERIES_CONFIG; front matter com 7 campos; cap 3 de 4; total_capitulos: 4 confere com chapters: 4.
