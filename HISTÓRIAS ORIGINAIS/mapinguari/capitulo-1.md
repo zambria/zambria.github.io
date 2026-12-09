@@ -2,7 +2,7 @@
 titulo: "Mapinguari — Capítulo 1: A Pegada que Vem à Frente"
 serie: "mapinguari"
 capitulo: 1
-total_capitulos: 2
+total_capitulos: 6
 data: 2026-12-03
 local: "Reserva Florestal Adolpho Ducke, Manaus, Amazonas, Brasil"
 fontes:
@@ -60,7 +60,7 @@ Veriam se estivessem olhando para o chão, diz Quim. Nós estávamos olhando par
 
 O silêncio depois dessas palavras é denso, quase físico. Não o silêncio da cidade, que é ausência de trânsito, mas o silêncio da floresta, que é presença de algo ouvindo. Os pássaros pararam. Mesmo o chamado metálico de sete em sete segundos parou. Só o som dos nossos próprios pés, da nossa respiração, do atrito da mochila nas costas.
 
-Levantei a mão para abafar um bocejo e o braço pesou, como se o ar tivesse ficado mais denso entre ombro e mão. O relógio marca treze horas e vinte — ainda não são as três e dezessete, o horário em que o silêncio total desceu sobre a clareira, se é que aquilo aconteceu e não sonhei — e cada segundo se arrasta como fita puxada devagar demais. Sinto os próprios pulsos nas têmporas. Sinto o sangue subir no rosto quando olho para a terceira pegada. O calor do corpo, o suor nas costas, o peso da mochila nos ombros: são as únicas coisas que ainda me pertencem. O resto pertence ao que caminha à nossa frente.
+Levantei a mão para abafar um bocejo e o braço pesou, como se o ar tivesse ficado mais denso entre ombro e mão. O relógio marca dezesseis horas e vinte, e cada segundo se arrasta como fita puxada devagar demais. Sinto o pulso nas têmporas. Sinto o sangue subir no rosto quando olho para a terceira pegada. O calor do corpo, o suor nas costas, o peso da mochila nos ombros: são as únicas coisas que ainda me pertencem. O resto pertence ao que caminha à nossa frente.
 
 Naquela noite, no acampamento, Elisa acende o fogareiro e ferve água para o macarrão instantâneo. Quim desmonta o rifle, limpa o cano com um pano de algodão, remonta. Eu escrevo no caderno de campo: 12/09, três pegadas, todas apontando para o norte-nordeste, direção do igarapé dos Macacos. Não escrevo que as pegadas aparecem onde já passamos. Não escrevo que a segunda pegada estava úmida depois de um dia inteiro de sol. Não escrevo que sinto, desde a clareira, um calor localizado na nuca, como uma queimadura de sol que não veio do sol.
 
@@ -168,11 +168,11 @@ O estampido ecoa, alto, assustando pássaros na copa, e o projétil atinge... na
 
 Quim atira de novo. E de novo. Seis cartuchos. Seis estampidos. Seis vezes nada acontece.
 
-Quando o carregador está vazio, Quim baixa o rifle, olha para as mãos trêmulas, olha para a borda da floresta. O vazio continua lá. O cheiro continua aqui. Elisa fecha os caderno, aperta contra o peito, e diz: não é o bicho que caçamos. É o bicho que nos caça. E ele já está dentro do acampamento.
+Quando o carregador está vazio, Quim baixa o rifle, olha para as mãos trêmulas, olha para a borda da floresta. O vazio continua lá. O cheiro continua aqui. Elisa fecha o caderno, aperta contra o peito, e diz: não é o bicho que caçamos. É o bicho que nos caça. E ele já está dentro do acampamento.
 
 Ela olha para mim. O mapainguari não está na floresta, diz ela. Está no relato. Está no caderno. Está na marca no ombro que a câmera não vê. Está no nome escrito nas costelas da anta. Está aqui, agora, entre nós, e nós escrevemos o caminho para ele chegar.
 
-O cano do rifle ainda fuma quando Quim abaixa a arma. O cheiro de pólvora se mistura ao cheiro de enxofre, ao cheiro de mel queimado, e por um instante não consigo distinguir um do outro — tudo é o mesmo cheiro, tudo é o cheiro do acampamento, tudo é o cheiro de algo que chegou e não vai embora. O vazio entre as árvores não se moveu com os tiros. Não houve impacto. Não houve reação no alvo, porque não há alvo. Há apenas a ausência de algo que deveria estar ali, e essa ausência é mais pesada do que qualquer corpo. Quim olha para as próprias mãos, o cano ainda quente, e diz baixo, para si mesmo: errei. Não errou, penso. Não há como errar o que não existe como alvo. Há só a gente. E o que vem.
+O cheiro de pólvora se mistura ao de enxofre e mel queimado, e por um instante não distingo um do outro. O vazio entre as árvores não se moveu com os tiros. Não houve impacto, porque não há alvo — só a ausência de algo que deveria estar ali, mais pesada que qualquer corpo. Quim olha para as próprias mãos e diz baixo, para si mesmo: errei. Não errou, penso. Não há como errar o que não existe como alvo. Há só a gente. E o que vem.
 
 ## VI. O Nome que Resta
 
@@ -218,24 +218,3 @@ Fecha o caderno. Apaga a luz. Espere. Algo está lendo junto com você, e o pró
 
 Volto para a barraca. A página continua aberta. A frase está lá, não escrita por mim, não escrita por Elisa, não escrita por Quim — formada, como se a tinta subira do papel e se rearranhasse nas palavras que leio agora. O PRÓXIMO NOME ABAIXO DE ELISA MARES É O SEU. Sento na cadeira de lona, aperto o ombro esquerdo, e sinto a marca de três garras pulsar — não no ritmo do coração, num ritmo mais lento, mais antigo, como se algo escrevesse de dentro para fora, letra por letra, sem pressa. Fecho os olhos. Abro. A nuca queima. Algo está lendo junto comigo, algo que usa a floresta como pele e o relato como corpo, e o próximo nome abaixo do meu ainda não foi traçado — mas já está sendo esboçado, devagar, na página que você vira ao virar esta.
 
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** Uma expedição de arquivo à Reserva Adolpho Ducke em busca do mapinguari descobre que a criatura não deixa pegadas atrás de si — deixa à frente, caçando quem a caça, e reescreve o corpo e o relato de quem a documenta.
-
-**Subgênero:** Criptozoologia-Corpóreo (O Arquiteto do Medo — mito inventado, ângulo brasileiro). A besta não está lá fora: está na marca na pele do narrador, no nome nas costelas da anta, no caderno que escreve sozinho.
-
-**Estrutura:** Seis cenas (I–VI) em escalada de proximidade: pegada → carcaça com nome → roupa duplicada → marca na pele → confronto com o indescritível → frase escrita no caderno do leitor-narrador. Beats de revelação adiada; o monstro nunca é visto por inteiro.
-
-**Decisões de chave:** (1) nunca mostrar o mapinguari por inteiro — apenas a ausência, o vazio na vegetação, o cheiro; (2) usar o primeiro pessoa de arquivo (eu, arquivista) para criar proximidade com o documento e distanciação do corpo; (3) pegadas sempre à frente, nunca atrás — inverte a lógica de rastreio; (4) citar fontes reais (Câmara Cascudo, David Oren/MPEG, coordenadas Ducke) para ancorar o horror documental; (5) fechar com interpelação direta ao leitor, o próximo nome abaixo de Elisa Mares.
-
-**Gauntlet:** 4 loops (Passos 2–4 repetidos para cortar clichês de "monstro na floresta" e reforçar a marca corporal como horror). Cena V (o tiro no vazio) foi a mais difícil de afinar — risco de soar a "monstro invisível genérico", mitigado pelo foco no cheiro, na ausência de impacto da bala e na reação de Quim.
-
-**Orgulho:** A camisa de Elisa pendurada no galho enquanto ela a veste (cena IV) — duplicidade corporal sem explicação sobrenatural explícita. A marca de três garras que a câmera não vê (sensorial vs. técnico).
-
-**Melhorável:** O ritmo da cena III é mais expositivo que o desejado; a descrição da carcaça poderia ser mais curta. A menção a Varginha (Dona Alzira) funciona como eco intra-site, mas arrasta levemente o foco do mapainguari.
-
-**Sementes:** Capítulo 2/2 — o narrador volta para Manaus e descobre a marca se espalhando; Quim reaparece escrevendo o próprio nome nas costelas de algo; o mapainguari como vetor que salta de relato em relato, possivelmente ligando à série arquivo-inga e pedra-da-gavea via Elena Vasconcelos como elo de arquivo.
-
-**Validador:** validator_slug = mapinguari (exato ao SERIES_CONFIG); pasta HISTÓRIAS ORIGINAIS/mapinguari/ criada; capitulo-1.md salvo; front matter 7 campos; cap 1 de 2; fontes reais listadas.
