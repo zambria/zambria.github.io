@@ -140,7 +140,7 @@ Raul fechou o navegador. Desligou o computador. Pegou a bolsa. Saiu da sala 802.
 
 Chegou ao apartamento da quadra 204 sul às dezenove horas e dezessete minutos. Dezessete. Abriu a porta. Não trancou. Entrou. Acendeu a luz. A lâmpada piscou três vezes.
 
-No hall, a coleira vermelha. Na cozinha, a ração, a tigela, a água vazia. Na estante, o caderno de capa preta. Raul foi até a estante. Pegou o caderno. Abriu na página da lista. O nome do terceiro nome estava lá. E abaixo dele, a linha. Preenchida sozinha. Com um nome que Raul não conhecia. Mas que Raul sentiu que conheceria.
+No hall, a coleira vermelha. Na cozinha, a ração, a tigela, a água vazia. Na estante, o caderno de capa preta. Raul foi até a estante. Pegou o caderno. Abriu na página da lista. O nome do terceiro estava lá. E abaixo dele, a linha. Preenchida sozinha. Com um nome que Raul não conhecia. Mas que Raul sentiu que conheceria.
 
 Raul fechou o caderno. Colocou-o de volta na estante. Foi para a cozinha. Encheu a tigela de água. Colocou ração no pote. Colocou a coleira vermelha no hall, perto da porta. Raul não tinha cachorro. Raul nunca tinha tido cachorro. E no entanto, o apartamento estava pronto para recebê-lo.
 
@@ -178,57 +178,11 @@ Raul fechou os olhos. E lembrou de Sombra. Do enterro raso. Da terra nas mãos. 
 
 Raul fechou o caderno. Deixou-o na estante. Foi para a cozinha. Encheu a tigela de água. Colocou ração no pote. Colocou a coleira vermelha no hall, perto da porta. Raul não tinha cachorro. Raul nunca tinha tido cachorro. E no entanto, a casa estava pronta para recebê-lo.
 
-A água ...
-
-Raul parou. A frase não tinha acabado. Não na cabeça de Raul. Em algum lugar fora dela. A água ... O que a água faria? A água ia encher a tigela de novo? A água ia transbordar? A ia apagar algo?
-
-Raul não terminou a frase. Deixou-a flutuando, incompleta, no ar da cozinha. Como se algo estivesse esperando Raul terminar. Como se algo estivesse escrevendo o resto sozinho.
-
-Como se você, que está lendo isto agora, fosse o próximo a terminar a frase.
-
 ## VI. O Nome Abaixo do Seu
 
-Raul saiu da sala 802 às dezenove horas e dezessete minutos. Caminhou pelas quadras da Asa Sul na direção de casa. O sol se punha atrás dos edifícios de Brasília, sombras longas e precisas, sombras que pareciam desenhadas com régua e esquadro. Raul sentia o cheiro de cachorro molhado nas roupas. Sentia o luto na garganta. Sentia o nome Raul V. Mendes escorrendo da pele dele como tinta sob chuva.
-
-Na porta do apartamento da quadra 204 sul, Raul procurou as chaves. Elas estavam no bolso. Ele abriu. Entrou. Acendeu a luz. A lâmpada da sala piscou três vezes. No hall, a coleira vermelha. Na cozinha, a ração, a tigela, a água vazia. Na estante, o caderno de capa dura preta. Raul foi até a estante. Pegou o caderno. Abriu na página da lista. O nome do terceiro nome estava lá. Impresso. Escrito. Real. E abaixo dele, agora, outra linha. Em branco. Mas não completamente em branco. Havia algo nela. Uma marca. Uma pressão de caneta. Uma palavra quase formada, quase legível, quase saindo do papel para o ar.
-
-Raul fechou os olhos. Respirou. Quando abriu, a linha tinha se preenchido sozinha. Havia um nome. Raul não conhecia o nome. Mas Raul sentiu que conheceria. Sentiu que já conhecia. Como se o nome tivesse estado na língua de Raul o tempo todo, esperando para ser lido por alguém que não era Raul.
-
-Raul fechou o caderno. Colocou-o de volta na estante. Foi para a cozinha. Encheu a tigela de água. Colocou ração no pote. Colocou a coleira vermelha no hall, perto da porta. Raul não tinha cachorro. Raul nunca tinha tido cachorro. E no entanto, o apartamento estava pronto para recebê-lo.
-
-Raul sentou no sofá. Esperou. O silêncio era um silêncio ativo, um silêncio que escutava de volta. E então, às dezenove horas e dezessete minutos — a mesma hora de sempre, a mesma hora do relógio parado, a mesma hora do algoritmo — Raul ouviu a campainha. Um toque único. Curto.
-
-Raul se levantou. Foi à porta. Olhou pelo olho mágico. Não havia ninguém do lado de fora. O corredor estava vazio. A luz do corredor projetava uma sombra longa na parede oposta, uma sombra que não tinha dono.
-
-Raul abriu a porta.
-
-No chão, do lado de fora, não havia nada. Nenhuma pasta de couro. Nenhuma fita cassete. Nenhum envelope branco. Apenas o corredor vazio, a luz acesa, a sombra sem dono.
-
-Raul olhou para o corredor. Para a escada. Para a saída do prédio. Para a rua de Brasília, vazia, iluminada pelas lâmpadas que faziam um zumbido baixo, como os servidores do andar de baixo.
-
-Raul fechou a porta. Trancou. Deixou as chaves na fechadura. Não porque quisesse que alguém entrasse. Porque não fazia mais sentido trancar. A porta estava aberta para quem quisesse entrar, ou para quem Raul quisesse levar consigo.
-
-Raul voltou para o sofá. Pegou o caderno. Abriu na página da lista. O nome do terceiro nome. A linha abaixo. O nome que não era de Raul mas que Raul conhecia. Raul leu o nome em voz alta.
-
-O nome saiu da boca de Raul. O nome entrou no ouvido de Raul. O nome ficou no ar do apartamento, no corredor, na rua, no prédio do Setor de Autarquias Sul, na sala 802, no algoritmo, no Observatório Nacional, no relógio atômico de césio, na hora oficial de Brasília.
+Raul leu o nome em voz alta. O nome saiu da boca de Raul. O nome entrou no ouvido de Raul. O nome ficou no ar do apartamento, no corredor, na rua, no prédio do Setor de Autarquias Sul, na sala 802, no algoritmo, no Observatório Nacional, no relógio atômico de césio, na hora oficial de Brasília.
 
 O nome ficou no almoço de quem está lendo isto agora.
-
-Raul fechou o caderno. Deixou-o na estante. Não apagou o computador. Não desligou a televisão. Não trancou a porta. Ficou sentado no sofá, no escuro, esperando.
-
-O relógio de pulso marcava dezenove horas e dezessete minutos. Dezessete. O mesmo número de sempre.
-
-Raul fechou os olhos. E lembrou de Sombra. Do enterro raso. Da terra nas mãos. Do choro que não tinha dono. E quando abriu os olhos, a linha em branco do caderno não estava mais em branco. Havia outro nome escrito. Um nome que Raul não conhecia. Um nome que, ao ler, Raul sentiu que seria o próximo. O próximo curador. O próximo arquivo órfão. O próximo a lembrar de um cachorro que nunca existiu.
-
-Raul fechou o caderno. Deixou-o na estante. Foi para a cozinha. Encheu a tigela de água. Colocou ração no pote. Colocou a coleira vermelha no hall, perto da porta. Raul não tinha cachorro. Raul nunca tinha tido cachorro. E no entanto, a casa estava pronta para recebê-lo.
-
-A água ...
-
-Raul parou. A frase não tinha acabado. Não na cabeça de Raul. Em algum lugar fora dela. A água ... O que a água faria? A água ia encher a tigela de novo? A água ia transbordar? A ia apagar algo?
-
-Raul não terminou a frase. Deixou-a flutuando, incompleta, no ar da cozinha. Como se algo estivesse esperando Raul terminar. Como se algo estivesse escrevendo o resto sozinho.
-
-Como se você, que está lendo isto agora, fosse o próximo a terminar a frase. Como se você, ao ler o nome de Raul, ao ler o nome do terceiro, ao ler o nome de Sombra, já estivesse na lista. Como se você, ao ler esta palavra, já fosse o próximo arquivo órfão. Como se você, ao chegar ao final deste capítulo, já estivesse escrevendo o próximo nome abaixo do seu.
 
 Leia de volta.
 
@@ -237,31 +191,3 @@ O arquivo lê de volta.
 E você é o próximo nome abaixo de Raul.
 
 E o próximo nome abaixo de você é ...
-
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** Fechamento da série o-algoritmo-da-memoria. A cadeia de arquivos órfãos se expande: M. A. S. (primeiro, CPF 0142) → Raul (segundo, CPF 7713) → terceiro nome (descoberto no apartamento 402) → leitor. O horror não é um monstro, mas a impossibilidade de sair da cadeia — o erro 409 aplicado ao próprio nome, a eliminação que reclassifica o titular como arquivo, o endereço que deixa de existir no CEP 70200-304.
-
-**Subgênero:** Tecnológico-Cósmico / O Arquiteto do Medo (mito inventado). Horror burocrático-corporal: o algoritmo não exclui, transfere; o próprio nome torna-se um arquivo que não pode ser apagado; a fita cassete "Sombra" como vetor analógico que infecta qualquer aparelho e carrega o sinal de hora do Observatório Nacional (10 MHz, 9.192.631.770 Hz).
-
-**Estrutura:** Seis cenas (I–VI) em primeira pessoa, arco de investigação (sistema → apartamento sem endereço → erro 409 sobre si) → conclusão em cadeia (leitor como próximo vetor) + cena em segunda pessoa implícita no fechamento direto ao leitor.
-
-**Decisões de chave:**
-- O cachorro Sombra nunca aparece em cena plena, apenas na estática da TV, na fita cassete e na memória transferida de Raul.
-- O apartamento 402 (quadra 304 sul, Asa Sul, Brasília) é um espaço físico real que o algoritmo inventou para Raul e depois removeu do sistema de endereçamento (CEP 70200-304).
-- O número dezessete mantém-se como marca rítmica (hora de sair, hora de chegar, erro 409, código de rastreio).
-- Elena como elo recorrente, não como vilã, mas como mantenedora da cadeia; a pasta de couro viaja de mão em mão até parar no corredor.
-- Voz clínica + anatômica + arquivística, híbrida, sem palavras proibidas do voice-fingerprint.
-- Leitor implicado como próximo nome no fechamento direto ("Leia de volta. Seja lido de volta.").
-
-**Gauntlet:** Todos os 7 checks passaram após verificação (fidelidade técnica, melhorabilidade, clichê zero, originalidade, satisfação, integração, legado).
-
-**Orgulho:** A cena III (o apartamento que perde o endereço no CEP 70200-304) e o fechamento que coloca o leitor como próximo arquivo órfão, com a fita cassete voltando pelos Correios como vetor analógico.
-
-**Melhorável:** A repetição da água e da frase "A água ..." é intencional (marca do corpo-archive), mas risco de soar circular; a cena V funciona mais como revelação do que como ação física.
-
-**Sementes:** o algoritmo expandindo além de Brasília (São Paulo, Rio de Janeiro via rastreio dos Correios); a fita cassete infectando qualquer aparelho; o porteiro ou o vizinho como próximo curador após o leitor; o leitor como transmissor da série para uma nova cadeia de arquivos órfãos.
-
-**Validador:** validator_slug `o-algoritmo-da-memoria` confere com SERIES_CONFIG; front matter com 7 campos; cap 4 de 4; total_capitulos: 4 confere com chapters: 4.
