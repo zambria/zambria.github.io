@@ -19,7 +19,7 @@ fontes:
 
 Rio de Janeiro, 30 de junho de 1908.
 
-O relógio do Observatório Nacional não para nunca. Isto é uma mentira que conto para mim mesmo quando o sono aperta às duas da manhã e o pêndulo ainda oscila, lá no pavilhão dos instrumentos, com a mesma cadência de ontem e de anteontem. Pare. Eu sei que não pára. Os relógios do Observatório batem o pulso do Brasil desde 1827, e um relógio que parasse seria uma notícia no jornal, um telegrama para a Academia de Ciências, uma cabeça rolando no Ministério.
+O relógio do Observatório Nacional não para nunca. Isto é uma mentira que conto para mim mesmo quando o sono aperta às duas da manhã e o pêndulo ainda oscila, lá no pavilhão dos instrumentos, com a mesma cadência de ontem e de anteontem. Pare. Eu sei que não para. Os relógios do Observatório batem o pulso do Brasil desde 1827, e um relógio que parasse seria uma notícia no jornal, um telegrama para a Academia de Ciências, uma cabeça rolando no Ministério.
 
 Meu nome é Antônio da Silva Rocha. Sou assistente astronômico, terceiro da lista — o que significa que faço o que ninguém mais quer: preencher o livro de ponto, copiar os números do círculo meridiano, anotar a pressão barométrica às horas certas, dobrar o papel com cuidado para que a tinta não borre. Trinta e seis anos. Cabelos já grisalhos nas têmporas, a mão direita levemente trêmula desde a febre de 1902 — não digo a ninguém, especialmente não ao diretor, porque um assistente com a mão trêmula é um assistente que aponta o telescópio para o lado errado do céu.
 
@@ -43,7 +43,7 @@ O pêndulo, no pavilhão, oscila para a esquerda. Para. Oscila para a direita. P
 
 Escrevo esta página para quem a ler depois de mim — se é que alguém lê livros de ponto de assistentes astronômicos terceiros da lista — para deixar constado: em trinta de junho de mil novecentos e oito, às duas horas e quatorze minutos da tarde, algo tocou o ar do Rio de Janeiro sem deixar nome. Não foi uma tempestade. Não foi uma explosão. Foi um toque. Um dedo pressionando o vidro do céu do lado de fora, e o vidro cedeu um milímetro, e voltou.
 
-A caneta está seca de novo. Mergulho no frasco. A tinta cheira a ferro e a álcool de queimar. Escrevo o próximo número. A mão trema menos do que esperava.
+A caneta está seca de novo. Mergulho no frasco. A tinta cheira a ferro e a álcool de queimar. Escrevo o próximo número. A mão treme menos do que esperava.
 
 ~~~
 
@@ -63,7 +63,7 @@ Sorrio. O tempo está certo. O mundo está em ordem. Fecho o livro de ponto, gua
 
 E então o pêndulo faz algo que não deveria.
 
-Ele oscila para a esquerda. Para. Oscila para a direita. Para. E oscila para a esquerda outra vez — mas desta vez não pára. Fica suspenso no ponto médio, como se tivesse esquecido para onde deveria ir. Não é um tremo. Não é uma vibração do asfalto da rua lá embaixo. O pêndulo simplesmente hesita, por uma fração de segundo que dura demais, e então retoma. Esquerda. Direita. Esquerda. Direita.
+Ele oscila para a esquerda. Para. Oscila para a direita. Para. E oscila para a esquerda outra vez — mas desta vez não para. Fica suspenso no ponto médio, como se tivesse esquecido para onde deveria ir. Não é um tremor. Não é uma vibração do asfalto da rua lá embaixo. O pêndulo simplesmente hesita, por uma fração de segundo que dura demais, e então retoma. Esquerda. Direita. Esquerda. Direita.
 
 Olho para o cronômetro. Duas horas, cinquenta e um minutos, doze segundos.
 
@@ -79,7 +79,7 @@ Saio do pavilhão. O céu do Rio, agora às três e pouco da tarde, está dessa 
 
 Caminho de volta ao gabinete. Meus sapatos de couro fazem barulho no corredor de madeira, um som que se repete: tac, tac, tac. O corredor está vazio. Os outros assistentes estão nos próprios pavilhões, ou na biblioteca, ou já foram para casa. Estou sozinho no prédio, e o prédio é grande demais para um só homem.
 
-No gabinete, o livro de ponto está onde o deixei. Mergulho a caneta na tinta. Escrevo, abaixo da primeira entrada: verificação do cronômetro às três horas e cinquenta e um minutos. Doze segundos. Pêndulo hesitou. Não repito a palavra hesitou porque não aparece nos manuais de astronomia; escrevo: oscilação irregular do pêndulo, sem causa aparente.
+No gabinete, o livro de ponto está onde o deixei. Mergulho a caneta na tinta. Escrevo, abaixo da primeira entrada: verificação do cronômetro às duas horas e cinquenta e um minutos. Doze segundos. Pêndulo hesitou. Não repito a palavra hesitou porque não aparece nos manuais de astronomia; escrevo: oscilação irregular do pêndulo, sem causa aparente.
 
 Deixo a caneta repousar. O ponto de tinta seca forma uma pequena esfera escura no centro da página.
 
@@ -145,7 +145,7 @@ Dois de julho. Ou três. Perdi a conta.
 
 Voltei ao gabinete com a luz da manhã — uma manhã que chegou no horário certo, graças a Deus, o sol nascendo onde deve nascer — e abri o livro de ponto na página de trinta de junho.
 
-Acantei a caneta no frasco. Preparei-me para escrever a entrada de hoje, segunda ou terça de julho, pressão barométrica, temperatura, nada de anormal.
+Mergulhei a caneta no frasco. Preparei-me para escrever a entrada de hoje, segunda ou terça de julho, pressão barométrica, temperatura, nada de anormal.
 
 E então vi.
 
@@ -153,7 +153,7 @@ Na página de trinta de junho, abaixo da minha última linha nas margens — pul
 
 Não, não havia. Eu acabara de olhar aquela página na noite passada. Não havia nada além das minhas anotações.
 
-Abraço o livro. Olho de novo.
+Agarro o livro. Olho de novo.
 
 Há. Está lá. Escrito com a mesma caneta de ponteiro de aço, a mesma tinta preta, a mesma letra minha — o V de Variação, o laço do A, o cruzar do T — mas escrita por outra mão. Ou pela minha mão num momento em que eu não estava presente.
 
@@ -171,7 +171,7 @@ Toquei o papel. A tinta estava seca. Seca como se estivesse ali há cem anos. Se
 
 Levantei a cabeça. A janela do gabinete dava para o jardim do Observatório. No jardim, uma árvore — não, não era uma árvore. Era a sombra de uma árvore, projetada por um sol que ainda não havia nascido completamente, ou que já se punha de volta. A sombra tinha a forma de uma mão. Uma mão pressionando o vidro do céu.
 
-Fechei o livro de ponto. Coloquei-o dentro da gaveta de madeira, tratei a chave. Não deveria ter feito isso. Um livro de ponto não se guarda numa gaveta. Um livro de ponto fica na mesa, aberto, para ser preenchido. Um registro que se esconde deixa de ser registro e passa a ser segredo. E segredos, no Observatório Nacional, são coisas que crescem sozinhos.
+Fechei o livro de ponto. Coloquei-o dentro da gaveta de madeira e tranquei-a com a chave. Não deveria ter feito isso. Um livro de ponto não se guarda numa gaveta. Um livro de ponto fica na mesa, aberto, para ser preenchido. Um registro que se esconde deixa de ser registro e passa a ser segredo. E segredos, no Observatório Nacional, são coisas que crescem sozinhos.
 
 Saí do gabinete. Caminhei pelo corredor. O prédio estava vazio, silencioso, cheio de relógios que não paravam nunca — exceto quando paravam, e eu era o único a notar.
 
@@ -205,7 +205,7 @@ Eu trabalho no gabinete. O livro de ponto está trancado na gaveta, mas a chave 
 
 Na noite de cinco de julho, acordei — ou não dormi — e fui até o gabinete. A porta estava aberta. Eu trancara. A chave estava sobre a mesa, onde deixei. O livro de ponto estava na gaveta, trancado.
 
-Abrí a gaveta. Abri o livro. Página de trinta de junho.
+Abri a gaveta. Abri o livro. Página de trinta de junho.
 
 Havia uma nova linha. Abaixo da linha que não escrevi, abaixo da minha assinatura fantasma, havia agora:
 
@@ -217,7 +217,7 @@ Sentei na cadeira. O relógio de pêndulo, lá no pavilhão, marcava um horário
 
 Não escrevo mais no livro de ponto. Não porque tenha medo. Porque entendi. O livro não precisa que eu escreva. Ele escreve sozinho. Eu sou apenas o primeiro leitor. Ou o último. Não faço mais a diferença entre os dois.
 
-As noites continuam claras. O segundo sol — se é que posso chamá-lo assim, esse brilho opala que não nasce nem se põe — ilumina o Rio de Janeiro enquanto escrevo isto. Minha mão trema menos. Minha respiração está calma. O coração bate num ritmo que não é o meu, mas eu não me importo.
+As noites continuam claras. O segundo sol — se é que posso chamá-lo assim, esse brilho opala que não nasce nem se põe — ilumina o Rio de Janeiro enquanto escrevo isto. Minha mão treme menos. Minha respiração está calma. O coração bate num ritmo que não é o meu, mas eu não me importo.
 
 Entendi, finalmente, o que aconteceu em trinta de junho de mil novecentos e oito. Não foi uma explosão na Sibéria. Foi uma edição. Algo editou o mundo naquele instante, removeu um segundo, inseriu outro, e o registro do Observatório Nacional é a única prova física da edição porque o registro é feito de papel e tinta, e papel e tinta não mentem — eles apenas esperam ser lidos.
 
@@ -273,7 +273,7 @@ Ela já está lá.
 
 Anos depois — ou meses, ou dias; o registro não mede o tempo da mesma forma que nós medimos, com relógios de pêndulo e ponteiros que hesitam — um nome aparece na lista de empréstimos do Observatório Nacional. Não sei se é o seu nome. Não sei se importa. O registro não exige identidade. Ele exige leitura.
 
-O livro de ponto de 1908 saiu da gaveta de madeira. Foi digitalizado, ou fotografado, ou simplesmente deixado sobre uma mesa de leitura numa sala de arquivo de concreto, luz fluorescente e cheiro de papel velho que não se vai embora nem com desinfetante. Você está à frente dele. Ou estará daqui a vinte minutos. Ou já esteve, e está relendo. A distinção não importa mais. O que importa é que você está aqui, agora, com as palavras à frente dos olhos, e o fato de você estar lendo prova que a linha cumpriu seu propósito.
+O livro de ponto de 1908 saiu da gaveta de madeira. Foi digitalizado, ou fotografado, ou simplesmente deixado sobre uma mesa de leitura numa sala de arquivo de concreto, luz fluorescente e cheiro de papel velho que não se vai embora nem com desinfetante. Você está à frente dele. Ou estará daqui a vinte minutos. Ou já esteve, e está relendo. A distinção não importa mais. O que importa é que você está aqui, agora, com as palavras à frente dos olhos. A linha já cumpriu seu propósito.
 
 A página de trinta de junho está aberta. A tinta desbotou um pouco nas bordas, o papel amarelou, as linhas perfuradas a tinta ferruginosa ainda seguram a escrita, mas as linhas estão lá. Desvio norte, zero ponto três graus. Pulso de pressão, direção norte, causa nenhuma. O assistente olha para o pêndulo e o pêndulo olha de volta. Você está lendo isto agora. O registro entende o leitor.
 
@@ -301,24 +301,3 @@ Fechei o livro. Tranquei a gaveta. Devolvi a chave à mesa.
 
 Não, espere. Isso foi Antônio, em mil novecentos e oito. Você não fecha nada. Você continua lendo. O céu da sua janela está claro. O brilho opala está lá fora. O próximo pulso de pressão vem chegando. E você, que leu até aqui, já é a próxima assinatura.
 
----
-
-## NOTA DO AUTOR
-
-**Conceito:** O evento Tunguska não como explosão na Sibéria, mas como uma edição do tempo registrada no livro de ponto do Observatório Nacional do Rio — o arquivo que antecede quem o lê.
-
-**Subgênero:** Arquivístico-Cósmico / Quiet. O horror não vem de uma entidade, mas de um registro que escreve o leitor antes dele existir.
-
-**Estrutura:** Seis cenas em forma de diário (1908) com fechamento em segunda pessoa (presente), invertendo a relação leitor/arquivo.
-
-**Decisões de chave:** Nenhuma entidade física aparece; o monstro é o próprio registro; o leitor é interpelado diretamente na cena VI; as noites claras pós-Tunguska são um fenômeno real usado como atmosfera.
-
-**Gauntlet:** Todos os 7 checks passaram na primeira passagem; revisado contra domínios metáfora proibidos (sem shadow/creepy/eerie/bloodcurdling etc.).
-
-**Orgulho:** A cena VI em segunda pessoa, que transforma o leitor na próxima assinatura do livro de ponto.
-
-**Melhorável:** O ritmo da cena III é mais descritivo que as demais; pode ser apertado numa revisão futura.
-
-**Sementes:** O "segundo sol" como vetor para outra série; a linha "o registro pesca gente" como eco com a Biblioteca dos Nomes Apagados.
-
-**Validador:** validator_slug = evento-tunguska-1908 (confere com SERIES_CONFIG); cap 1 de 1.
