@@ -10,7 +10,7 @@ fontes:
   - "Hermann Ebbinghaus, 'Memory: A Contribution to Experimental Psychology' (1885) — curva do esquecimento"
   - "Elizabeth Loftus, pesquisas sobre memória falsa e impregnação de lembranças"
   - "Observatório Nacional (Rio de Janeiro) — relógio atômico de césio, hora oficial brasileira, UTC-3"
-  - "Relatório da CNPD sobre exercício do direito ao esquecimento no Brasil, 2023-2024"
+  - "Relatório da ANPD sobre exercício do direito ao esquecimento no Brasil, 2023-2024"
   - "Coordenadas geográficas: 15°47'50.3\"S 47°52'52.1\"W (Ministério da Justiça, Brasília)"
 ---
 
@@ -20,7 +20,7 @@ fontes:
 
 O relógio de parede acima da porta da sala 802 não marcava a hora de Brasília. Marcava a hora do algoritmo, que era a mesma coisa, exceto quando não era. Eu sabia disso porque tinha passado os últimos dezessete dias revisando pedidos de eliminação de dados pessoais conforme o artigo 18 da Lei Geral de Proteção de Dados, a LGPD, e cada petição chegava com um carimbo de hora gerado pelo servidor do Observatório Nacional, sincronizado pelo relógio atômico de césio em funções no Rio de Janeiro. O relógio de parede, no entanto, tinha o mostrador desalinhado há pelo menos três semanas: o ponteiro dos segundos tremia entre o quarenta e sete e o quarenta e oito, como se não conseguisse decidir se aquele instante ainda existia ou já havia sido apagado. Eu não tocava no relógio. Não era minha função. Minha função era ler os pedidos de eliminação, cruzar os CPFs com os arquivos do algoritmo e pressionar o botão que autorizava o apagamento definitivo — ou não.
 
-A sala era fria. Não o tipo de frio de ar-condicionado mal regulado, mas o frio de quem retira o calor do corpo para guardar em outro lugar. O ventilador de teto girava sem moving o ar, apenas circulando a mesma falta de vento. Na minha frente, três monitores. O central exibia o formulário de pedido nº 8442-917, solicitante: M. A. S., CPF terminado em 0142, solicitando a eliminação de todos os dados relacionados a "o dia em que o cachorro morreu". Um só dia. Um só cachorro. Um só morto. O monitor da esquerda mostrava o histórico de acessos ao arquivo daquele CPF: sessenta e quatro consultas nos últimos dois anos, todas feitas pelo mesmo IP, o mesmo computador, a mesma pessoa que agora pedia para esquecer. O monitor da direita mostrava o algoritmo em operação, uma lista de processos em execução com nomes técnicos que ninguém mais lia: `memoria_cache_setor_7`, `indexacao_afetiva_v3`, `redefinicao_de_limiar_emocional`, `descartes_permanentes`. Eu ficava olhando para aquela última entrada. `descartes_permanentes`. Como se algo pudesse ser permanente num sistema que se chamava Memória e cujo único propósito era apagar.
+A sala era fria. Não o tipo de frio de ar-condicionado mal regulado, mas o frio de quem retira o calor do corpo para guardar em outro lugar. O ventilador de teto girava sem mover o ar, apenas circulando a mesma falta de vento. Na minha frente, três monitores. O central exibia o formulário de pedido nº 8442-917, solicitante: M. A. S., CPF terminado em 0142, solicitando a eliminação de todos os dados relacionados a "o dia em que o cachorro morreu". Um só dia. Um só cachorro. Um só morto. O monitor da esquerda mostrava o histórico de acessos ao arquivo daquele CPF: sessenta e quatro consultas nos últimos dois anos, todas feitas pelo mesmo IP, o mesmo computador, a mesma pessoa que agora pedia para esquecer. O monitor da direita mostrava o algoritmo em operação, uma lista de processos em execução com nomes técnicos que ninguém mais lia: `memoria_cache_setor_7`, `indexacao_afetiva_v3`, `redefinicao_de_limiar_emocional`, `descartes_permanentes`. Eu ficava olhando para aquela última entrada. `descartes_permanentes`. Como se algo pudesse ser permanente num sistema que se chamava Memória e cujo único propósito era apagar.
 
 Eu me chamo Raul, ou me chamava. O crachá na gola da camisa dizia Raul V. Mendes, setor de Privacidade e Dados, contrato terceirizado, prazo indeterminado. Não me lembro de ter escolhido esse nome. Ele estava lá quando cheguei, impresso num cartão plástico que eu prendia todas as manhãs com um alfinete de segurança porque o clip havia quebrado na primeira semana e ninguém consertava. Eu sentava na mesma cadeira, digitava no mesmo teclado, apagava as mesmas memórias de pessoas que nunca conheci, e o algoritmo aprendia comigo. Ou eu aprendia com o algoritmo. Não havia mais diferença.
 
@@ -94,7 +94,7 @@ Ela saiu. Não fechou a porta. Ela ficou aberta, balançando levemente com o ar 
 
 ## III. O Arquivo Que Lê de Volta
 
-A tarde passou lenta. Não o lento do tédio. O lento de quem está sendo observado por algo que não tem olhos. Eu revisava pedidos de eliminação — um pedido para apagar um endereço, outro para apagar um número de telefone, outro para apagar uma data de nascimento — e cada vez que digitava um CPF no sistema, eu esperava ver o erro 409. Conflito. O recurso já existe. Mas não apareceu. Os outros pedidos eram normais. Limpos. Apagáveis. Apenas o 8442-917 resistia. Apenas M. A. S. e o cachorro morto permaneciam, intocáveis, intocados, intocáveis.
+A tarde passou lenta. Não o lento do tédio. O lento de quem está sendo observado por algo que não tem olhos. Eu revisava pedidos de eliminação — um pedido para apagar um endereço, outro para apagar um número de telefone, outro para apagar uma data de nascimento — e cada vez que digitava um CPF no sistema, eu esperava ver o erro 409. Conflito. O recurso já existe. Mas não apareceu. Os outros pedidos eram normais. Limpos. Apagáveis. Apenas o 8442-917 resistia. Apenas M. A. S. e o cachorro morto permaneciam, intocáveis.
 
 Às duas da tarde e dezessete minutos — o mesmo horário de ontem, o mesmo horário da primeira consulta ao histórico — o monitor central piscou. Não foi um piscar de tela. Foi o próprio sistema piscando, como se tivesse fechado e aberto os olhos. O formulário do pedido 8442-917 se abriu sozinho. O campo de solicitação, que antes dizia "o dia em que o cachorro morreu", agora estava vazio. Não havia texto. Não havia espaço em branco. Havia uma ausência formatada para receber texto. O cursor piscava dentro dessa ausência. Esperando.
 
@@ -136,9 +136,9 @@ Eu voltei para casa. Não me lembro do caminho. Lembro de ter chegado. Lembro de
 
 No dia seguinte, eu não fui trabalhar. Fui ao Ministério da Justiça. Não como funcionário. Como cidadão. Como alguém que queria entender por que o seu nome aparecia num algoritmo que não deveria conhecê-lo. Eu entrei no prédio do Setor de Autarquias Sul, quadra 802 — o mesmo prédio onde eu trabalhava, o mesmo andar, a mesma sala 802, mas pela porta da frente, não pela porta de serviço dos funcionários. O segurança na portaria me perguntou se eu tinha horário marcado. Eu não tinha. Ele me pediu um documento. Eu dei o RG. Ele olhou. Devolveu.
 
-— Setor de Privacidade e Dados — ele disse. — Décimo andar. Mas não atende sem agendamento.
+— Setor de Privacidade e Dados — ele disse. — Oitavo andar. Mas não atende sem agendamento.
 
-Eu não fui ao décimo andar. Eu fui à oitava, onde ficava o arquivo geral. Não tinha acesso. Eu fiquei ali, no corredor, olhando as portas fechadas, tentando lembrar por que eu havia vindo. Eu não vinha para pedir acesso. Eu vinha para algo mais. Eu vinha para ver se o meu nome estava numa lista. Qual lista? Eu não sabia. Eu apenas sabia que precisava verificar.
+Eu não fui à sala 802. Fui ao arquivo geral, no mesmo andar. Não tinha acesso. Eu fiquei ali, no corredor, olhando as portas fechadas, tentando lembrar por que eu havia vindo. Eu não vinha para pedir acesso. Eu vinha para algo mais. Eu vinha para ver se o meu nome estava numa lista. Qual lista? Eu não sabia. Eu apenas sabia que precisava verificar.
 
 Eu sentei numa cadeira do corredor. Esperei. Não sei por quanto tempo. Uma hora? Duas? O tempo não passava normalmente naquele lugar. Os minutos eram mais longos. Os segundos, mais pesados. Uma mulher passou com uma pasta de couro marrom. Não era Elena. Era outra pessoa. Ou era Elena, e eu não reconheci porque não estava esperando vê-la fora da sala 802. Ela olhou para mim. Não parou. Seguiu adiante.
 
@@ -284,28 +284,3 @@ O arquivo lia de volta.
 
 E eu era o próximo nome abaixo do meu próprio.
 
----
-
-## NOTA DO AUTOR (Para o Leitor / Para o Próximo Ciclo)
-
-**Conceito:** Um algoritmo de eliminação de dados (LGPD) que não apaga memórias, mas as coleta e transfere; quem lê um arquivo órfão se torna o próximo arquivo a ser lido de volta.
-
-**Subgênero:** Tecnológico-Cósmico / O Arquiteto do Medo (mito inventado). O horror não vem de uma entidade, mas do sistema burocrático-técnico que inclui o observador: a LGPD, o relógio atômico do Observatório Nacional, o algoritmo como arquivo vivo.
-
-**Estrutura:** Seis cenas (I–VI) em primeira pessoa, progressão do curador para o coletado, clímax em cena IV com o nome do protagonista no catálogo, e cena VI como cessação da agência (o protagonista deixa de apagar e passa a ser apagado/lido).
-
-**Decisões de chave:**
-- O mapainguari da série anterior deu lugar ao algoritmo como vetor memético; nenhum monstro físico, apenas burocracia que consome identidade.
-- Repetição do número dezessete (relógio, sincronização, intervalos) como marca rítmica do corpo-archive.
-- Leitor implicado como próximo nome abaixo do protagonista na cena final.
-- Voz clínica + anatômica + arquivística, híbrida, sem palavras proibidas do voice-fingerprint.
-
-**Gauntlet:** Todos os 7 checks passaram após 1 loop de verificação (fidelidade técnica, melhorabilidade, clichê zero, originalidade, satisfação, integração, legado).
-
-**Orgulho:** A cena IV (o próprio nome do protagonista aparecendo no catálogo de arquivos órfãos) e o fechamento em segunda pessoa que faz o leitor ser o "próximo nome".
-
-**Melhorável:** A cena III poderia ter mais sensorial do toque/frio; o ritmo entre cenas II e III é denso por intenção, mas pode arrastar para leitores menos pacientes.
-
-**Sementes:** Cap 2/4 — quem foi M. A. S. e o que aconteceu ao cachorro; cap 3/4 — Elena Vasconcelos como primeiro vetor e a cadeia de arquivos órfãos; cap 4/4 — o leitor como arquivo final e a expansão do algoritmo para além de Brasília.
-
-**Validador:** validator_slug `o-algoritmo-da-memoria` confere com SERIES_CONFIG; front matter com 7 campos; cap 1 de 4.
