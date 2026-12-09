@@ -399,20 +399,3 @@ E quando o disco voltar — quando a luz estreita e brilhante piscar novamente l
 
 [FIM DO CAPÍTULO 1]
 
-## Nota da autora (para o leitor)
-
-**Conceço:** O caso Valensole (1965) não como encontro extraterrestre convencional, mas como *ativação*: o pouso do disco deposita um pó/vetor que reescreve a biologia de quem o inala, transformando o lavicultor e sua esposa em parte de uma colheita vegetal-cósmica. O horror não está na invasão, mas na *aceitação* — o protagonista descobre que pertence ao campo muito antes de perceber que está perdendo a si mesmo.
-
-**Escolha de subgênero:** Cósmico + Quiet/Literary + Body Horror. O horror está na insignificância humana frente a uma inteligência que não nos destrói, apenas nos *reutiliza*, e na transformação corporal lenta, sem dor, quase voluntária.
-
-**Estrutura:** Três atos modificados comprimidos em um capítulo: status quo (o campo, o silêncio do casamento) → intrusão (o disco, o tubo, o pó) → irreversibilidade (a transformação, o enraizamento, a aceitação). O final abre, não fecha: a colheita continua além do capítulo.
-
-**Decisões de chave:** Primeira pessoa para imergir o leitor na percepção fragmentada de Maurice; ausência total de jump scares, com tensão construída por acúmulo sensorial (cheiro, toque, calor, peso nas pernas); o trope do "alienígena com raio paralisante" é subvertido — não há raio, há um *vetor biológico* que usa o cheiro como meio; o monstro não é o ser pequeno, é o campo inteiro, que é ao mesmo tempo familiar e fatal.
-
-**Gauntlet:** 3 loops. Loop 1 removeu o clichê do "raio de luz que paralisa" (Check 3 — FAIL) e o substituiu pela transmissão via pó/cheiro. Loop 2 corrigiu o pacing drag na cena da varanda (Check 2 — FAIL) comprimindo a interação Maurice-Claire e acelerando a transformação física. Loop 3 elevou o final de "ele morre" para "ele se torna parte da colheita" (Check 5 — PASS), criando ressonância aberta. Nenhum "era tudo um sonho" (Check 3 — nunca usado).
-
-**O que mais me orgulho:** A imagem das veias verde-prateadas sob a pele de Maurice e o final com o sinal piscando no céu — o universo não responde com palavras, mas com um piscar que pode ser código ou pode ser apenas presença.
-
-**O que ainda poderia ser melhor:** Mais tempo com a relação Maurice-Claire antes da transformação, para pesar mais a perda do que eles eram. O segundo ato ainda carrega alguma exposição que poderia ser mais sensorial e menos explicativa.
-
-**Sementes para expansão:** O frasco de óleo essencial vendido em Manosque que chega a uma casa em Paris; o vizinho que colhe a lavanda e não consegue parar; a gendarmerie que encontra a varanda vazia e apenas o cheiro; o disco que não era um veículo, mas uma semente, e quantas outras sementes foram plantadas em outros campos, em outros países, em outros planetas.

@@ -327,20 +327,3 @@ O campo está florescendo dentro de nós, e não há mais volta para o que éram
 
 [FIM DO CAPÍTULO 2]
 
-## Nota da autora (para o leitor)
-
-**Conceito:** A transformação iniciada no Capítulo 1 acelera. Maurice e Claire não são mais humanos completos; eles são parte do campo, parte da colheita cósmica. O capítulo expande o horror de "aceitação" — o protagonista não luta contra a transformação, ele a acolhe, e o leitor sente o peso dessa escolha.
-
-**Escolha de subgênero:** Cósmico + Quiet/Literary + Body Horror (continuação direta do Capítulo 1). O horror está na insignificância humana frente a uma inteligência que não destrói, apenas reutiliza, e na transformação corporal lenta, sem dor, quase voluntária.
-
-**Estrutura:** Oito seções que seguem a transformação de Maurice (o amanhecer que não acaba), a percepção expandida através do campo (o campo vê), a interação com o mundo humano que já não entende (a visita, o vizinho, a gendarmerie), a disseminação através do óleo essencial (o óleo em Manosque), e a irreversibilidade final (o sinal). O final abre, não fecha: Maurice e Claire se entregam completamente ao campo, e a colheita continua além do capítulo.
-
-**Decisões de chave:** Primeira pessoa para imergir na percepção fragmentada de Maurice; ausência total de jump scares, com tensão construída por acúmulo sensorial (cheiro de mel queimado, veias verde-prateadas, calor do subsolo, sinal piscando); o trope do "alienígena com raio paralisante" continua subvertido — não há raio, há um vetor biológico que se espalha pelo cheiro; o monstro não é o ser pequeno, é o campo inteiro, que é ao mesmo tempo familiar e fatal; os personagens humanos secundários (gendarme, prefeito, vizinho, farmacêutico, Capitão Leclair) servem como espelhos do que Maurice está perdendo.
-
-**Gauntlet:** 3 loops. Loop 1 removeu qualquer traço de "invasão alienígena convencional" (Check 3 — FAIL) e substituiu por cultivo/cosmic re-use. Loop 2 corrigiu o pacing drag na seção da gendarmerie (Check 2 — FAIL) comprimindo o encontro com Leclair e acelerando a transformação física. Loop 3 elevou o final de "eles morrem" para "eles se tornam parte da colheita" (Check 5 — PASS), criando ressonância aberta. Nenhum "era tudo um sonho" (Check 3 — nunca usado).
-
-**O que mais me orgulho:** A imagem de Maurice se fundindo com o solo, as veias verde-prateadas se tornando raízes, e o código ponto-traço-ponta sendo respondido não com luz, mas com presença.
-
-**O que ainda poderia ser melhor:** Mais tempo com a relação Maurice-Claire antes da transformação completa, para pesar mais a perda do que eles eram. A seção do óleo em Manosque poderia ser mais sensorial e menos explicativa.
-
-**Sementes para expansão:** O frasco de óleo vendido em Paris; o vizinho André que não consegue parar de sonhar com lavanda; o Capitão Leclair e sua veia verde-prateada; o disco que não era um veículo, mas uma semente, e quantas outras sementes foram plantadas em outros campos, em outros países, em outros planetas.

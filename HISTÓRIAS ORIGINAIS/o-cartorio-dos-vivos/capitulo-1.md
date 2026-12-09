@@ -474,20 +474,3 @@ Por enquanto.
 
 [FIM DO CAPÍTULO 1]
 
-## NOTA DA AUTORA (PARA O LEITOR)
-
-**Conceito:** O cartório como mecanismo que não registra a morte, mas a antecede e a cria. O papel tem prioridade sobre a carne; o carimbo é mais real que o pulso.
-
-**Subgênero:** Quiet/Literary Horror com elementos de sobrenatural brasileiro. O dread surge da burocracia, da inevitabilidade, do papel que prediz a carne.
-
-**Estrutura:** Seis atos curtos que constroem tensão acumulativa: rotina → anomalia → confirmação → investigação → confrontação → aceitação ambígua.
-
-**Decisões de chave:** Protagonista é o próprio funcionário do cartório (complicidade interna); ausência de jump scares; horror no cotidiano (café, caneta azul, carimbo); final aberto sem resolução, apenas adiamento.
-
-**Gauntlet:** 3 loops. Loop 1 eliminou o trope do "fantasma no cartório" — não há fantasma, apenas o próprio sistema. Loop 2 removeu a explicação sobrenatural explícita — o Livro de Ponto existe, mas ninguém sabe quem escreve nele. Loop 3 reforçou o final ambíguo: Elias não morre, mas também não escapa.
-
-**O que mais me orgulho:** A imagem da marca no braço de Maria Aparecida — algo escrito na carne pelo próprio cartório — e o alvará que reaparece intacto após ser rasgado.
-
-**O que ainda poderia ser melhor:** Mais desenvolvimento da relação entre Elias e a arquivista, que aparece apenas uma vez.
-
-**Sementes para expansão:** A identidade da arquivista; o que acontece quando alguém se recusa a ser enterrado; se o Livro de Ponto pode ser reescrito; os alvarás de ontem que não se cumpriram.

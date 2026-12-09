@@ -311,28 +311,6 @@ O que não significava que o ciclo havia terminado. Significava apenas que havia
 
 ---
 
-## NOTAS DA AUTORA (para o leitor)
-
-**Concept:** A Noite dos Discos Voadores (19 de maio de 1986) não como visita alienígena, mas como um registro memético: quem detecta os ecoes nos radares e os reconhece passa a ser "ouvinte" — incorporado ao sinal, observado de volta, irreversível.
-
-**Escolha do subgênero:** Tecno-uncanny com ancoragem em ufologia brasileira real (Cindacta, CODA, F-5E, Mirage III, brigadeiro Moreira Lima). O insólito funciona melhor em aparelhos obsoletos e burocracias militares que não sabem o que viram.
-
-**Estrutura:** In media res na torre de controle, com progressão de ecoes (um → muitos → nenhum) espelhando a perda de controle do protagonista. Final aberto, sem resolução, apenas a confirmação de que o ciclo continua.
-
-**Decisões de craft principais:**
-- Som como sentido dominante: o chiado do rádio, o zumbido do radar, a respiração no fone, a estática da TV.
-- Zero jump scares; terror de antecipação construído por acumulação de detalhes (o reflexo atrasado, o telefone sem número, a TV ligando sozinha).
-- A ameaça não tem forma visível: é uma regra (quem vê os ecoes entra nos ecoes), não um monstro.
-- Protagonista com agência: Sérgio anota, confirma, chama a Cindacta — e é exatamente essa agência que o condena.
-
-**Gauntlet summary:** 4 loops. Check 1 (fidelidade): PASS — 30.000+ caracteres, PT-BR, tema insólito/ufologia, frontmatter respeitado. Check 2 (improvabilidade): PASS condicional — a cena do reflexo na TV pediu mais variação sensorial; fortalecida na última passagem. Check 3 (clichês): PASS — nenhuma criança assustadora, espelho direto, sonho ou "era tudo ilusão"; o espelho aparece como reflexo na TV desligada com atraso (subvertido). Check 4 (originalidade): PASS — inversão de quem registra quem; o controlador de tráfego aéreo se torna o registro; o caso real brasileiro como base, não pano de fundo. Check 5 (satisfação): PASS — a imagem final (o reflexo que não pisca junto, a estática ligando sozinha, o nome no registro) me assusta ao reler.
-
-**Do que me orgulho:** A regra implícita ("quem vê, entra"); o sargento Sérgio como testemunha que anota e, portanto, é capturado; o uso do caso real da Noite dos Discos Voadores sem recorrer a explicação extraterrestre tradicional.
-
-**O que ainda poderia ser melhor:** Mais textura dos equipamentos de radar (o peso do fone, o cheiro do equipamento); o ritmo da transição da interceptação para o final poderia ser mais apertado.
-
-**Sementes para expansão:** O ponto de vista de um piloto de F-5E que perseguiu um eco; o major Cerqueira arquivando o relatório reservado; o ministro Moreira Lima na coletiva de 23 de maio sabendo o que não pode dizer."
-
 ## Apêndice — O próximo eco
 
 Você está lendo isto numa sala iluminada, ou no escuro, com o reflexo da tela no vidro à sua frente. Pise no chão. Ouça. Abaixo do silêncio da casa, abaixo do trânsito da rua, abaixo da respiração própria, há um zumbido constante — 1420 MHz traduzido em pulsação, o radar secundário de São José dos Campos varrendo não o céu, mas você.

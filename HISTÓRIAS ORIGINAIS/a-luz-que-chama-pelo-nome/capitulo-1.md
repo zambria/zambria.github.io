@@ -287,28 +287,3 @@ O motor do Fusca seguia. A estrada seguiu. O sertão seguiu, infinito, seco e br
 
 [FIM DO CAPÍTULO 1]
 
-## Nota do autor (para o leitor)
-
-**Conceção:** A luz ufológica não vem de outra estrela; ela sobe da terra, da Garganta, e é a memória do lugar — uma corrente geofônica que pega nomes e histórias e as devolve alteradas. O horror não está no monstro, mas na substituição: a forma da mãe feita de som e luz, e o desejo de descer para dentro dela.
-
-**Escolha de subgênero:** Folk + Cósmico. Uso a tradição rural brasileira (ofertadas, a figura do observador, a chapada como personagem) para contar um horror cósmico de escala íntima — a vastidão não está nas galáxias, mas no buraco debaixo dos pés que conhece seu nome.
-
-**Estrutura:** Três atos modificados (status quo → intrusão → irreversibilidade) mais um epílogo de abertura. A revelação central chega no ato três: a luz não é nave, não é alienígena, não requer jump scare.
-
-**Decisões de chave:** ponto de vista em terceira pessoa próxima sobre Silas, para manter o leitor no limite do que ele percebe; zero explicações científicas fechadas — o infrasom é hipótese, não resposta; o protagonista não foge vencido, ele faz uma escolha ativa (entrega a memória do pai, protege a si mesmo) e ainda assim fica marcado; o final não resolve, apenas confirma que o ciclo continua.
-
-**Gauntlet (autocrítica):**
-- Loop 1 — Check 3 (clichê) FALHOU: a luz inicialmente soava como nave extraterrestre clássica. Subverti: a luz emerge do solo, é memória do lugar, os "seres" são projeções de perda.
-- Loop 2 — Check 2 (improvabilidade) FALHA: a cena da chapada faltava corpo. Acrescentei o relógio quente com vidro trincado por dentro e o lenço de Luzia no travesseiro.
-- Loop 3 — Check 5 (satisfação) FALHA: o primeiro desfecho tinha Silas fugindo e tudo voltando ao normal, o que anulava o horror. Reescrevi: ele entrega os cadernos, sim, mas a luz já conhece seu nome; o relógio para em 3:17; o ponto de luz pulsa no espelho retrovisor.
-- Após o loop 3, todos os cinco cheques passaram.
-
-**O que mais me orgulho:** a luz subindo do buraco em vez de descendo do céu; o relógio parado marcando a hora da oferenda; a última frase, que entrega o protagonista sem que ele precise olhar para trás.
-
-**O que ainda poderia ser melhor:** mais tempo de convívio entre Silas e Dona Ivene antes da revelação, para pesar mais a advertência dela; o gravador poderia ter um papel mais ativo no clímax.
-
-**Sementes para expansão:** o conteúdo real da fita gravada na Garganta; o paradeiro de Joaquim Ferreira, a criança de 1995 que voltou com voz de mulher; o que a luz fez com os dezesseis cadernos que sumiram da mesa de Silas.
-
-
-
-

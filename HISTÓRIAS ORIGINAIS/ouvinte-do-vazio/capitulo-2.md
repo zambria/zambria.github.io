@@ -451,24 +451,3 @@ O vazio, finalmente, tinha uma voz.
 
 ---
 
-## AUTOR'S NOTES (para o usuário)
-
-**Concept:** O eco de Rafael se propaga através da comunidade de Manaus; Marília, uma nova ouvinte, torna-se vetor de transmissão, espalhando o sinal por rádio, telefone e espelhos — cada novo ouvinte é capturado pelo vazio.
-
-**Subgenre choice:** Tech/Quiet horror + psicológico. O horror não vem de monstros visíveis, mas da substituição gradual do protagonista por um eco de si mesmo; o meio de transmissão (rádio, telefone, espelho) é o próprio monstro.
-
-**Structure:** Capítulo em seis seções marcadas por momentos de transmissão e espelhamento, espelhando a progressão do eco do aparelho para o corpo do protagonista e depois para a comunidade.
-
-**Key craft decisions:**
-- Primeira pessoa limitada para imergir o leitor na percepção fragmentada de Marília (o atraso de 1,7 segundos no reflexo, o ponto branco na retina, a voz que não é sua).
-- Uso de objetos domésticos comuns (rádio, telefone de disco, espelho) como vetores do insólito, evitando o clichê do "haunted house" ou "creepy child".
-- O eco não tem forma visível: é uma regra (quem ouve, entra), não um monstro com corpo.
-- Ritmo construído por acumulação de detalhes sensoriais (o cheiro de cobre, o zumbido nos ossos, o atraso no espelho).
-
-**Gauntlet summary:** 3 loops. Loop 1 falhou no Check 3 (clichê) — o "espelho que reflete algo errado" soava a trope batido; corrigido tornando o atraso do reflexo um sintoma sistêmico do eco, não um assombro isolado. Loop 2 falhou no Check 2 (improvabilidade) — o ritmo da transmissão na rádio precisava de mais variação sensorial; fortalecido com a cena da feira e da loja de eletrodomésticos. Loop 3 passou em todos os checks.
-
-**What I'm proud of:** A imagem do ponto branco sincronizado com a respiração e o piscar dos olhos, tornando o corpo do protagonista um receptor involuntário.
-
-**What could still be better:** O final poderia ser ainda mais aberto; ainda há uma certa explicação nas notas do autor que poderia ser mais implícita no texto.
-
-**Seeds for expansion:** Capítulo 3 — um terceiro ouvinte que tenta romper o ciclo e descobre que o eco já está dentro dele; Capítulo 4 — a origem do sinal na estação SIPAM e a conexão com o primeiro ouvinte, Rafael; Capítulo 5 — o espalhamento do eco para além de Manaus, via ondas de rádio e internet.

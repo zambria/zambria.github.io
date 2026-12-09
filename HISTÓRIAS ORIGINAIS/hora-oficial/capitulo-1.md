@@ -490,20 +490,3 @@ Ele fecha os olhos. Ouça o próprio coração marcar o tempo. Um, dois, três �
 
 [FIM DO CAPÍTULO 1]
 
-## Nota do autor (para o leitor)
-
-**Conceito:** A Hora Oficial do Brasil (sinal de tempo em onda curta, pips de 1 Hz, relógios atômicos de césio) não como serviço utilitário, mas como vetor de um eco temporal: o sinal não prevê o futuro, ele *reproduz* o futuro porque o ato de escutá-lo já faz parte dele. Quem ouve o eco se torna parte da transmissão.
-
-**Escolha de subgênero:** Tecnológico + Cósmico + Quiet. O horror não vem de um "invasor" nem de inteligência artificial maligna — não há vilão, apenas um sistema de medição do tempo que começou a incluir o ouvinte na própria medição. A insignificância humana frente a um tempo que não obedece à ordem de causa e efeito.
-
-**Estrutura:** Cinco cenas em movimento crescente (ritual → intrusão → tentativa de negação → colapso da agência → internalização). Cada cena acelera o eco: primeiro um atraso de fração de segundo, depois a narração de ações presentes, depois a narração do futuro, depois o futuro agindo através do protagonista, e finalmente o impossível (aparelhos desligados falando) confirmando que a fonte não é externa.
-
-**Decisões de chave:** (1) A Hora Oficial brasileira como elemento concreto e local, não um trope genérico de "rádio misterioso". (2) Zero jump scares; a tensão se constrói por acumulação de detalhes domésticos (xícara de café, micro-ondas vazio, relógio parado, ímã da geladeira). (3) A reflexão do espelho *antecede* o protagonista (subversão do trope do reflexo atrasado): o reflexo não mostra o errado, mostra o que está por vir. (4) Aparelhos sem energia falando (telefone fixo desligado da parede, celular sem bateria, micro-ondas desplugado) — o eco não está no hardware, então destruí-lo não resolve nada. (5) Final aberto, sem resolução: o eco já está dentro de Raul, e o leitor é convidado a verificar o próprio relógio.
-
-**Gauntlet:** 4 loops. Loop 1 removeu a explicação "sinal alienígena" (derivado, jogado direto). Loop 2 cortou a cena em que Raul tenta destruir o transmissor do Observatório (o eco não está no equipamento; destruir o hardware seria solução mágica, deus-ex-machina). Loop 3 inverteu o espelho para que ele *lidere*, não atrasar, evitando o clichê do "reflexo se move errado". Loop 4 adicionou a cena V (o telefone fixo desligado tocando) para remover qualquer possibilidade de explicação técnica e forçar o terror cósmico puro: o tempo mesmo está falando.
-
-**O que mais me orgulho:** A imagem do micro-ondas vazio contando sozinho, desligado — o doméstico se tornando oráculo sem explicação possível. E o reflexo do espelho falando antes de Raul mover o próprio corpo.
-
-**O que ainda poderia ser melhor:** Mais textura na relação de Raul e Marina antes da ruptura, para pesar mais a perda; o bilhete na geladeira é uma pista fraca demais do que ela significava para ele.
-
-**Sementes para expansão:** O arquivista do Observatório que encontra as gravações dos pips anos depois; o vizinho de Raul que também ouve o eco; o relógio de pulso do leitor, marcando uma hora que ainda não aconteceu.

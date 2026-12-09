@@ -373,22 +373,3 @@ Elas já estavam aqui.
 
 E haviam escolhido um médico para ser seu tradutor.
 
-## Notas do autor (para o usuário)
-
-**Conceço:** Um médico forasteiro em Colares, Pará, durante a Operação Prato de 1977, descobre que as luzes "chupa-chupa" não apenas queimam — elas extraem algo imaterial (memória, afetividade, essência) e oferecem uma barganha simbólica em troca.
-
-**Escolha do subgênero:** Folk horror + cósmico. A ilha de Marajó e o folclore local (chupa-chupa) fornecem o solo; a indiferença cósmica das luzes fornece o horror. Justificativa: o horror funciona melhor quando está enraizado em um lugar real, com crenças reais, e a ameaça vem de algo que não se importa conosco.
-
-**Estrutura:** Quatro seções crescentes — clínica (a marca), observação (o céu), instituição (a Operação Prato) e confronto direto (a segunda luz). Cada seção afasta o protagonista da segurança e o aproxima da complicity.
-
-**Principais decisões de craft:** Prose sensorial (cheiro de enxofre, pele fria, luz alaranjada); ausência de "medo" nomeado — o medo vem através de sensações físicas (pedra no peito, corpo travado); o monstro não é explicado, apenas experimentado; o final deixa o protagonista marcado e complicity, não resolvido.
-
-**Resumo do gauntlet:** Loop único (este rascunho). Check 1 (fidelidade): PASS — ufologia/sobrenatural brasileiro, ≥30k chars, PT-BR. Check 2 (improvabilidade): PASS condicional — a voz do alienígena poderia ser mais estranha; mantida intencionalmente compreensível para enfatizar a barganha. Check 3 (clichê): PASS — a luz não é um monstro clássico; a abdução é simbólica, não física; o "menino creepy" é subvertido (ele descreve perda afetiva, não sobrenaturalidade vazia). Check 4 (originalidade): PASS — Operação Prato como pano de fundo real; horror de extração imaterial em vez de sondas anais. Check 5 (satisfação): PASS — o final "as luzes já estavam aqui" fornece ressonância aberta.
-
-**O que mais me orgulho:** A linha de Raim — "minha vontade de brincar. minha vontade de gritar quando dói." — transforma a lesão física em horror emocional.
-
-**O que ainda poderia ser melhor:** Mais desenvolvimento do major Hollanda como antagonista ambiguo; a cena da voz na cabeça poderia ser mais ambígua (alucinação vs. real).
-
-**Sementes para expansão:** O destino dos trinta e quatro casos documentados; o relatório final do major Hollanda (o "Uirapurdão"); o que acontece quando Elias tenta usar o que a luz deixou nele para curar outros.
-
----

@@ -412,20 +412,3 @@ No bolso da casaca, a caneta vermelha continuava úmida.
 
 [FIM DO CAPÍTULO 1]
 
-## Nota da autora (para o leitor)
-
-**Conceço:** O sinal Wow! (1977) não como mensagem extraterrestre, mas como uma "pesca" memética: quem o detecta e o reconhece é absorvido pelo sinal e passa a integrar sua próxima transmissão.
-
-**Escolha de subgênero:** Cósmico + Quiet/Literary. O horror está na insignificância humana frente a um universo que não apenas não nos ouve, mas nos *responde* usando nossos próprios nomes — transformando o observador em observado.
-
-**Estrutura:** Três atos modificados (status quo → intrusão → irreversibilidade), com o sinal atuando como espelho que devolve ao protagonista o que ela própria não sabia que havia escrito.
-
-**Decisões de chave:** primeira pessoa para imergir o leitor na percepção fragmentada de Miriam; ausência de jump scares, com tensão construída por acumulação de detalhes (o nome no recibo, Chico, o código morse nas estrelas); final aberto, sem resolução, apenas a confirmação de que o ciclo continua.
-
-**Gauntlet:** 3 loops. O maior desafio foi evitar o trope do "extraterrestre malvado" — o sinal não tem intenção maligna, apenas opera, o que o torna mais inquietante.
-
-**O que mais me orgulho:** A imagem de Chico, o gato da infância, aparecendo no papel sem que haja explicação possível — o impossível entrando no doméstico.
-
-**O que ainda poderia ser melhor:** Mais tempo com a relação de Miriam e Jerry antes da revelação, para pesar mais a perda.
-
-**Sementes para expansão:** O arquivista que encontra a pasta 20 anos depois; o rádio do carro sintonizado em 1420 MHz; a constelação de Sagitario piscando para quem está lendo isso agora.
