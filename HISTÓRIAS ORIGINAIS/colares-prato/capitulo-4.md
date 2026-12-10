@@ -4,10 +4,10 @@ serie: "colares-prato"
 capitulo: 4
 total_capitulos: 6
 data: 2026-12-03
-local: "Base Aérea de Belém, Pará, Brasil / Colares, Ilha de Marajó, Pará, Brasil / São Cristóvão, Rio de Janeiro, Brasil"
+local: "Base Aérea de Belém, Pará, Brasil / Colares, Pará, Brasil / São Cristóvão, Rio de Janeiro, Brasil"
 fontes:
   - "Operação Prato, Força Aérea Brasileira, 1977 — relatórios de avistamentos e marcas corporais em Colares"
-  - "Relatório do Uirapurdão, Major Uyrangê Hollanda, FAB — fenômenos luminosos, Ilha de Marajó, 1977"
+  - "Relatório do Uirapurdão, Major Uyrangê Hollanda, FAB — fenômenos luminosos, Ilha de Colares, 1977"
   - "Testemunhos de moradores de Colares, fenômeno chupa-chupa, agosto de 1977"
   - "Documentos desclassificados da FAB sobre a Operação Prato, arquivo da Base Aérea de Belém"
   - "Sinal de tempo em onda curta (10 MHz), pips de 1 Hz — Hora Oficial do Brasil, Observatório Nacional"

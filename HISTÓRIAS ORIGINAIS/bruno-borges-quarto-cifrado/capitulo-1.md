@@ -1,5 +1,5 @@
 ---
-titulo: "Os Quatro Códigos de Bruno Borges — Rio Branco, Acre, 2017"
+titulo: "Os Cinco Códigos de Bruno Borges — Rio Branco, Acre, 2017"
 serie: "bruno-borges-quarto-cifrado"
 capitulo: 1
 total_capitulos: 1
@@ -14,7 +14,7 @@ fontes:
   - "Laudo policial do Inquérito 002/2017, Polícia Civil do Acre — apreensão dos manuscritos e perícia inicial"
 ---
 
-# Os Quatro Códigos de Bruno Borges — Rio Branco, Acre, 2017
+# Os Cinco Códigos de Bruno Borges — Rio Branco, Acre, 2017
 
 ## I. A porta que não se abriu mais
 

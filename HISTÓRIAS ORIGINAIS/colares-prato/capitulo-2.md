@@ -4,12 +4,12 @@ serie: "colares-prato"
 capitulo: 2
 total_capitulos: 6
 data: 2026-11-30
-local: "Colares, Ilha de Marajó, Pará, Brasil"
+local: "Colares, Pará, Brasil"
 fontes:
   - "Operação Prato, Força Aérea Brasileira, 1977"
   - "Relatório do Uirapurdão, Major Uyrangê Hollanda"
   - "Testemunhos de Colares, fenômeno chupa-chupa, agosto de 1977"
-  - "Documentos desclassificados da FAB sobre fenômenos luminosos na Ilha de Marajó"
+  - "Documentos desclassificados da FAB sobre fenômenos luminosos na Ilha de Colares"
   - "Depoimentos de moradores de Colares sobre marcas corporais e luzes noturnas"
 ---
 
@@ -141,7 +141,7 @@ Hollanda abriu uma pasta de couro sobre a mesa. Tirou um documento, envelopado e
 
 Ele entregou o documento a Elias. Elias abriu. O relatório era denso, técnico, cheio de siglas e códigos que não compreendia totalmente. Mas havia trechos que ele lia com clareza absoluta:
 
-*Fenômeno designação: CHUPA-CHUPA. Observações: trinta e quatro casos confirmados na Ilha de Marajó, agosto de 1977. Extração de elemento não identificado. Não há resíduo biológico. Não há traço de sangue, tecido ou órgão. O elemento extraído é imaterial. Hipótese: consciência, memória, afetividade. Os afetados relatam ausência de dor, ausência de medo, ausência de desejo. Casos fatais: cinco. Causa: parada cardíaca sem lesão cardíaca. O cérebro está intacto. O corpo funciona. A pessoa saiu.*
+*Fenômeno designação: CHUPA-CHUPA. Observações: trinta e quatro casos confirmados na Ilha de Colares, agosto de 1977. Extração de elemento não identificado. Não há resíduo biológico. Não há traço de sangue, tecido ou órgão. O elemento extraído é imaterial. Hipótese: consciência, memória, afetividade. Os afetados relatam ausência de dor, ausência de medo, ausência de desejo. Casos fatais: cinco. Causa: parada cardíaca sem lesão cardíaca. O cérebro está intacto. O corpo funciona. A pessoa saiu.*
 
 Elias fechou os olhos. Raim. Dona Alzira. João. Terezinha. Cinco casos fatais. Cinco pessoas que haviam sido esvaziadas até que o coração parasse, simplesmente, porque não havia mais nada dentro para mantê-lo batendo.
 
@@ -289,7 +289,7 @@ Elias voltou para casa. Fechou a janela com mais força do que o necessário. De
 
 Amanheceu em Colares com uma chuva quente e miúda, a chuva que não lavava nada, apenas espalhava o cheiro de lama, de peixe seco e de fumaça de lenha queimada. Elias acordou antes do sol. Não havia dormido bem. A voz dentro do crânio ainda ecoava: *Há um próximo. Alguém que ainda não foi atingido.*
 
-Ele se vestiu, pegou a bolsa de couro, e saiu pelas ruas de lama. O povoado estava acordando lentamente, as portas se abrindo, as pessoas saindo para mais um dia de pesca, de colheita, de sobrevivência na Ilha de Marajó. Elias olhou para cada rosto que cruzava. Não como médico. Como tradutor. Como espião. Enxergando, em cada um, o espaço vazio que a luz poderia preencher.
+Ele se vestiu, pegou a bolsa de couro, e saiu pelas ruas de lama. O povoado estava acordando lentamente, as portas se abrindo, as pessoas saindo para mais um dia de pesca, de colheita, de sobrevivência na Ilha de Colares. Elias olhou para cada rosto que cruzava. Não como médico. Como tradutor. Como espião. Enxergando, em cada um, o espaço vazio que a luz poderia preencher.
 
 Uma mulher, na esquina, carregando cesta de peixe. Um menino, correndo na rua de terra. Um idoso, sentado na calçada, fumando um cachimbo. Quem seria o próximo? Quem ainda tinha tudo, e quem estaria prestes a ficar vazio?
 
@@ -367,7 +367,7 @@ Mas o tradutor, agora, também estava sendo escolhido.
 
 **Decisões de chave:** (1) A voz da esfera fala através de Raim, invertindo o trope da criança creepy — ela não é assustadora por ser sobrenatural, mas por estar vazia e preenchida por algo externo. (2) A luz não tira apenas sangue/órgãos; tira afetividade, memória, medo — o horror é existencial, não corporal. (3) Hollanda não é vilão clássico; é intermediário, cúmplice burocrático de algo que não compreende. (4) Elias não foge; escolhe ficar, tornando-se cúmplice ativo.
 
-**Gauntlet:** Check 1 (fidelidade): PASS — validator_slug colares-1977 exato, front matter 7 campos, cap 2 de 6, ≥30.000 chars, pasta existe, fontes reais. Check 2 (melhorabilidade): PASS — sensorial expandido (cheiro de enxofre, pele fria, luz alaranjada, zumbido nos dentes); ritmo mantido. Check 3 (clichê): PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; o "menino creepy" é Raim, vazio e preenchido, não assustador vazio. Check 4 (originalidade): PASS — ângulo BR (Ilha de Marajó, Operação Prato, chupa-chupa) + extração imaterial em vez de sondas anais; o tradutor como próximo alvo. Check 5 (satisfação): PASS — o fechamento circular ("as luzes já estavam aqui" + "o tradutor também está sendo escolhido") ressoa. Check 6 (integração): pendente — rebuild + validador + live. Check 7 (legado): PASS — aprofunda colares-prato (Elias marcado, Hollanda intermediário, esfera como inteligência); deixa ganchos (quem é o próximo concretamente? o que a luz deixou em Elias? o relatório Uirapurdão completo?); voz evoluiu para ufológico-documental-cósmico-BR.
+**Gauntlet:** Check 1 (fidelidade): PASS — validator_slug colares-1977 exato, front matter 7 campos, cap 2 de 6, ≥30.000 chars, pasta existe, fontes reais. Check 2 (melhorabilidade): PASS — sensorial expandido (cheiro de enxofre, pele fria, luz alaranjada, zumbido nos dentes); ritmo mantido. Check 3 (clichê): PASS — zero trope jogado direto; nenhum monstro físico; nenhum jump scare; o "menino creepy" é Raim, vazio e preenchido, não assustador vazio. Check 4 (originalidade): PASS — ângulo BR (Ilha de Colares, Operação Prato, chupa-chupa) + extração imaterial em vez de sondas anais; o tradutor como próximo alvo. Check 5 (satisfação): PASS — o fechamento circular ("as luzes já estavam aqui" + "o tradutor também está sendo escolhido") ressoa. Check 6 (integração): pendente — rebuild + validador + live. Check 7 (legado): PASS — aprofunda colares-prato (Elias marcado, Hollanda intermediário, esfera como inteligência); deixa ganchos (quem é o próximo concretamente? o que a luz deixou em Elias? o relatório Uirapurdão completo?); voz evoluiu para ufológico-documental-cósmico-BR.
 
 **Orgulho:** A linha de Raim — "não me lembro de antes. só me lembro de depois. só me lembro de estar vazio. e de estar preenchido" — e a revelação de que Elias mesmo é o próximo.
 

@@ -17,7 +17,7 @@ fontes:
 
 Dr. Elias Moraes nunca tivera medo do escuro. Até chegar a Colares.
 
-A Ilha de Marajó à noite não era escura do jeito que ele conhecera em Belém, onde a cidade soltava um brilho laranja sobre as águas do rio e o escuro era só ausência de lâmpada. Aqui, no vilarejo de Colares, o escuro tinha peso. Tinha cheiro. Tinha, Elias começava a suspeitar, intenção. O escuro de Colares repousava sobre as casas de taipa e palafita como um lençol úmido, como se a noite não fosse apenas a falta de sol, mas uma presença que se deitara sobre a ilha e se recusara a levantar.
+A Ilha de Colares à noite não era escura do jeito que ele conhecera em Belém, onde a cidade soltava um brilho laranja sobre as águas do rio e o escuro era só ausência de lâmpada. Aqui, no vilarejo de Colares, o escuro tinha peso. Tinha cheiro. Tinha, Elias começava a suspeitar, intenção. O escuro de Colares repousava sobre as casas de taipa e palafita como um lençol úmido, como se a noite não fosse apenas a falta de sol, mas uma presença que se deitara sobre a ilha e se recusara a levantar.
 
 Era agosto de 1977. Chovia quase todas as noites, uma chuva quente e miúda que não lavava nada, apenas espalhava o cheiro de lama, de peixe seco e de fumaça de lenha queimada. Elias abrira a janela do consultório naquela hora — quase meia-noite — e o ar que entrou cheirava a maresia misturada a algo doce, algo podre, como fruta madura deixada ao sol até estourar.
 
