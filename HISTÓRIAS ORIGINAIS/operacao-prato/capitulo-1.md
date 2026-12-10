@@ -238,29 +238,3 @@ Ela fechou os olhos. Não havia mais pálpebras, apenas a página, apenas o regi
 ---
 
 **Fim.**
-
----
-
-## AUTOR'S NOTES
-
-**Concept:** Conservadora do Arquivo Público do Pará recebe prontuários da Operação Prato (1977) — investigação militar sobre "pratos" luminosos em Colares que emitiam raios *chupa*. Ao digitalizar e ler, descobre que o dossiê não registra o passado: registra o futuro, e quem lê entra nele. O prato não vem do céu — vem do documento, da página, do instante em que o texto é compreendido.
-
-**Subgenre:** Arquivístico / Quiet / Ufológico Brasileiro. Horror de arquivo: o "prato" é lente que observa através do papel. O quiet sustenta o terror na ausência de ação — nada explode, ninguém perseguido, horror é substituição silenciosa pelo registro.
-
-**Structure:** Seis seções espelhando progressão da invasão: anomalia nas fotos (I), confirmação no material (II), corpo e tempo se dissolvem (III–IV), absorção completa (V), implicação do leitor (VI). Cada seção fecha com protagonista menos livre.
-
-**Key craft decisions:**
-- Terceira pessoa próxima colada à percepção de Elisa; leitor perde território sensorial junto (gosto de metal, marca no braço, ponto de luz que não se move pela parede).
-- Zero adjetivos fáceis ("sinistro", "assustador"); emoção traduzida em sensação física (tinta brilhante, pele lisa como página digitalizada, zumbido no osso).
-- Monstro sem forma/intenção/fraqueza; opera por regras internas (ler = assinar; assinar = entrar; cópia apaga original).
-- Sem "era sonho", sem jump scare, sem explicação final. Terror permanece aberto.
-
-**Cross-refs inserted:** (1) Textura do ponto luminoso = mesmo padrão do sinal WOW 6EQUJ5; (2) "Chupa" de Colares = mesmo padrão de Varginha 1996.
-
-**Gauntlet:** 3 loops. Check 1 (header) falhou — header reescrito. Check 2 (exposição) falhou — parágrafos explicativos removidos/embutidos. Check 3 (clichês) falhou — "coração batia", "sangue gelou" removidos. Check 4 (cross-refs) — inseridos 2 refs orgânicas. Check 5 (satisfação) — final implica leitor.
-
-**Orgulho:** "O prato não vem do céu. Ele vem da página." Progressão do corpo de Elisa: curiosidade arquivística → texto em branco esperando preenchimento.
-
-**Melhorar:** Seção III ainda carrega exposição em fita cassete; poderia ser mais implícita. Cross-refs poderiam ser mais sutis.
-
-**Seeds:** (1) POV do coronel Hollanda se transferindo para "coleção ativa". (2) Próximo estagiário em 2027 encontrando depoimento de Elisa datado de hoje. (3) Série "Dossiê": cada conservadora que lê vira próximo arquivo.
