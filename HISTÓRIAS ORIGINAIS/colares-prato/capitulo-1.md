@@ -4,7 +4,7 @@ serie: "colares-prato"
 capitulo: 1
 total_capitulos: 6
 data: 2026-11-29
-local: "Colares, Ilha de Marajó, Pará, Brasil"
+local: "Colares, Pará, Brasil"
 fontes:
   - "Operação Prato, Força Aérea Brasileira, 1977"
   - "Relatório do Uirapurdão, Major Uyrangê Hollanda"
@@ -17,7 +17,7 @@ fontes:
 
 Dr. Elias Moraes nunca tivera medo do escuro. Até chegar a Colares.
 
-AIlha de Marajó à noite não era escura do jeito que ele conhecera em Belém, onde a cidade soltava um brilho laranja sobre as águas do rio e o escuro era só ausência de lâmpada. Aqui, no vilarejo de Colares, o escuro tinha peso. Tinha cheiro. Tinha, Elias começava a suspeitar, intenção. O escuro de Colares repousava sobre as casas de taipa e palafita como um lençol úmido, como se a noite não fosse apenas a falta de sol, mas uma presença que se deitara sobre a ilha e se recusara a levantar.
+A Ilha de Marajó à noite não era escura do jeito que ele conhecera em Belém, onde a cidade soltava um brilho laranja sobre as águas do rio e o escuro era só ausência de lâmpada. Aqui, no vilarejo de Colares, o escuro tinha peso. Tinha cheiro. Tinha, Elias começava a suspeitar, intenção. O escuro de Colares repousava sobre as casas de taipa e palafita como um lençol úmido, como se a noite não fosse apenas a falta de sol, mas uma presença que se deitara sobre a ilha e se recusara a levantar.
 
 Era agosto de 1977. Chovia quase todas as noites, uma chuva quente e miúda que não lavava nada, apenas espalhava o cheiro de lama, de peixe seco e de fumaça de lenha queimada. Elias abrira a janela do consultório naquela hora — quase meia-noite — e o ar que entrou cheirava a maresia misturada a algo doce, algo podre, como fruta madura deixada ao sol até estourar.
 
@@ -83,7 +83,7 @@ Lá embaixo, na lama, entre as sombras das árvores, havia uma figura. Não cons
 
 A chuva recomeçou, mais forte agora, pingando nas folhas do mamoeiro. A figura não se mexeu. Não avançou. Apenas permaneceu ali, no escuro, entre as sombras, como um ponto de interrogação em carne e osso.
 
-Elias fechou os olhos. Contou até dez. Abriu.
+Elias cerrou os olhos. Contou até dez. Abriu.
 
 A figura havia sumido.
 
@@ -97,7 +97,7 @@ Três dias depois, o exército chegou.
 
 Não exatamente o exército. Foram homens da Força Aérea Brasileira, fardados de azul, com placas em seus veículos que diziam *Operação Prato*. Instalaram-se na escola desativada às margens do rio, montaram tendas de lona, antenas, geradores que ronronavam noite e dia. Trouxeram câmeras, gravadores de fita, aparelhos que Elias nunca vira e não sabia nomear. Trouxeram um major, um homem alto e magro chamado Uyrangê Hollanda, que falava pouco e olhava as pessoas como se estivesse lendo um código invisível escrito em suas testas.
 
-Elias soubera pela rádio do posto de saúde. Às dez da manhã, o locutor announcera que a FAB estava em Colares para investigar "fenômenos luminosos atípicos" e que a população deveria colaborar, mas não entrar em pânico. Elias desligara o rádio. Não entrava em pânico porque já estava além do pânico. Estava na fase em que o pânico vira rotina, e a rotina vira terror.
+Elias soubera pela rádio do posto de saúde. Às dez da manhã, o locutor anunciara que a FAB estava em Colares para investigar "fenômenos luminosos atípicos" e que a população deveria colaborar, mas não entrar em pânico. Elias desligara o rádio. Não entrava em pânico porque já estava além do pânico. Estava na fase em que o pânico vira rotina, e a rotina vira terror.
 
 Às duas da tarde, um soldado bateu à porta do consultório. Trazia um recado do major Hollanda: o médico da vila deveria comparecer à escola às três horas. Havia feridos. Havia exames a fazer.
 
@@ -105,7 +105,7 @@ Elias foi.
 
 A escola estava transformada. Salas de aula viraram postos de triagem. O pátio, cheio de caminhões e tendas. Homens em farda azul cruzavam carregando maletas de alumínio, tripés, caixas de equipamento que pisca luzes vermelhas. No centro do pátio, uma estrutura de metal com antenas apontava para o céu, como se a escola quisesse *pescar* algo das nuvens.
 
-O major Hollanda o esperava no que fora a sala dos professores. Uma mesa de madeira, dois cadeiras, um mapa de Colares espalhado sobre a superfície. Hollanda tirou os óculos quando Elias entrou, e estudou-o por um momento antes de falar.
+O major Hollanda o esperava no que fora a sala dos professores. Uma mesa de madeira, duas cadeiras, um mapa de Colares espalhado sobre a superfície. Hollanda tirou os óculos quando Elias entrou, e estudou-o por um momento antes de falar.
 
 — Dr. Moraes. Obrigado por vir.
 
@@ -121,7 +121,7 @@ Hollanda olhou para o mapa, não respondeu imediatamente.
 
 — Proteger contra o quê?
 
-Hollanda levantou um dedo, indicando a janela. Fora, um dos veículos da FAB partida, o motor ainda quente, e ao lado dele um grupo de moradores de Colares falava em voz baixa com um soldado.
+Hollanda levantou um dedo, indicando a janela. Fora, um dos veículos da FAB partindo, o motor ainda quente, e ao lado dele um grupo de moradores de Colares falava em voz baixa com um soldado.
 
 — Contra o desconhecido, doutor. Ou contra o que o desconhecido deixa para trás.
 
@@ -147,7 +147,7 @@ Elias hesitou.
 
 — Então examine estes. — Hollanda apontou para a última fotografia. Uma mulher, deitada, com a marca no peito. — Ela morreu ontem. Não de ferimento. De *vazio*. O coração parou. O cérebro estava intacto. Não havia causa. Apenas... ausência. Como se algo essencial tivesse sido sugar dela, e o corpo continuasse funcionando por inércia até não poder mais.
 
-Elias fechou os olhos. Raim. A marca de Raim. O menino dizendo *ela vai voltar*.
+Elias fechou as pálpebras. Raim. A marca de Raim. O menino dizendo *ela vai voltar*.
 
 — O que o senhor quer de mim? — perguntou Elias, a voz baixa.
 
@@ -159,7 +159,7 @@ Hollanda sorriu, um sorriso fino, sem calor.
 
 — Então teremos que criar uma nova medicina, doutor.
 
-Elias saiu da escola com o céu cinzento acima de Colares, o cheiro de lama e fumaça no ar, e o peso de um segredo que não era seu. Caminhou de volta ao consultório, passando pelas tendas da FAB, pelos antenas que miravam para o céu, pelos homens em azul que estavam ali para caçar algo que não sabiam nomear.
+Elias saiu da escola com o céu cinzento acima de Colares, o cheiro de lama e fumaça no ar, e o peso de um segredo que não era seu. Caminhou de volta ao consultório, passando pelas tendas da FAB, pelas antenas que miravam para o céu, pelos homens em azul que estavam ali para caçar algo que não sabiam nomear.
 
 Ao longe, sobre as árvores da vila, uma luz piscou. Laranja. Estável. Não se movia. Elias parou, olhou, e a luz piscou de volta. Uma vez. Duas vezes.
 
@@ -185,7 +185,7 @@ O feixe subiu. Tocou os pés de Elias. Subiu pelas pernas, pelo peito, parou no 
 
 Na claridade, ele viu coisas.
 
-Viú uma cidade que não era Colares, de torres brancas sob um céu vermelho. Viú pessoas que não tinham rostos, apenas lugares onde os rostos deveriam estar, e essas pessoas estavam *com fome*. Viú o próprio peito, aberto como um livro, e algo sendo retirado de dentro dele — não sangue, não órgão, mas algo mais leve, algo que fazia ele ser ele. Viú Raim, deitado na maca, e a marca no peito dele crescendo, se espalhando, até cobrir todo o tórax. Viú a si mesmo, deitado no chão da varanda, com a pele vazia, preenchida apenas por algo que não era humano.
+Viu uma cidade que não era Colares, de torres brancas sob um céu vermelho. Viu pessoas que não tinham rostos, apenas lugares onde os rostos deveriam estar, e essas pessoas estavam *com fome*. Viu o próprio peito, aberto como um livro, e algo sendo retirado de dentro dele — não sangue, não órgão, mas algo mais leve, algo que fazia ele ser ele. Viu Raim, deitado na maca, e a marca no peito dele crescendo, se espalhando, até cobrir todo o tórax. Viu a si mesmo, deitado no chão da varanda, com a pele vazia, preenchida apenas por algo que não era humano.
 
 O feixe se retirou.
 
@@ -195,7 +195,7 @@ Elias caiu de joelhos na madeira da varanda. Respirava com dificuldade, ofegante
 
 Ele permaneceu ajoelhado por muito tempo, ouvindo a própria respiração, o silêncio da ilha. Quando finalmente se levantou, as mãos tremiam. Não era medo. Era algo pior. Era *reconhecimento*. Como se, naquele instante, ele tivesse finalmente entendido o que era Colares, o que eram as luzes, o que a Operação Prato realmente fazia.
 
-E sabia, com certeza absoluta, que elas voltariam.
+E sabia, com certeza, que elas voltariam.
 
 ## A reunião na escola
 
@@ -225,7 +225,7 @@ Elias não respondeu. Não precisava.
 
 — Sem memória dos últimos seis meses. Não lembra o nome dos filhos. Não lembra onde mora. O corpo funciona, mas a *pessoa* saiu. Algo a substituiu, ou algo foi retirado, e o que restou é apenas... casco.
 
-Elias fechou os olhos. Raim. A marca. A ausência.
+Fechou os olhos. Raim. A marca. A ausência.
 
 — O senhor está dizendo que as luzes tiram algo das pessoas? — perguntou Elias.
 
@@ -273,7 +273,7 @@ Raim olhou para Elias, e seus olhos eram muito antigos para um menino de doze an
 
 — Minha vontade de brincar. Minha vontade de gritar quando dói. Minha vontade de ter medo.
 
-Elias fechou os olhos. Anotou mentalmente: *paciente afetado em dimensão afetiva, não apenas física. A lesão remove algo imaterial.*
+Elias cerrou os olhos. Anotou mentalmente: *paciente afetado em dimensão afetiva, não apenas física. A lesão remove algo imaterial.*
 
 Ele encerrou o exame, agradeceu Raim, e o soldado levou o menino de volta ao posto. Elias permaneceu na sala sozinho, o gravador ligado, a fita girando. Gravaria seu próprio depoimento depois. Gravaria tudo. Porque, se algo acontecesse com ele, alguém precisaria saber o que realmente ocorria em Colares.
 
@@ -285,7 +285,7 @@ Por volta das duas da manhã, acordou.
 
 Não foi um barulho que o acordou. Foi o *silêncio*. O gerador havia parado. As luzes da escola estavam apagadas. O pátio, do lado de fora, estava no escuro total, apenas a lua fraca através das nuvens.
 
-Elias se sentou. O coração não acelerou. A pedra em água doce desceu em seu peito novamente.
+Elias se sentou. O coração não acelerou. A pedra desceu em seu peito novamente.
 
 Ele ouviu. Não ouviu nada. Apenas o silêncio pesado de Colares, o silêncio que não era silêncio, mas algo esperando.
 
@@ -293,7 +293,7 @@ Então, uma luz.
 
 Não fora da escola. *Dentro*.
 
-Uma esfera alaranjana, menor desta vez, do tamanho de uma bola de vôlei, flutuava no corredor fora da sala de aula onde Elias dormia. Não fazia barulho. Não emitia calor visível. Apenas estava lá, flutuando, iluminando as paredes com um tom alaranjado que fazia as sombras se moverem contra a lógica.
+Uma esfera alaranjada, menor desta vez, do tamanho de uma bola de vôlei, flutuava no corredor fora da sala de aula onde Elias dormia. Não fazia barulho. Não emitia calor visível. Apenas estava lá, flutuando, iluminando as paredes com um tom alaranjado que fazia as sombras se moverem contra a lógica.
 
 Elias permaneceu imóvel. A faca estava longe, ao alcance do braço, mas ele não se moveu. Não por impossibilidade física. Por *escolha*. Algo dentro dele dizia para ficar. Para ser visto. Para ser escolhido.
 
@@ -319,7 +319,7 @@ E então a esfera encontrou algo.
 
 A memória de sua mãe, morrendo em um hospital de São Paulo, anos antes. Elias ao lado da cama, segurando a mão dela, dizendo adeus. A última respiração. O momento em que a vida saiu do corpo dela, e Elias ficou sozinho com a mão vazia.
 
-A esfera se deteve nessa memória. Aprofundou-se nela. E então, algo mudou.
+A esfera parou nessa memória. Aprofundou-se nela. E então, algo mudou.
 
 A luz alaranjada ficou mais suave. A voz dentro da cabeça de Elias mudou de tom. Não era mais uma voz clínica. Era uma voz que *compreendia*.
 
@@ -327,9 +327,9 @@ A luz alaranjada ficou mais suave. A voz dentro da cabeça de Elias mudou de tom
 
 A esfera se aproximou ainda mais. Agora Elias podia sentir o calor, um calor que não queimava, mas que *preenchia*. Como se algo estivesse entrando nele, não tirando, mas doando. Uma troca. Uma barganha.
 
-*Você pode vir conosco*, disse a voz. *Ou pode ficar. Pode ajudar. Pode ser o nosso olhos na terra. Pode ser o que traduz o céu para os homens de Colares. Escolha.*
+*Você pode vir conosco*, disse a voz. *Ou pode ficar. Pode ajudar. Pode ser os nossos olhos na terra. Pode ser o que traduz o céu para os homens de Colares. Escolha.*
 
-Elias pensou em Raim. No peito vazio do menino. Na falta de medo, de dor, de vontade. Pensou em Hollanda, nos soldados da FAB, nas tendas na escola, nas antenas miragens para o céu. Pensou na mulher vazia na estrada para Salvaterra, sem memória dos filhos.
+Elias pensou em Raim. No peito vazio do menino. Na falta de medo, de dor, de vontade. Pensou em Hollanda, nos soldados da FAB, nas tendas na escola, nas antenas mirando para o céu. Pensou na mulher vazia na estrada para Salvaterra, sem memória dos filhos.
 
 E pensou em si mesmo. No homem que vira a luz duas vezes e não tinha fugido. No homem que aceitara o acordo de Hollanda. No homem que, agora, estava sendo convidado a escolher.
 
@@ -359,7 +359,7 @@ O céu de Colares estava limpo agora. As estrelas brilhavam, inúmeras, indifere
 
 Estava observando.
 
-Elias fechou a janela. A cortou com o pano pesado. Deixou a sala escura, apenas a luz fraca de uma lâmpada de mesa.
+Elias fechou a janela. A cobriu com o pano pesado. Deixou a sala escura, apenas a luz fraca de uma lâmpada de mesa.
 
 Ele se sentou na cadeira de professor, a faca na mão, o gravador no bolso, e esperou.
 

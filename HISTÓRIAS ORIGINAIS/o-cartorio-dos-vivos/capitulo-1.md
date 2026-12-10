@@ -15,7 +15,7 @@ fontes:
 
 ## I. O carimbo das nove horas
 
-Elias Moraes abria o cartório às sete e meia da manhã, trinta e sete minutos antes do expediente oficial, porque precisava desse tempo sozinho para preparar o dia. Não era vaidade. Era sobrevivência. O Cartório de Registro Civil de Santa Clara do Sul, no interior de Minas Gerais, era um prédio de dois andares, tijolo aparente pintado de um branco que o tempo havia transformado em cinza-sujo, com janelas de grade enferrujada e um telhado de telha colonial que vazava sempre que chovia forte. Elias trabalhava ali há vinte e três anos. Entrara aos trinta e um, recém-formado em Direito numa faculdade pública de Belo Horizonte, sonhando com causas grandiosas, com tribunais, com justiça. Aos cinquenta e quatro, sabia que a justiça que se administrava em Santa Clara do Sul cabia toda em um livro de ponto de couro encadernado, num carimbo de borracha e numa caneta esferográfica azul que nunca secava completamente.
+Elias Moraes abria o cartório às sete e meia da manhã, trinta minutos antes do expediente oficial, porque precisava desse tempo sozinho para preparar o dia. Não era vaidade. Era sobrevivência. O Cartório de Registro Civil de Santa Clara do Sul, no interior de Minas Gerais, era um prédio de dois andares, tijolo aparente pintado de um branco que o tempo havia transformado em cinza-sujo, com janelas de grade enferrujada e um telhado de telha colonial que vazava sempre que chovia forte. Elias trabalhava ali há vinte e três anos. Entrara aos trinta e um, recém-formado em Direito numa faculdade pública de Belo Horizonte, sonhando com causas grandiosas, com tribunais, com justiça. Aos cinquenta e quatro, sabia que a justiça que se administrava em Santa Clara do Sul cabia toda em um livro de ponto de couro encadernado, num carimbo de borracha e numa caneta esferográfica azul que nunca secava completamente.
 
 A primeira coisa que fazia ao entrar era ligar a luz da recepção. A lâmpada incandescente levava três segundos para atingir o brilho total, e nesses três segundos Elias podia ver o pó dançando no ar como se fosse algo vivo, partículas suspensas que a claridade revelava e que a escuridão escondia. Depois abria a janela da frente, deixava o ar da montanha entrar — frio, úmido, cheirando a terra molhada e a eucalipto — e sentava na cadeira giratória de encosto alto que rangeia toda vez que ele se apoiava para trás. O barulho da mola era a primeira confirmação de que o dia havia começado.
 
@@ -67,7 +67,7 @@ Causa: insuficiência cardíaca aguda
 Requerente: não informado
 Local do sepultamento: Cemitério Municipal de Santa Clara do Sul, jazigo 14
 
-Elias ficou parado. O papel tremia entre seus dedos — não porque ele estivesse tremendo, mas porque algo no ambiente fazia o papel tremer, como se o ar ao redor dele tivesse adquirido densidade. Sufficientemente densa para mover papel.
+Elias ficou parado. O papel tremia entre seus dedos — não porque ele estivesse tremendo, mas porque algo no ambiente fazia o papel tremer, como se o ar ao redor dele tivesse adquirido densidade. Densa o suficiente para mover papel.
 
 Ele leu novamente. Uma vez. Duas vezes. Três.
 
@@ -79,7 +79,7 @@ Ele olhou para o relógio da parede. 08h17. O ponteiro dos segundos marcava o av
 
 Elias dobrou o papel. Colocou no bolso interno do paletó. Saiu do cartório. Trancou a porta com a chave de bronze que carregava há duas décadas. Caminhou até a praça. O sol já estava alto, amarelo e sem calor, típico de maio em Minas. O coreto ainda estava vazio. Nenhuma pessoa na rua. O silêncio de Santa Clara do Sul era algo físico, algo que se podia tocar — o silêncio de uma cidade onde nada acontecia, onde o tempo não passava, onde o cartório era o centro de tudo.
 
-Ele cruzou a praça até a farmácia, onde o senhor Arnaldo, o padroeiro que lhe dera a chave da casa do pai, atendia atrás do balcão.
+Ele cruzou a praça até a farmácia, onde o senhor Arnaldo, o farmacêutico, atendia atrás do balcão.
 
 — Arnaldo — disse Elias, parando em frente ao balcão.
 
@@ -111,13 +111,13 @@ Elias Moraes. 14 de maio de 2026. 06:14. Insuficiência cardíaca aguda.
 
 Ele não tinha coração doente. Nunca havia tido problema cardíaco. Fazia exames anuais. Pressão normal. Colesterol normal. Não fumava. Bebia pouco. Caminhava três vezes por semana. Insuficiência cardíaca aguda não fazia sentido para ele.
 
-A menos que fizesse sentido para alguém else.
+A menos que fizesse sentido para outra pessoa.
 
 Elias pegou o livro de óbitos. Abriu na página de maio de 2026. Procurou o nome Elias Moraes. Não estava lá. Obviamente não estava. O livro registrava óbitos que já haviam acontecido, não óbitos que iriam acontecer.
 
 Mas e se o alvará estivesse certo? E se a morte fosse apenas uma questão de papel preenchido, carimbo aplicado, data assinada? E se o cartório não registrasse a morte, mas a criasse?
 
-Elias olhou para o livro de ponto, o couro marrom gasto pelas décadas. Pensou nas milhares de assinaturas que havia visto, nos nomes que havia carimbado, nas vidas que havia encerrado com um carimbo de borracha. E se tivesse estado errado o tempo todo? E se o cartório não fosse um reflexo da vida, mas o próprio motor dela?
+Elias pousou o olhar no livro de ponto, o couro marrom gasto pelas décadas. Pensou nas milhares de assinaturas que havia visto, nos nomes que havia carimbado, nas vidas que havia encerrado com um carimbo de borracha. E se tivesse estado errado o tempo todo? E se o cartório não fosse um reflexo da vida, mas o próprio motor dela?
 
 Ele fechou o livro. Guardou o alvará na gaveta, sob a pilha de formulários em branco. Trancou a gaveta com a chave. Saiu para o almoço.
 
@@ -135,13 +135,13 @@ O primeiro era para Maria Aparecida Oliveira, sessenta e sete anos, moradora da 
 
 O segundo era para Antônio Carlos Ferreira, setenta e três anos, morador da Estrada Velha, quilômetro 8. Data do óbito: 13 de maio de 2026. Amanhã. Causa: infarto agudo do miocárdio.
 
-Elias ficou parado, o envelope na mão, os dois alvarás sobre a mesa. Maria Aparecida e Antônio Carlos. Dois nomes. Duas pessoas. Dois amanhãs.
+Ele ficou parado, o envelope na mão, os dois alvarás sobre a mesa. Maria Aparecida e Antônio Carlos. Dois nomes. Duas pessoas. Dois amanhãs.
 
 Ele conhecia Maria Aparecida. Ela ia à farmácia do senhor Arnaldo toda terça-feira comprar remédio para pressão. Não ia ao cartório, mas Elias a conhecia de vista. Velha, magra, de vestido floral, sempre com um lenço na cabeça. Não parecia prestes a morrer de AVC.
 
 Antônio Carlos também conhecia. Trabalhara na fazenda do senhor Oliveira até se aposentar. Morava sozinho. Caminhava pela estrada todas as manhãs, com o cachorro velho. Não parecia prestes a ter um infarto.
 
-Elias olhou para o relógio. 13h42. O dia seguia. O sol batia nas telhas do cartório. O ar-condicionado da recepção não funcionava há anos. O calor subia do chão, vindo da terra, vindo do porão onde os livros antigos ficavam armazenados em caixas de papelão rasgadas.
+Elias conferiu o relógio. 13h42. O dia seguia. O sol batia nas telhas do cartório. O ar-condicionado da recepção não funcionava há anos. O calor subia do chão, vindo da terra, vindo do porão onde os livros antigos ficavam armazenados em caixas de papelão rasgadas.
 
 Ele precisava verificar. Não podia simplesmente ignorar aquilo. Se os alvarás estavam errados, alguém precisava ser avisado. Se estavam certos... Elias não queria pensar no que "certos" significava.
 
@@ -177,7 +177,7 @@ Maria Aparecida abriu o xale. Mostrou o braço esquerdo. Havia uma marca na pele
 
 — Isso apareceu ontem — disse ela. — De noite. Eu estava dormindo. Acordei com essa marca. Não doeu. Não sangrou. Está só... lá.
 
-Elias olhou para a marca. Era fina, quase invisível, como um traço de caneta sob a pele. Não parecia uma cicatriz. Parecia algo escrito, algo assinado, algo carimbado diretamente na carne.
+Elias examinou a marca. Era fina, quase invisível, como um traço de caneta sob a pele. Não parecia uma cicatriz. Parecia algo escrito, algo assinado, algo carimbado diretamente na carne.
 
 — Senhora — disse Elias, a voz baixa. — Isso não é normal.
 
@@ -225,19 +225,19 @@ Elias voltou ao cartório. O sol já estava mais baixo, laranja sobre as telhas.
 
 Pegou os dois alvarás do envelope. Maria Aparecida Oliveira. Antônio Carlos Ferreira. Ambos para amanhã, 13 de maio. Ambos com causas naturais, ambas plausíveis, ambas erradas. Porque nenhuma das duas pessoas estava doente o suficiente para morrer. Porque nenhuma das duas tinha dado entrada em nenhum hospital. Porque nenhuma das duas havia morrido.
 
-Elias olhou para o livro de óbitos. Abriu na página de maio. Não havia entrada para Maria Aparecida. Não havia entrada para Antônio Carlos. Não havia entrada para ele mesmo.
+Elias abriu o livro de óbitos na página de maio. Não havia entrada para Maria Aparecida. Não havia entrada para Antônio Carlos. Não havia entrada para ele mesmo.
 
 Mas os alvarás existiam. Estavam em suas mãos. Impressos. Digitados. Com data, hora, causa.
 
 E se ele simplesmente não os arquivasse? E se os rasgasse, jogasse no lixo, esquecesse na gaveta? O que aconteceria?
 
-Elias pegou um dos alvarás — o de Maria Aparecida — e rasgou ao meio. Rasgou novamente. Jogou os pedaços na lixeira embaixo da mesa. Fez o mesmo com o de Antônio Carlos. Depois esvaziou a lixeira num saco plástico, amarrou, e levou até o contêiter de lixo nos fundos do prédio.
+Elias pegou um dos alvarás — o de Maria Aparecida — e rasgou ao meio. Rasgou novamente. Jogou os pedaços na lixeira embaixo da mesa. Fez o mesmo com o de Antônio Carlos. Depois esvaziou a lixeira num saco plástico, amarrou, e levou até o contêiner de lixo nos fundos do prédio.
 
 Quando voltou, o envelope estava de novo na mesa.
 
 Com os dois alvarás dentro. Intactos. Como se nunca tivessem sido rasgados.
 
-Elias ficou parado, olhando para o envelope. Seu coração batia forte no peito. Não era medo. Era algo pior. Era reconhecimento. Como se ele já tivesse vivido esse momento antes, em outro lugar, em outro tempo, e estivesse apenas lembrando.
+Ele ficou parado, olhando para o envelope. Seu coração batia forte no peito. Não era medo. Era algo pior. Era reconhecimento. Como se ele já tivesse vivido esse momento antes, em outro lugar, em outro tempo, e estivesse apenas lembrando.
 
 Ele abriu o envelope. Pegou os alvarás. Leu novamente. Maria Aparecida Oliveira. Antônio Carlos Ferreira. 13 de maio de 2026.
 
@@ -249,7 +249,7 @@ Faltavam menos de doze horas para o amanhã.
 
 ## IV. O livro de ponto
 
-Elias não saiu do cartório naquele dia. Não almoçou. Não jantou. Bebeu café da máquina, frio e amargo, e ficou sentado na cadeira giratória, ouvindo o range da mola, observando o pó dançar no feixe de luz que entrava pela janela.
+Elias não saiu do cartório naquele dia. Não almoçou. Não jantou. Bebeu café da máquina, frio e amargo, e ficou sentado na cadeira giratória, ouvindo a mola ranger, observando o pó dançar no feixe de luz que entrava pela janela.
 
 Às dez e meia da noite, ele se levantou. Desceu as escadas de madeira até o porão, onde ficavam os arquivos antigos. A luz do porão era uma lâmpada única, pendurada no teto de concreto, projetando sombras longas nas paredes de tijolo. Caixas de papelão estavam empilhadas contra a parede, algumas rasgadas, outras com mofo nas bordas. Entre elas, os livros antigos.
 
@@ -279,8 +279,6 @@ Estava lá. Na página 47, escrita na mesma letra preta, firme, clara:
 
 ELIAS MORAES, 14 DE MAIO DE 2026.
 
-Amanhã.
-
 Elias fechou o livro. Deixou-o sobre a mesa. Sentou-se de volta na cadeira giratória, ouvindo o range da mola, sentindo o peso do couro preto sobre a madeira. O Livro de Ponto existia. Não era boato. Era real. E seu nome estava nele, com a data de amanhã.
 
 Ele precisava entender como. Por quê. E, acima de tudo, se havia como parar.
@@ -305,7 +303,7 @@ ELIAS MORAES, 54 ANOS, ÓBITO PREVISTO PARA 14 DE MAIO DE 2026, CAUSA: INSUFICI�
 
 Não carimbou. Não assinou. Apenas escreveu. Deixou a caneta sobre o papel. A tinta ainda estava úmida.
 
-Elias fechou o livro. Guardou na gaveta. Trancou.
+Fechou o livro. Guardou na gaveta. Trancou.
 
 Faltavam seis horas e meia.
 
@@ -323,7 +321,7 @@ Uma mulher entrou. Não era jovem, não era velha. Tinha cerca de quarenta anos,
 
 — Você está lendo o Livro de Ponto — disse ela. A voz era baixa, calma, sem surpresa.
 
-Elias não se levantou. — Quem é o senhor?
+Elias não se levantou. — Quem é a senhora?
 
 — Não sou senhora. Sou a arquivista. Sou a que cuida dos livros quando não há ninguém para cuidar.
 
@@ -339,7 +337,7 @@ Elias ficou parado. Nunca havia pensado nisso. Nunca havia considerado que exist
 
 — Isso não faz sentido — disse Elias.
 
-— Faz todo o sentido. Você nasceu porque alguém preencheu seu nascimento no livro. Você vai morrer porque alguém preencheu sua morte no livro. O cartório não é um reflexo. É o espelho que cria a imagem.
+— Faz todo o sentido. Você nasceu porque alguém preencheu seu nascimento no livro. Você vai morrer porque alguém preencheu sua morte no livro. Não é um reflexo. É o espelho que cria a imagem.
 
 A arquivista pegou o alvará de Elias da gaveta — Elias não a tinha trancado, ou ela havia aberto sem chave — e leu em voz alta:
 
@@ -365,11 +363,11 @@ Elias ficou sozinho. O silêncio do cartório era diferente agora. Mais denso. M
 
 Ele olhou para o relógio. 00h23. Faltavam cinco horas e cinquenta e um minutos para as 06:14.
 
-Elias não dormiu. Não conseguiu. Ficou sentado na cadeira giratória, ouvindo o range da mola, observando o pó dançar na luz da lâmpada, esperando o amanhecer.
+Elias não dormiu. Não conseguiu. Ficou sentado na cadeira giratória, ouvindo a mola ranger, observando o pó dançar na luz da lâmpada, esperando o amanhecer.
 
 Às 05h30, preparou café. Não bebeu. Deixou a xícara sobre a mesa, ao lado do livro de óbitos aberto, da linha escrita com a caneta azul, do alvará trancado na gaveta.
 
-Às 06h00, saiu da cadeira. Caminhou até a janela. O céu estava claro, cinza-claro, o amanhecer de maio chegando sem pressa. O coreto da praça ainda estava vazio. Nenhuma pessoa na rua. O silêncio de Santa Clara do Sul era absoluto.
+Às 06h00, saiu da cadeira. Caminhou até a janela. O céu estava claro, cinza-claro, o amanhecer de maio chegando sem pressa. O coreto da praça ainda estava vazio. Nenhuma pessoa na rua. O silêncio de Santa Clara do Sul era total.
 
 Elias olhou para o próprio peito. O coração batia. Ritmado. Constante. Não havia dor. Não havia falta de ar. Não havia sinal de insuficiência cardíaca aguda.
 
@@ -395,9 +393,9 @@ Ele estava vivo.
 
 ## VI. O ciclo continua
 
-Elias saiu do cartório às sete da manhã. Três minutos depois do horário previsto para sua morte. O sol já estava alto, amarelo sobre as telhas, o ar quente vindo da montanha. Ele trancou a porta com a chave de bronze. Deixou a chave debaixo do tapete de fibra de coco, como sempre fazia — para a arquivista, pensou, sem saber por que pensou isso.
+Elias saiu do cartório às sete da manhã. Quarenta e seis minutos depois do horário previsto para sua morte. O sol já estava alto, amarelo sobre as telhas, o ar quente vindo da montanha. Ele trancou a porta com a chave de bronze. Deixou a chave debaixo do tapete de fibra de coco, como sempre fazia — para a arquivista, pensou, sem saber por que pensou isso.
 
-Caminhou até a praça. O coreto estava vazio. As cadeiras da praça, de concreto pintado de verde, estavam todas ocupadas por pessoas idosas, falando baixo, observando o movimento da rua. Elias passou por eles. Ninguém o chamou. Ninguém o cumprimentou. Ele era invisível, ou talvez fosse apenas mais um habitante de Santa Clara do Sul, mais um nome no livro, mais um alvará arquivado.
+Seguiu até a praça. O coreto estava vazio. As cadeiras da praça, de concreto pintado de verde, estavam todas ocupadas por pessoas idosas, falando baixo, observando o movimento da rua. Elias passou por eles. Ninguém o chamou. Ninguém o cumprimentou. Ele era invisível, ou talvez fosse apenas mais um habitante de Santa Clara do Sul, mais um nome no livro, mais um alvará arquivado.
 
 Na farmácia, o senhor Arnaldo estava atrás do balcão.
 
@@ -440,7 +438,7 @@ Ele deixou o alvará sobre a mesa. Abriu o Livro de Ponto. Procurou o nome Maria
 
 MARIA APARECIDA OLIVEIRA, 13 DE MAIO DE 2026.
 
-Elias fechou o livro. Guardou na gaveta. Trancou.
+Ele fechou o livro. Guardou na gaveta. Trancou.
 
 Ele pegou o alvará de Maria Aparecida. Colocou no envelope. Guardou no arquivo de óbitos do mês, junto com os alvarás de Antonia Ferreira da Silva, José Geraldo Mendes e Carlos Eduardo Ribeiro.
 
@@ -456,7 +454,7 @@ Amanhã seria outro dia. Outro alvará. Outro nome. Outra data.
 
 Elias fechou o livro de óbitos. Guardou a caneta no bolso do paletó. Saiu do cartório. Trancou a porta. Deixou a chave debaixo do tapete.
 
-Caminhou até a praça. O sol já estava alto. O coreto estava vazio. O silêncio de Santa Clara do Sul era absoluto, completo, eterno.
+Foi até a praça. O sol já estava alto. O coreto estava vazio. O silêncio de Santa Clara do Sul era completo, eterno.
 
 Elias sentou numa das cadeiras de concreto verde. Observou a rua. Esperou.
 
@@ -464,7 +462,7 @@ Enquanto esperava, pensou no Livro de Ponto. No alvará com o seu nome. Na arqui
 
 Elias sabia que amanhã haveria um novo envelope. Um novo alvará. Um novo nome. Talvez o dele. Talvez o de alguém outro.
 
-O cartório não fechava. O cartório não parava. O cartório sempre estava lá, com seus livros de couro, seus carimbos de borracha, suas canetas azuis que nunca secavam completamente.
+O cartório não fechava. Não parava. O cartório sempre estava lá, com seus livros de couro, seus carimbos de borracha, suas canetas azuis que nunca secavam completamente.
 
 E Elias Moraes, funcionário público, cartorário, homem de cinquenta e quatro anos, estava no centro de tudo. Com seu nome escrito. Com sua data marcada. Com seu coração ainda batendo, por enquanto.
 

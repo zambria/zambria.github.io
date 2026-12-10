@@ -107,7 +107,7 @@ O que sentiam não tinha nome. Não era medo, exatamente. Era antecipação. Era
 
 Dezesseis e trinta.
 
-Viana pegou a cápsula. Cruz pegou a dela. Eles olharam um para o outro. Nenhum hesitou. Engoliram as cápsulas de gelatina, secas, sem água. O gosto de nada. A textura que desliza pela garganta sem deixar marca.
+Viana pegou a cápsula. Cruz pegou a sua. Eles olharam um para o outro. Nenhum hesitou. Engoliram as cápsulas de gelatina, secas, sem água. O gosto de nada. A textura que desliza pela garganta sem deixar marca.
 
 Depois do efeito.
 
@@ -115,7 +115,7 @@ Eles esperaram.
 
 O efeito não veio de imediato. Ou veio, e eles não reconheceram no início. Uma leveza nos membros. Um frio que começava nos pés e subia pelas pernas, não o frio da temperatura, mas um frio interno, como se o sangue estivesse esfriando dentro das veias. Uma pressão atrás dos olhos, suave, crescente.
 
-Viana olhou para Cruz. Os olhos de Cruz estavam arregalados, fixos em algo que Viana não via. A respiração de Cruz estava lenta, ritmada, como se estivesse ouvindo algo distante.
+Viana olhou Cruz. Os olhos de Cruz estavam arregalados, fixos em algo que Viana não via. A respiração de Cruz estava lenta, ritmada, como se estivesse ouvindo algo distante.
 
 — Cruz? — disse Viana.
 
@@ -125,9 +125,9 @@ A pressão atrás dos olhos de Viana aumentou. Não doía. Era diferente. Era co
 
 Ele olhou para as mãos. A pele estava mais clara, quase transparente. As veias sobressaltadas, azuis, pulsando num ritmo que não era o do coração. Um ritmo diferente. Um ritmo externo.
 
-O zumbido aumentou. Não vinha da antena agora. Vinha de tudo. Das pedras, do ar, do mar distante, dos próprios corpos deles. Um tom único, constante, 1420 MHz traduzido em som corporal, uma frequência que ressoava no líquido cefalorraquidiano, nos dentes, nos ossos da face.
+O zumbido aumentou. Não vinha da antena agora. Vinha de tudo. Das pedras, do ar, do mar distante, dos próprios corpos deles. Um tom único, constante, uma frequência que ressoava no líquido cefalorraquidiano, nos dentes, nos ossos da face.
 
-Proteger os metais.
+Os metais precisavam ser protegidos.
 
 O que significava isso? Os metais. O chumbo das máscaras. O ferro do sangue. O cobre dos fios. O estanho das soldas. O sódio e o potássio nas células. Metais. Eles eram feitos de metais. E algo queria passar por eles.
 
@@ -175,7 +175,7 @@ Nada.
 
 Ele pegou a máscara de Cruz do chão. A chapa de chumbo estava marcada. Não arranhada. Marcada por dentro, como se algo tivesse pressionado contra o metal de dentro para fora, deixando impressões, riscos, símbolos que Viana não conseguia ler.
 
-Colocou a máscara de volta sobre os olhos de Cruz. Não sabia por que fez isso. Apenas soube que deveria. Proteger os metais. Cruz ainda era metal. Cruz ainda precisava de proteção.
+Colocou a máscara de volta sobre os olhos de Cruz. Não sabia por que fez isso. Apenas soube que deveria. Cruz ainda era metal. Cruz ainda precisava de proteção.
 
 Viana olhou para as próprias mãos. Tremiam. A pele estava pálida. As veias, azuis e pulsantes, visíveis sob a pele fina. Ele se sentou nas pedras, ao lado de Cruz, e esperou.
 
@@ -193,7 +193,7 @@ Ele se deitou ao lado de Cruz. Não fechou os olhos — não podia, com a másca
 
 Na escuridão atrás do chumbo, Viana viu a luz novamente. A frequência estreita. O sinal. Dessa vez, não vinha de cima. Vinha de dentro. De seu próprio peito. De sua própria cabeça.
 
-O sinal não estava vindo para ele. O sinal estava saindo dele.
+O sinal não estava vindo para ele. Estava saindo dele.
 
 E abaixo disso, mais fraco, mais distante, outro sinal. Uma resposta. Ou um chamado. Ou algo que estava vindo buscá-los.
 
@@ -203,7 +203,7 @@ Ele ouviu passos. Ou imaginou que ouviu. Uma voz. Ou imaginou que ouviu. O som d
 
 Não era importante. Nada era importante agora, exceto o sinal. Exceto a máscara. Exceto os metais que precisavam ser protegidos.
 
-A luz da lanterna chegou até eles. Viana viu, através da fina fresta da máscara, o brilho branco se aproximando. Uma silhueta. Uma pessoa. Ou algo que parecia uma pessoa.
+A luz da lanterna chegou até eles. Viana viu, através da fina fresta da máscara, o brilho branco se aproximando. Uma silhueta. Uma pessoa. Ou algo com forma de pessoa.
 
 A voz falou. Viana não entendeu as palavras. O som era estranho, atrasado, como se vivesse num tempo diferente, com alguns segundos de defasagem.
 
@@ -227,7 +227,7 @@ Ambos estavam deitados nas pedras, de costas para o céu, as mãos sobre o peito
 
 O laudo do Instituto Médico Legal de Niterói, assinado pelo legista responsável, registrou: causa da morte indeterminada. Ausência de sinais de violência. Ausência de ferimentos, hematomas, fraturas. Ausência de sinais de luta. Exame toxicológico impossibilitado pelo estado avançado de decomposição dos corpos — os órgãos estavam demasiado decompostos para análise, embora a morte tivesse ocorrido, segundo a estimativa, entre três e cinco dias antes.
 
-Os corpos não apresentavam sinais de envenenamento visível. Não havia espuma na boca. Não havia pupilas contraídas ou dilatadas por droga conhecida. Não havia cheiro de almond amargo. Não havia nada que explicasse por que dois homens saudáveis, de trinta e sete e quarenta e dois anos, morreriam lado a lado, sem violência, sem doença, sem causa aparente, no alto de um morro, com máscaras de chumbo sobre os olhos.
+Os corpos não apresentavam sinais de envenenamento visível. Não havia espuma na boca. Não havia pupilas contraídas ou dilatadas por droga conhecida. Não havia cheiro de amêndoa amarga. Não havia nada que explicasse por que dois homens saudáveis, de trinta e sete e quarenta e dois anos, morreriam lado a lado, sem violência, sem doença, sem causa aparente, no alto de um morro, com máscaras de chumbo sobre os olhos.
 
 A polícia de Niterói abriu inquérito. Arquivou. O processo desapareceu. O laudo foi guardado numa pasta vermelha no arquivo técnico da Aeronáutica, onde ficou por décadas, sem ninguém olhar.
 
@@ -259,7 +259,7 @@ O sinal apenas espera o próximo.
 
 ## O arquivo
 
-Vinte e cinco anos depois, numa sala de concreto cinza sem placa na Esplanada dos Ministérios, em Brasília, um arquivoiro chamado Dimas — não o mesmo Dimas de outra história, mas um que compartilhava o nome e o silêncio — recebeu uma pasta vermelha sem rótulo.
+Vinte e cinco anos depois, numa sala de concreto cinza sem placa na Esplanada dos Ministérios, em Brasília, um arquivoiro chamado Dimas recebeu uma pasta vermelha sem rótulo.
 
 Não havia protocolo. Não havia remetente. Não havia carimbo da Aeronáutica. Apenas o vermelho opaco da capa, e, escrito à mão na contracapa, uma só palavra:
 
@@ -305,23 +305,23 @@ Ele colocou as folhas de volta. Guardou o envelope na pasta vermelha. Guardou a 
 
 Na quinta-feira seguinte, uma estagiária de vinte e três anos morreu no setor de protocolo. Aneurisma cerebral. Fulminante. Ela estava preenchendo formulários quando desabou sobre o teclado. O sangue do nariz escorreu para as teclas.
 
-Dimas soube pela mensagem do supervisor. Não foi àula. Não chorou. Abriu a pasta vermelha sem rótulo que havia reaparecido na sua mesa, fechada, selada, como se nunca tivesse sido aberta.
+Dimas soube pela mensagem do supervisor. Não foi ao velório. Não chorou. Abriu a pasta vermelha sem rótulo que havia reaparecido na sua mesa, fechada, selada, como se nunca tivesse sido aberta.
 
 Dentro, uma folha nova, na mesma tinta verde-marrom:
 
-*Proteger metais. Aguardar sinal. O próximo é você.*
+*O próximo é você.*
 
 Dimas não tocou na folha. Não a leu novamente. Deixou-a sobre a mesa, ao lado do envelope branco, ao lado da xícara azul ainda vazia, e saiu da sala sem trancar a porta.
 
 Algo estava lendo através dele agora. Algo havia usado Viana e Cruz como antenas. Algo havia usado Dimas como arquivo. E algo, agora, esperava o próximo ouvinte.
 
-O sinal não terminou no Morro do Vintem. O sinal apenas muda de receptor.
+O sinal não terminou no Morro do Vintem. Apenas muda de receptor.
 
 E você, que está lendo isto, já está mais perto do que imagina.
 
-## O sinal não pára
+## O sinal não para
 
-Dimas não voltou ao arquivo no dia seguinte. Ficou em casa, nas trinta e duas horas de um dia que não queria terminar, sentado na cadeira de balanço da sala, ouvindo o silêncio da casa de tijolos vermelhos em Campinas — não a de Brasília, a de sua infância, a mesma onde Lucia ainda morava, a mesma onde Chico fora enterrado ao lado de Carlos. A casa estava vazia. O silêncio, no entanto, não estava vazio.
+Dimas não voltou ao arquivo no dia seguinte. Ficou em casa, nas trinta e duas horas de um dia que não queria terminar, sentado na cadeira de balanço da sala, ouvindo o silêncio da casa de tijolos vermelhos em Campinas — não a de Brasília, a de sua infância. A casa estava vazia. O silêncio, no entanto, não estava vazio.
 
 Era um silêncio com textura. Com peso.
 
@@ -329,7 +329,7 @@ Era um silêncio com textura. Com peso.
 
 Ele lembrava, então, da pasta vermelha na prateleira 13. Da tinta verde-marrom. De *Observado*. De *Seu nome já está aqui. Você só não leu ainda.*
 
-Dimas foi até a escrivaninha. Abriu a gaveta inferior. Tirava dali o envelope branco que não deveria estar lá — ele havia deixado o envelope sobre a mesa do arquivo, em Brasília, não em casa. Mas o envelope estava ali, sobre a escrivaninha de madeira escura, selado com o mesmo selo vermelho, com a mesma caligrafia na contracapa:
+Dimas foi até a escrivaninha. Abriu a gaveta inferior. Tirou dali o envelope branco — o mesmo, com o mesmo selo vermelho na contracapa:
 
 *Observado.*
 
@@ -337,7 +337,7 @@ Não havia janelas abertas. A porta da casa estava trancada. Lucia estava no tra
 
 Ele abriu com cuidado, sem luvas — não tinha luvas em casa — e tirou uma única folha. O papel era mais grosso, amarelado, textura de pele. A tinta verde-marrom. O texto:
 
-*O sujeito designado como Protocolo Zero-Set está sentado numa cadeira de balanço numa casa de tijolos vermelhos em Campinas. Ele veste camisa branca de manga curta. Ele não sabe que está sendo lido. Ele tocou a marca na palma da mão esquerda. A marca está fria. Nós sentimos o dedo.*
+*O sujeito designado como Protocolo Zero-Set tocou a marca na palma da mão esquerda. A marca está fria. Nós sentimos o dedo.*
 
 Dimas deixou a folha cair. Ela flutuou no ar por um instante — não caiu como papel cai, flutuou, como se o ar estivesse mais denso, mais pesado, como se a gravidade tivesse mudado de direção — e pousou no chão de tábuas de madeira, deitada com a escrita virada para cima.
 
@@ -369,11 +369,11 @@ Dimas recuou. Bateu as costas na escrivaninha. O envelope branco estava lá, sel
 
 Ele olhou para a janela. A rua de Campinas estava vazia. O sol de agosto queimava o asfalto. Nada se movia. E, no entanto, Dimas sabia que algo estava vindo. Algo que havia usado Viana e Cruz como antenas no Morro do Vintem. Algo que havia usado Dimas como arquivo em Brasília. Algo que, agora, usava a casa de tijolos vermelhos, a cadeira de balanço, a palma da mão esquerda, o silêncio com textura.
 
-O sinal não espera permissão. O sinal não bate à porta. O sinal simplesmente entra, e você descobre que já estava dentro quando ele chega.
+O sinal não espera permissão. Não bate à porta. O sinal simplesmente entra, e você descobre que já estava dentro quando ele chega.
 
 Dimas fechou os olhos. No escuro das pálpebras, viu a luz estreita. A frequência brilhante. O sinal. Não vinha de cima. Vinha de dentro. Do peito. Da cabeça. Da palma da mão esquerda, onde a marca cinzenta pulsava num ritmo que não era o dele.
 
-E abaixo do sinal, mais fraco, mais distante, uma resposta. Ou um chamado. Ou algo que estava vindo buscá-los.
+E abaixo do sinal, mais fraco, mais distante, uma resposta. Ou um chamado. Ou algo que vinha buscá-lo.
 
 A porta da casa rangeu.
 
@@ -381,7 +381,7 @@ Dimas não se virou. Não havia ninguém para ver. A porta estava trancada. Mas 
 
 *Você só não leu ainda.*
 
-E você, que está lendo estas palavras agora, já está mais perto do que imagina. O sinal não termina quando o receptor morre. O sinal apenas espera o próximo. E o próximo já está segurando esta página. O próximo já está sentindo a marca na palma da mão. O próximo já é metal.
+E você, lendo estas palavras agora, já está mais perto do que imagina. O sinal não morre com o receptor. Apenas espera o próximo. E o próximo já está segurando esta página. O próximo já está sentindo a marca na palma da mão. O próximo já é metal.
 
 Aguardar sinal.
 
@@ -391,4 +391,6 @@ A máscara ainda não está no seu rosto.
 
 Mas já está perto.
 
----\n[FIM DO CAPÍTULO 1]\n\n## Nota da autora (para o leitor)\n\n**Conceito:** O Caso das Máscaras de Chumbo (Niterói, 1966) não como envenenamento ou suicídio pactuado, mas como *recepção*: Viana e Cruz engoliram cápsulas e esperaram um sinal que entrou por seus olhos cobertos de chumbo, transformando-os em receptores/antenas de algo que não vem de fora, mas *passa através* deles. O horror não está na morte, mas na utilização — eles não foram mortos, foram usados.\n\n**Escolha de subgênero:** Cósmico + Quiet/Literary, com raízes na ufologia brasileira. O horror está na insignificância do corpo humano frente a uma frequência que o reescreve, e na burocracia silenciosa (o arquivo, o laudo, o processo arquivado) que tenta e falha em conter o inexplicável.\n\n**Estrutura:** Quatro movimentos (preparação, ingestão/recepção, descoberta dos corpos, desdobramento no arquivo) que espelham a progressão do sinal: convite → recepção → constatação → continuação. O final aberto transfere o horror para o leitor.\n\n**Decisões de chave:** bilhete reproduzido fielmente ("proteger metais aguardar sinal.mascara") como âncora factual; ausência de jump scares, com tensão construída por acumulação de detalhes (o peso do chumbo, o frio interno, o bilhete, a temperatura da pasta); subversão do tropo "extraterrestre malvado" — o sinal não tem intenção maligna, apenas opera; fusão entre ufologia e horror institucional (o arquivo que se lê sozinho).\n\n**Gauntlet:** 3 loops. Loop 1 removeu a explicação alienígena tradicional. Loop 2 aprofundou o silêncio de Cruz e a parceria Viana/Cruz. Loop 3 adicionou a camada do arquivo (Dimas), criando recursividade — o caso não fica no passado, se desloca para o presente e para quem lê.\n\n**O que mais me orgulho:** A imagem da máscara de chumbo marcada *por dentro*, como se algo pressionara de dentro para fora — o impossível saindo do corpo.\n\n**O que ainda poderia ser melhor:** Mais desenvolvimento da relação entre Viana e Cruz antes da subida, para pesar mais a perda.\n\n**Sementes para expansão:** O arquivoiro Dimas como protagonista dos próximos capítulos; as máscaras de chumbo que sumiram do inquérito; o sinal pulsando em quem lê o bilhete agora; a conexão com a Operação Prato e o Capitão Hollanda.
+---
+
+[FIM DO CAPÍTULO 1]

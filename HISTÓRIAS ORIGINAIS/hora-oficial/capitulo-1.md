@@ -32,11 +32,11 @@ Na parede, o relógio analógico marca vinte horas e quarenta e dois. No transmi
 
 Os pips soam uma vez por segundo. Toc. Toc. Toc. O batimento cardíaco do Brasil, transmitido para navios, para estações de rádio, para qualquer um com um rádio curto-ondas e insônia. Raul ouve aqueles pips desde que entrou no turno. Eles fazem parte do silêncio da sala, como o ar-condicionado gelado a dezoito graus, como o cheiro de papel velho e café frio que sobe da xícara em cima da mesa, como o peso do suéter que ele veste mesmo no verão do Rio porque o ar-condicionado não perdoa.
 
-Fora da janela, o céu do Rio é escuro e úmido. Luzes de São Cristóvão abaixo, o farol de um barco na baía, o vento movendo as copas das árvores, o trovão distante de um trem passando no viaduto. Raul coça a nuca. Olha para o relógio de pulso — um Seiko velho, de corda, parado desde a semana passada, bateria morta que ele não trocou. Vinte e um horas menos vinte. Ele ainda tem tempo.
+Fora da janela, o céu do Rio é escuro e úmido. Luzes de São Cristóvão abaixo, o farol de um barco na baía, o vento movendo as copas das árvores, o trovão distante de um trem passando no viaduto. Raul coça a nuca. Olha para o relógio de pulso — um Seiko velho, parado desde a semana passada, que ele não trocou. Vinte e uma horas menos vinte. Ele ainda tem tempo.
 
 Ele lembra de Marina fazendo café de manhã, a colher batendo na xícara, a voz dela dizendo *vem para a cama*. Lembra do jeito como ela adormecia com a cabeça no ombro dele, a respiração lenta, o relógio de pulso dela marcando o tempo ao lado da cama. Aquela vida acabou. Resta o ritual das vinte e uma horas. Resta o bilhete na geladeira. Resta o número desbloqueado.
 
-Lembra de mais. Lembra da voz dela no escuro do quarto, dizendo não vá embora ainda — não, ela nunca disse isso. Lembra do jeito como ela tomava café, a colher batendo na porcelana, o riso com a mão cobrindo a boca. Lembra da última noite, o jantar em silêncio, a televisão ligada sem volume, ela arrumando uma mala de lona preta que ele nunca havia visto antes. *Preciso de ar*, escreveu no bilhete. Ar. Como se o ar fosse algo que faltasse naquele apartamento, como se ela estivesse se afogando num quarto com janelas abertas.
+Lembra de mais. Lembra da voz dela no escuro do quarto. Lembra do jeito como ela tomava café, a colher batendo na porcelana, o riso com a mão cobrindo a boca. Lembra da última noite, o jantar em silêncio, a televisão ligada sem volume, ela arrumando uma mala de lona preta que ele nunca havia visto antes. *Preciso de ar*, escreveu no bilhete. Ar. Como se o ar fosse algo que faltasse naquele apartamento, como se ela estivesse se afogando num quarto com janelas abertas.
 
 Raul nunca perguntou para onde ela foi. Nunca ligou para a mãe dela, nunca passou na porta do trabalho dela. Deixou o número desbloqueado e ligou às vinte e uma horas, todas as noites, como se o telefone fosse um fio de Ariadne estendido pelo labirinto, como se, desde que ela segurasse a outra ponta, ele não pudesse se perder de verdade.
 
@@ -52,7 +52,7 @@ A voz dela soa cansada, distante, como se estivesse numa sala vazia.
 
 —Raul? —diz ela, como se não esperasse que ele ligasse.
 
-—É eu —diz Raul. —Posso falar um minuto?
+—Sou eu —diz Raul. —Posso falar um minuto?
 
 Ela não responde de imediato. Raul ouve a respiração dela no fone, leve, instável.
 
@@ -84,11 +84,11 @@ Marina ri, sem graça.
 
 —Tá latejando a sua cabeça. Deita, dorme.
 
-—Amarra o cadarço, Marina. Não vai mudar nada.
+—Não é sono, Marina. Eu ouvi.
 
 Ela não entende. Ele não explica. Não sabe como explicar que ouviu a própria voz dela antecipar a si mesma por uma fração de segundo, como se a conversa já tivesse acontecido em algum lugar e eles estivessem apenas assistindo à reprise.
 
-Raul olha para o relógio de césio. Vinte e uma horas e três minutos.
+Raul confere o relógio de césio. Vinte e uma horas e três minutos.
 
 O pip da Hora Oficial soa na sala — toc — e, ao mesmo tempo, um pip duplicado sai do fone do telefone, fora de fase, ecoando. Sob a voz de Marina, quase imperceptível, começa a sobrepor-se a voz sintética da Hora Oficial:
 
@@ -106,7 +106,7 @@ Raul para de respirar. Ele ouviu ela dizer isso. Ouviu antes de ela dizer. Grava
 
 Raul desliga o telefone.
 
-O silêncio que volta é mais pesado que antes. Ele deixa o aparelho na mesa. Olha para o gravador. A luz vermelha ainda pisca. Ele pega o gravador, aperta replay. Ouve a própria voz: *Posso falar um minuto?* Ouve a voz de Marina: *Tudo bem.* Ouve o eco: *Você ainda está acordado?* antes de Marina dizer, gravado no aparelho, capturado no ar da sala dele.
+O silêncio que volta é mais pesado que antes. Ele deixa o aparelho na mesa. Olha o gravador. A luz vermelha ainda pisca. Ele pega o gravador, aperta replay. Ouve a própria voz: *Posso falar um minuto?* Ouve a voz de Marina: *Tudo bem.* Ouve o eco: *Você ainda está acordado?* antes de Marina dizer, gravado no aparelho, capturado no ar da sala dele.
 
 Não é atraso de rede. Não é operadora. É alguma coisa que já ouviu essa conversa e está devolvendo para ele, pedaço por pedaço, em voz alta.
 
@@ -126,9 +126,9 @@ Decide fazer o teste do silêncio.
 
 Não vai falar com ninguém. Não vai ligar para Marina. Não vai responder se o telefone tocar. Vai ficar quieto, imóvel, e ver se o eco precisa dele para existir. Se não houver entrada, não haverá saída. Essa é a lógica dele: o eco é uma resposta. Sem pergunta, não há resposta.
 
-O relógio de parede da cozinha marca vinte e um e quarenta e cinco. Raul olha para os ponteiros. Conta os segundos. Toc. Toc. Toc. A casa está quieta. O prédio inteiro parece suspenso. Só o refrigerador, no canto, zumbindo baixo.
+O relógio de parede da cozinha marca vinte e uma e quarenta e cinco. Raul olha para os ponteiros. Conta os segundos. Toc. Toc. Toc. A casa está quieta. O prédio inteiro parece suspenso. Só o refrigerador, no canto, zumbindo baixo.
 
-Às vinte e um e quarenta e sete, o rádio velho em cima do armário — o que ele desligara, o que estava desligado, o que não tem razão nenhuma para ligar sozinho — emite um chiado leve. A voz sintética da Hora Oficial:
+Às vinte e uma e quarenta e sete, o rádio velho em cima do armário — o que ele desligara, o que estava desligado, o que não tem razão nenhuma para ligar sozinho — emite um chiado leve. A voz sintética da Hora Oficial:
 
 —A hora oficial do Brasil é vinte e um horas e quarenta e sete minutos.
 
@@ -138,7 +138,7 @@ A voz continua, agora sem os pips, só a fala:
 
 —Ele está sentado à mesa da cozinha. As mãos em volta da xícara. Não respira.
 
-Raul olha para as próprias mãos. Estão em volta da xícara. Ele prendeu a respiração sem perceber.
+Raul olha as próprias mãos. Estão em volta da xícara. Ele prendeu a respiração sem perceber.
 
 —Ele prendeu a respiração —diz o rádio.
 
@@ -162,15 +162,15 @@ Raul caminha até a sala. Pega o aparelho.
 
 Do outro lado, a própria voz. A voz de Raul, mais velha, mais cansada, ou a mesma voz, não dá para saber, dizendo:
 
-—Não atenda o telefone às vinte e um e treze. Não fale. O sinal já está ouvindo.
+—Não atenda o telefone às vinte e duas e treze. Não fale. O sinal já está ouvindo.
 
 Raul desliga. O telefone toca novamente. Ele desliga de novo. Toca novamente. Ele tira o aparelho do gancho. Silêncio.
 
-Ele volta para a cozinha. A xícara de café está fria. O rádio desligado. O relógio de parede marca vinte e um e cinquenta e dois.
+Ele volta para a cozinha. A xícara de café está fria. O rádio desligado. O relógio de parede marca vinte e uma e cinquenta e dois.
 
 Raul se senta. Espera. Não faz nada. Não diz nada.
 
-Às vinte e um e cinquenta e oito, o micro-ondas embutido no armário — que não está sendo usado, que está limpo, que não tem nada dentro — acende o display digital:
+Às vinte e uma e cinquenta e oito, o micro-ondas embutido no armário — que não está sendo usado, que está limpo, que não tem nada dentro — acende o display digital:
 
 21:58
 
@@ -200,7 +200,7 @@ Veste o casaco. Pega as chaves. Desce as escadas do prédio — o elevador está
 
 —Ele está dirigindo pela Avenida Pasteur. Chuva fina no para-brisa. O sinal está vermelho.
 
-Raul aperta o volante. Olha à frente. O sinal está aberto. Verde. Ele passa.
+Raul aperta o volante. Olha à frente. O sinal abriu. Verde. Ele passa.
 
 O rádio continua:
 
@@ -294,7 +294,7 @@ Marina fecha a porta. Na cara dele. O tranco trava. O silêncio do corredor.
 
 Raul fica parado. O celular ainda emite a voz, agora fraca, como se estivesse ficando sem bateria:
 
-—Ele desce as escadas. Ele entra no carro. Ele volta para casa. O sinal está com ele agora.
+—Ele desce as escadas. Ele entra no carro. Ele volta para casa. O sinal vai com ele agora.
 
 Desliga o celular. Tira a bateria. Coloca no bolso.
 
@@ -316,7 +316,7 @@ Ele joga o martelo no sofá. Respira. Ouve.
 
 Nada.
 
-Só o chiado do próprio ouvido, o zumbido que sempre esteve lá e ele nunca notou até agora. Toc. Toc. Toc. É o coração dele? É o relógio atômico? É o sinal?
+Só o chiado do próprio ouvido, o zumbido que sempre esteve lá e ele nunca notou até agora. É o coração dele? É o relógio atômico? É o sinal?
 
 Raul caminha até o quarto. Deita na cama. Roupas ainda vestidas. Casaco. Sapatos. Olha para o teto. O apagão da luz cria formas, manchas de umidade que se movem se ele não olhar diretamente.
 
@@ -324,7 +324,7 @@ O celular na mesa de cabeceira. Sem bateria. Ele retirou. Não pode tocar.
 
 Ele fecha os olhos.
 
-Ouça.
+Escuta.
 
 Do pulso esquerdo, vem um som.
 
@@ -350,7 +350,7 @@ Raul levanta as duas mãos. O espelho levanta as duas antes dele.
 
 Ele abre a boca para dizer qualquer coisa. O reflexo abre a boca primeiro.
 
-Raul fica parado. Não respira.
+Raul congela. Não respira.
 
 O reflexo abre a boca. Fala:
 
@@ -358,7 +358,7 @@ O reflexo abre a boca. Fala:
 
 Raul não disse nada. O reflexo disse por ele.
 
-Ele apoia as duas mãos na pia de pedra. Olha para os próprios olhos no vidro. Os olhos do reflexo piscam antes dos dele. Ele fecha os olhos, conta até três, abre — o reflexo já está com os olhos abertos, esperando. Não é mais um espelho. É uma janela para o instante seguinte, e Raul está sempre um passo atrás de si mesmo, arrastando o presente como um corpo pesado.
+Ele apoia as duas mãos na pia de pedra. Olha os próprios olhos no vidro. Os olhos do reflexo piscam antes dos dele. Ele fecha os olhos, conta até três, abre — o reflexo já está com os olhos abertos, esperando. Não é mais um espelho. É uma janela para o instante seguinte, e Raul está sempre um passo atrás de si mesmo, arrastando o presente como um corpo pesado.
 
 Desliga a luz do banheiro. Volta para o quarto. O relógio no pulso continua ticando, tocando, voz baixa:
 
@@ -372,21 +372,13 @@ Vinte e duas horas e treze minutos. Ele previu isso. O eco previu. Ele vai atend
 
 Raul não pega o celular. Deixa tocar. Deixa a luz azul piscar no escuro.
 
-Ouça o coração. Toc. Toc. Toc.
-
-O sinal está contando. E quando chegar a zero, Raul vai atender o telefone. Vai ouvir Marina dizer que voltou. Vai acreditar. E será o último erro.
-
-Ouça o relógio mais perto de você. Está adiantado? Ou já está atrasado o suficiente para que alguém, do futuro, já esteja falando com a sua voz?
-
-Ele fecha os olhos. Ouça o próprio coração marcar o tempo. Um, dois, três — o sinal. E abaixo dele, a própria voz dele, dizendo as palavras que ainda não havia pensado:
-
-—Já é hora.
+O sinal está contando.
 
 ## V. Vinte e duas e treze
 
 Raul fica deitado. A luz azul do celular pisca na mesa de cabeceira. Sem bateria. Não pode tocar. Tocando mesmo assim.
 
-Ele conta os segundos no escuro. Um, dois, três — o sinal. O coração dele acelerando, desacelerando, tentando e falhando em seguir o ritmo dos pips. Toc. Toc. Toc. Ele se sente pequeno, exposto, como se as paredes do apartamento tivessem se tornado finas e do outro lado houvesse alguém ouvindo-o ouvir.
+Ele conta os segundos no escuro. Um, dois, três — o sinal. O coração dele acelerando, desacelerando, tentando e falhando em seguir o ritmo dos pips. Ele se sente pequeno, exposto, como se as paredes do apartamento tivessem se tornado finas e do outro lado houvesse alguém ouvindo-o ouvir.
 
 Vinte e duas e treze.
 
@@ -404,7 +396,7 @@ Do outro lado, não a voz de Marina. A voz sintética da Hora Oficial, saindo do
 
 O telefone desliga sozinho. O fio ainda pendendo do aparelho, sem conexão, sem linha, sem nada.
 
-Raul fica parado na sala escura, o fone na mão, o eco ainda ecoando no ouvido. Ele desligou o celular. Tirou a bateria. O telefone fixo está desligado da parede. E, no entanto, ele atendeu. E, no entanto, ele ouviu.
+Raul fica imóvel na sala escura, o fone na mão, o eco ainda ecoando no ouvido. Ele desligou o celular. Tirou a bateria. O telefone fixo está desligado da parede. E, no entanto, ele atendeu. E, no entanto, ele ouviu.
 
 Ele sabe o que vem agora. Não é previsão. É memória do futuro.
 
@@ -412,17 +404,13 @@ O celular na mesa de cabeceira acende novamente. Luz azul. *Marina.* Vinte e dua
 
 Raul volta ao quarto. Pega o celular. Não atende. Deixa tocar. Deixa a luz azul piscar no escuro, iludindo o quarto de que há alguém do outro lado.
 
-Ouça o coração. Toc. Toc. Toc.
-
-O sinal está contando. E quando chegar a zero, Raul vai descer as escadas do prédio. Vai sair na rua. Vai ver Marina esperando debaixo do poste da esquina, ou algo que se parece com Marina, ou nada — e vai acreditar, porque acreditar é o último erro, e o último erro ainda não aconteceu, o que significa que ainda há tempo, o que significa que não há tempo, o que significa que o relógio de pulso dele, parado, morto, sem bateria, vai começar a marcar a hora exata no momento em que ele pisar na calçada.
-
-Ele fecha os olhos. Não atende. O telefone continua tocando no escuro, luz azul, luz azul, azul, e Raul conta os segundos no escuro, um, dois, três — o sinal, o coração, o relógio que não anda, o tempo que fala antes de acontecer, e ele sabe que quando chegar a zero vai atender, não há escolha, o eco já está dentro dele, no batimento, nas palavras que ainda não disse.
+Não há escolha.
 
 ---
 
 ## VI. Na calçada
 
-Raul se levanta da cama. Calça os sapatos que ainda estão nos pés — nunca tirou. Pega as chaves. Sai do apartamento. Desce as escadas do prédio, o corredor escuro, a luz do corredor queimada desde a semana passada, ele nunca trocou a lâmpada, como o relógio parado, como o bilhete na geladeira, tudo parado, tudo esperando.
+Raul se levanta da cama. Os sapatos ainda estão nos pés — nunca os tirou. Pega as chaves. Sai do apartamento. Desce as escadas do prédio, o corredor escuro, a luz do corredor queimada desde a semana passada, ele nunca trocou a lâmpada, como o relógio parado, como o bilhete na geladeira, tudo parado, tudo esperando.
 
 Sai na rua. São Cristóvão à noite, fria e úmida. O poste da esquina, lâmpada sódio alaranjada que faz tudo parecer velho, doente. Debaixo dele, uma figura.
 
@@ -454,7 +442,7 @@ A figura sorri. É o sorriso de Raul, ou o sorriso que Raul teria se não estive
 
 —Já é hora —diz a figura.
 
-A figura estende a mão. Raul olha para a mão — a mão dele, a mão do futuro — e pensa no bilhete da geladeira, na mensagem que nunca ouviu, nas gravações que nunca apertou play. Pensa em tudo que deixou para trás porque não conseguiu apertar a tecla de excluir.
+A figura estende a mão. Raul olha a mão — a mão dele, a mão do futuro — e pensa no bilhete da geladeira, na mensagem que nunca ouviu, nas gravações que nunca apertou play. Pensa em tudo que deixou para trás porque não conseguiu apertar a tecla de excluir.
 
 Ele aperta a mão.
 
@@ -470,9 +458,9 @@ Ele olha para as próprias mãos. Estão quentes. Estão vivas. Por enquanto.
 
 Volta ao prédio. Sobe as escadas. Entra no apartamento. O celular na mesa de cabeceira continua piscando — azul, azul, azul — sem bateria, sem linha, sem nada.
 
-Raul senta na beira da cama. Olha para o telefone. Conta os segundos. Um, dois, três — o sinal.
+Raul senta na beira da cama. Olha o telefone. Conta os segundos. Um, dois, três — o sinal.
 
-Às vinte e duas e treze, o telefone toca.
+Vinte e duas e treze. O telefone toca.
 
 Raul não se move. Deixa tocar. Deixa a luz azul piscar no escuro, iludindo o quarto de que há alguém do outro lado.
 

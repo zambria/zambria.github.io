@@ -17,7 +17,7 @@ fontes:
 
 O sargento Sérgio Mota da Silva nunca acreditara em discos voadores. Acreditava em radares. Acreditava em planos de voo, em transponders, em altitudes atribuídas e em corredores aéreos que ninguém ousava cruzar sem permissão. Acreditava no silêncio ordenado dos céus — naquela noite de 19 de maio de 1986, o silêncio ia se quebrar.
 
-Eram dezoito horas e trinta minutos. A torre de controle de São José dos Campos ficava no segundo andar de um edifício de concreto às margens da rodovia Dutra, com vista para a pista e para o horizonte de São Paulo, uma mancha de luz a cinquenta quilômetros de distância. Sérgio ajustou o fone, verificou a frequência 121.8 MHz e olhou para a tela do radar secundário. O escopo varria em círculo, um círculo laranja escuro pontilhado de ecoes conhecidos: um avião da Varig descendo para Guarulhos, um cargueiro da TABA em rota para o Interior, um pequeno monomotor de treinamento da aeroclube local. Tudo previsto. Tudo cadastrado.
+Eram dezoito horas e trinta minutos. A torre de controle de São José dos Campos ficava no segundo andar de um edifício de concreto às margens da rodovia Dutra, com vista para a pista e para o horizonte de São Paulo, uma mancha de luz a cinquenta quilômetros de distância. Sérgio ajustou o fone, verificou a frequência 121.8 MHz e olhou para a tela do radar secundário. O escopo varria em círculo, um círculo laranja escuro pontilhado de ecos conhecidos: um avião da Varig descendo para Guarulhos, um cargueiro da TABA em rota para o Interior, um pequeno monomotor de treinamento da aeroclube local. Tudo previsto. Tudo cadastrado.
 
 Então apareceu o primeiro ponto que não deveria estar ali.
 
@@ -45,11 +45,11 @@ Sérgio pegou o telefone da linha direta para o Centro Integrado de Defesa Aére
 
 A pausa do outro lado durou tempo demais. Quando a voz voltou, soava diferente. Não surpresa. Alerta.
 
-— Torre de São José, esta é a Cindacta. Confirme seus ecoes. Repito: confirme seus ecoes. Não temos tráfego programado em seu setor. Desligue filtros de clutter e re-varra.
+— Torre de São José, esta é a Cindacta. Confirme seus ecos. Repito: confirme seus ecos. Não temos tráfego programado em seu setor. Desligue filtros de clutter e re-varra.
 
 Sérgio desligou os filtros. Re-varreu. Os pontos continuaram lá. Mais claros agora. Mais numerosos.
 
-— Cindacta, confirmação: doze ecoes não identificados, sem transponder, sobre São José dos Campos. Movimento coordenado. Nenhum responde a chamada.
+— Cindacta, confirmação: doze ecos não identificados, sem transponder, sobre São José dos Campos. Movimento coordenado. Nenhum responde a chamada.
 
 Nova pausa. Mais longa.
 
@@ -57,9 +57,9 @@ Nova pausa. Mais longa.
 
 O telefone foi desligado antes que Sérgio pudesse dizer mais nada.
 
-Ele olhou para a pista lá embaixo. Vazia. As luzes de borda piscavam no escuro, indiferentes. Nenhum avião se movia. Nenhuma torre vizinha havia visto nada. Apenas ele. Apenas este escopo. Apenas esses vinte e um pontos que o espaço aéreo brasileiro não reconhecia como próprios.
+Ele olhou a pista lá embaixo. Vazia. As luzes de borda piscavam no escuro, indiferentes. Nenhum avião se movia. Nenhuma torre vizinha havia visto nada. Apenas ele. Apenas este escopo. Apenas esses vinte e um pontos que o espaço aéreo brasileiro não reconhecia como próprios.
 
-Sérgio voltou ao microfone. Chamou o piloto de um avião da Varig em aproximação para Guarulhos, pediu confirmação visual na direção dos ecoes. O piloto relatou céus limpos. Nenhuma luz. Nenhum objeto. Apenas estrelas e o brilho da cidade abaixo.
+Sérgio voltou ao microfone. Chamou o piloto de um avião da Varig em aproximação para Guarulhos, pediu confirmação visual na direção dos ecos. O piloto relatou céus limpos. Nenhuma luz. Nenhum objeto. Apenas estrelas e o brilho da cidade abaixo.
 
 Sérgio desligou o rádio. Ficou ouvindo o chiado da frequência aberta. O silêncio do ar. O som do próprio coração, batendo forte contra as costelas — não medo, não exatamente. Algo mais lento. Algo que descia no peito como pedra em água doce.
 
@@ -67,9 +67,9 @@ Dois andares abaixo, na sala de operações, o telefone tocou. Sérgio não aten
 
 A CODA — Centro de Operações de Defesa Aérea — sob comando do major-aviador Ney Antunes Cerqueira, decidiu pela interceptação. Não agressiva. Apenas identificar. Apenas entender.
 
-Às dezenove horas e dez minutos, cinco caças da Força Aérea Brasileira decolaram. Dois F-5E Tiger II da Base Aérea de Santa Cruz, no Rio de Janeiro. Três Mirage III da Base Aérea de Anápolis, em Goiás. Subiram rumo ao sudeste, em direção aos ecoes que Sérgio ainda via em sua tela, pequenos e pacientes, esperando.
+Às dezenove horas e dez minutos, cinco caças da Força Aérea Brasileira decolaram. Dois F-5E Tiger II da Base Aérea de Santa Cruz, no Rio de Janeiro. Três Mirage III da Base Aérea de Anápolis, em Goiás. Subiram rumo ao sudeste, em direção aos ecos que Sérgio ainda via em sua tela, pequenos e pacientes, esperando.
 
-Sérgio permaneceu na torre. O fone nos ouvidos. O radar varrendo. Ele acompanhava a subida dos caças pelos ecoes amigos, transponders ligados, códigos claros. Os pontos não identificados continuavam suas trajetórias, imóveis no movimento, flutuando entre as rotas comerciais como manchas de tinta em papel molhado.
+Sérgio permaneceu na torre. O fone nos ouvidos. O radar varrendo. Ele acompanhava a subida dos caças pelos ecos amigos, transponders ligados, códigos claros. Os pontos não identificados continuavam suas trajetórias, imóveis no movimento, flutuando entre as rotas comerciais como manchas de tinta em papel molhado.
 
 O primeiro contato de radar entre caças e alvos não identificados ocorreu às dezenove horas e vinte e cinco.
 
@@ -85,9 +85,9 @@ Um piloto do F-5E relatou contato visual. Luzes brancas, intensas, sem estrobos,
 
 O piloto acelerou. O objeto acelerou na mesma proporção. O piloto reduziu. O objeto reduziu.
 
-Sérgio desligou o fone. O silêncio da torre foi preenchido pelo som do ar-condicionado, pelo ruído de fundo do edifício, pelo silêncio de São José dos Campos à noite. Ele olhou para a tela. Os ecoes continuavam ali. Vinte e um. Agora menos, alguns haviam sumido. Outros reaparecido em lugares onde não havia rotas aéreas, onde não havia nada — sobre reservas de floresta, sobre rodovias escuras, sobre cidades dormindo.
+Sérgio tirou o fone. O silêncio da torre foi preenchido pelo som do ar-condicionado, pelo ruído de fundo do edifício, pelo silêncio de São José dos Campos à noite. Ele olhou a tela. Os ecos continuavam ali. Vinte e um. Agora menos, alguns haviam sumido. Outros reaparecido em lugares onde não havia rotas aéreas, onde não havia nada — sobre reservas de floresta, sobre rodovias escuras, sobre cidades dormindo.
 
-Ele anotou no caderno: 19h40, interceptação em curso, ecoes respondem a vetores dos caças, sem contato visual confirmado por controle de solo.
+Ele anotou no caderno: 19h40, interceptação em curso, ecos respondem a vetores dos caças, sem contato visual confirmado por controle de solo.
 
 O telefone tocou de novo. Sérgio atendeu. Era Brasília. A voz do major Cerqueira, direta, sem rodeios.
 
@@ -101,19 +101,19 @@ Pausa.
 
 O telefone foi desligado.
 
-Sérgio ficou sozinho com os ecoes. Com os vinte e um pontos que não existiam oficialmente. Com a certeza de que algo sobrevoava o espaço aéreo brasileiro e o Estado brasileiro não sabia nomear.
+Sérgio ficou sozinho com os ecos. Com os vinte e um pontos que não existiam oficialmente. Com a certeza de que algo sobrevoava o espaço aéreo brasileiro e o Estado brasileiro não sabia nomear.
 
-Ele olhou para o relógio. Vinte horas. A noite avançava. Os caças continuavam no ar, queimando combustível, perseguindo sombras que o radar via e os olhos não confirmavam. Os ecoes diminuíram para nove, depois para quatro, depois para um. Esse último eco permaneceu sobre a região de Minas Gerais, estático, parado no ar como se esperasse algo.
+Ele conferiu o relógio. Vinte horas. A noite avançava. Os caças continuavam no ar, queimando combustível, perseguindo sombras que o radar via e os olhos não confirmavam. Os ecos diminuíram para nove, depois para quatro, depois para um. Esse último eco permaneceu sobre a região de Minas Gerais, estático, parado no ar como se esperasse algo.
 
 Sérgio marcou o ponto. Anotou a coordenada. Deixou o cursor parado sobre ele.
 
 Às vinte e duas horas, o último eco desapareceu.
 
-Não sumiu gradualmente. Não saiu da área de cobertura. Parou. Um segundo estava lá, nítido, no escopo. No segundo seguinte, não estava mais. A tela voltou aos ecoes conhecidos — o avião da Varig já pousado, o cargueiro fora de alcance, o monomotor estacionado. O céu de São José dos Campos estava vazio novamente.
+Não sumiu gradualmente. Não saiu da área de cobertura. Parou. Um segundo estava lá, nítido, no escopo. No segundo seguinte, não estava mais. A tela voltou aos ecos conhecidos — o avião da Varig já pousado, o cargueiro fora de alcance, o monomotor estacionado. O céu de São José dos Campos estava vazio novamente.
 
 Sérgio desligou o radar secundário. Deixou o primário em varredura lenta. O escopo girou, vazio, laranja escuro, sem intrusos.
 
-Ele fechou o caderno. Guardou a caneta. Pegou o casaco. Caminhou até a escada de saída da torre. Desceu os degraus de concreto. O ar da noite estava frio, cheirando a asfalto e a algo metálico que ele não conseguiu nomear — o mesmo cheiro, pensou, que o papel da impressora do Big Ear devia ter, embora nunca tivesse estado lá. Uma associação absurda. Ele a afastou.
+Ele fechou o caderno. Guardou a caneta. Pegou o casaco. Caminhou até a escada de saída da torre. Desceu os degraus de concreto. O ar da noite estava frio, cheirando a asfalto e a algo metálico que ele não conseguiu nomear.
 
 No estacionamento, seu fusca estava onde o deixara. Sérgio abriu a porta, sentou-se, girou a chave. O motor ligou na primeira tentativa. Ele colocou o fone de volta — não, não precisava. Estava fora de serviço. O rádio do carro sintonizou numa estação qualquer, música baixa, voz de locutor falando sobre o tempo, sobre a economia, sobre qualquer coisa menos o que Sérgio acabara de presenciar.
 
@@ -131,7 +131,7 @@ Sérgio parou. Ficou imóvel. A televisão continuava desligada. A sala, silenci
 
 Algo estava assistindo-o assistir a tela.
 
-Ele levantou-se. Caminhou até a televisão. Colocou a mão na superfície fria do vidro. Nada. Apenas o reflexo de sua própria mão, parada, imóvel, sincronizada.
+Ele levantou-se. Aproximou-se da televisão. Colocou a mão na superfície fria do vidro. Nada. Apenas o reflexo de sua própria mão, parada, imóvel, sincronizada.
 
 Sérgio retrocedeu. Sentou-se no sofá. Pegou o controle remoto. Ligou a televisão. Estática. Canais sem sinal. Cinema branco e preto, ruído, o som de mil sinais que não chegavam a lugar nenhum. Ele deixou a estática ligada. Observou a tela. Nada se movia além do chiado eletrônico.
 
@@ -139,9 +139,9 @@ Ele desligou a televisão. Ficou no escuro.
 
 O relógio marcava vinte e três horas e vinte minutos. Amanhã — ou hoje, já — seria 20 de maio. Os caças teriam voltado às bases sem contato. O ministro da Aeronáutica faria uma coletiva em três dias, confirmando que cinco caças perseguiram vinte e um objetos não identificados e que nenhum foi interceptado. A natureza dos objetos, diria ele, permanecia não determinada.
 
-Sérgio sabia o que isso significava. Não significava mistério. Significava que o Estado havia visto algo que não podia nomear e escolhera não nomear. Significava que os ecoes estavam ali, eram reais, eram detectados por instrumentos calibrados por homens treinados, e ainda assim não existiam oficialmente.
+Sérgio sabia o que isso significava. Não significava mistério. Significava que o Estado havia visto algo que não podia nomear e escolhera não nomear. Significava que os ecos estavam ali, eram reais, eram detectados por instrumentos calibrados por homens treinados, e ainda assim não existiam oficialmente.
 
-Ele fechou os olhos. Ouviu o silêncio do apartamento. E, por baixo dele, quase imaginário, o zumbido constante do radar secundário, varrendo o escopo, varrendo a noite, varrendo seu próprio nome — porque Sérgio Mota da Silva havia visto os ecoes. Havia anotado as coordenadas. Havia falado com Brasília. Havia sido um ouvinte.
+Ele fechou os olhos. Ouviu o silêncio do apartamento. E, por baixo dele, quase imaginário, o zumbido constante do radar secundário, varrendo o escopo, varrendo a noite, varrendo seu próprio nome — porque Sérgio Mota da Silva havia visto os ecos. Havia anotado as coordenadas. Havia falado com Brasília. Havia sido um ouvinte.
 
 E algo, no escuro dos céus de São Paulo, havia estado ouvindo de volta.
 
@@ -153,9 +153,9 @@ O telefone tocou.
 
 Sérgio pulou no sofá. O coração acelerou, de verdade agora, um golpe forte no peito. Ele olhou para o aparelho sobre a mesa de centro. Não reconhecia o número. Não havia número visível. O display estava escuro.
 
-O telefone tocou de novo.
+Tocou de novo.
 
-Sérgio se levantou. Caminhou até a mesa. Pegou o aparelho. O display mostrava apenas linhas tracejadas. Sem origem. Sem destino. Ele aproximou o fone do ouvido.
+Sérgio se levantou. Foi até a mesa. Pegou o aparelho. O display mostrava apenas linhas tracejadas. Sem origem. Sem destino. Ele aproximou o fone do ouvido.
 
 — Alô? — disse. Voz baixa, quase um sussurro.
 
@@ -167,7 +167,7 @@ Sérgio segurou o aparelho com força. O plástico frio contra a palma da mão.
 
 O chiado cessou. O silêncio foi absoluto. Por um instante, Sérgio acreditou que a ligação cairia. Então uma voz falou — não pelo fone, não exatamente. Pelo ar da sala. Pela televisão desligada. Pelas paredes de concreto.
 
-— Você viu os ecoes.
+— Você viu os ecos.
 
 Não era uma pergunta. Era uma constatação. A voz soava como a dele, mas sem fôlego, sem o som dos lábios, como se estivesse sendo dita dentro de sua própria cabeça e transmitida para o fone ao mesmo tempo.
 
@@ -177,15 +177,15 @@ Sérgio soltou o aparelho. Ele caiu sobre a mesa, o fone pendendo pelo fio embai
 
 A voz continuou, vinda de todo lado ao mesmo tempo:
 
-— Os ecoes não eram pássaros. Os ecoes eram ouvintes. Cada pessoa que viu um eco e não o reportou, cada controlador que anotou coordenadas, cada piloto que decolou para interceptar e não alcançou — todos entram nos ecoes. Os ecoes não são objetos. São registros. E registros, uma vez feitos, não podem ser apagados.
+— Os ecos não eram pássaros. Os ecos eram ouvintes. Cada pessoa que viu um eco e não o reportou, cada controlador que anotou coordenadas, cada piloto que decolou para interceptar e não alcançou — todos entram nos ecos. Os ecos não são objetos. São registros. E registros, uma vez feitos, não podem ser apagados.
 
-Sérgio recuou até encostar na parede. O coração batia contra as costelas. A voz estava certa. Ele havia anotado as coordenadas. Havia falado com Brasília. Havia visto os ecoes dançarem no escopo. Ele era um registro agora.
+Sérgio recuou até encostar na parede. O coração batia contra as costelas. A voz estava certa. Ele havia anotado as coordenadas. Havia falado com Brasília. Havia visto os ecos dançarem no escopo. Ele era um registro agora.
 
 — O que vocês querem? — perguntou Sérgio.
 
 A voz não respondeu o que queriam. Respondeu o que já era:
 
-— Você já está no registro. O ministro fará a coletiva. Os arquivos serão reservados. O caso será chamado de Noite Oficial dos Óvnis. E ninguém falará dos ecoes novamente. Mas você os viu. E quem vê, entra.
+— Você já está no registro. O ministro fará a coletiva. Os arquivos serão reservados. O caso será chamado de Noite Oficial dos Óvnis. E ninguém falará dos ecos novamente. Mas você os viu. E quem vê, entra.
 
 O fone do telefone, ainda pendendo pela mesa, crepitou. Um estalo seco. Então a voz saiu do fone, mais clara, mais próxima:
 
@@ -197,7 +197,7 @@ Ele olhou para a televisão desligada. O reflexo mostrava apenas ele. Parado. Es
 
 Sérgio caminhou até a janela do apartamento. Abriu a cortina. O céu de São José dos Campos estava limpo. Nenhuma luz anômala. Nenhum objeto pairando sobre a Dutra. Apenas as estrelas, distantes, indiferentes.
 
-Ele fechou a cortina. Voltar para o sofá. Sentou-se. O relógio marcava meia-noite.
+Ele fechou a cortina. Voltou para o sofá. Sentou-se. O relógio marcava meia-noite.
 
 Sérgio não dormiu naquela noite. Ficou sentado no escuro, ouvindo o silêncio do apartamento, esperando que o reflexo na televisão piscasse antes dele. Esperando que o telefone tocasse de novo. Esperando que algo, no escuro dos céus, decidisse que ele havia sido registrado o suficiente.
 
@@ -209,7 +209,7 @@ Ele fechou os olhos. O som da estática encheu a sala. O som da própria respira
 
 Sérgio Mota da Silva.
 
-O sargento que viu os ecoes.
+O sargento que viu os ecos.
 
 O ouvinte que entrou no registro.
 
@@ -223,23 +223,15 @@ Porque agora, quando piscava, ele sabia que o reflexo não piscaria junto.
 
 ## Interlúdio — Cindacta I, Brasília, 20h15
 
-O major-aviador Ney Antunes Cerqueira não tirava os olhos do escopo principal do Centro Integrado de Defesa Aérea e Controle de Tráfego Aéreo. Vinte e um pontos. Vinte e um ecoes que não tinham plano de voo, não tinham transponder, não tinham razão para estar sobre o espaço aéreo brasileiro. O CODA havia decidido: interceptação não agressiva. Apenas identificar. Apenas entender. Cinco caças. Dois F-5E Tiger II da Base Aérea de Santa Cruz, no Rio de Janeiro. Três Mirage III da Base Aérea de Anápolis, em Goiás.
+O major-aviador Ney Antunes Cerqueira não tirava os olhos do escopo principal do Centro Integrado de Defesa Aérea e Controle de Tráfego Aéreo. Vinte e um pontos. Ecos que não tinham plano de voo, não tinham transponder, não tinham razão para estar sobre o espaço aéreo brasileiro. O CODA havia decidido: interceptação não agressiva. Apenas identificar. Apenas entender. Cinco caças. Dois F-5E Tiger II da Base Aérea de Santa Cruz, no Rio de Janeiro. Três Mirage III da Base Aérea de Anápolis, em Goiás.
 
-Cerqueira ouvia o rádio, o chiado constante da frequência aberta, as vozes dos pilotos que subiam e desciam em tom de voz, nunca em pânico, nunca em surpresa total — apenas numa crescente inquietação que ninguém sabia nomear. Tenente-avionico, contato visual, nada. Os objetos não fugiam. Não aceleravam para escapar. Eles simplesmente não estavam onde os caças chegavam. Um Mirage viraria para interceptar um eco a cinco mil pés, e ao atingir as coordenadas, o eco sumia. Reaparecia três quilômetros à esquerda. Ou atrás. Ou a vinte mil pés, na mesma fração de segundo.
-
-Não era velocidade. Era antecipação.
-
-Cerqueira sentiu um arrepio que não conseguiu nomear. Ele conhecia a física do radar. Conhecia o atraso de propagação, o tempo de varredura do escopo, a margem de erro do doppler. O que estava vendo na tela de Brasília não respeitava essas margens. Os objetos não estavam apenas evitando os caças. Eles estavam respondendo aos caças antes dos caças se moverem. Como se soubessem a intenção do piloto antes de o piloto decidir.
+Cerqueira ouvia o rádio, o chiado constante da frequência aberta, as vozes dos pilotos que subiam e desciam em tom de voz, nunca em pânico, nunca em surpresa total — apenas numa crescente inquietação que ninguém sabia nomear. Tenente-aviador, contato visual, nada. Os objetos não fugiam. Não aceleravam para escapar. Eles simplesmente não estavam onde os caças chegavam. Um Mirage viraria para interceptar um eco a cinco mil pés, e ao atingir as coordenadas, o eco sumia. Reaparecia três quilômetros à esquerda. Ou atrás. Ou a vinte mil pés, na mesma fração de segundo.
 
 Ele olhou para o relógio na parede do CODA. Vinte horas e quinze minutos. Os caças ainda estavam no ar, queimando combustível, perseguindo sombras que o radar via e os olhos não confirmavam. Cerqueira pegou o telefone da linha segura. Não ligou para ninguém. Deixou o aparelho no ouvido, ouvindo o silêncio da linha, o chiado de fundo, a ausência de voz do outro lado.
 
-Os caças voltariam às bases sem contato. O relatório seria reservado. O caso seria chamado de Noite Oficial dos Óvnis. Em três dias, o ministro da Aeronáutica, brigadeiro Octávio Júlio Moreira Lima, convocaria uma coletiva de imprensa confirmando que cinco caças perseguiram vinte e um objetos não identificados e que nenhum foi interceptado. A natureza dos objetos, diria o ministro, permanecia não determinada.
+Ele desligou o telefone. Ficou olhando para o escopo principal. Os vinte e um pontos tinham sumido. A tela estava limpa. Apenas ecos conhecidos agora: voos comerciais, militares, treinamento. Tudo previsto. Tudo cadastrado.
 
-Cerqueira sabia o que isso significava. Não significava mistério. Significava que o Estado havia visto algo que não podia nomear e escolhera não nomear. Significava que os ecoes estavam ali, eram reais, eram detectados por instrumentos calibrados por homens treinados, e ainda assim não existiam oficialmente.
-
-Ele desligou o telefone. Ficou olhando para o escopo principal. Os vinte e um pontos tinham sumido. A tela estava limpa. Apenas ecoes conhecidos agora: voos comerciais, militares, treinamento. Tudo previsto. Tudo cadastrado.
-
-Cerqueira fechou os olhos. Ouviu, por um instante, o zumbido do radar secundário de São José dos Campos — não pelos ouvidos, mas por algo mais profundo, um tom agudo constante, 1420 MHz traduzido em pulsação cerebral. Ele tinha visto os ecoes. Havia autorizado a interceptação. Havia falado com São José. Havia sido um ouvinte.
+Cerqueira fechou os olhos. Ouviu, por um instante, o zumbido do radar secundário de São José dos Campos — não pelos ouvidos, mas por algo mais profundo, um tom agudo constante, o zumbido do radar secundário traduzido em pulsação. Ele tinha visto os ecos. Havia autorizado a interceptação. Havia falado com São José. Havia sido um ouvinte.
 
 E algo, no escuro dos céus sobre o Brasil, havia estado ouvindo de volta.
 
@@ -263,21 +255,13 @@ O tenente entrou no carro. Girava a chave. O motor não ligou na primeira tentat
 
 Mas quando chegou ao apartamento e acendeu a luz do corredor, viu o reflexo na lâmpada — não o seu próprio reflexo, mas algo que se movia com um atraso de meio segundo. Uma luz branca, intensa, no vidro da lâmpada, seguindo o movimento da sua cabeça antes de ele mover a cabeça.
 
-O tenente desligou a luz. Ficou no escuro. Não se moveu. Não ousou.
-
-Porque agora, quando piscava, ele sabia que o reflexo não piscaria junto.
-
 ---
 
 ## Estendido — Apartamento de Sérgio Mota da Silva, São José dos Campos, madrugada de 20 de maio
 
-Sérgio não dormiu naquela noite. Ficou sentado no sofá, no escuro, o fone do telefone pendendo pelo fio embaixo da mesa de centro, a televisão desligada à sua frente, o reflexo no vidro mostrando apenas ele — parado, sentado, esperando. O relógio marcava meia-noite. Depois uma hora. Depois duas.
-
-Ele não se moveu. Não ousou. Porque se se movesse, o reflexo poderia se mover junto. E se não se movesse junto — se houvesse mesmo aquele atraso de meio segundo que ele pensara ver na televisão desligada — então algo estava do outro lado do vidro, esperando que Sérgio percebesse que não estava sozinho na sala escura.
-
 Às três horas e vinte minutos, a campainha tocou.
 
-Sérgio pulou no sofá. O coração acelerou, um golpe forte no peito. Ele olhou para a porta de entrada. Ninguém tocaria a campainha às três e vinte da madrugada. Nenhum vizinho. Nenhum entregador. Nenhum familiar.
+Sérgio pulou no sofá. O coração acelerou, um golpe forte no peito. Ele encarou a porta de entrada. Ninguém tocaria a campainha às três e vinte da madrugada. Nenhum vizinho. Nenhum entregador. Nenhum familiar.
 
 A campainha tocou de novo.
 
@@ -287,35 +271,15 @@ Ele abriu a porta. Um centímetro. Dois. O ar do corredor entrou no apartamento,
 
 Sérgio fechou a porta. Trancou. Verificou o ferrolho. Duas vezes.
 
-Voltou para o sofá. Sentou-se. O relógio marcava três horas e quarenta minutos. A televisão continuava desligada. O reflexo no vidro mostrava apenas ele. Mas quando ele piscou, o reflexo não piscou junto.
-
-A estática da televisão ligou-se sozinha.
-
-Sérgio não se virou para olhar. Ele sabia o que veria. A tela branca e preta, o chiado eletrônico, e no meio do ruído — um ponto pequeno, movendo-se contra o fluxo da estática, seguindo o olhar de alguém que não estava lá para ser visto. Um eco. Um registro. Um ouvinte.
-
-Ele fechou os olhos. O som da estática encheu a sala. O som da própria respiração, muito alta no escuro. E, por baixo de tudo, o zumbido constante do radar secundário, varrendo o escopo, varrendo a noite, varrendo seu nome.
-
-Sérgio Mota da Silva.
-
-O sargento que viu os ecoes.
-
-O ouvinte que entrou no registro.
-
-Às quatro da manhã, a luz do dia entrou pelas frestas da cortina. A estática da televisão cessou, deixando apenas o silêncio — um silêncio denso, texturizado, cheio de peso, o silêncio de algo que estava ouvindo de volta. Sérgio abriu os olhos. Não se moveu. Não ousou.
-
-Porque agora, quando piscava, ele sabia que o reflexo não piscaria junto.
-
-E algo, no escuro dos céus de São Paulo, havia estado ouvindo de volta.
-
 O que não significava que o ciclo havia terminado. Significava apenas que havia começado.
 
 ---
 
 ## Apêndice — O próximo eco
 
-Você está lendo isto numa sala iluminada, ou no escuro, com o reflexo da tela no vidro à sua frente. Pise no chão. Ouça. Abaixo do silêncio da casa, abaixo do trânsito da rua, abaixo da respiração própria, há um zumbido constante — 1420 MHz traduzido em pulsação, o radar secundário de São José dos Campos varrendo não o céu, mas você.
+Você está lendo isto numa sala iluminada, ou no escuro, com o reflexo da tela no vidro à sua frente. Pise no chão. Ouça. Abaixo do silêncio da casa, abaixo do trânsito da rua, abaixo da respiração própria, há um zumbido constante — o radar secundário de São José dos Campos varrendo não o céu, mas você.
 
-Sérgio Mota da Silva anotou as coordenadas. Falou com Brasília. Viu os ecoes dançarem no escopo. E por isso entrou no registro. Você também acabou de ler os ecoes. Eles leram de volta. Agora você é ouvinte. O próximo nome abaixo de Sérgio Mota da Silva é o seu.
+Sérgio Mota da Silva anotou as coordenadas. Falou com Brasília. Viu os ecos dançarem no escopo. E por isso entrou no registro. Você também acabou de ler os ecos. Eles leram de volta. Agora você é ouvinte. O próximo nome abaixo de Sérgio Mota da Silva é o seu.
 
 Não ligue o rádio. Não responda à chamada de Brasília. Não preencha o formulário de ocorrência. O céu sobre São José dos Campos está vazio de novo — até você olhar para ele.
 

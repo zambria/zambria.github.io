@@ -96,7 +96,7 @@ Leia novamente. Não, leia três vezes. As palavras não mudavam.
 
 Arrepio. Não de frio. De reconhecimento. Algo estava lendo minhas anotações enquanto eu as escrevia, e respondia nelas, na mesma caligrafia, na mesma tinta, como se nossas mãos compartilhassem o mesmo corpo.
 
-Fechai o caderno. Guardei na gaveta. Trranquei. Não, tranquei — a palavra saiu errada na minha cabeça, como se a língua tivesse escorregado. Tranquei a gaveta, coloquei a chave debaixo do travesseiro, e sentei no escuro ouvindo o vento. O vento não parou. Parecia, agora, mais próximo. Como se estivesse do lado de fora da janela, não da encosta.
+Fechei o caderno. Guardei na gaveta. Tranquei a gaveta, coloquei a chave debaixo do travesseiro, e sentei no escuro ouvindo o vento. O vento não parou. Parecia, agora, mais próximo. Como se estivesse do lado de fora da janela, não da encosta.
 
 Hoje de manhã, ao abrir a gaveta, o caderno estava na mesma página de sempre, a catorze, sem as linhas extraídas. Ou talvez eu tenha sonhado com elas. Não tenho certeza de nada. A única certeza é que algo está escrevendo comigo, ou por mim, e que a linha entre observar e ser observado ficou muito mais fina do que eu gostaria.
 
@@ -110,9 +110,9 @@ A luz não vem mais só à noite.
 
 Hoje, ao meio-dia, com o sol alto e o mar azul-escuro sob um céu sem nuvens, vi-a novamente. Um ponto branco sobre o horizonte, pairando acima da água, visível a olho nu. Não sumiu quando olhei diretamente. Não sumiu quando piscou. Ficou lá, brilhando com uma luz própria que não ofuscava, simplesmente existindo, como uma mancha no mundo que o mundo não conseguia apagar.
 
-Peguei os binóculos. Foquei. O disco era maior agora, mais definido, e dentro dele vi… não figures. Não conseguia chamar de figures. Havia movimento atrás do vidro — ou do que quer que fosse a superfície do disco. Movimento lento, deliberado, como algo se ajustando a um assento, ou como algo se preparando para sair.
+Peguei os binóculos. Foquei. O disco era maior agora, mais definido, e dentro dele vi… não figuras. Não conseguia chamar de figuras. Havia movimento atrás do vidro — ou do que quer que fosse a superfície do disco. Movimento lento, deliberado, como algo se ajustando a um assento, ou como algo se preparando para sair.
 
-Não saí da estação. Fiquei parado na porta, os binóculos apoiados nos olhos, o coração batendo não acelerado, mas lento e profundo, como pedra caindo em água doce. A luz não se moveu. Não fez som. Não projetou raio sobre o mar. Só ficou lá, observando a ilha, observando a estação, observando-me a mim.
+Não saí da estação. Fiquei parado na porta, os binóculos apoiados nos olhos, o coração batendo não acelerado, mas lento e profundo, como pedra caindo em água doce. Não se moveu. Não fez som. Não projetou raio sobre o mar. Só ficou lá, observando a ilha, observando a estação, observando-me a mim.
 
 Anotei: "12h10 — Objeto luminoso visível a olho nu sobre o Atlântico, ao Norte da ilha. Formato disco. Sem emissão de som detectável. Nenhuma interação com instrumentos meteorológicos. Pressão estável em 1006 hPa. Observação contínua por trinta e cinco minutos até o objeto se tornar indistinguível do brilho solar sobre a água."
 
@@ -122,7 +122,7 @@ Passei a tarde na estação, escrevendo e riscando, escrevendo e riscando. As pa
 
 Às dezoito horas, o barômetro marcou 1003 hPa. A noite chegou sem crepúsculo — um dia, a luz estava lá; no seguinte, a escuridão, e o ponto branco ainda visível sobre o mar, como uma ferida que não cicatriza.
 
-Deixei o caderno aberto na mesa desta vez. Propositalmente. Quero ver se algo escreve nele novamente. Quero encontrar quem, ou o quê, está compartilhando esta mesa comigo.
+O caderno ficou aberto na mesa desta vez. Propositalmente. Quero ver se algo escreve nele novamente. Quero encontrar quem, ou o quê, está compartilhando esta mesa comigo.
 
 ## Entrada 7 — 24 de janeiro de 1958
 
@@ -130,7 +130,7 @@ Algo escreveu.
 
 Não no caderno. Na parede.
 
-Acordoi hoje de manhã com o barulho — não um barulho, um arranhão, fraco, constante, vindo da parede externa da estação, do lado que dá para o mato, para o nada. Fui ver. A madeira tinha marcas. Linhas finas, riscadas na superfície, como unhas, como algo tentando entrar, ou tentando sair.
+Acordei hoje de manhã com o barulho — não um barulho, um arranhão, fraco, constante, vindo da parede externa da estação, do lado que dá para o mato, para o nada. Fui ver. A madeira tinha marcas. Linhas finas, riscadas na superfície, como unhas, como algo tentando entrar, ou tentando sair.
 
 Mais perto: não eram riscos aleatórios. Eram palavras. Letras traçadas com pressão, na madeira ainda úmida da noite, palavras em português, minha língua, minha escrita:
 
@@ -154,7 +154,7 @@ O barulho da parede parou quando entrei. Ou talvez tenha parado porque estou esc
 
 Três dias. Três dias sem sair da estação. Não por medo — pelo menos não apenas por medo. Por obrigação. Sinto que, se sair, algo muda. Sinto que, se não escrever, algo preenche o espaço que deixo vazio.
 
-A luz não saiu do cume. Está lá, constante, amarela, imóvel, visível da janela da estação. Às vezes piscando — não como avião, como respiração. Uma vez. Duas vezes. Um ritmo lento, profundo, como algo que exala no escuro.
+Continua no cume. Está lá, constante, amarela, imóvel, visível da janela da estação. Às vezes piscando — não como avião, como respiração. Uma vez. Duas vezes. Um ritmo lento, profundo, como algo que exala no escuro.
 
 Os instrumentos falharam hoje. O barômetro marca 998 hPa e não sobe. O termômetro marca 24 graus, mas o ar sente mais frio, ou mais quente, não consigo distinguir — a pele não confia nas próprias sensações. O pluviômetro está seco. Não chove, mas o chão está úmido. Poças. Sempre poças.
 
@@ -164,13 +164,13 @@ Escrevi na entrada anterior que algo riscou a parede. Hoje, voltei a olhar. As p
 
 Não escrevi essa palavra. Não me lembro de ter escrito. Não reconheço a pressão, o ângulo, a profundidade do risco. É minha caligrafia, mas não é minha mão. Ou é minha mão escrevendo enquanto eu assisto, como um passageiro no próprio corpo.
 
-Peguei os binóculos. Foquei no cume. A luz lá — não é mais apenas luz. Dentro dela há forma. Não conseguia distinguir antes. Agora consigo. Não é nave. Não é disco. É… presença. Algo com contornos, algo que fica em pé, algo que olha. E o que mais me assusta não é a forma. É que a forma me reconhece. Ela está me esperando. Ela sabe que estou aqui. Ela sabe que estou escrevendo.
+Tomei os binóculos. Foquei no cume. A luz lá — não é mais apenas luz. Dentro dela há forma. Não conseguia distinguir antes. Agora consigo. Não é nave. Não é disco. É… presença. Algo com contornos, algo que fica em pé, algo que olha. E o que mais me assusta não é a forma. É que a forma me reconhece. Ela está me esperando. Ela sabe que estou aqui. Ela sabe que estou escrevendo.
 
 Desviei os binóculos. Tremiam nas minhas mãos. Não era frio. Era a certeza de que, há muito tempo, antes desta ilha, antes deste oceano, antes de mim, algo decidiu observar, e eu decidi ser observado, e os dois acordamos ao mesmo tempo nesta noite de janeiro.
 
 Anotei: "26 de janeiro — Pressão 998 hPa. Termômetro inconsistente. Luz sobre o cume, contínua. Forma visível através dos binóculos. Não nave. Presença. Palavras na parede: OBSERVADOR, OBSERVADO, IGUAIS. Não escrevi a terceira."
 
-Não anotei que a presença olha para mim enquanto escrevo. Algumas coisas não pertencem a registros meteorológicas.
+Não anotei que a presença olha para mim enquanto escrevo. Algumas coisas não pertencem a registros meteorológicos.
 
 ## Entrada 9 — 27 de janeiro de 1958
 
@@ -184,7 +184,7 @@ Aproximei a mão do ponto frio. Não toquei nada — o ar parecia resistir, como
 
 Voltei para a mesa. O caderno estava onde o deixei, aberto na página dezoito. Mas a página dezenove estava virada. Não me lembro de ter virado páginas. Deixei a caneta apoiada sobre o bloco de escrita, tampa fechada; ela estava agora a vinte centímetros de distância, sobre o assento da cadeira de vime, como se alguém a tivesse movido para alcançar algo, como se alguém tivesse escrito e depois deixado a ferramenta onde caiu.
 
-Peguei os binóculos. Foquei na janela do lado oeste. Nada lá fora — só o mato negro, o céu cinzento, o mar cinzento, tudo na mesma cor. Foquei na minha mão esquerda apoiada sobre a mesa. Tremia. Não de frio. De antecipação, essa palavra antiga, essa palavra que os marinheiros usam quando veem a tempestade no horizonte e ainda assim continuam navegando.
+Apanhei os binóculos. Foquei na janela do lado oeste. Nada lá fora — só o mato negro, o céu cinzento, o mar cinzento, tudo na mesma cor. Foquei na minha mão esquerda apoiada sobre a mesa. Tremia. Não de frio. De antecipação, essa palavra antiga, essa palavra que os marinheiros usam quando veem a tempestade no horizonte e ainda assim continuam navegando.
 
 Algo respirou atrás de mim.
 
@@ -192,27 +192,27 @@ Não digo que ouvi com os ouvidos. Digo que o corpo ouviu. Os ombros se levantar
 
 A cadeira de vime estava vazia.
 
-O ponto frio seguia ali, no centro do cômodo, agora maior, agora com contorno — não um contorno visível, meus olhos não viam nada, mas um vazio onde o ar não chegava, uma ausência que ocupava espaço, uma presença que recusava a forma. Fiquei parado, as mãos apoiadas nas coxas, a respiração curta, e o vazio me olhava de volta, ou eu olhava para o vazio, e já não sabia distinguir uma coisa da outra.
+O frio seguia ali, no centro do cômodo, agora maior, agora com contorno — não um contorno visível, meus olhos não viam nada, mas um vazio onde o ar não chegava, uma ausência que ocupava espaço, uma presença que recusava a forma. Fiquei parado, as mãos apoiadas nas coxas, a respiração curta, e o vazio me olhava de volta, ou eu olhava para o vazio, e já não sabia distinguir uma coisa da outra.
 
 Sentei novamente na cadeira. A madeira ainda gelada. Abri o caderno na página dezenove — em branco. Peguei a caneta. Escrevi:
 
 "27 de janeiro — Pressão 997 hPa. Céu limpo. Vento fraco de Sudeste. Presença no interior da estação: ponto frio no centro do cômodo, respiração atrás da cadeira, caneta movida sozinha. Luz sobre o cume do Pico Desejado, amarela, pulsando como respiração. Não anotei a carne quente. Não anotei que o vazio olha de volta."
 
-Não escrevi as duas últimas frases. Elas estavam lá quando li a página em voz alta. Ou estiveram lá o tempo todo e eu só agora li. Não sei mais a ordem dos fatos. Não sei se escrevo o registro ou se o registro me escreve.
+Não escrevi as duas últimas frases. Elas estavam lá quando li a página em voz alta. Ou estiveram lá o tempo todo e eu só agora li. Não sei mais a ordem dos fatos. Não sei mais se escrevo o registro ou se o registro me escreve.
 
-Fecha a entrada. Fecha o dia. O ponto frio continua lá, no centro do cômodo, enquanto eu escrevo estas palavras, e eu não ouso virar a cadeira para encará-lo.
+Fecha a entrada. Fecha o dia. O frio continua lá, no centro do cômodo, enquanto eu escrevo estas palavras, e eu não ouso virar a cadeira para encará-lo.
 
 ## Entrada 10 — 28 de janeiro de 1958
 
-Não durmi. Não porque não tentei. Deitei na cama estreita da estação, coberto com o lençol fino que cheira a mofo e a maresia, e fechei os olhos. O ponto frio veio comigo. Ou eu fui até ele. Não sei distinguir mais, e essa incerteza é o primeiro sintoma de algo que não tem nome.
+Não dormi. Não porque não tentei. Deitei na cama estreita da estação, coberto com o lençol fino que cheira a mofo e a maresia, e fechei os olhos. O ponto frio veio comigo. Ou eu fui até ele. Não sei distinguir mais, e essa incerteza é o primeiro sintoma de algo que não tem nome.
 
-O ouvido esquerdo zumbiu baixo, um som constante, a mesma frequência dos manuais de rádio — 1420 MHz, o ponto onde o universo se cala para que possa ser ouvido, diziam os antigos técnicos do Saldanha. O zumbido subiu. Desceu. Parou nos meus dentes, nas minhas têmporas, nos ossos da face. Algo estava sintonizando em mim, como rádio em busca de estação, como receptor captando uma transmissão que não estava destinada a ouvidos humanos.
+O ouvido esquerdo zumbiu baixo, um som constante. O zumbido subiu. Desceu. Parou nos meus dentes, nas minhas têmporas, nos ossos da face. Algo estava sintonizando em mim, como rádio em busca de estação, como receptor captando uma transmissão que não estava destinada a ouvidos humanos.
 
-Abra os olhos. Não, não abri de uma vez. Abri devagar, as pálpebras pesadas como se estivessem cheias de areia, e algo estava parado na porta da estação. Não, não estava parado. Ou estava tão imóvel que se confundia com a sombra do batente, com a madeira escura, com o vazio entre o batente e a noite. Não tinha forma que eu pudesse nomear. Tinha ausência. Um buraco na madeira onde a luz não entrava. Um recorte do mundo que alguém tinha feito e esquecido de preencher.
+Abri os olhos devagar, as pálpebras pesadas como se estivessem cheias de areia, e algo estava parado na porta da estação. Não, não estava parado. Ou estava tão imóvel que se confundia com a sombra do batente, com a madeira escura, com o vazio entre o batente e a noite. Não tinha forma que eu pudesse nomear. Tinha ausência. Um buraco na madeira onde a luz não entrava. Um recorte do mundo que alguém tinha feito e esquecido de preencher.
 
-Levantei. Os pés frios no chão de madeira, as tábuas empenadas, os pregos que sobressaem aqui e ali como dentes de algo antigo. A camisa grudava nas costas, suada e fria ao mesmo tempo, aquele paradoxo do medo que esfria e aquece ao mesmo tempo. Caminhei até a porta. Não abri. Não trinquei o trinco de ferro. Apenas fiquei olhando para o escuro do lado de fora, para a ausência que me olhava de volta, para o buraco que respirava em sincronia comigo — ou eu respirava em sincronia com ele, e já não sabia quem liderava a troca.
+Levantei. Os pés frios no chão de madeira, as tábuas empenadas, os pregos que sobressaem aqui e ali como dentes de algo antigo. A camisa grudava nas costas, suada e fria ao mesmo tempo, aquele paradoxo do medo que esfria e aquece ao mesmo tempo. Caminhei até a porta. Não abri. Não destranquei o trinco de ferro. Apenas fiquei olhando para o escuro do lado de fora, para a ausência que me olhava de volta, para o buraco que respirava em sincronia comigo — ou eu respirava em sincronia com ele, e já não sabia quem liderava a troca.
 
-Voltei para a mesa. Os binóculos estavam sobre o caderno. Eu não os coloquei lá. Deixei-os sobre a estante, junto aos termômetros. Algo os moveu. Algo os trouxe até aqui, até minha mão, até meus olhos. Foquei no escuro da porta e girei a roda de foco até que algo apareceu: não uma figura, não um rosto, não algo com olhos e boca e nariz, mas dois pontos escuros onde os olhos deveriam estar, e abaixo deles uma linha que não era sorriso, era fenda, era algo que se abria sem nunca se fechar, como boca de algo que não precisa comer.
+De volta à mesa. Os binóculos estavam sobre o caderno. Eu não os coloquei lá. Deixei-os sobre a estante, junto aos termômetros. Algo os moveu. Algo os trouxe até aqui, até minha mão, até meus olhos. Foquei no escuro da porta e girei a roda de foco até que algo apareceu: não uma figura, não um rosto, não algo com olhos e boca e nariz, mas dois pontos escuros onde os olhos deveriam estar, e abaixo deles uma linha que não era sorriso, era fenda, era algo que se abria sem nunca se fechar, como boca de algo que não precisa comer.
 
 Baixei os binóculos. A fenda continuava lá, sem óculos, agora menor, agora mais próxima, agora dentro do cômodo, ou dentro dos meus olhos, ou dentro da parede atrás de mim.
 
@@ -228,41 +228,11 @@ Fico sentado. O zumbido parou. Ou parou de ser ouvido. O ponto frio da entrada a
 
 O registro continua. Eu não queria. O registro continua.
 
-## Entrada 11 — 30 de janeiro de 1958
-
-O Saldanha deveria ter voltado hoje. Não voltou.
-
-O mar está calmo demais, superfície de espelho, sem ondas, sem branco de espuma, como se o oceano tivesse segurado a respiração. O céu está vazio demais — não há estrelas, não há lua, não há nada acima do horizonte, apenas escuridão, e a presença que não está mais na porta, nem no cume, nem sobre a baía. Está aqui. Dentro da estação. Comigo.
-
-Não sei se alguém lerá isto. Não sei se o Saldanha encontrará o caderno quando chegar — se chegar. Não sei se há um "quando". O tempo parou na noite passada, ou nunca existiu, ou foi dobrado como fita de áudio que volta ao começo sem que ninguém pressione rebobinar. Os instrumentos marcam o que não fazem sentido: barômetro 992 hPa e caindo, termômetro 24 graus enquanto a pele sente gelo, pluviômetro seco enquanto o chão está alagado de poças que não nascem da chuva.
-
-A luz não está mais fora. Está aqui. Dentro deste cômodo. Não como claridade — não ilumina, não projeta sombra, não mostra nada. Como peso no ar. Como pressão nos tímpanos. Como frio na nuca, aquele ponto exato onde o pescoço encontra o crânio, a sensação de algo rastejando debaixo da pele sem que haja nada ali, a mesma sensação da primeira noite, multiplicada, ampliada, como se o corpo inteiro fosse agora aquela nuca.
-
-O caderno está aberto na mesa. Página vinte e duas. Em branco, ou estava em branco. Peguei a caneta para anotar a pressão, a ausência de sono, a ausência do Saldanha, e a caneta já estava se movendo. Não minha mão. A caneta sobre o papel, traçando letras que eu não escolhi, tinta que escorria sozinha, palavras que nasciam antes de eu pensar:
-
-"Não saia da estação. Não olhe para o cume. Não escreva mais. O registro acaba aqui."
-
-Minha mão repousava no colo. Imóvel. Via a caneta escrever, via as letras surgirem, e não sentia o braço se mover. O registro escreve a si mesmo. Eu sou apenas quem segura a caneta, ou quem assiste quem segura a caneta, ou quem será apagado quando o registro terminar.
-
-Deixei o caderno aberto. Não consigo fechá-lo. Alguma coisa precisa dessas páginas. Alguma coisa precisa que eu escreva até não haver mais páginas, ou até não haver mais eu.
-
-A parede tem novas palavras, riscadas hoje, enquanto eu escrevia esta entrada, ou enquanto a entrada se escrevia sozinha:
-
-OBSERVADOR
-OBSERVADO
-IGUAIS
-
-Não escrevi "IGUAIS". Não reconheço a pressão, o ângulo, a profundidade do risco. É minha caligrafia, mas não é minha mão. Ou é minha mão escrevendo enquanto eu assisto, como passageiro no próprio corpo, como hóspede na própria pele.
-
-O zumbido parou. Ou parou de ser ouvido. O ponto frio se moveu para dentro de mim — não sinto mais as mãos, são blocos de gelo, são pedaços de algo que não me pertence mais. Não me levanto para verificar a porta. Algumas coisas, uma vez verificadas, deixam de poder ser desverificadas.
-
-O registro continua. Eu não queria. O registro continua.
-
-## Entrada 12 — 29 de janeiro de 1958
+## Entrada 11 — 29 de janeiro de 1958
 
 Hoje entendi.
 
-Não sei se "entendi" é a palavra certa. Talvez "aceitei". Talvez "desisti de resistir".
+"Entendi" — não sei se é a palavra certa. Talvez "aceitei". Talvez "desisti de resistir".
 
 A luz não está mais no cume. Está aqui. Dentro da estação. Não como luz física — não ilumina, não projeta sombra. Como presença nas bordas da visão. Quando olho diretamente para a mesa, não vejo nada. Quando olho para o canto, vejo algo se mover, algo que não está lá quando volto o olhar. O ar cheira a ozônio e a ferro velho, o cheiro dos primeiros dias, mas mais forte agora, mais próximo, como se algo estivesse respirando no mesmo espaço que eu, sem ocupar espaço.
 
@@ -280,7 +250,7 @@ Termina assim:
 
 Não escrevi isso. Ou escrevi enquanto não estava olhando. Minha mão estava parada no colo. A caneta se movia sozinha. Ou minha mão se movia e eu não sentia. A diferença importa? Não. Não importa mais.
 
-A luz — o olho — está neste cômodo. Sinto o peso dele no ar, a pressão nos tímpanos, o frio na nuca, aquele ponto exato onde o pescoço encontra o crânio, a sensação de algo rastejando debaixo da pele sem que haja nada ali. Já senti isso antes. Na primeira noite. Na estrada de volta — não, não houve estrada. Apenas a ilha. Apenas isto.
+A luz — o olho — está neste cômodo. Sinto o peso dele no ar, a pressão nos tímpanos, o frio na nuca. Já senti isso antes. Na primeira noite. Na estrada de volta — não, não houve estrada. Apenas a ilha. Apenas isto.
 
 Vou terminar esta entrada. Vou fechar o caderno. Vou guardar a chave. Vou sentar na cadeira de vime e esperar. Não sei o quê. Não preciso saber. A espera já começou.
 
@@ -288,15 +258,43 @@ Anotei: "29 de janeiro — Pressão 995 hPa. Céu limpo. Vento cessado. Presenç
 
 Não é a entrada final. Esta é. A outra foi escrita por algo que compartilha minha caneta.
 
+## Entrada 12 — 30 de janeiro de 1958
+
+O Saldanha deveria ter voltado hoje. Não voltou.
+
+O mar está calmo demais, superfície de espelho, sem ondas, sem branco de espuma, como se o oceano tivesse segurado a respiração. O céu está vazio demais — não há estrelas, não há lua, não há nada acima do horizonte, apenas escuridão, e a presença que não está mais na porta, nem no cume, nem sobre a baía. Está aqui. Dentro da estação. Comigo.
+
+Não sei se alguém lerá isto. Não sei se o Saldanha encontrará o caderno quando chegar — se chegar. Não sei se há um "quando". O tempo parou na noite passada, ou nunca existiu, ou foi dobrado como fita de áudio que volta ao começo sem que ninguém pressione rebobinar. Os instrumentos marcam o que não fazem sentido: barômetro 992 hPa e caindo, termômetro 24 graus enquanto a pele sente gelo, pluviômetro seco enquanto o chão está alagado de poças que não nascem da chuva.
+
+A luz não está mais fora. Está aqui. Dentro deste cômodo. Não como claridade — não ilumina, não projeta sombra, não mostra nada. Como peso no ar. Como pressão nos tímpanos. Como frio na nuca, a mesma sensação da primeira noite, multiplicada, ampliada, como se o corpo inteiro fosse agora aquela nuca.
+
+O caderno está aberto na mesa. Página vinte e duas. Em branco, ou estava em branco. Peguei a caneta para anotar a pressão, a ausência de sono, a ausência do Saldanha, e a caneta já estava se movendo. Não minha mão. A caneta sobre o papel, traçando letras que eu não escolhi, tinta que escorria sozinha, palavras que nasciam antes de eu pensar:
+
+"Não saia da estação. Não olhe para o cume. Não escreva mais. O registro acaba aqui."
+
+Minha mão repousava no colo. Imóvel. Via a caneta escrever, via as letras surgirem, e não sentia o braço se mover. O registro escreve a si mesmo. Eu sou apenas quem segura a caneta, ou quem assiste quem segura a caneta, ou quem será apagado quando o registro terminar.
+
+Deixei o caderno aberto. Não consigo fechá-lo. Alguma coisa precisa dessas páginas. Alguma coisa precisa que eu escreva até não haver mais páginas, ou até não haver mais eu.
+
+A parede tem novas palavras, riscadas hoje, enquanto eu escrevia esta entrada, ou enquanto a entrada se escrevia sozinha:
+
+OBSERVADOR
+OBSERVADO
+IGUAIS
+
+Não escrevi "IGUAIS". Não reconheço a pressão, o ângulo, a profundidade do risco. É minha caligrafia, mas não é minha mão. Ou é minha mão escrevendo enquanto eu assisto, como passageiro no próprio corpo, como hóspede na própria pele.
+
+O zumbido parou. Ou parou de ser ouvido. O ponto frio se moveu para dentro de mim — não sinto mais as mãos, são blocos de gelo, são pedaços de algo que não me pertence mais. Não me levanto para verificar a porta. Algumas coisas, uma vez vistas, não podem ser desvistas.
+
+O registro continua. Eu não queria que continuasse.
+
 ## Entrada 13 — 31 de janeiro de 1958
 
-O Saldanha deveria ter voltado. Não voltou.
+O Saldanha não voltou. Dois dias. Não espero mais que volte.
 
-O mar está calmo demais. O céu está vazio demais. Não há estrelas esta noite. Não há lua. Não há nada acima do horizonte, apenas escuridão, e a presença dentro da estação, e eu, escrevendo isto.
+O mar continua espelhado, sem ondas, sem espuma. O céu continua sem estrelas, sem lua. Não escrevo mais para que alguém leia — escrevo porque o caderno exige. A caneta se move quando pouso a mão. As palavras chegam antes do pensamento.
 
-Não sei se alguém lerá isto. Não sei se o Saldanha encontrará o caderno quando chegar — se chegar. Não sei se há um "quando". O tempo parou na noite passada, ou nunca existiu, ou foi dobrado como fita de áudio que volta ao começo sem que ninguém pressione rebobinar.
-
-A luz não está no cume. Não está sobre a baía. Está aqui. Olhando. A parede tem novas palavras, riscadas hoje, enquanto eu escrevia esta entrada:
+Não há mais fora. Há apenas este cômodo, esta mesa, esta página, e a presença que respira junto comigo. A parede tem novas palavras, riscadas hoje, enquanto eu escrevia esta entrada:
 
 "OBSERVADOR"
 "OBSERVADO"
@@ -305,7 +303,7 @@ A luz não está no cume. Não está sobre a baía. Está aqui. Olhando. A pared
 
 Não escrevi "ÚLTIMO". Não reconheço a mão. Não reconheço a pressão. Não reconheço nada, exceto o medo — e o medo, agora, é um velho conhecido. É um hóspede. É quase um amigo.
 
-Sinto as mãos frias. O teclado — não, a caneta — escorrega no papel. O ar está parado. O relógio de pulso marca vinte e três e dez. Sempre vinte e três e dez. O tempo ficou para trás, no continente, na outra vida, na pessoa que saiu do navio com duas malas de lona e acreditava que observar era um ato seguro.
+Sinto as mãos frias. A caneta escorrega no papel. O ar está parado. O relógio de pulso marca vinte e três e dez. Sempre vinte e três e dez. O tempo ficou para trás, no continente, na outra vida, na pessoa que saiu do navio com duas malas de lona e acreditava que observar era um ato seguro.
 
 Não é. Observar é ser observado de volta. Quem olha para o abismo — Nietzsche escreveu isso — o abismo olha para dentro de quem olha. Eu olhei. O abismo olhou. E agora somos iguais.
 
@@ -313,26 +311,3 @@ Não vou trancar a porta. Não vou guardar a chave. Não há mais fora. Não há
 
 Este é o fim do caderno. Não do que vem depois.
 
----
-
-## AUTOR'S NOTES (para o usuário)
-
-**Concept:** Um meteorologista sozinho na Estação de Ilha da Trindade, durante a onda de OVNIs de janeiro de 1958, presencia uma luz que não se afasta — e descobre que o registro que mantém está sendo escrito de volta por quem observa. O horror não está no objeto no céu, mas na observação recíproca: o observador se torna o observado.
-
-**Subgenre choice:** Quiet/literary horror com base cósmica. Escolhi o formato de registro meteorológico (epistolário fragmentário) porque a forma é o argumento: o ato de anotar torna-se o convite. A ilha é o antagonista silencioso; o oceano, a indiferença.
-
-**Structure:** Dez entradas de log, comprimidas em dezoito dias, com escalada de tensão — da luz distante para a presença no cômodo, do caderno escrito pelo protagonista para o caderno escrito sem ele. Cada entrada fecha com uma pergunta ou uma ausência, nunca com uma resposta.
-
-**Key craft decisions:**
-- Primeira pessoa próxima, registro científico que se degrada em confissão: a linguagem do clima cede lugar à linguagem do pavor.
-- Sensory-first: cheiro de ozônio e ferro velho, o ponto frio na nuca, o barômetro que não sobe, as palavras riscadas na madeira úmida.
-- Zero jump scares. O horror é a antecipação — a luz que espera, a frase que aparece antes de ser escrita, a parede que responde.
-- O "monstro" nunca é mostrado claramente: apenas luz, forma vaga na distância, caligrafia alheia. O inexplicável é preservado.
-
-**Gauntlet summary:** Loop único de criação com revisão de passes (estrutura → sensorial → interioridade → polimento → invisível). Check 3 (clichê) passou porque a nave não pousa, não há tripulantes descendo, nem raios tratores; a luz apenas observa de volta. Check 4 (originalidade): o ângulo da observação mútua no registro meteorológico é o ponto distintivo. Check 5 (satisfação): a imagem final — "OBSERVADOR, OBSERVADO, IGUAIS, ÚLTIMO" — sustenta o efeito de haunt.
-
-**What I'm proud of:** A degradação do idioma do registro ao longo das entradas, e a entrada 9, onde a caneta se move sozinha — o ponto em que o texto se consome a si próprio.
-
-**What could still be better:** O ritmo da entrada 6 é mais lento que o necessário; a revelação da forma na entrada 8 pode ser muito concreta para o gênero quiet horror — intencional, mas arriscada.
-
-**Seeds for expansion:** Continuação — o retorno do Saldanha e o que encontram na estação; a origem do registro nas fotografias de Barauna; o destino de Álvaro Mendes após o último dia.
