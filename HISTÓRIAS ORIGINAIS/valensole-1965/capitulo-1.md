@@ -15,21 +15,21 @@ fontes:
 
 ## I. O campo antes do sol nascer
 
-O universo, na minha experiência, não fala francês. Também não fala provençal, a língua áspera dos meus avós, nem o silêncio que costuma reinar entre as fileiras de lavanda quando o sol ainda não rompeu a linha dos montes. O universo fala em cheiro. Ou melhor: o universo se deixa sentir pelo cheiro, e quem passa a vida entre plantas aprende a ler esse alfabeto sutil antes de ler qualquer outra coisa.
+O universo, na minha experiência, não fala francês. Também não fala provençal, a língua áspera dos meus avós, nem o silêncio que costuma reinar entre as fileiras quando o sol ainda não rompeu a linha dos montes. O universo fala em cheiro. Ou melhor: o universo se deixa sentir pelo cheiro, e quem passa a vida entre plantas aprende a ler esse alfabeto sutil antes de ler qualquer outra coisa.
 
 Meu nome é Maurice Masse. Tenho quarenta e dois anos. Sou lavicultor. Vivo no planalto de Valensole, nos Alpes-de-Haute-Provence, onde a terra é branca, seca, cravejada de pedras de calcário que despedaçam a enxada se você não for cuidadoso, e onde o ar carrega, quase o ano inteiro, o perfume doce e levemente amargo da Lavandula angustifolia. Minha propriedade tem sete hectares. Três são lavanda. O resto é trigo, olivais e um pouco de vinha para consumo próprio. Não sou rico. Sou dono da terra, o que em Valensole significa ser dono de pouco mais que o pó e o suor.
 
-Acordo às quatro da manhã, como todos os dias de julho. A casa é de pedra, grossa, fresca, construída por meu avô com pedras retiradas desse mesmo solo. Claire ainda dorme. Dormir é a palavra generosa; Claire deita-se e fica imóvel, os olhos abertos no escuro, ouvindo o relógio de cozinha marcar o tempo como se cada segundo fosse uma contagem regressiva para algo que ela não quer nomear. Nós não falamos muito, ultimamente. A palavra que não dizemos é a de nossa filha, que saiu para Lyon aos dezoito e nunca mais voltou morar aqui. O quarto dela fica intacto, a cama feita, o pó se acumulando nos móveis como uma neve branca e lenta. É essa neve que compartilhamos, Claire e eu, em silêncio.
+Acordo às quatro da manhã, como todos os dias de julho. A casa é de pedra, grossa, fresca, construída por meu avô com pedras retiradas desse mesmo solo. Claire ainda dorme. Dormir é a palavra generosa; Claire deita-se e fica imóvel, os olhos abertos no escuro, ouvindo o relógio de cozinha marcar o tempo como se cada segundo fosse uma contagem regressiva para aquilo que ela não quer nomear. Nós não falamos muito, ultimamente. A palavra que não dizemos é a de nossa filha, que saiu para Lyon aos dezoito e nunca mais voltou morar aqui. O quarto dela fica intacto, a cama feita, o pó se acumulando nos móveis como uma neve branca e lenta. É essa neve que compartilhamos, Claire e eu, em silêncio.
 
-Desço as escadas de pedra, descalço, o chão frio sob os pés. Vou à cozinha, acendo o fogão a lenha, preparo o café. O cheiro do café cruza o da lavanda que entra pela janela aberta — pela noite, as flores liberam um perfume mais intenso, mais úmido, quase animal. Bebo o café preto, sem açúcar, olhando para o campo através da janela da cozinha. As fileiras de lavanda se estendem até o horizonte, cinza-prateadas sob a lua minguante, como um exército adormecido. Os talos estão prontos para a colheita. Em duas semanas, talvez menos, o cheiro deste campo encherá os frascos de óleo essencial que levo ao mercado de Manosque. As pessoas compram o óleo porque dizem que acalma. Não sabem que a calmaria tem preço.
+Desço as escadas de pedra, descalço, o chão frio sob os pés. Vou à cozinha, acendo o fogão a lenha, preparo o café. O cheiro do café cruza o da lavanda que entra pela janela aberta — pela noite, as flores liberam um perfume mais intenso, mais úmido, quase animal. Bebo o café preto, sem açúcar, olhando para o campo através da janela da cozinha. As fileiras se estendem até o horizonte, cinza-prateadas sob a lua minguante, como um exército adormecido. Os talos estão prontos para a colheita. Em duas semanas, talvez menos, o cheiro deste campo encherá os frascos de óleo essencial que levo ao mercado de Manosque. As pessoas compram o óleo porque dizem que acalma. Não sabem que a calmaria tem preço.
 
-Saio de casa às quatro e trinta. O ar ainda é frio, mas carrega a promessa do calor que virá. Caminho entre as fileiras. A enxada ao ombro. As botas de couro, já gastas, esmagam talos secos — *estalo, estalo*, um som miúdo que acompanha meus passos. Eu conheço cada curva deste campo. Sei onde o solo é mais fundo, onde as pedras afloram, onde a lavanda cresce mais farta e onde fica rala, amarelada, como se a terra tivesse esquecido como alimentá-la. Conheço o cheiro de cada seção. A seção norte, mais próxima do bosque de carvalho, tem um perfume mais verde, mais cru. A seção sul, exposta ao sol pleno, é mais doce, mais madura, quase de fruta seca. A seção oeste, a mais distante, próxima à cerca de arame farpado que divide minha terra da do vizinho, tem um cheiro que eu nunca consegui nomear — não exatamente lavanda, não exatamente outra coisa. Um cheiro de terra aquecida, de pó velho, de algo que esteve enterrado e foi desenterrado.
+Saio de casa às quatro e trinta. O ar ainda é frio, mas carrega a promessa do calor que virá. Caminho entre as fileiras. A enxada ao ombro. As botas de couro, já gastas, esmagam talos secos — *estalo, estalo*, um som miúdo que acompanha meus passos. Eu conheço cada curva deste campo. Sei onde o solo é mais fundo, onde as pedras afloram, onde a lavanda cresce mais farta e onde fica rala, amarelada, como se a terra tivesse esquecido como alimentá-la. Conheço o cheiro de cada seção. A seção norte, mais próxima do bosque de carvalho, tem um perfume mais verde, mais cru. A seção sul, exposta ao sol pleno, é mais doce, mais madura, quase de fruta seca. A seção oeste, a mais distante, próxima à cerca de arame farpado que divide minha terra da do vizinho, tem um cheiro que eu nunca consegui nomear — não exatamente lavanda, não exatamente outra coisa. Um cheiro de terra aquecida, de pó velho, do que esteve enterrado e foi desenterrado.
 
 É nessa seção oeste que noto, hoje, a diferença.
 
-Não é nada dramático. Não é um círculo nas plantas, não é um sinal de fogo. É apenas… o cheiro. Misturado ao lavanda, há algo mais. Algo que parece *ferver* sob as flores. Um cheiro de ozônio, de metal quente, de pedra partida sob pressão. E por baixo disso, um cheiro doce — mel quente, mas um mel que tivesse queimado no fundo da panela, um doce que leva enjoo.
+Não é nada dramático. Não é um círculo nas plantas, não é um sinal de fogo. É só… o cheiro. Misturado ao lavanda, há outra coisa. Um cheiro que parece *ferver* sob as flores. Um cheiro de ozônio, de metal quente, de pedra partida sob pressão. E por baixo disso, um cheiro doce — mel quente, mas um mel que tivesse queimado no fundo da panela, um doce que leva enjoo.
 
-Eu paro. Encosto as mãos nos joelhos. Respiro. O cheiro entra, sai, entra. Não é desagradável. É apenas… errado. O campo não cheira assim. A lavanda não cheira assim.
+Eu paro. Encosto as mãos nos joelhos. Respiro. O cheiro entra, sai, entra. Não é desagradável. É… errado. O campo não cheira assim. A lavanda não cheira assim.
 
 O silêncio também mudou. Sempre há cigarras no planalto de Valensole em julho, mesmo ao amanhecer, um zumbido contínuo e exaustivo que preenche o ar. Hoje, as cigarras se calaram. Não gradualmente. De uma vez. Como se alguém tivesse apertado um botão de mudo no mundo. O silêncio que segue é pesado. Tem peso. É um silêncio que você sente nos tímpanos, uma pressão sutil que faz o sangue latejar nos ouvidos.
 
@@ -37,13 +37,13 @@ Eu olho ao redor. Nada. Apenas o campo, as pedras, o céu claro se tornando azul
 
 E então, a mudança no ar.
 
-Não é vento. O ar fica… denso. Como se tivesse engrossado, como se eu estivesse de repente debaixo d'água, o movimento dos braços mais lento, a respiração mais curta. O cheiro de mel queimado se intensifica. E acima da seção oeste, a uns cinquenta metros de mim, entre as fileiras de lavanda, algo se move.
+Não é vento. O ar fica… denso. Como se tivesse engrossado, como se eu estivesse debaixo d'água, o movimento dos braços mais lento, a respiração mais curta. O cheiro de mel queimado se intensifica. E acima da seção oeste, a uns cinquenta metros de mim, entre as fileiras, algo se move.
 
-Não é um animal. Não é um veículo. É uma *presença*.
+Não é animal. Não é veículo. É uma *presença*.
 
 O objeto pousa.
 
-Não chega voando com barulho de motor, não há rugido, não há fumaça. Ele simplesmente *está* lá, onde antes havia apenas lavanda. Um disco. Cinzento, opaco, sem brilho, como se absorvesse a luz em vez de refletí-la. Tem uns cinco, seis metros de diâmetro. Pousa suavemente, esmagando os talos, dobrando as flores sob o próprio peso, mas não há barulho de colapso, nem de madeira quebrando, nem de metal arranhando pedra. O disco está lá, silencioso, perfeito, impossível.
+Não chega voando com barulho de motor, não há rugido, não há fumaça. Ele simplesmente *está* lá, onde antes havia só lavanda. Um disco. Cinzento, opaco, sem brilho, como se absorvesse a luz em vez de refletí-la. Tem uns cinco, seis metros de diâmetro. Pousa suavemente, esmagando os talos, dobrando as flores sob o próprio peso, mas não há barulho de colapso, nem de madeira quebrando, nem de metal arranhando pedra. O disco está lá, silencioso, perfeito, impossível.
 
 Eu deixo cair a enxada.
 
@@ -51,7 +51,7 @@ O cabo bate no chão. *Toc*. Um som ridículo, pequeno, diante do que vejo.
 
 Do lado do disco, uma porta se abre. Não há dobradiças visíveis, não há ranhura — a superfície simplesmente se torna uma abertura, um vazio negro no cinza opaco. E dela saem dois seres.
 
-Eles são pequenos. Menos de um metro e meio. Vestem macacões cinza-azulados, sem costuras, sem zíperes, como se a roupa fosse parte da pele. A cabeça é alongada, maior que a de um adulto proporcionalmente, os olhos grandes e escuros, sem pálpebras visíveis, sem íris, apenas duas manchas profundas que parecem beber a luz do amanhecer. Não há nariz proeminente, apenas duas fendas. Não há boca que eu consiga ver. Eles caminham com uma estranha leveza, os pés quase não pressionando as flores, como se o peso deles fosse diferente do meu.
+Eles são pequenos. Menos de um metro e meio. Vestem macacões cinza-azulados, sem costuras, sem zíperes, como se a roupa fosse parte da pele. A cabeça é alongada, maior que a de um adulto proporcionalmente, os olhos grandes e escuros, sem pálpebras visíveis, sem íris, só duas manchas profundas que parecem beber a luz do amanhecer. Não há nariz proeminente, só duas fendas. Não há boca que eu consiga ver. Eles caminham com uma estranha leveza, os pés quase não pressionando as flores, como se o peso deles fosse diferente do meu.
 
 Um deles segura um objeto na mão direita. Um tubo. Cilíndrico, de metal claro, com uma ponta que não brilha, mas que parece… pulsar. Uma luz muito fraca, azulada, que sobe e desce no ritmo de uma respiração.
 
@@ -61,11 +61,11 @@ Eu tento correr.
 
 Meus pés não respondem.
 
-Não é medo. Não é exatamente medo. É algo mais profundo, mais físico. É como se as minhas pernas tivessem se transformado em pedra, como se as raízes da lavanda — as raízes finas e brancas que se espalham sob o solo — tivessem crescido durante a noite e agora me segurassem pelos tornozelos. Tento gritar. A garganta não produz som. O ar sai dos pulmões em um chiado fraco, insuficiente.
+Não é medo. Não é exatamente medo. É mais profundo, mais físico. É como se as minhas pernas tivessem se transformado em pedra, como se as raízes da lavanda — as raízes finas e brancas que se espalham sob o solo — tivessem crescido durante a noite e agora me segurassem pelos tornozelos. Tento gritar. A garganta não produz som. O ar sai dos pulmões em um chiado fraco, insuficiente.
 
 Eu estou paralisado. Não posso mover um dedo. Não posso piscar com a velocidade normal. Minha pálpebra cai devagar, como se estivesse mergulhada em mel.
 
-Os seres se aproximam. Um para à minha esquerda, outro à minha direita. Eles não falam. Não há voz. Não há pensamento que eu ouça dentro da minha cabeça. Há apenas a presença deles, e o cheiro — o cheiro de mel queimado, de ozônio, de metal — que agora preenche tudo, que está *dentro* do meu nariz, da minha boca, do fundo da minha garganta.
+Os seres se aproximam. Um para à minha esquerda, outro à minha direita. Eles não falam. Não há voz. Não há pensamento que eu ouça dentro da minha cabeça. Há só a presença deles, e o cheiro — o cheiro de mel queimado, de ozônio, de metal — que agora preenche tudo, que está *dentro* do meu nariz, da minha boca, do fundo da minha garganta.
 
 O ser da direita levanta o tubo.
 
@@ -81,13 +81,13 @@ Uma nuvem fina, pálida, dourada, sai da ponta do tubo. Não se dispersa no ar c
 
 Eu tento segurá-la fora. Tento não respirar. Mas o corpo trai. Os pulmões se expandem. O ar entra. E com o ar, a nuvem.
 
-É um pó. Um pó fino, leve, que gruda na língua, que cobre o céu da boca, que desce pela traqueia. Sabe a camphor. Sabe a lavanda esmagada. Sabe a algo antigo, algo que não pertence a este planeta, a este campo, a este corpo.
+É um pó. Um pó fino, leve, que gruda na língua, que cobre o céu da boca, que desce pela traqueia. Sabe a camphor. Sabe a lavanda esmagada. Sabe a terra antiga, a uma coisa que não pertence a este planeta, a este campo, a este corpo.
 
 O ser abaixa o tubo.
 
-Os dois ficam me observando. Sem olhos que piscam. Sem boca que fale. Eles apenas estão ali, e eu estou aqui, e o pó está dentro de mim, e o mundo se tornou um lugar menor e mais estranho do que eu jamais imaginara.
+Os dois ficam me observando. Sem olhos que piscam. Sem boca que fale. Eles estão ali, e eu estou aqui, e o pó está dentro de mim, e o mundo se tornou um lugar menor e mais estranho do que eu jamais imaginara.
 
-Eles se voltam. Caminham de volta para o disco. A porta se fecha — a superfície cinza volta a ser contínua, sem costura, sem marca de onde havia uma abertura. O disco levanta. Sem barulho. Sem vento. Sem luz. Ele simplesmente deixa de estar ali, como se tivesse sido apagado da cena, e o campo volta a ser apenas o campo, as fileiras de lavanda, o silêncio das cigarras que ainda não retomaram o canto, o céu azul clareando sobre Valensole.
+Eles se voltam. Caminham de volta para o disco. A porta se fecha — a superfície cinza volta a ser contínua, sem costura, sem marca de onde havia uma abertura. O disco levanta. Sem barulho. Sem vento. Sem luz. Ele simplesmente deixa de estar ali, como se tivesse sido apagado da cena, e o campo volta a ser o campo, as fileiras, o silêncio das cigarras que ainda não retomaram o canto, o céu azul clareando sobre Valensole.
 
 Eu fico de pé.
 
@@ -105,7 +105,7 @@ Eu sou eu, e ao mesmo tempo não sou mais apenas eu.
 
 ## II. O cheiro dentro
 
-Caminho de volta para a casa. As botas esmagam a lavanda, mas o som é diferente agora. Mais abafado. Como se eu estivesse andando sobre um tapete grosso, sobre algodão, sobre algo que absorve o som em vez de devolvê-lo.
+Caminho de volta para a casa. As botas esmagam a lavanda, mas o som é diferente agora. Mais abafado. Como se eu estivesse andando sobre um tapete grosso, sobre algodão, sobre um tecido que absorve o som em vez de devolvê-lo.
 
 Cada passo libera mais pó das minhas roupas. Cada respiração libera mais cheiro. Minha camisa, branca de linho, fica manchada de dourado nos punhos, no colarinho, nos bolsos. Meus braços, expostos, brilham levemente sob o sol, como se estivessem cobertos de uma camada muito fina de pó de ouro.
 
@@ -115,15 +115,15 @@ Ela me vê e para.
 
 — Maurice? — pergunta. A voz dela é baixa, rouca de sono ou de choro, não consigo distinguir.
 
-Eu tento responder. Abro a boca. O que sai não é uma palavra. É um *arfar*. Um som úmido, como se algo estivesse se movendo em minha garganta, algo que não deveria estar ali.
+Eu tento responder. Abro a boca. O que sai não é uma palavra. É um *arfar*. Um som úmido, como se uma coisa estivesse se movendo em minha garganta, algo que não deveria estar ali.
 
 Claire dá um passo à frente. — Você está bem? Parece… diferente.
 
-Eu tento levantar a mão para acenar, para dizer que não, para dizer que sim, para dizer qualquer coisa. Minha mão se move, mas lentamente, como se estivesse submersa em água. O pó dourado cai dela em um rastro fino, como areia dourada de um relógio de areia.
+Eu tento levantar a mão para acenar, para dizer que não, para dizer que sim, para dizer qualquer coisa. Minha mão se move, mas devagar, como se estivesse submersa em água. O pó dourado cai dela em um rastro fino, como areia dourada de um relógio de areia.
 
 E então o cheiro chega até ela.
 
-Não é apenas o cheiro no ar. É o cheiro *de mim*. Claire inala. Sua cabeça se inclina ligeiramente, como se estivesse tentando identificar um aroma familiar. Os olhos dela se abrem um pouco mais.
+Não é só o cheiro no ar. É o cheiro *de mim*. Claire inala. Sua cabeça se inclina ligeiramente, como se estivesse tentando identificar um aroma familiar. Os olhos dela se abrem um pouco mais.
 
 — Cheira a… — ela começa. — Cheira a lavanda. Mas não é lavanda.
 
@@ -131,7 +131,7 @@ Não é lavanda. É algo que usa a lavanda como máscara. Algo que se disfarça 
 
 Eu quero gritar. Quero dizer: *Não se aproxime. Não respire. Saia daqui.*
 
-Mas minha garganta está cheia de pó. Minha voz não funciona. Eu posso apenas olhar para ela, os olhos arregalados, o peito subindo e descendo, liberando mais daquela nuvem dourada a cada exalação.
+Mas minha garganta está cheia de pó. Minha voz não funciona. Eu posso só olhar para ela, os olhos arregalados, o peito subindo e descendo, liberando mais daquela nuvem dourada a cada exalação.
 
 Claire dá outro passo. Ela está agora a menos de um metro de mim. Pode ver, de perto, o brilho na minha pele, o pó nos meus cabelos, a cor estranha — não exatamente branca, não exatamente bronzeada — que tomou meus braços. Pode ver que meus olhos não piscam normalmente, que minha pálpebra se move com uma lentidão que não é humana.
 
@@ -145,23 +145,23 @@ A pele dela entra em contato com o pó. Com a camada fina e dourada que cobre mi
 
 E acontece.
 
-Não é um choque elétrico. Não é uma dor. É uma *transferência*.
+Não é choque elétrico. Não é dor. É uma *transferência*.
 
 Claire arqueia as costas, levemente. Os olhos dela se arregalam completamente. A xícara de café escorrega de seus dedos, cai no chão de pedra da varanda, se estilhaça — *crac*, um som limpo, definitivo. O café escuro se espalha pelas pedras, misturando-se ao pó dourado que cai de mim.
 
-Claire não faz movimento para limpar. Não olha para a xícara quebrada. Ela olha para mim. Ou através de mim. O olhar dela mudou. Ainda é Claire, ainda são os olhos azuis que conheço há vinte anos de casamento, mas há algo *além* ali agora. Algo que observa. Algo que registra.
+Claire não faz movimento para limpar. Não olha para a xícara quebrada. Ela olha para mim. Ou através de mim. O olhar dela mudou. Ainda é Claire, ainda são os olhos azuis que conheço há vinte anos de casamento, mas há uma presença *além* ali agora. Algo que observa. Algo que registra.
 
 Ela respira fundo.
 
 E sorri.
 
-Não é o sorriso de Claire. É um sorriso muito mais amplo, muito mais lento, os cantos da boca se estendendo de uma forma que os músculos do rosto dela não deveriam permitir. É um sorriso de campo, de colheita, de algo que espera o momento certo para ser cortado.
+Não é o sorriso de Claire. É um sorriso muito mais amplo, muito mais lento, os cantos da boca se estendendo de uma forma que os músculos do rosto dela não deveriam permitir. É um sorriso de campo, de colheita, do que espera o momento certo para ser cortado.
 
-— Maurice — diz ela. A voz é a dela, mas carregada, agora, de um eco. De algo que fala de dentro dela, não apenas dela. — Você demorou.
+— Maurice — diz ela. A voz é a dela, mas carregada, agora, de um eco. De uma voz que fala de dentro dela, não apenas dela. — Você demorou.
 
 Eu quero recuar. Quero correr. Quero levá-la para longe deste campo, desta casa, deste planeta.
 
-Mas minhas pernas estão mais pesadas agora. Mais frias. E quando olho para as minhas mãos, vejo que o pó dourado não está apenas sobre a pele. Está *dentro*. Posso vê-lo sob a pele dos meus dedos, como veias de ouro, como raízes finas que começaram a crescer na direção errada.
+Mas minhas pernas estão mais pesadas agora. Mais frias. E quando olho para as minhas mãos, vejo que o pó dourado não está só sobre a pele. Está *dentro*. Posso vê-lo sob a pele dos meus dedos, como veias de ouro, como raízes finas que começaram a crescer na direção errada.
 
 O campo chamou.
 
@@ -169,7 +169,7 @@ E o campo foi atendido.
 
 ## III. O que a lavanda lembra
 
-Claire se afasta de mim, um passo, dois. Não com pressa. Com a calma de quem sabe que não há necessidade de pressa. Ela olha para o campo, para as fileiras de lavanda que se estendem até o horizonte, e respira fundo. O cheiro dela também mudou. Não apenas o meu cheiro grudado em suas roupas — algo próprio, algo que nasceu dentro dela no momento em que tocou meu braço.
+Claire se afasta de mim, um passo, dois. Não com pressa. Com a calma de quem sabe que não há necessidade de pressa. Ela olha para o campo, para as fileiras que se estendem até o horizonte, e respira fundo. O cheiro dela também mudou. Não só o meu cheiro grudado em suas roupas — uma coisa própria, que nasceu dentro dela no momento em que tocou meu braço.
 
 — É bonito — diz ela. — Nunca vi a lavanda tão… viva.
 
@@ -185,11 +185,11 @@ Ela me olha. O sorriso ainda está lá, mas agora é mais sutil, mais contido. C
 
 — É tudo lavanda para mim agora.
 
-Ela dá um passo em direção à casa, então pára. Olha para as próprias mãos. Os dedos dela, antes comuns, agora parecem mais longos, mais finos. A pele tem um brilho prateado, leve, como se estivesse coberta de orvalho ao meio-dia.
+Ela dá um passo em direção à casa, então pára. Olha para as próprias mãos. As mãos dela, antes comuns, agora parecem mais longas, mais finas. A pele tem um brilho prateado, leve, como se estivesse coberta de orvalho ao meio-dia.
 
-— Maurice — diz ela, olhando para as mãos dela como se as visse pela primeira vez. — Sente isso? Aqui? — Ela aponta para o próprio peito, logo abaixo da clavícula. — É como se… como se algo tivesse se instalado. Como se eu pudesse ouvir o campo.
+— Maurice — sussurra ela, olhando para as mãos dela como se as visse pela primeira vez. — Sente isso? Aqui? — Ela aponta para o próprio peito, logo abaixo da clavícula. — É como se… como se uma presença tivesse se instalado. Como se eu pudesse ouvir o campo.
 
-Eu não posso ouvir o campo. Ou posso? Quando fecho os olhos, quando paro de tentar lutar contra o peso nas minhas pernas, eu começo a perceber algo. Não é som. É… presença. Cada fileira de lavanda é um ponto de consciência. Cada planta sabe quando o vento passa. Cada planta sabe quando um toque ocorre. Cada planta *lembra*.
+Eu não posso ouvir o campo. Ou posso? Quando fecho os olhos, quando paro de tentar lutar contra o peso nas minhas pernas, eu começo a perceber uma presença. Não é som. É… presença. Cada fileira de lavanda é um ponto de consciência. Cada planta sabe quando o vento passa. Cada planta sabe quando um toque ocorre. Cada planta *lembra*.
 
 A lavanda lembra de cada chuva que caiu neste solo. Lembra de cada pisada, de cada enxada que cortou seus irmãos, de cada semente que foi lançada na terra. E agora, com o pó dentro de mim, eu consigo acessar essa memória. Não como imagens. Como *sensações*. Como cheiros que se tornam lembranças. Como o frio da noite se tornando uma palavra que eu não sei pronunciar.
 
@@ -197,7 +197,7 @@ Eu olho para o campo.
 
 E o campo olha para mim.
 
-Não é uma figuração. Não é poesia. É literal. As fileiras de lavanda, os talos cinza-prateados, as flores roxas que ainda não se abriram completamente — eles estão me observando. Não com olhos. Com algo mais antigo. Cada planta é um olho. Cada flor é uma pupila. O campo inteiro é um órgão sensorial vasto, espalhado por sete hectares, e ele acabou de *acordar*.
+Não é figuração. Não é poesia. É literal. As fileiras de lavanda, os talos cinza-prateados, as flores roxas que ainda não se abriram completamente — eles estão me observando. Não com olhos. Com uma consciência mais antiga. Cada planta é um olho. Cada flor é uma pupila. O campo inteiro é um órgão sensorial vasto, espalhado por sete hectares, e ele acabou de *acordar*.
 
 Ou melhor: ele sempre esteve acordado. Eu é que nunca tinha percebido.
 
@@ -213,11 +213,11 @@ Ela diz isso com tamanha certeza que eu quase acredito. Quase. Mas eu estava lá
 
 — Não — digo eu, e desta vez a voz sai mais clara, mais forte, embora ainda carregada daquele chiado úmido. — Não vamos deixar isso acontecer.
 
-Claire ri. Não é uma risada de medo. Não é uma risada de loucura. É uma risada de entendimento, de algo que finalmente faz sentido.
+Claire ri. Não é risada de medo, nem de loucura. É uma risada de entendimento, de algo que finalmente faz sentido.
 
-— Já aconteceu, Maurice. — Ela olha para mim, e desta vez o sorriso não se estende de forma anormal. É apenas o sorriso de Claire, mas carregado de algo que não é só Claire. — Você tocou o campo. O campo tocou você. Agora somos parte da mesma coisa.
+— Já aconteceu, Maurice. — Ela olha para mim, e desta vez o sorriso não se estende de forma anormal. É só o sorriso de Claire, mas carregado de algo que não é só Claire. — Você tocou o campo. O campo tocou você. Agora somos parte da mesma coisa.
 
-Ela dá um passo em minha direção. Eu tento recuar, mas minhas pernas não se movem. Não porque estão paralisadas, como antes. Porque elas estão *pesadas*. Porque há algo crescendo nelas, algo que as prende ao solo, algo que não quer deixar eu ir a lugar nenhum.
+Ela dá um passo em minha direção. Eu tento recuar, mas minhas pernas não se movem. Não porque estão paralisadas, como antes. Porque elas estão *pesadas*. Porque há raízes crescendo nelas, raízes que as prendem ao solo, raízes que não querem me deixar ir a lugar nenhum.
 
 Olho para os meus tornozelos. A pele lá está ficando cinza. Não a cinza da poeira da estrada, mas a cinza prateada dos talos de lavanda sob o sol forte. Vejo, sob a pele, finas linhas verde-prateadas que se ramificam como raízes, como nervuras de folha. Elas se movem. Lentas, mas se movem.
 
@@ -225,19 +225,19 @@ Olho para os meus tornozelos. A pele lá está ficando cinza. Não a cinza da po
 
 — Não há ajuda para isso — diz ela. — Isso não é doença. Não é ferimento. É… transformação. E não dói, Maurice. Não dói nada.
 
-Ela estende a mão novamente, desta vez para o meu rosto. Eu viro a cabeça, tento evitar o contato, mas ela é mais rápida do que eu esperava. Os dedos dela encostam na minha bochecha.
+Ela estende a mão novamente, desta vez para o meu rosto. Eu viro a cabeça, tento evitar o contato, mas ela é mais rápida do que eu esperava. A mão dela encosta na minha bochecha.
 
 O pó transfere. Mais rápido desta vez. Mais intenso.
 
-Eu sinto algo *estalar* dentro do meu crânio. Não os ossos. Algo mais sutil. Uma membrana que se rompe. Uma barreira que cai.
+Sinto um estalo dentro do meu crânio. Não os ossos. Algo mais sutil. Uma membrana que se rompe. Uma barreira que cai.
 
-De repente, eu *vejo*.
+E então eu *vejo*.
 
-Não com os olhos. Vejo com algo que abriu dentro de mim. Vejo o campo inteiro de uma vez — não apenas as fileiras que estão à minha frente, mas cada planta, cada raiz, cada flor. Vejo o padrão delas, a geometria, a maneira como estão dispostas não ao acaso, mas em um padrão que só agora consigo reconhecer. Um padrão que não é humano. Um padrão que é… uma mensagem. Um mapa. Um circuito.
+Não com os olhos. Vejo com algo que abriu dentro de mim. Vejo o campo inteiro de uma vez — não só as fileiras que estão à minha frente, mas cada planta, cada raiz, cada flor. Vejo o padrão delas, a geometria, a maneira como estão dispostas não ao acaso, mas em um padrão que só agora consigo reconhecer. Um padrão que não é humano. Um padrão que é… uma mensagem. Um mapa. Um circuito.
 
-Vejo o disco não como um veículo que veio do espaço, mas como uma *semente*. Algo que foi plantado aqui, que pousou para depositar algo no solo, para ativar o que já estava dormindo.
+Vejo o disco não como um veículo que veio do espaço, mas como uma *semente*. Algo que foi plantado aqui, que pousou para depositar uma semente no solo, para ativar o que já estava dormindo.
 
-Vejo Claire — não apenas Claire, mas Claire como um nó na rede, como uma planta que acabou de florescer. Vejo a conexão entre ela e o campo, entre ela e o disco, entre ela e algo muito maior que está além do céu, além de Valensole, além de tudo o que eu conheço.
+Vejo Claire — não apenas Claire, mas Claire como um nó na rede, como uma planta que acabou de florescer. Vejo a conexão entre ela e o campo, entre ela e o disco, entre ela e uma vastidão muito maior que está além do céu, além de Valensole, além de tudo o que eu conheço.
 
 E vejo a mim mesmo. Não como Maurice Masse, o lavicultor de quarenta e dois anos, o viúvo de uma filha que se foi, o marido de uma mulher que não fala mais comigo. Vejo algo diferente. Vejo um *cultivador*. Vejo alguém que está sendo preparado.
 
@@ -261,15 +261,15 @@ Ela se vira para entrar na casa. Pausa, com a mão na maçaneta da porta.
 
 Ela entra. A porta se fecha com um *clique* suave, definitivo.
 
-Eu fico sozinho na varanda. O sol está mais forte agora. O calor sobe do solo branco e calcário, ondula o ar acima das fileiras de lavanda. O cheiro está em toda parte. Dentro de mim. Na minha roupa. No ar. Na minha pele, que agora, tenho certeza, está ficando mais fina, mais translúcida, mais… vegetal.
+Eu fico sozinho na varanda. O sol está mais forte agora. O calor sobe do solo branco e calcário, ondula o ar acima das fileiras. O cheiro está em toda parte. Dentro de mim. Na minha roupa. No ar. Na minha pele, que agora, tenho certeza, está ficando mais fina, mais translúcida, mais… vegetal.
 
 Eu tento andar. Tento me afastar da varanda, da casa, do campo. Meus pés se movem, mas cada passo parece mais difícil, como se o solo estivesse me segurando, como se as raízes finas da lavanda estivessem subindo da terra, encontrando meus tornozelos, se enrolando em torno da minha carne, dizendo: *fique. você pertence aqui.*
 
-Eu olho para minhas mãos novamente. O pó dourado se espalhou. Não está mais apenas na superfície. Está sob a pele. Nas veias. Posso vê-lo nos pulsos, linhas finas de ouro que pulsam com um ritmo que não é o meu coração.
+Volto a olhar para minhas mãos. O pó dourado se espalhou. Não está mais só na superfície. Está sob a pele. Nas veias. Posso vê-lo nos pulsos, linhas finas de ouro que pulsam com um ritmo que não é o meu coração.
 
 Meu coração ainda bate. Mas mais devagar. Mais… regular. Como o ritmo de uma planta. Como o ritmo de algo que não tem pressa porque tem todo o tempo do mundo.
 
-Eu toco o braço de uma lavanda próxima. O talo está frio, firme, levemente áspero. Quando meus dedos encostam, eu sinto algo. Não apenas a textura da planta. Eu sinto a *memória* dela. O dia em que foi plantada. A chuva de março. O calor de julho. A passagem dos meus pés entre as fileiras, centenas de vezes. E algo mais. Algo que não é minha memória.
+Eu toco o braço de uma lavanda próxima. O talo está frio, firme, levemente áspero. Quando meus dedos encostam, eu sinto mais. Não só a textura da planta. Eu sinto a *memória* dela. O dia em que foi plantada. A chuva de março. O calor de julho. A passagem dos meus pés entre as fileiras, centenas de vezes. E mais uma coisa. Uma lembrança que não é minha.
 
 A planta *sabe* sobre o disco. Sabe sobre os seres. Sabe sobre o tubo. Sabe sobre o pó. Sabe sobre Claire. Sabe sobre mim.
 
@@ -283,7 +283,7 @@ Eu tento voltar para a casa. Quero trancar a porta. Quero pegar o telefone — o
 
 Mas quando coloco a mão na maçaneta da porta, sinto algo. A madeira está quente. Não o calor do sol, mas um calor que vem de dentro, como se a porta, como se a casa, como se tudo estivesse começando a compartilhar a mesma temperatura, a mesma vida, o mesmo propósito.
 
-E então eu ouço.
+Então eu ouço.
 
 Não com os ouvidos. Com o peito. Com o ventre. Com algo que abriu dentro de mim e que não vai se fechar mais.
 
@@ -301,7 +301,7 @@ Eu tento gritar. Tento correr. Tento quebrar a porta e correr para o vilarejo, p
 
 Mas meus pés estão enraizados.
 
-E quando olho para baixo, vejo que não são apenas raízes imaginárias. Minhas botas estão cheias de terra branca. Minhas calças estão rasgadas na altura dos tornozelos, e de dentro delas, de entre a minha carne, finas linhas verde-prateadas estão saindo, penetrando o solo, encontrando as raízes da lavanda, dizendo: *eu também sou colheita.*
+E quando olho para baixo, vejo que não são só raízes imaginárias. Minhas botas estão cheias de terra branca. Minhas calças estão rasgadas na altura dos tornozelos, e de dentro delas, de entre a minha carne, finas linhas verde-prateadas estão saindo, penetrando o solo, encontrando as raízes da lavanda, dizendo: *eu também sou colheita.*
 
 Eu sou Maurice Masse.
 
@@ -313,17 +313,17 @@ Eu sou, a partir de agora, parte do campo.
 
 Dois dias depois.
 
-Não sei exatamente quantos dias se passaram. O tempo funciona diferente quando você não pode sair do campo, quando cada nascer do sol é apenas outra camada de luz sobre a mesma pele prateada, sobre a mesma respiração que cheira a camphor e lavanda.
+Não sei exatamente quantos dias se passaram. O tempo funciona diferente quando você não pode sair do campo, quando cada nascer do sol é só outra camada de luz sobre a mesma pele prateada, sobre a mesma respiração que cheira a camphor e lavanda.
 
 Claire não saiu da casa. Ou melhor, ela sai, mas não para ir a lugar nenhum. Ela fica na varanda, ao meu lado, e nós dois olhamos para o campo. Não falamos. Não precisamos. O cheiro fala por nós.
 
-A lavanda está diferente. Mais alta. Mais densa. As flores, que deveriam estar apenas começando a desabrochar, já estão abertas, roxas e brilhantes, com uma intensidade que não é natural. Os talos têm um brilho prateado que reflete o sol de uma forma estranha, quase metálica. E o perfume — o perfume está em toda parte. Não apenas no campo. Na estrada que leva a Valensole. No vilarejo. Nas casas. Nas roupas das pessoas que passaram por aqui.
+A lavanda está diferente. Mais alta. Mais densa. As flores, que deveriam estar só começando a desabrochar, já estão abertas, roxas e brilhantes, com uma intensidade que não é natural. Os talos têm um brilho prateado que reflete o sol de uma forma estranha, quase metálica. E o perfume — o perfume está em toda parte. Não só no campo. Na estrada que leva a Valensole. No vilarejo. Nas casas. Nas roupas das pessoas que passaram por aqui.
 
 Eu não saí. Não consegui. As raízes cresceram. Minhas pernas, agora, são mais planta do que pessoa. A pele está fina, translúcida, verde-prateada sob a luz do sol. Vejo as veias — não veias vermelhas, mas veias cheias de seiva, de algo doce e dourado que pulsa em ritmo lento, vegetal, eterno.
 
-Tento mover os dedos dos pés. Não há dedos. Há apenas a extensão do meu corpo para a terra, a fusão, a aceitação.
+Tento mover os dedos dos pés. Não há dedos. Há só a extensão do meu corpo para a terra, a fusão, a aceitação.
 
-Claire está ao meu lado. Ela também mudou. Mais lentamente do que eu, mas mudou. Seus cabelos cinzentos têm agora um brilho prateado que não é apenas da idade. Sua pele, antes enrugada pelo sol e pelo tempo, está ficando lisa de uma forma não humana, lisa como pétala. E quando ela respira, o ar que exala cheira a lavanda. Cheira a mel queimado. Cheira a coisa que desceu do céu.
+Claire está ao meu lado. Ela também mudou. Mais devagar do que eu, mas mudou. Seus cabelos cinzentos têm agora um brilho prateado que não é só da idade. Sua pele, antes enrugada pelo sol e pelo tempo, está ficando lisa de uma forma não humana, lisa como pétala. E quando ela respira, o ar que exala cheira a lavanda. Cheira a mel queimado. Cheira a coisa que desceu do céu.
 
 — Eles estão quase prontos — diz Claire. A voz dela soa como se vira de longe, como se estivesse vindo de dentro da terra.
 
@@ -333,13 +333,13 @@ Claire está ao meu lado. Ela também mudou. Mais lentamente do que eu, mas mudo
 
 E eu sei, agora, o que isso significa.
 
-A colheita não é apenas das plantas. A colheita é de tudo o que tocou o pó. De tudo o que cheirou o cheiro. De tudo o que esteve neste campo, nesta casa, neste ar.
+A colheita não é apenas das plantas. A colheita é de tudo que tocou o pó, de tudo que cheirou o cheiro, de tudo que esteve neste campo, nesta casa, neste ar.
 
 Os moradores de Valensole que passaram pelo mercado. As pessoas de Manosque que compraram o óleo essencial nos anos anteriores. Quem quer que tenha inalado o perfume da lavanda de Valensole. Eles são parte da colheita também. Só não sabem ainda.
 
 O disco não precisa pousar novamente. Não precisa de tubos. Não precisa de seres pequenos com olhos sem pálpebras. O vetor já está plantado. O vetor é o cheiro. O vetor é a planta. O vetor somos nós.
 
-Eu olho para o horizonte. O sol está nascendo sobre os montes, dourado, impassível. O universo não fala francês. Não fala português. Não fala nenhuma língua humana.
+Ergo os olhos para o horizonte. O sol está nascendo sobre os montes, dourado, impassível. O universo não fala francês. Não fala português. Não fala nenhuma língua humana.
 
 Ele fala em cheiro.
 
@@ -367,27 +367,25 @@ E nós ficamos ali, de pé entre as fileiras, esperando a colheita.
 
 ## VI. O que brota da terra
 
-Não demora muito. A transformação, que começara nas minhas pernas e nos meus braços, sobe agora para o peito, para o pescoço, para o rosto. Sinto uma pressão no esterno, como se algo estivesse crescendo sob o osso, empurrando para fora, recusando-se a ser contido pela pele. Levo a mão — minha mão, que já não é apenas minha, é verde-prateada, fina como uma pétala, translúcida sob o sol — ao peito e sinto uma protuberância fina e flexível, um broto que insiste em nascer do meu próprio corpo.
+Não demora muito. A transformação, que começara nas minhas pernas e nos meus braços, sobe agora para o peito, para o pescoço, para o rosto. Sinto uma pressão no esterno, como se algo estivesse crescendo sob o osso, empurrando para fora, recusando-se a ser contido pela pele. Levo a mão — minha mão, que já não é só minha, é verde-prateada, fina como uma pétala, translúcida sob o sol — ao peito e sinto uma protuberância fina e flexível, um broto que insiste em nascer do meu próprio corpo.
 
 Não dói. Nunca doeu. É apenas... inevitável.
 
 Olho para Claire. Ela está de pé alguns metros à frente, no meio das fileiras, e o que vejo não é mais completamente a mulher que casou comigo vinte anos atrás. O vestido de algodão claro cai dos ombros dela, agora desproporcional, como se o corpo dela tivesse encolhido e se alongado ao mesmo tempo, como se as proporções humanas não servissem mais para descrevê-la. A pele do rosto dela está lisa demais, brilhando com aquele mesmo viço prateado que vejo nos meus braços, como se as rugas dos anos tivessem sido suavizadas por uma mão invisível. Quando ela abre a boca para falar, não sai uma palavra. Sai um cheiro. Um sopro denso de camphor e lavanda queimada que se espalha entre nós e se fixa em minhas narinas como um selo, como uma assinatura.
 
-— Maurice — diz ela, mas a voz não vem da garganta dela. Vem do chão. Vem das plantas. Vem de tudo ao nosso redor. Vem do próprio campo. — Você sente? Está nascendo.
+— Maurice — murmura ela, mas a voz não vem da garganta dela. Vem do chão. Vem das plantas. Vem de tudo ao nosso redor. Vem do próprio campo. — Você sente? Está nascendo.
 
-Sinto. Sinto o broto no meu peito se abrir. Não é uma flor, não exatamente. É algo mais estranho: um óculo, uma abertura fina e úmida que libera não pólen, mas uma névoa fina, dourada, que se junta à névoa que já emana de mim, de Claire, de cada planta neste campo. O ar de Valensole está ficando grosso de nós. Grosso de colheita. Cada respiração que dou acrescenta mais dessa substância ao ar, mais desse cheiro que não é apenas cheiro, é presença, é convite, é promessa.
+Sinto. Sinto o broto no meu peito se abrir. Não é flor, não exatamente. É algo mais estranho: um óculo, uma abertura fina e úmida que libera não pólen, mas uma névoa fina, dourada, que se junta à névoa que já emana de mim, de Claire, de cada planta neste campo. O ar de Valensole está ficando grosso de nós. Grosso de colheita. Cada respiração que dou acrescenta mais dessa substância ao ar, mais desse cheiro que não é só cheiro, é presença, é convite, é promessa.
 
 Tento dar um passo para trás, para longe do campo, para longe de Claire, para longe de mim mesmo. Meus pés não saem do lugar. Não porque estejam presos por raízes visíveis, mas porque a fronteira entre meu corpo e a terra se dissolveu. Eu sou o solo. Eu sou o talo. Eu sou a flor que ainda não se abriu, mas que se abrirá. Minha pele está ficando mais fina a cada segundo, mais translúcida, e sob ela vejo as veias — não veias vermelhas, mas veias cheias de seiva verde-prateada, de algo doce e dourado que pulsa em ritmo lento, vegetal, eterno.
 
-Claire estende a mão. Os dedos dela são longos, finos, cobertos de uma película translúcida que deixa ver o verde sob a pele. Ela toca o broto no meu peito. O contato envia uma onda — não de dor, de reconhecimento. Como se duas partes de uma mesma coisa finalmente estivessem se encontrando.
-
-Eu fecho os olhos. Não preciso deles mais. O campo vê por mim. O campo sente por mim. O campo lembra por mim.
+Claire estende a mão. Os dedos são longos, finos, cobertos de uma película translúcida que deixa ver o verde sob a pele. Ela toca o broto no meu peito. O contato envia uma onda — não de dor, de reconhecimento. Como se duas partes de uma mesma coisa finalmente estivessem se encontrando.
 
 E então eu entendo o que os seres pequenos, o disco, o tubo, o pó queriam realmente. Não era conquista. Não era destruição. Era *cultivo*. Eles plantaram sementes em muitos campos, em muitos planetas, em muitos tempos, e esperaram. Esperaram que alguém tocasse. Esperaram que alguém inalasse. Esperaram que alguém dissesse, sem palavras, que estava pronto para deixar de ser apenas gente.
 
 Eu disse. Claire disse. Nós dissemos com o corpo, com o cheiro, com o silêncio. Dissemos sim.
 
-O broto no meu peito se abre completamente. Uma névoa dourada sai dele, se mistura à névoa de Claire, se eleva acima das fileiras de lavanda e sobe, sobe, sobe em direção ao céu azul de Valensole, em direção ao vazio além das montanhas, em direção a algo que está ouvindo e que, agora, também sabe que estamos aqui.
+O broto no meu peito se abre completamente. Uma névoa dourada sai dele, se mistura à névoa de Claire, se eleva acima das fileiras e sobe, sobe, sobe em direção ao céu azul de Valensole, em direção ao vazio além das montanhas, em direção a algo que está ouvindo e que, agora, também sabe que estamos aqui.
 
 Eu não sou mais Maurice Masse, o lavicultor de quarenta e dois anos, o marido de uma mulher que não falava comigo, o pai de uma filha que se foi.
 

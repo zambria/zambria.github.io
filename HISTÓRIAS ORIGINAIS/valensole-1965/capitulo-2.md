@@ -15,27 +15,27 @@ fontes:
 
 ## I. O amanhecer que não acaba
 
-Maurice não acorda. Não há mais despertar para ele, nem sono. O que há é uma continuidade — uma linha que se estende do ontem para o hoje sem a quebra da consciência, sem o buraco negro em que a mente costuma mergulhar a cada noite. Ele abre os olhos, ou acha que abre, e a luz já está lá: não a luz do sol nascendo sobre o planalto de Valensole, mas uma luz que vem de dentro, uma claridade verde-prateada que pulsa sob sua pele, no ritmo lento de algo que não tem coração, mas tem pulso.
+Maurice não acorda. Não há mais despertar para ele, nem sono. O que há é uma continuidade — uma linha que se estende do ontem para o hoje sem a quebra da consciência, sem o buraco negro em que a mente costuma mergulhar a cada noite. Ele abre os olhos, ou acha que abre, e a luz já está lá: não a luz do sol nascendo sobre o planalto de Valensole, mas uma luz que vem de dentro, uma claridade verde-prateada que pulsa sob sua pele, no ritmo lento de um corpo sem coração, mas com pulso.
 
-Ele se senta. Ou tenta se sentar. O corpo responde, mas com atraso, como se os músculos estivessem aprendendo uma nova língua. As pernas doem — não a dor aguda de um cãibra, não a dor latejante de um ferimento, mas uma dor profunda, óssea, como se o interior dos fêmures estivesse sendo preenchido por algo denso e vegetal. Ele olha para as mãos. Os dedos estão mais longos. Não muito, apenas o suficiente para que o anel de casamento, de ouro velho, fique folgado, girando no dedo anelar sem apertar.
+Ele se senta. Ou tenta se sentar. O corpo responde, mas com atraso, como se os músculos estivessem aprendendo uma nova língua. As pernas doem — não a dor aguda de um cãibra, não a dor latejante de um ferimento, mas uma dor profunda, óssea, o interior dos fêmures sendo preenchido por uma seiva densa e vegetal. Ele olha para as mãos. Os dedos estão mais longos. Não muito, apenas o suficiente para que o anel de casamento, de ouro velho, fique folgado, girando no dedo anelar sem apertar.
 
-A pele do antebraço está fina. Translúcida. Sob ela, as veias não são azuis nem vermelhas. São verdes — um verde prateado, opalescente, como a seiva de uma planta que nunca viu o sol direto, mas que sabe exatamente onde a luz está. O sangue não circula. Flui. Há uma diferença. Circulação implica bomba, coração, artérias. Fluxo implica algo mais antigo, mais difundido: a seiva sobe e desce, não por pressão cardíaca, mas por capilaridade, por atração, por necessidade.
+A pele do antebraço está fina. Translúcida. Sob ela, as veias não são azuis nem vermelhas. São verdes — um verde prateado, opalescente, como a seiva de uma planta que nunca viu o sol direto, mas que sabe exatamente onde a luz está. O sangue não circula. Flui. Há uma diferença. Circulação implica bomba, coração, artérias. Fluxo implica um processo mais antigo, mais difundido: a seiva sobe e desce, não por pressão cardíaca, mas por capilaridade, por atração, por necessidade.
 
 Maurice coloca a mão sobre o peito. Onde antes havia o osso do esterno, agora há maciez. Uma leve elevação, como um broto prestes a romper. Ele pressiona. Não dói. Cede. Cede como cede a terra sob o pé quando o solo está úmido e rico.
 
 — Claire? — ele fala.
 
-A voz sai estranha. Não rouca, não fraca. Simplesmente diferente — como se as cordas vocais estivessem agora afinadas para outra frequência, para um outro tipo de ar. As palavras soam mais baixas, mais ressonantes, como se saíssem não da garganta, mas do peito, do abdômen, do solo.
+A voz sai estranha. Não rouca, não fraca. Simplesmente diferente — as cordas vocais agora afinadas para outra frequência, para um outro tipo de ar. As palavras soam mais baixas, mais ressonantes, saindo não da garganta, mas do peito, do abdômen, do solo.
 
 Claire está ao lado dele, na varanda de pedra onde se sentaram na noite anterior. Ela não se move. Não respira — ou respira tão devagar que Maurice não consegue perceber o movimento do tórax. Os olhos dela estão abertos, mas não focam em nada visível. Olham para dentro, ou para além, ou para o campo que se estende atrás da casa.
 
-Ela está vestida com o mesmo vestido de algodão branco de ontem, mas o tecido parece agora parte dela, não algo que ela veste. As fibras do algodão se misturam com as fibras da pele, como se o vestido estivesse crescendo para dentro dela, ou ela para dentro do vestido.
+Ela está vestida com o mesmo vestido de algodão branco de ontem, mas o tecido parece agora parte dela, não uma roupa que ela veste. As fibras do algodão se misturam com as fibras da pele, o vestido crescendo para dentro dela, ou ela para dentro do vestido.
 
-Maurice estende a mão. Toca o ombro de Claire. A pele está fria. Não a frio da morte, mas o frio de uma pedra que passou a noite sob a lua, o frio de algo que não produz calor próprio, mas que também não o perde.
+Maurice estende a mão. Toca o ombro de Claire. A pele está fria. Não a frio da morte, mas o frio de uma pedra que passou a noite sob a lua, o frio de um corpo que não produz calor próprio, mas que também não o perde.
 
 — Claire? — ele repete.
 
-Ela vira a cabeça. O movimento é lento, quase imperceptível, como se o pescoço não fosse mais um eixo rígido, mas um caule flexível. Os olhos dela encontram os de Maurice. Não há reconhecimento, não exatamente. Há algo diferente — uma presença que conhece Maurice, mas que não é mais Claire. Não inteiramente.
+Ela vira a cabeça. O movimento é lento, quase imperceptível, o pescoço não mais um eixo rígido, mas um caule flexível. O olhar dela encontra o de Maurice. Não há reconhecimento, não exatamente. Há uma diferença — uma presença que conhece Maurice, mas que não é mais Claire. Não inteiramente.
 
 — Está vindo, — ela diz. A voz dela também mudou. Não soa como a Claire de ontem, nem como a Claire de dez anos atrás. Soa como o vento passando por fileiras de lavanda. Como o som de algo crescendo no escuro.
 
@@ -43,33 +43,33 @@ Ela vira a cabeça. O movimento é lento, quase imperceptível, como se o pesco�
 
 — O disco. O sinal. A colheita.
 
-Claire levanta a mão. Aponta para o céu. Maurice olha. O céu está azul, claro, sem nuvens. Mas algo está lá, ou algo não está lá — uma ausência de azul, uma mancha de nada que paira acima dos montes, acima do bosque de carvalho, acima dos sete hectares de lavanda que são a vida de Maurice.
+Claire levanta a mão. Aponta para o céu. Maurice olha. O céu está azul, claro, sem nuvens. Mas há uma mancha lá, ou uma ausência — uma ausência de azul, uma mancha de nada que paira acima dos montes, acima do bosque de carvalho, acima dos sete hectares de lavanda que são a vida de Maurice.
 
-Ele se levanta. As pernas tremem. Não de fraqueza, mas de antecipação. O corpo quer ir para o campo. O corpo quer estar entre as fileiras de lavanda, quer estar perto do disco, quer estar perto do que quer que esteja descendo.
+Ele se levanta. As pernas tremem. Não de fraqueza, mas de antecipação. O corpo quer ir para o campo. O corpo quer estar entre as fileiras, quer estar perto do disco, quer estar perto do que quer que esteja descendo.
 
-Maurice dá um passo. Depois outro. O chão sob os pés não é mais apenas chão. É memória. É história. É algo que lembra cada passo que ele já deu, cada enxada que já ergueu, cada gota de suor que já caiu sobre esta terra.
+Maurice dá um passo. Depois outro. O chão sob os pés não é mais apenas chão. É memória. É história. É o solo lembrando cada passo que ele já deu, cada enxada que já ergueu, cada gota de suor que já caiu sobre esta terra.
 
 Ele caminha em direção ao campo. Claire o segue, silenciosa, os pés descalços sobre a pedra da varanda, sobre o solo, entre as fileiras.
 
 ## II. O campo vê
 
-Maurice entra na seção oeste — aquela onde o cheiro era diferente, onde o disco pousou. As plantas estão diferentes agora. Não murchas, não mortas. Pelo contrário: estão mais vivas do que jamais estiveram. As flores de lavanda são mais abertas, mais úmidas, mais intensas. Os talos estão mais grossos, mais verdes, mais firmes. As pétalas parecem respirar — não com pulmões, mas com poros, com estômatos, com a respiração silenciosa de milhares de pequenas bocas que abrem e fecham ao ritmo de algo que Maurice não consegue nomear.
+Maurice entra na seção oeste — aquela onde o cheiro era diferente, onde o disco pousou. As plantas estão diferentes agora. Não murchas, não mortas. Pelo contrário: estão mais vivas do que jamais estiveram. As flores de lavanda são mais abertas, mais úmidas, mais intensas. Os talos estão mais grossos, mais verdes, mais firmes. As pétalas parecem respirar — não com pulmões, mas com poros, com estômatos, com a respiração silenciosa de milhares de pequenas bocas que abrem e fecham ao ritmo de uma pulsação que Maurice não consegue nomear.
 
-Ele se ajoelha. O joelho toca o solo. E então ele sente.
+Ele se ajoelha. O joelho toca o solo. Então ele sente.
 
-Não com as mãos. Não com os olhos. Com algo mais profundo, mais antigo, que não tem nome em francês, nem em provençal, nem em qualquer língua humana. O campo fala com ele. Não com palavras. Com sensações. Com imagens que não são imagens, mas sentimentos que se tornam conhecimento.
+Não com as mãos. Não com os olhos. Com um sentido mais profundo, mais antigo, que não tem nome em francês, nem em provençal, nem em qualquer língua humana. O campo fala com ele. Não com palavras. Com sensações. Com imagens que não são imagens, mas sentimentos que se tornam conhecimento.
 
 O campo lembra. O campo lembra de tudo. Cada chuva que caiu. Cada seca que queimou. Cada planta que nasceu e morreu. Cada pé que pisou este solo. Cada enxada que partiu esta terra. Cada semente que foi lançada, cada colheita que foi feita, cada frasco de óleo que foi vendido em Manosque, em Digne, em Aix-en-Provence.
 
 E o campo lembra de ontem. Do disco. Do tubo. Do pó que caiu sobre as fileiras de lavanda, que entrou nos pulmões de Maurice e Claire, que reescreveu o que eles eram.
 
-Maurice coloca a mão no solo. A terra está quente. Não o calor do sol, mas um calor interno, como se o subsolo abrigasse uma fornalha lenta e constante. Ele fecha os olhos. A visão desaparece, ou muda — ele não precisa mais dos olhos para ver. Ele vê através do campo. Vê cada planta, cada flor, cada raiz que se estende abaixo da superfície. Vê a rede — não de raízes, não exatamente, mas algo como raízes, algo como nervos, algo como fios que conectam cada planta a cada outra planta, cada planta ao solo, o solo ao disco, o disco ao céu.
+Maurice coloca a mão no solo. A terra está quente. Não o calor do sol, mas um calor interno, o subsolo abrigando uma fornalha lenta e constante. Ele fecha os olhos. A visão desaparece, ou muda — ele não precisa mais dos olhos para ver. Ele vê através do campo. Vê cada planta, cada flor, cada raiz que se estende abaixo da superfície. Vê a rede — não de raízes, não exatamente, mas como raízes, como nervos, como fios que conectam cada planta a cada outra planta, cada planta ao solo, o solo ao disco, o disco ao céu.
 
 Ele é o campo. O campo é ele.
 
-E então ele ouve.
+Então ele ouve.
 
-Não com os ouvidos. Com algo que não tem ouvidos, mas que ouve. Um som baixo, contínuo, vindo de baixo da terra, vindo de dentro das plantas, vindo do céu. Um som que não é som, mas que Maurice percebe como som porque não há outra maneira de perceber.
+Não com os ouvidos. Com um sentido que não tem ouvidos, mas que ouve. Um som baixo, contínuo, vindo de baixo da terra, vindo de dentro das plantas, vindo do céu. Um som que não é som, mas que Maurice percebe como som porque não há outra maneira de perceber.
 
 É a colheita se aproximando.
 
@@ -77,7 +77,7 @@ Não com os ouvidos. Com algo que não tem ouvidos, mas que ouve. Um som baixo, 
 
 O barulho de um veículo na estrada de terra. Pneus sobre cascalho. Um motor que não deveria estar aqui, a esta hora, neste dia.
 
-Maurice se levanta. As pernas não doem mais. O corpo está leve, quase sem peso, como se a gravidade tivesse se tornado uma sugestão, não uma regra.
+Maurice se levanta. As pernas não doem mais. O corpo está leve, quase sem peso, a gravidade tornada sugestão, não regra.
 
 Ele caminha de volta para a casa. Claire está lá, na varanda, esperando. Os olhos dela ainda estão abertos, ainda olhando para além, ainda vendo o que Maurice não consegue ver.
 
@@ -97,17 +97,17 @@ O prefeito dá um passo à frente. Tira o lenço do bolso, enxuga a testa. O cal
 
 — Senhor Masse, — diz o prefeito. — A região inteira está falando disso. Luzes no céu. Objetos que pousam no campo. A gente precisa entender o que aconteceu. Para acalmar as pessoas. Para evitar pânico.
 
-Maurice olha para eles. Eles são humanos. Ele ainda é humano, ou foi humano, ou algo entre os dois. Ele sente a necessidade de responder, de explicar, de contar o que viu, o que sentiu, o que ele e Claire se tornaram.
+Maurice olha para eles. Eles são humanos. Ele ainda é humano, ou foi humano, ou um híbrido dos dois. Ele sente a necessidade de responder, de explicar, de contar o que viu, o que sentiu, o que ele e Claire se tornaram.
 
 Mas as palavras não saem. O que sai é algo diferente.
 
-Ele abre a boca. E em vez de palavras, sai um cheiro. Não um cheiro qualquer — o cheiro da lavanda em plena floração, intenso, doce, levemente amargo, mas por trás dele algo mais, algo que não é exatamente lavanda, algo que é ozônio, metal quente, pedra partida, mel queimado. O cheiro do disco. O cheiro do campo. O cheiro do que Maurice agora é.
+Ele abre a boca. E em vez de palavras, sai um cheiro. Não um cheiro qualquer — o cheiro da lavanda em plena floração, intenso, doce, levemente amargo, mas por trás dele outra camada, que não é exatamente lavanda: ozônio, metal quente, pedra partida, mel queimado. O cheiro do disco. O cheiro do campo. O cheiro do que Maurice agora é.
 
 O gendarme respira. Piscou. O olhar dele se torna vazio, ou talvez só pareça vazio para Maurice, que agora vê além da superfície.
 
 — Senhor Masse? — o gendarme diz, mais baixo. — Está bem?
 
-O prefeito afasta-se um passo. O rosto dele está pálido. Não de medo — Maurice consegue distinguir o medo agora, e não é medo o que ele vê. É algo diferente. É reconhecimento. É o momento em que o cérebro humano entende, sem querer entender, que algo está errado, profundamente errado, e que não há como consertar.
+O prefeito afasta-se um passo. O rosto dele está pálido. Não de medo — Maurice consegue distinguir o medo agora, e não é medo o que ele vê. É outra coisa. É reconhecimento. É o momento em que o cérebro humano entende, sem querer entender, que há um erro profundo, e que não há como consertar.
 
 — Nós vamos voltar, — diz o prefeito. — Amanhã. Ou depois. Quando o senhor estiver pronto para falar.
 
@@ -119,61 +119,61 @@ Maurice desce da varanda. Camina em direção ao campo. Ele não precisa dizer n
 
 ## IV. O cheiro que sobe
 
-A tarde passa. Ou não passa. O tempo não funciona mais como antes para Maurice. Ele está no campo, entre as fileiras de lavanda, e o campo fala com ele sem parar.
+A tarde passa. Ou não passa. O tempo não funciona mais como antes para Maurice. Ele está no campo, entre as fileiras, e o campo fala com ele sem parar.
 
 A transformação continua. Não é rápida, não é violenta. É lenta, constante, inevitável. A cada hora, a pele fica mais fina, as veias mais visíveis, o corpo mais leve, mais vegetal, mais algo que não é humano.
 
 Maurice toca as flores. As pétalas se abrem sob seus dedos. Não se abrem para ele — se abrem para o campo, para o disco, para o que está vindo. E quando as pétalas se abrem, Maurice sente. Não no dedo, não na pele. Em algum lugar mais profundo, em algum lugar que não tem local, mas que sente tudo.
 
-Ele olha para as mãos. Os dedos estão ainda mais longos. A pele está quase transparente agora. Ele consegue ver os ossos sob a pele, não como ossos brancos e opacos, mas como estruturas verde-prateadas, como troncos de árvores minúsculas, como algo que cresce e se fortalece.
+Ele olha para as mãos. Os dedos estão ainda mais longos. A pele está quase transparente agora. Ele consegue ver os ossos sob a pele, não como ossos brancos e opacos, mas como estruturas verde-prateadas, como troncos de árvores minúsculas, crescendo e se fortalecendo.
 
 Ele não tem fome. Não tem sede. Não precisa de nada. O campo provê. O solo fornece. O ar nutre. A luz alimenta.
 
-Maurice deita-se entre as fileiras de lavanda. O solo está quente. Ele fecha os olhos — ou não fecha, porque não precisa mais deles — e deixa o campo entrar nele completamente.
+Maurice se deita entre as fileiras. O solo está quente. Ele fecha os olhos — ou não fecha, porque não precisa mais deles — e deixa o campo entrar nele completamente.
 
 Ele vê através das raízes. Vê a água subterrânea se movendo, lenta e constante, como veias abaixo da terra. Vê os minerais, os nutrientes, os elementos que compõem este solo. Vê a rede — a vasta rede invisível que conecta cada planta, cada flor, cada folha, cada raiz, cada grão de areia, cada pedra.
 
-E ele vê o disco. Não no céu — ainda não. Mas sob a terra. Algo está lá, abaixo dos sete hectares de lavanda, abaixo do bosque de carvalho, abaixo da casa de pedra onde Claire espera. Algo que não é exatamente uma nave, não é exatamente um objeto, é algo como uma semente enterrada, algo que está esperando o momento certo para brotar.
+E ele vê o disco. Não no céu — ainda não. Mas sob a terra. Algo está lá, abaixo dos sete hectares de lavanda, abaixo do bosque de carvalho, abaixo da casa de pedra onde Claire espera. Algo que não é exatamente uma nave, não é exatamente um objeto, é uma semente enterrada, esperando o momento certo para brotar.
 
-O sinal chega. Não com som. Com presença. Uma pressão no ar, uma mudança na luz, uma sensação que percorre o corpo de Maurice como um arrepio que não é frio nem calor, mas algo diferente, algo que só o corpo transformado pode sentir.
+O sinal chega. Não com som. Com presença. Uma pressão no ar, uma mudança na luz, uma sensação que percorre o corpo de Maurice como um arrepio que não é frio nem calor, mas uma sensação diferente, que só o corpo transformado pode sentir.
 
-Ponto ponto ponto. Traço traço traço. Ponto ponto ponto.
+Três curtas. Três longas. Três curtas.
 
 O código. Não um código de letras, não um código de números. Um código de presença. Um código de intenção. Um código que diz: estamos aqui. Estamos chegando. Preparai-vos.
 
-Maurice se levanta. O corpo responde agora com precisão, com graça, com algo que não é mais completamente humano. Ele caminha de volta para a casa. Claire está na varanda. Os olhos dela estão abertos. Ela o vê chegando.
+Maurice se levanta. O corpo responde agora com precisão, com uma graça que não é mais completamente humana. Ele caminha de volta para a casa. Claire está na varanda. Ela está de olhos abertos. Ela o vê chegando.
 
 — Está perto, — ela diz. A voz dela soa como vento na lavanda.
 
 — Está, — Maurice responde. Sua própria voz soa como terra sendo movida, como algo crescendo no escuro.
 
-Eles ficam ali, na varanda, esperando. Não há medo. Não há ansiedade. Há apenas a certeza de que algo está vindo, e que eles fazem parte disso.
+Eles ficam ali, na varanda, esperando. Não há medo. Não há ansiedade. Há apenas a certeza de que a colheita está vindo, e que eles fazem parte disso.
 
-O sol se põe. O céu fica laranja, depois roxo, depois preto. As estrelas aparecem. Mas acima dos montes, acima do bosque de carvalho, acima dos campos de lavanda, algo não é uma estrela. É uma luz que pisca. Três vezes curta, três vezes longa, três vezes curta.
+O sol se põe. O céu fica laranja, depois roxo, depois preto. As estrelas aparecem. Mas acima dos montes, acima do bosque de carvalho, acima dos campos de lavanda, um ponto não é uma estrela. É uma luz que pisca. Três vezes curta, três vezes longa, três vezes curta.
 
 O disco está chegando.
 
 ## V. O óleo em Manosque
 
-Na terça-feira, 21 de julho de 1965, três dias após o pouso, um frasco de óleo essencial de lavanda de Valensole chega a uma farmácia em Manosque.
+Na quarta-feira, 21 de julho de 1965, três dias após o pouso, um frasco de óleo essencial de lavanda de Valensole chega a uma farmácia em Manosque.
 
 Não é um frasco qualquer. É um frasco de vidro âmbar, de trinta mililitros, com tampa de rosca e rótulo de papel onde está escrito, em letra de forma: *Huile Essentielle de Lavande — Valensole — Colheita de Julho de 1965*.
 
-O farmacêutico, um homem de cinquenta anos chamado Henri Dubois, coloca o frasco na prateleira. Ele não sabe que o óleo é diferente. Não sabe que as flores foram colhidas por Maurice Masse, ou por alguém que era Maurice Masse, ou por algo que usou as mãos de Maurice para colher. Não sabe que o pó do disco caiu sobre aquelas flores, que o pó entrou nas pétalas, que o pó está agora no óleo, que o óleo carrega algo que não é exatamente óleo de lavanda.
+O farmacêutico, um homem de cinquenta anos chamado Henri Dubois, coloca o frasco na prateleira. Ele não sabe que o óleo é diferente. Não sabe que as flores foram colhidas por Maurice Masse, ou por alguém que era Maurice Masse, ou por uma vontade que usou as mãos de Maurice para colher. Não sabe que o pó do disco caiu sobre aquelas flores, que o pó entrou nas pétalas, que o pó está agora no óleo, que o óleo carrega uma presença que não é exatamente óleo de lavanda.
 
 Henri Dubois não sabe nada disso. Ele coloca o frasco na prateleira e continua seu dia. Atende clientes. Prepara receitas. Enche frascos. E às quatro da tarde, uma mulher entra na farmácia.
 
 Ela tem cerca de trinta anos, vestido azul claro, cabelo preso em um coque. Compra o frasco de óleo de lavanda de Valensole. Paga em francos. Sai. Abre o frasco no carro. Cheira.
 
-O cheiro é de lavanda. Mas por trás da lavanda, há algo mais. Algo que ela não consegue nomear. Algo que faz com que ela sinta, por um instante, que não está sozinha no carro. Algo que faz com que ela sinta que há algo no banco de trás, algo no porta-malas, algo no ar que ela respira.
+O cheiro é de lavanda. Mas por trás da lavanda, há outra camada. Uma que ela não consegue nomear. Algo que faz com que ela sinta, por um instante, que não está sozinha no carro. Algo que faz com que ela sinta que há uma presença no banco de trás, no porta-malas, no ar que ela respira.
 
 Ela fecha o frasco. Guarda na bolsa. Dirige para casa.
 
-Em casa, coloca algumas gotas do óleo no difusor. O quarto se enche do cheiro de lavanda. Ela se deita. Fecha os olhos. E então ela ouve — não com os ouvidos, mas com algo mais profundo — um sussurro que não é um sussurro, uma presença que não é uma presença, algo que diz:
+Em casa, coloca algumas gotas do óleo no difusor. O quarto se enche do cheiro de lavanda. Ela se deita. Fecha os olhos. E então ela ouve — não com os ouvidos, mas com um sentido mais profundo — um sussurro que não é um sussurro, uma presença que não é uma presença, algo que diz:
 
 *Estamos aqui. Estamos chegando. Preparai-vos.*
 
-A mulher abre os olhos. Não se levanta. Não grita. Não tenta sair do quarto. Ela fica ali, deitada, os olhos abertos, e sente algo dentro dela começar a mudar. Não rápido, não violento. Lento. Constante. Inevitável.
+A mulher abre os olhos. Não se levanta. Não grita. Não tenta sair do quarto. Ela fica ali, deitada, os olhos abertos, e sente uma mudança dentro dela começar. Não rápido, não violento. Lento. Constante. Inevitável.
 
 O óleo de lavanda de Valensole está nas prateleiras de farmácias em Manosque, Digne, Aix-en-Provence, Marselha. Cada frasco é uma semente. Cada gota é um convite. Cada cheiro é um começo.
 
@@ -181,17 +181,17 @@ O óleo de lavanda de Valensole está nas prateleiras de farmácias em Manosque,
 
 André Rousseau é o vizinho de Maurice. Tem sessenta e cinco anos, viúvo, cultiva trigo nos dois hectares que divisa com a lavanda de Maurice. Conhece Maurice desde que ambos eram crianças, desde antes de Claire chegar a Valensole, desde antes da filha deles sair para Lyon.
 
-André caminha em direção à casa de Maurice na tarde de quarta-feira. Leva uma garrafa de vinho tinto, um gesto de vizinhança, de amizade, de algo que se faz quando um vizinho passa por algo estranho — um avistamento, uma luz no céu, um relato que ninguém entende.
+André caminha em direção à casa de Maurice na tarde de quarta-feira. Leva uma garrafa de vinho tinto, um gesto de vizinhança, de amizade, de um gesto que se faz quando um vizinho passa por uma coisa estranha — um avistamento, uma luz no céu, um relato que ninguém entende.
 
-Ele bate à porta. Não há resposta. Bate novamente. Não há resposta.
+Ele bate à porta. Não há resposta. Bate novamente. Silêncio.
 
-André contorna a casa, caminha em direção ao campo. Maurice está lá, entre as fileiras de lavanda. Ou algo que era Maurice. Ou algo que é Maurice agora, mas que não é mais completamente Maurice.
+André contorna a casa, caminha em direção ao campo. Maurice está lá, entre as fileiras. Ou algo que era Maurice. Ou algo que é Maurice agora, mas que não é mais completamente Maurice.
 
 André para na beira do campo. O cheiro está diferente. Não é apenas lavanda. É algo mais forte, mais intenso, algo que faz com que ele sinta o nariz formigar, os olhos lacrimejarem, a garganta fechar um pouco.
 
 — Maurice? — ele chama. — Maurice, está aqui? Trouxe vinho.
 
-Não há resposta. Maurice está entre as fileiras, de costas para André, imóvel. As roupas estão diferentes — não a camisa de algodão e as calças de lona que ele sempre usava, mas algo mais leve, mais fino, algo que parece ter se misturado com a pele.
+Silêncio. Maurice está entre as fileiras, de costas para André, imóvel. As roupas estão diferentes — não a camisa de algodão e as calças de lona que ele sempre usava, mas algo mais leve, mais fino, algo que parece ter se misturado com a pele.
 
 André dá um passo em direção a Maurice. O solo sob seus pés está quente. Não o calor do sol, mas um calor que vem de baixo, do subsolo, de algo que não deveria estar quente.
 
@@ -227,7 +227,7 @@ Leclair pega o carro. Dirige para Valensole. A estrada é longa, sinuosa, cercad
 
 Ele chega a Valensole ao anoitecer. Vai direto à casa de Maurice Masse. A casa está escura. Não há luz nas janelas. Não há som. Não há movimento.
 
-Leclair estaciona o Peugeot. Desce. Caminha em direção à casa. Bate à porta. Não há resposta. Bate novamente. Não há resposta.
+Leclair estaciona o Peugeot. Desce. Caminha em direção à casa. Bate à porta. Não há resposta. Bate novamente. Nada.
 
 Ele contorna a casa. O campo de lavanda está lá, extenso, prateado sob o crepúsculo. As flores estão abertas. Mais abertas do que deveriam estar nesta hora do dia. As pétalas parecem brilhar, embora não haja luz suficiente para brilho.
 
@@ -237,7 +237,7 @@ Ele caminha entre as fileiras. Procura Maurice. Procura Claire. Procura qualquer
 
 E então ele vê.
 
-Não Maurice. Não Claire. Algo entre as fileiras. Algo que está de pé, mas não é exatamente de pé. Algo que tem a forma de um homem, mas não a estrutura de um homem. A pele está fina, translúcida. As veias são verdes, verde-prateadas, pulsando. Os olhos estão abertos, mas não focam em Leclair. Focam em algo acima, algo no céu, algo que Leclair não consegue ver.
+Não Maurice. Não Claire. Algo entre as fileiras. Algo que está de pé, mas não é exatamente de pé. Algo que tem a forma de um homem, mas não a estrutura de um homem. A pele, fina e translúcida, deixa ver as veias verdes, verde-prateadas, pulsando. Os olhos estão abertos, mas não focam em Leclair. Focam em algo acima, algo no céu, algo que Leclair não consegue ver.
 
 O Capitão Leclair coloca a mão na pistola. Não a saca. Apenas coloca a mão.
 
@@ -249,13 +249,13 @@ A coisa que era Maurice Masse se vira. O movimento é lento, quase imperceptíve
 
 Leclair sente algo. Não no braço. Não na perna. No peito. Uma pressão. Um calor. Uma sensação de que algo dentro dele está respondendo ao chamado, ao cheiro, à presença.
 
-Ele recua um passo. A coisa não se move. Não precisa se mover. Ela está entre as fileiras de lavanda, e as fileiras de lavanda estão em toda parte, e o campo é maior do que qualquer gendarmerie, maior do que qualquer capitão, maior do que qualquer lei humana.
+Ele recua um passo. A coisa não se move. Não precisa se mover. Ela está entre as fileiras, e as fileiras estão em toda parte, e o campo é maior do que qualquer gendarmerie, maior do que qualquer capitão, maior do que qualquer lei humana.
 
 Leclair vira e corre. Corre de volta para o carro, para a estrada, para Manosque, para o escritório, para a segurança das paredes e das regras e dos relatórios.
 
 Mas algo fica. Não fisicamente. Algo fica no ar, no cheiro, na memória. Leclair dirige de volta, e o cheiro de mel queimado está no carro, embora não haja mel, embora não haja queimado, embora não haja nada além do banco de couro, do volante, do painel de instrumentos.
 
-Ele chega ao escritório. Fecha a porta. Trinca a janela. E então ele vê — em sua própria pele, no antebraço esquerdo, uma veia que não estava lá antes, ou que estava lá mas não era verde, não era prateada, não pulsava com um ritmo lento e vegetal.
+Ele chega ao escritório. Fecha a porta. Trinca a janela. Então Leclair vê — em sua própria pele, no antebraço esquerdo, uma veia que não estava lá antes, ou que estava lá mas não era verde, não era prateada, não pulsava com um ritmo lento e vegetal.
 
 Leclair coloca a mão sobre o antebraço. Sente o pulso. Não é o pulso do coração. É algo diferente. É o pulso do campo. É o pulso da colheita.
 
@@ -263,7 +263,7 @@ E ele entende, com um horror que não é medo, mas algo mais antigo, mais profun
 
 ## VIII. O sinal
 
-Na quinta-feira, 23 de julho de 1965, Maurice Masse não sai de casa. Não porque não possa, mas porque não há mais necessidade. O campo está aqui. O disco está chegando. A colheita está próxima.
+Na sexta-feira, 23 de julho de 1965, Maurice Masse não sai de casa. Não porque não possa, mas porque não há mais necessidade. O campo está aqui. O disco está chegando. A colheita está próxima.
 
 Claire está ao seu lado. Ela não fala muito. Não precisa falar. Eles se comunicam através do campo, através das raízes, através do cheiro, através do silêncio.
 
@@ -289,17 +289,17 @@ Ele se levanta. O corpo responde com precisão, com graça, com algo que não é
 
 Eles entram na seção oeste. Onde o disco pousou. Onde o pó caiu. Onde tudo começou.
 
-Maurice deita-se entre as fileiras de lavanda. Claire deita-se ao seu lado. Eles fecham os olhos — ou não fecham, porque não precisam mais deles — e deixam o campo entrar completamente.
+Maurice se estende entre as fileiras. Claire se estende ao lado dele. Fecham os olhos — ou não fecham, porque não precisam mais deles — e deixam o campo entrar por completo.
 
 O solo vibra. Não com som, não com movimento, com presença. Algo está chegando de baixo da terra, algo que está lá desde antes de Maurice nascer, desde antes de Valensole existir, desde antes da Provença ter nome.
 
-As fileiras de lavanda se abrem. Não as flores — o solo. A terra se separa, não violentamente, não com rachaduras, mas como se algo estivesse nascendo de baixo, como se algo estivesse subindo, como se algo estivesse sendo colhido.
+As fileiras de lavanda se abrem. Não as flores — o solo. A terra se separa, não violentamente, não com rachaduras, mas como uma coisa nascendo de baixo, subindo, sendo colhida.
 
 Maurice sente seus dedos se fundirem com o solo. Seus pés desaparecerem na terra. Sua pele se tornar fina, translúcida, verde-prateada. Suas veias se tornarem raízes. Seu coração se tornar algo que não bombeia sangue, mas que nutre, que distribui, que conecta.
 
 Ele não tem medo. Não tem dor. Não tem perda. Há apenas a transformação, a aceitação, a pertença.
 
-Claire está ao seu lado. Ela também está se transformando. As mãos dela se tornam algo diferente. A pele fica translúcida. As veias ficam verdes. Ela não é mais a mulher de Maurice, não é mais a mãe da filha que saiu para Lyon. Ela é parte do campo. Ela é parte da colheita.
+Claire permanece ao lado dele. Ela também está se transformando. As mãos dela se tornam algo diferente. A pele fica translúcida. As veias ficam verdes. Ela não é mais a mulher de Maurice, não é mais a mãe da filha que saiu para Lyon. Ela é parte do campo. Ela é parte da colheita.
 
 E então Maurice entende o que o disco realmente é.
 
