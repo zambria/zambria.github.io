@@ -37,13 +37,12 @@ body {
   overflow-x: hidden;
 }
 
-/* A foto dele, fixa atrás de tudo — aparece no hero e nas bordas.
-   Camadas: foto (-3) → véu (-2) → névoa/relâmpago (-1) → conteúdo. */
+/* A foto dele, fixa atrás de tudo — aparece no hero e nas bordas */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
-  z-index: -3;
+  z-index: -2;
   background-image: url("bg-zambria.jpg");
   background-size: cover;
   background-position: center 38%;
@@ -58,7 +57,7 @@ body::after {
   content: "";
   position: fixed;
   inset: 0;
-  z-index: -2;
+  z-index: -1;
   background:
     linear-gradient(180deg, rgba(10,10,10,0.42) 0%, rgba(10,10,10,0.66) 46%, rgba(10,10,10,0.88) 100%);
 }
@@ -135,13 +134,6 @@ a { color: inherit; }
 @media (max-width: 640px) {
   .topo-marca .marca-sub { display: none; }
   .topo-nav a { display: none; }
-  /* Com o botão SOM, o topo do celular aperta: marca e nav enxutas,
-     "O ARQUIVO" nunca quebra em duas linhas. */
-  .topo { gap: 0.5rem; padding-left: 1rem; padding-right: 1rem; }
-  .topo-marca .marca-nome { font-size: 1rem; letter-spacing: 0.24em; }
-  .topo-nav { gap: 0.15rem; }
-  .topo-nav button { letter-spacing: 0.14em; padding: 0.7rem 0.3rem; white-space: nowrap; }
-  .topo-nav .btn-arquivo { padding: 0.55rem 0.65rem; }
 }
 
 /* ---------- Overlay do arquivo (navegação sob demanda) ---------- */
@@ -1023,96 +1015,4 @@ a { color: inherit; }
   .arquivo-categoria-btn .arquivo-contagem { display: none; }
   .arquivo-series { padding-left: 1.4rem; }
   .busca-detalhe { white-space: normal; }
-}
-
-/* ============================================================
-   ATMOSFERA (2026-12-25, pedido do Erico): névoa derivando sobre
-   a foto, relâmpago ocasional ao fundo e som de fogueira/vento
-   sob demanda (botão SOM no topo, desligado por padrão).
-   Sutil é a regra: nada aqui compete com a leitura.
-   Elementos criados pelo site.js; sem JS, o site é o mesmo.
-   ============================================================ */
-
-/* Névoa: duas camadas de gradiente suave derivando em sentidos
-   opostos, bem devagar. Sem blur (caro no celular): o próprio
-   gradiente já é a névoa. Máscara concentra no horizonte e
-   libera a lua no topo. */
-.nevoa {
-  position: fixed;
-  inset: -6% -18%;
-  z-index: -1;
-  pointer-events: none;
-  overflow: hidden;
-  -webkit-mask-image: linear-gradient(180deg, transparent 4%, #000 34%, #000 78%, transparent 98%);
-  mask-image: linear-gradient(180deg, transparent 4%, #000 34%, #000 78%, transparent 98%);
-}
-.nevoa-camada {
-  position: absolute;
-  inset: 0;
-  will-change: transform;
-}
-.nevoa-camada-1 {
-  background:
-    radial-gradient(ellipse 55% 26% at 22% 68%, rgba(198, 204, 222, 0.17), transparent 70%),
-    radial-gradient(ellipse 48% 22% at 68% 76%, rgba(198, 204, 222, 0.15), transparent 70%),
-    radial-gradient(ellipse 70% 30% at 45% 88%, rgba(190, 196, 218, 0.13), transparent 72%);
-  animation: nevoa-deriva-1 110s ease-in-out infinite alternate;
-}
-.nevoa-camada-2 {
-  background:
-    radial-gradient(ellipse 42% 18% at 80% 58%, rgba(205, 210, 228, 0.11), transparent 70%),
-    radial-gradient(ellipse 60% 24% at 12% 82%, rgba(205, 210, 228, 0.12), transparent 72%),
-    radial-gradient(ellipse 38% 16% at 52% 62%, rgba(215, 218, 232, 0.09), transparent 70%);
-  animation: nevoa-deriva-2 160s ease-in-out infinite alternate;
-}
-@keyframes nevoa-deriva-1 {
-  from { transform: translate3d(-3.5%, 0, 0); }
-  to   { transform: translate3d(3.5%, -1.2%, 0); }
-}
-@keyframes nevoa-deriva-2 {
-  from { transform: translate3d(3%, 0.8%, 0) scale(1.04); }
-  to   { transform: translate3d(-3%, -0.6%, 0) scale(1.04); }
-}
-/* Capítulo é leitura: névoa presente, mas recuada */
-body.pagina-leitura .nevoa { opacity: 0.5; }
-/* Aba oculta: atmosfera dorme (bateria) */
-body.atmosfera-pausada .nevoa-camada { animation-play-state: paused; }
-
-/* Relâmpago: clarão frio e fraco no céu/horizonte, disparado
-   pelo site.js em intervalos longos e irregulares. Opacidade
-   animada via Web Animations; aqui só o desenho do clarão.
-   --relampago-x muda a cada clarão (posição no horizonte). */
-.relampago {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  opacity: 0;
-  background:
-    radial-gradient(ellipse 85% 52% at var(--relampago-x, 50%) -8%,
-      rgba(214, 224, 255, 0.50), rgba(190, 200, 240, 0.16) 46%, transparent 72%),
-    radial-gradient(ellipse 60% 34% at var(--relampago-x, 50%) 30%,
-      rgba(200, 210, 248, 0.14), transparent 70%);
-}
-
-/* Botão de som no topo: discreto, ponto vermelho quando ligado.
-   Herda a tipografia de .topo-nav button; alvo ≥44px. */
-.topo-nav .btn-som { display: inline-flex; align-items: center; gap: 0.45rem; }
-.topo-nav .btn-som .som-ponto {
-  width: 6px; height: 6px;
-  border-radius: 50%;
-  border: 1px solid var(--texto-apagado);
-  background: transparent;
-  transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-}
-.topo-nav .btn-som[aria-pressed="true"] { color: var(--texto); }
-.topo-nav .btn-som[aria-pressed="true"] .som-ponto {
-  background: var(--vermelho);
-  border-color: var(--vermelho);
-  box-shadow: 0 0 7px rgba(255, 51, 51, 0.85);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .nevoa-camada { animation: none; }
-  .relampago { display: none; }
 }

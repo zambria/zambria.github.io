@@ -23,8 +23,8 @@ abrir. Tipografia Cinzel + Spectral + IBM Plex Mono.
 - `posts/` — os 126 capítulos; o texto mora no `<main class="conteudo">`
   e é preservado byte a byte pelo gerador
 - `catalogo.js` — catálogo único + índice de busca (ZAMBRIA_BUSCA)
-- `site.js` — overlay do arquivo, busca, progresso de leitura, atmosfera
-- `style.css` — visual preto/vermelho sobre a foto de fundo + atmosfera
+- `site.js` — overlay do arquivo, busca, progresso de leitura
+- `style.css` — visual preto/vermelho sobre a foto de fundo
 - `bg-zambria.jpg` — foto de fundo (identidade, não trocar)
 - `privacidade.html` — política de privacidade (linkada no rodapé)
 - `gerar_site.py` — gerador: regenera index, arquivos/, series/, posts/
@@ -48,30 +48,6 @@ node validate-site.js     # confere catálogo, links, meta/OG, identidade e regr
 Para publicar capítulo novo: crie o HTML em `posts/` com o texto dentro de
 `<main class="conteudo">` e um `<title>`, adicione o arquivo à série certa em
 `catalogo.js`, rode o gerador e o validador, e faça commit/push.
-
-## Atmosfera (névoa, relâmpago, som)
-
-Toque sutil sobre a foto de fundo, pedido pelo dono em 2026-12-25.
-Mora só em `style.css` + `site.js` (os elementos são criados pelo JS;
-sem JS, o site é o mesmo). Nenhuma página gerada muda por causa dela.
-
-- **Névoa**: duas camadas de gradiente suave derivando em sentidos
-  opostos sobre o horizonte (ciclos de 110s e 160s). Na página de
-  capítulo ela recua (metade da opacidade) para não competir com a leitura.
-- **Relâmpago**: clarão frio e fraco no céu, em intervalos longos e
-  irregulares (11–30s na home, 17–42s no capítulo; primeiro só depois de
-  7–15s). Dois pulsos suaves, sem strobo. Para conferência manual:
-  `ZAMBRIA_RELAMPAGO()` no console dispara um clarão.
-- **Som de fogueira e vento**: botão **SOM** no topo, desligado por padrão
-  (navegador não permite autoplay com som). Um toque liga em volume bem
-  baixo com fade-in, outro desliga. O áudio é sintetizado via WebAudio
-  (vento = ruído filtrado com rajadas; fogueira = base grave + estalos
-  aleatórios) — zero arquivo, zero licença.
-- **Respeito ao aparelho**: `prefers-reduced-motion` desliga o movimento
-  da névoa e os relâmpagos; com a aba oculta, a névoa pausa, o relâmpago
-  não dispara e o som suspende (retoma ao voltar, se estava ligado).
-  Para desligar tudo: botão SOM para o áudio; névoa/relâmpago saem
-  removendo o bloco "Atmosfera" do `site.js` e do `style.css`.
 
 ## Workflow pesquisador (automação)
 
