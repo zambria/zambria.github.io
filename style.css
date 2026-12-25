@@ -560,3 +560,61 @@ body {
 .nav-capitulos .nav-proximo:hover {
   color: var(--accent);
 }
+
+/* === Estilos antes inline em cada capítulo (template v2.1) === */
+.cite { font-size: 0.75rem; color: var(--muted-foreground); font-style: italic; }
+.fontes-lista { font-size: 0.7rem; color: var(--muted-foreground); margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+.fontes-lista h3 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem; }
+.fontes-lista ul { list-style: none; padding: 0; }
+.fontes-lista li { margin-bottom: 0.3rem; }
+
+/* === Rodapé === */
+.site-footer {
+  border-top: 1px solid var(--border);
+  background-color: var(--bg-panel);
+  color: var(--text-muted);
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 0.85rem;
+}
+.site-footer a { color: var(--accent); text-decoration: none; }
+.site-footer a:hover { text-decoration: underline; }
+
+/* === Status da série (concluída / em andamento) === */
+.serie-status {
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.05rem 0.45rem;
+  margin-left: 0.4rem;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.serie-status-concluida { color: var(--accent); border-color: var(--accent); }
+
+/* === Catálogo na página inicial === */
+.catalogo { margin-bottom: 3rem; }
+.catalogo-categoria {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  border-left: 3px solid var(--accent);
+  padding-left: 0.6rem;
+  margin: 2.5rem 0 1rem;
+}
+.catalogo-serie { margin-bottom: 1.25rem; }
+.catalogo-serie h3 { font-size: 1rem; color: var(--text); margin-bottom: 0.4rem; }
+.catalogo-capitulos { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.catalogo-capitulos a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.25rem 0.6rem;
+}
+.catalogo-capitulos a:hover { color: var(--accent); border-color: var(--accent); background-color: var(--accent-glow); }
