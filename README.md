@@ -49,6 +49,26 @@ Para publicar capítulo novo: crie o HTML em `posts/` com o texto dentro de
 `<main class="conteudo">` e um `<title>`, adicione o arquivo à série certa em
 `catalogo.js`, rode o gerador e o validador, e faça commit/push.
 
+## Atmosfera e som ambiente
+
+Névoa escorrendo pelas colinas da foto, relâmpago distante atrás das
+nuvens (brilho vazando pelas bordas, intervalos longos e irregulares) e
+controle de som no canto superior: **Chuva** / **Fogueira** / desligado
+(tocar de novo desliga). Desligado por padrão; aba escondida pausa o som.
+`prefers-reduced-motion` para a névoa e desliga o relâmpago. No capítulo,
+tudo recua. Código em `style.css` (bloco "Atmosfera") e `site.js`
+(bloco "Atmosfera: névoa, relâmpago distante e som com escolha").
+
+Áudios trazidos por Erico em 2026-12-25 (originais de ~10 min e ~19 MB
+cada, fora do repo). No site vão loops otimizados (80 kbps estéreo,
+volume pareado, crossfade nas pontas pro loop não estalar): chuva com
+trovões de 150 s (trecho 03:40–06:10 do original) e fogueira de 120 s
+(trecho 03:00–05:00). Como a ferramenta de push daqui não sobe arquivo
+binário, os mp3 viajam embutidos em base64 em `assets/audio/*.js` e só
+são baixados quando o leitor toca no botão. Pra trocar um som: gere o
+novo loop, embuta em base64 no mesmo formato e substitua o `.js` — ou
+suba o mp3 pelo site do GitHub e aponte `faixas`, no `site.js`, pra ele.
+
 ## Workflow pesquisador (automação)
 
 `.github/workflows/zambria-pesquisador.yml` ("ZAMBRIA Pesquisador Autônomo")

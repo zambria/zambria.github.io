@@ -167,4 +167,141 @@
   } else {
     alvos.forEach(function (alvo) { alvo.classList.add("visivel"); });
   }
+
+  // ---------- Atmosfera: névoa, relâmpago distante e som com escolha ----------
+  // Ideia do Erico (2026-12-25): a pessoa escolhe ouvir chuva com trovões
+  // ou fogueira. Desligado por padrão; nada toca sem toque.
+  var ehCapitulo = !!document.getElementById("progresso-leitura");
+  var semMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  var atmosfera = document.createElement("div");
+  atmosfera.className = "atmosfera" + (ehCapitulo ? " atmosfera-discreta" : "");
+  atmosfera.setAttribute("aria-hidden", "true");
+  atmosfera.innerHTML =
+    '<div class="relampago-brilho"></div>' +
+    '<div class="nuvens"></div>' +
+    '<div class="nevoa nevoa-tras"></div>' +
+    '<div class="nevoa nevoa-frente"></div>';
+  document.body.appendChild(atmosfera);
+
+  // Relâmpago atrás das nuvens: brilho fraco e difuso vazando pelas
+  // bordas, subida e morte suaves, intervalos longos e irregulares.
+  var brilho = atmosfera.querySelector(".relampago-brilho");
+  var brilhoMax = ehCapitulo ? 0.1 : 0.2;
+  function pulsoRelampago(forca) {
+    brilho.style.transition = "opacity 0.9s ease-in";
+    brilho.style.opacity = String(brilhoMax * forca);
+    setTimeout(function () {
+      brilho.style.transition = "opacity 2.4s ease-out";
+      brilho.style.opacity = "0";
+    }, 950);
+  }
+  function agendarRelampago() {
+    var espera = ehCapitulo
+      ? 30000 + Math.random() * 40000
+      : 20000 + Math.random() * 30000;
+    setTimeout(function () {
+      if (!document.hidden) {
+        brilho.style.setProperty("--relampago-x", (26 + Math.random() * 48) + "%");
+        pulsoRelampago(0.75 + Math.random() * 0.25);
+        if (Math.random() < 0.4) {
+          setTimeout(function () { pulsoRelampago(0.45); }, 1600 + Math.random() * 1400);
+        }
+      }
+      agendarRelampago();
+    }, espera);
+  }
+  if (!semMovimento) agendarRelampago();
+
+  // Som ambiente: chuva / fogueira / desligado, com fade e troca suave.
+  var controleSom = document.createElement("div");
+  controleSom.className = "som-controle";
+  controleSom.setAttribute("role", "group");
+  controleSom.setAttribute("aria-label", "Som ambiente");
+  controleSom.innerHTML =
+    '<span class="som-rotulo">Som</span>' +
+    '<button type="button" data-som="chuva" aria-pressed="false">Chuva</button>' +
+    '<span class="som-separador" aria-hidden="true">·</span>' +
+    '<button type="button" data-som="fogueira" aria-pressed="false">Fogueira</button>';
+  document.body.appendChild(controleSom);
+
+  // Os mp3 viajam embutidos em base64 dentro de .js (a ferramenta de
+  // push daqui não sobe binário) e só são baixados no primeiro toque.
+  var faixas = {
+    chuva: { script: "assets/audio/chuva-trovoes.js", variavel: "ZAMBRIA_AUDIO_CHUVA", volume: 0.55, audio: null, carregando: false },
+    fogueira: { script: "assets/audio/fogueira.js", variavel: "ZAMBRIA_AUDIO_FOGUEIRA", volume: 0.72, audio: null, carregando: false }
+  };
+  var somAtual = null;
+  var fadeTimer = null;
+
+  function garantirAudio(nome, aoPronto) {
+    var faixa = faixas[nome];
+    if (faixa.audio) { aoPronto(faixa); return; }
+    if (faixa.carregando) return;
+    faixa.carregando = true;
+    var tag = document.createElement("script");
+    tag.src = prefixo + faixa.script;
+    tag.onload = function () {
+      faixa.carregando = false;
+      faixa.audio = new Audio(window[faixa.variavel]);
+      faixa.audio.loop = true;
+      faixa.audio.volume = 0;
+      aoPronto(faixa);
+    };
+    tag.onerror = function () { faixa.carregando = false; };
+    document.head.appendChild(tag);
+  }
+  function marcarBotoes() {
+    controleSom.querySelectorAll("button[data-som]").forEach(function (botao) {
+      botao.setAttribute("aria-pressed",
+        botao.getAttribute("data-som") === somAtual ? "true" : "false");
+    });
+  }
+  // Fade cruzado: quem sai desce, quem entra sobe, sem corte seco.
+  function transicaoSom(destino) {
+    if (fadeTimer) clearInterval(fadeTimer);
+    var saindo = somAtual && somAtual !== destino && faixas[somAtual].audio
+      ? faixas[somAtual] : null;
+    somAtual = destino;
+    marcarBotoes();
+    if (destino && !faixas[destino].audio) {
+      // Primeiro toque nessa faixa: baixa o som e entra quando chegar,
+      // se o leitor ainda quiser ele.
+      garantirAudio(destino, function () {
+        if (somAtual === destino) transicaoSom(destino);
+      });
+      destino = null;
+    }
+    var entrando = destino ? faixas[destino] : null;
+    if (entrando) {
+      var promessa = entrando.audio.play();
+      if (promessa && promessa.catch) promessa.catch(function () {});
+    }
+    var passos = 36;
+    var passo = 0;
+    var volSaida = saindo ? saindo.audio.volume : 0;
+    var volEntrada = entrando ? entrando.audio.volume : 0;
+    fadeTimer = setInterval(function () {
+      passo++;
+      var t = passo / passos;
+      if (saindo) saindo.audio.volume = Math.max(0, volSaida * (1 - t));
+      if (entrando) entrando.audio.volume = Math.min(entrando.volume,
+        volEntrada + (entrando.volume - volEntrada) * t);
+      if (passo >= passos) {
+        clearInterval(fadeTimer);
+        fadeTimer = null;
+        if (saindo) saindo.audio.pause();
+      }
+    }, 50);
+  }
+  controleSom.querySelectorAll("button[data-som]").forEach(function (botao) {
+    botao.addEventListener("click", function () {
+      var nome = botao.getAttribute("data-som");
+      transicaoSom(somAtual === nome ? null : nome);
+    });
+  });
+  // Aba escondida: o som pausa e não volta sozinho — controle é do leitor.
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden && somAtual) transicaoSom(null);
+  });
 })();
