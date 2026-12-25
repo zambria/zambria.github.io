@@ -7,27 +7,36 @@ Hospedado com GitHub Pages em https://zambria.github.io
 
 Estado em 2026-12-25: **126 capítulos em 45 séries, 9 categorias**
 (10 séries concluídas com 6 capítulos; as demais em andamento).
-Reestruturação feita em 2026-12-25 mantendo a identidade: foto de fundo
+Redesign completo em 2026-12-25 mantendo a identidade: foto de fundo
 `bg-zambria.jpg`, preto `#0a0a0a`, vermelho `#ff3333`.
 
 ## Estrutura do site
 
-- `index.html` — página inicial (hero + catálogo completo de séries/capítulos)
-- `posts/` — os 126 capítulos; o texto de cada um mora no `<main class="conteudo">`
-- `catalogo.js` — catálogo único: categorias > séries > capítulos (com status)
-- `site.js` — sidebar e comportamento, em arquivo único (sem duplicação por página)
-- `style.css` — visual preto/vermelho sobre a foto de fundo
-- `bg-zambria.jpg` — foto de fundo
-- `privacidade.html` — política de privacidade (linkada no rodapé de todas as páginas)
-- `gerar_site.py` — gerador: regenera `catalogo.js`, `index.html` e `posts/*.html`
-  preservando o texto dos capítulos; gera meta description e Open Graph
-- `validate-site.js` — validador (somente leitura, exceto `.validate-last-status`)
-- `tools/` — scripts antigos preservados (inclui o `rebuild_all.py` e o validador
-  anterior), fora do caminho do site
+Redesign em 2026-12-25 ("arquivo proibido"): sem sidebar, home em camadas
+(hero sobre a foto → portas dos arquivos → dossiês concluídos → em
+andamento), navegação pelo overlay "O Arquivo" com busca, recolhido ao
+abrir. Tipografia Cinzel + Spectral + IBM Plex Mono.
 
-Regras do site: abas da sidebar sempre recolhidas ao abrir qualquer página;
-IDs e variáveis JavaScript só em ASCII; corrigir conferindo os arquivos
-relacionados; commit/push após alterar.
+- `index.html` — home em camadas (não despeja os 126 capítulos)
+- `arquivos/<categoria>.html` — página de cada arquivo (9, geradas)
+- `series/<serie>.html` — página de cada dossiê (45, geradas)
+- `posts/` — os 126 capítulos; o texto mora no `<main class="conteudo">`
+  e é preservado byte a byte pelo gerador
+- `catalogo.js` — catálogo único + índice de busca (ZAMBRIA_BUSCA)
+- `site.js` — overlay do arquivo, busca, progresso de leitura
+- `style.css` — visual preto/vermelho sobre a foto de fundo
+- `bg-zambria.jpg` — foto de fundo (identidade, não trocar)
+- `privacidade.html` — política de privacidade (linkada no rodapé)
+- `gerar_site.py` — gerador: regenera index, arquivos/, series/, posts/
+  e catalogo.js preservando o texto; gera meta description e Open Graph
+- `validate-site.js` — validador (somente leitura, exceto `.validate-last-status`)
+- `tools/` — scripts antigos preservados (inclui o `rebuild_all.py`),
+  fora do caminho do site
+
+Regras do site: navegação sempre recolhida ao abrir qualquer página;
+IDs e variáveis JavaScript só em ASCII; foto de fundo e preto/vermelho
+permanecem; corrigir conferindo os arquivos relacionados; commit/push
+após alterar.
 
 ## Como gerar e validar
 

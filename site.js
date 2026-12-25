@@ -1,142 +1,170 @@
-// site.js — comportamento único do site ZAMBRIA (sidebar + toggles).
-// A sidebar é montada a partir de catalogo.js (window.ZAMBRIA_CATALOGO).
-// Regras: abas sempre recolhidas ao abrir; IDs e variáveis só em ASCII.
+// site.js — comportamento do ZAMBRIA (O Insólito Presente)
+// Redesign 2026-12-25: sem sidebar. Navegação é o "arquivo" sob demanda:
+// overlay recolhido ao abrir (regra do Erico), com busca no catálogo.
+// IDs e variáveis só em ASCII.
 (function () {
   "use strict";
 
-  function escapar(texto) {
+  var prefixo = document.body.getAttribute("data-prefixo") || "";
+  var catalogo = window.ZAMBRIA_CATALOGO || [];
+  var buscaDados = window.ZAMBRIA_BUSCA || [];
+
+  function esc(texto) {
     return String(texto)
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
   }
-
-  function montarSidebar(aside) {
-    var catalogo = window.ZAMBRIA_CATALOGO || [];
-    var prefixo = aside.getAttribute("data-prefixo") || "";
-    var caminhoAtual = window.location.pathname;
-    var partes = [];
-    partes.push(
-      '<div class="sidebar-header"><div class="site-title">ZAMBRIA</div>' +
-        '<div class="site-subtitle">O Insólito Presente</div></div>'
-    );
-    catalogo.forEach(function (categoria) {
-      partes.push("<!-- Categoria: " + escapar(categoria.titulo) + " -->");
-      partes.push('<div class="categoria-grupo">');
-      partes.push(
-        '  <div class="categoria-titulo" id="categoria-' + categoria.slug +
-          '" role="button" tabindex="0" aria-expanded="false">' +
-          escapar(categoria.titulo) + "</div>"
-      );
-      partes.push(
-        '  <ul class="lista-topicos" id="lista-' + categoria.slug +
-          '" style="display: none">'
-      );
-      categoria.series.forEach(function (serie) {
-        var rotulo = serie.status === "concluida" ? "concluída" : "em andamento";
-        partes.push("    <li>");
-        partes.push(
-          '      <div class="categoria-titulo nivel-2" id="serie-' + serie.slug +
-            '" role="button" tabindex="0" aria-expanded="false">' +
-            escapar(serie.titulo) +
-            ' <span class="serie-status serie-status-' + serie.status + '">' +
-            rotulo + "</span></div>"
-        );
-        partes.push(
-          '      <ul class="lista-topicos nivel-2" id="capitulos-' + serie.slug +
-            '" style="display: none">'
-        );
-        serie.capitulos.forEach(function (arquivo, indice) {
-          var ativo = caminhoAtual.endsWith("/posts/" + arquivo) ? ' class="ativo"' : "";
-          partes.push(
-            '        <li><a href="' + prefixo + "posts/" + arquivo + '"' + ativo +
-              ">Capítulo " + (indice + 1) + "</a></li>"
-          );
-        });
-        partes.push("      </ul>");
-        partes.push("    </li>");
-      });
-      partes.push("  </ul>");
-      partes.push("</div>");
-    });
-    aside.innerHTML = partes.join("\n");
+  function dois(n) { return (n < 10 ? "0" : "") + n; }
+  function normalizar(texto) {
+    return String(texto).toLowerCase()
+      .normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   }
 
-  function alternarLista(botao, lista) {
-    var itens = Array.from(lista.querySelectorAll(":scope > li"));
-    var aberto = lista.style.display === "block";
-    if (aberto) {
-      itens.forEach(function (li, idx) {
-        li.style.animation = "none";
-        void li.offsetHeight;
-        li.style.animation = "slideFadeOut 0.2s ease forwards";
-        li.style.animationDelay = `${idx * 50}ms`;
-      });
-      var ultimo = Math.max(itens.length - 1, 0);
-      setTimeout(function () {
-        lista.style.display = "none";
-        lista.style.visibility = "hidden";
-        itens.forEach(function (li) { li.style.animation = "none"; });
-      }, ultimo * 50 + 200);
-      botao.setAttribute("aria-expanded", "false");
+  // ---------- Overlay do arquivo ----------
+  var overlay = document.createElement("div");
+  overlay.id = "arquivo-overlay";
+  overlay.setAttribute("role", "dialog");
+  overlay.setAttribute("aria-modal", "true");
+  overlay.setAttribute("aria-label", "Arquivo de séries e capítulos");
+  overlay.setAttribute("aria-hidden", "true");
+
+  var htmlCategorias = catalogo.map(function (categoria, i) {
+    var totalCaps = categoria.series.reduce(function (soma, serie) {
+      return soma + serie.capitulos.length;
+    }, 0);
+    var series = categoria.series.map(function (serie) {
+      var rotulo = serie.status === "concluida" ? "concluída" : "em andamento";
+      return '<li><a href="' + prefixo + "series/" + serie.slug + '.html">' +
+        "<span>" + esc(serie.titulo) + "</span>" +
+        '<span class="arquivo-contagem">' + rotulo + " · " +
+        serie.capitulos.length + (serie.capitulos.length === 1 ? " capítulo" : " capítulos") +
+        "</span></a></li>";
+    }).join("");
+    return '<div class="arquivo-categoria">' +
+      '<button type="button" class="arquivo-categoria-btn" aria-expanded="false">' +
+      '<span class="arquivo-num">' + dois(i + 1) + "</span>" +
+      '<span class="arquivo-categoria-nome">' + esc(categoria.titulo) + "</span>" +
+      '<span class="arquivo-contagem">' + categoria.series.length +
+      (categoria.series.length === 1 ? " série" : " séries") + " · " + totalCaps +
+      (totalCaps === 1 ? " capítulo" : " capítulos") + "</span>" +
+      '<span class="arquivo-seta" aria-hidden="true">+</span>' +
+      "</button>" +
+      '<ul class="arquivo-series">' + series + "</ul>" +
+      "</div>";
+  }).join("");
+
+  overlay.innerHTML =
+    '<div class="arquivo-inner">' +
+    '<div class="arquivo-cabecalho">' +
+    "<h2>O <span>Arquivo</span></h2>" +
+    '<button type="button" class="btn-fechar-arquivo" id="btn-fechar-arquivo">Fechar ✕</button>' +
+    "</div>" +
+    '<div class="busca-arquivo">' +
+    '<label for="busca-arquivo">Buscar no arquivo</label>' +
+    '<input type="search" id="busca-arquivo" placeholder="Série, caso, capítulo…" autocomplete="off">' +
+    "</div>" +
+    '<ul class="busca-resultados" id="busca-resultados" hidden></ul>' +
+    '<div id="arquivo-lista">' + htmlCategorias + "</div>" +
+    "</div>";
+  document.body.appendChild(overlay);
+
+  var campoBusca = overlay.querySelector("#busca-arquivo");
+  var resultados = overlay.querySelector("#busca-resultados");
+  var listaCategorias = overlay.querySelector("#arquivo-lista");
+  var ultimoFoco = null;
+
+  function abrirArquivo(focarBusca) {
+    ultimoFoco = document.activeElement;
+    overlay.classList.add("aberto");
+    overlay.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+    if (focarBusca) {
+      setTimeout(function () { campoBusca.focus(); }, 60);
     } else {
-      lista.style.display = "block";
-      lista.style.visibility = "visible";
-      void lista.offsetHeight;
-      itens.forEach(function (li, idx) {
-        li.style.animation = "none";
-        void li.offsetHeight;
-        li.style.animation = "slideFadeIn 0.3s ease forwards";
-        li.style.animationDelay = `${idx * 60}ms`;
-      });
-      botao.setAttribute("aria-expanded", "true");
+      overlay.querySelector("#btn-fechar-arquivo").focus();
     }
   }
+  function fecharArquivo() {
+    overlay.classList.remove("aberto");
+    overlay.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+    if (ultimoFoco && ultimoFoco.focus) ultimoFoco.focus();
+  }
 
-  function ligarAbas(aside) {
-    aside.querySelectorAll(".categoria-titulo").forEach(function (botao) {
-      var lista = botao.nextElementSibling;
-      if (!lista || lista.tagName !== "UL") return;
-      botao.addEventListener("click", function () { alternarLista(botao, lista); });
-      botao.addEventListener("keydown", function (evento) {
-        if (evento.key === "Enter" || evento.key === " ") {
-          evento.preventDefault();
-          botao.click();
+  document.querySelectorAll("[data-abrir-arquivo]").forEach(function (botao) {
+    botao.addEventListener("click", function () {
+      abrirArquivo(botao.getAttribute("data-abrir-arquivo") === "busca");
+    });
+  });
+  overlay.querySelector("#btn-fechar-arquivo").addEventListener("click", fecharArquivo);
+  document.addEventListener("keydown", function (evento) {
+    if (evento.key === "Escape" && overlay.classList.contains("aberto")) fecharArquivo();
+  });
+  overlay.addEventListener("click", function (evento) {
+    if (evento.target === overlay) fecharArquivo();
+  });
+
+  // Categorias nascem recolhidas; abrir é gesto do leitor
+  overlay.querySelectorAll(".arquivo-categoria-btn").forEach(function (botao) {
+    botao.addEventListener("click", function () {
+      var grupo = botao.parentElement;
+      var aberta = grupo.classList.toggle("aberta");
+      botao.setAttribute("aria-expanded", aberta ? "true" : "false");
+    });
+  });
+
+  // ---------- Busca ----------
+  campoBusca.addEventListener("input", function () {
+    var termo = normalizar(campoBusca.value.trim());
+    if (termo.length < 2) {
+      resultados.hidden = true;
+      resultados.innerHTML = "";
+      listaCategorias.hidden = false;
+      return;
+    }
+    var achados = buscaDados.filter(function (item) {
+      return normalizar(item.titulo + " " + item.detalhe).indexOf(termo) !== -1;
+    }).slice(0, 30);
+    listaCategorias.hidden = true;
+    resultados.hidden = false;
+    if (!achados.length) {
+      resultados.innerHTML = '<li class="busca-vazia">Nada no arquivo com esse nome. O silêncio também é um registro.</li>';
+      return;
+    }
+    resultados.innerHTML = achados.map(function (item) {
+      return '<li><a href="' + prefixo + esc(item.url) + '">' +
+        '<span class="busca-titulo">' + esc(item.titulo) + "</span>" +
+        '<span class="busca-detalhe">' + esc(item.detalhe) + "</span></a></li>";
+    }).join("");
+  });
+
+  // ---------- Progresso de leitura (só onde o elemento existe) ----------
+  var barra = document.getElementById("progresso-leitura");
+  if (barra) {
+    var atualizarProgresso = function () {
+      var altura = document.documentElement.scrollHeight - window.innerHeight;
+      var fracao = altura > 0 ? window.scrollY / altura : 0;
+      barra.style.width = Math.min(100, Math.max(0, fracao * 100)) + "%";
+    };
+    window.addEventListener("scroll", atualizarProgresso, { passive: true });
+    atualizarProgresso();
+  }
+
+  // ---------- Revelação suave ao rolar ----------
+  var alvos = document.querySelectorAll(".revelar");
+  if ("IntersectionObserver" in window && alvos.length) {
+    var observador = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (entrada) {
+        if (entrada.isIntersecting) {
+          entrada.target.classList.add("visivel");
+          observador.unobserve(entrada.target);
         }
       });
-    });
+    }, { threshold: 0.08 });
+    alvos.forEach(function (alvo) { observador.observe(alvo); });
+  } else {
+    alvos.forEach(function (alvo) { alvo.classList.add("visivel"); });
   }
-
-  function ligarToggleSidebar() {
-    var btn = document.getElementById("btnToggleSidebar");
-    var shell = document.querySelector(".site-shell");
-    if (!btn || !shell) return;
-    btn.addEventListener("click", function () {
-      shell.classList.toggle("sidebar-hidden");
-      if (shell.classList.contains("sidebar-hidden")) {
-        btn.textContent = "≡";
-        btn.setAttribute("aria-label", "Mostrar barra lateral");
-      } else {
-        btn.textContent = "☰";
-        btn.setAttribute("aria-label", "Esconder barra lateral");
-      }
-    });
-  }
-
-  function ligarBotaoVoltar() {
-    var btnVoltar = document.getElementById("btnVoltar");
-    if (!btnVoltar) return;
-    btnVoltar.addEventListener("click", function () {
-      window.location.href = "../index.html";
-    });
-  }
-
-  var aside = document.getElementById("sidebar-zambria");
-  if (aside) {
-    montarSidebar(aside);
-    ligarAbas(aside);
-  }
-  ligarToggleSidebar();
-  ligarBotaoVoltar();
 })();
